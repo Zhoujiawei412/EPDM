@@ -1,0 +1,958 @@
+               polymers
+Article
+Study on Thermal-Oxidative Aging Properties of
+Ethylene-Propylene-Diene Monomer Composites Filled with
+Silica and Carbon Nanotubes
+Xiaoming Zhang, Jian Li, Zilong Chen, Ce Pang, Shaojian He *                           and Jun Lin *
+
+
+                                          State Key Laboratory of Alternate Electrical Power System with Renewable Energy Sources,
+                                          North China Electric Power University, Beijing 102206, China; zxm66770912@163.com (X.Z.);
+                                          li1270098939@163.com (J.L.); zilongchen86@163.com (Z.C.); pc_1232021@126.com (C.P.)
+                                          * Correspondence: heshaojian@ncepu.edu.cn (S.H.); jun.lin@ncepu.edu.cn (J.L.)
+
+
+                                          Abstract: In this work, a small amount of carbon nanotubes (CNTs) was used to partially replace the
+                                          silica in ethylene-propylene-diene monomer (EPDM) to prepare EPDM composites via mechanical
+                                          blending. The mechanical properties, thermal-oxidative aging properties and thermal stability of
+                                          the composites were systematically investigated. The results showed that with the increase of CNTs
+                                          content, the Shore A hardness and stress at 100% strain of the composites increased, while the
+                                          elongation at break decreased. With the aging time increasing, the aging coefficient and elongation at
+                                          break of composites decreased while hardness increased due to the raise of crosslinking density. In
+                                          addition, evidences were found to demonstrate the improved aging resistance by adding CNTs in
+                                          the EPDM composites, including the less change in Shore A hardness, the smaller change ratio of
+                                          elongation at break and the lower aging coefficient. When the content of CNTs reached 10 phr, the
+                                          aging coefficient of the EPDM composite aged for 168 h was nearly twice that of the composite without
+         
+                                   CNTs, and the thermal stability of the EPDM composite with CNTs was improved as demonstrated
+Citation: Zhang, X.; Li, J.; Chen, Z.;    by thermal analysis.
+Pang, C.; He, S.; Lin, J. Study on
+Thermal-Oxidative Aging Properties        Keywords: ethylene-propylene-diene monomer; carbon nanotubes; mechanical properties; thermal-
+of Ethylene-Propylene-Diene               oxidative aging
+Monomer Composites Filled with
+Silica and Carbon Nanotubes.
+Polymers 2022, 14, 1205. https://
+doi.org/10.3390/polym14061205             1. Introduction
+Academic Editor: Emin Bayraktar                Ethylene-propylene-diene monomer (EPDM), one of the most commonly used rubbers,
+                                          has been widely used in low/medium voltage, high voltage and even ultra-high voltage
+Received: 28 February 2022
+                                          cables due to the excellent electrical insulation, good ozone resistance, moisture resistance,
+Accepted: 16 March 2022
+                                          heat resistance, cold resistance and other properties [1–5]. However, EPDM is still prone
+Published: 17 March 2022
+                                          to aging under the combined action of heat, oxygen, light and other conditions, resulting
+Publisher’s Note: MDPI stays neutral      in a significant decline in performance [6–8]. So far, anti-aging agents were commonly
+with regard to jurisdictional claims in   applied to improve the aging resistance of rubbers [9–13]. With respect to rubber, the
+published maps and institutional affil-   essence of anti-aging is to prevent the degradation and crosslinking of rubber by using
+iations.                                  suitable additives to trap free radicals formed by rubber components and thus to delay the
+                                          attack of free radicals on rubber macromolecular chains.
+                                               The commonly used anti-aging agents are antioxidants, including N-isopropyl-N’-
+                                          phenyl-p-phenylene diamine (4010NA), 2-sulfur-benzimidazole (MB), N-4(phenylephenyl)-
+Copyright: © 2022 by the authors.
+                                          maleimide (MC) and 2,2,4-thrimethyl-1,2-dihydroquinoline polymer (RD) [8]. However,
+Licensee MDPI, Basel, Switzerland.
+                                          most of the anti-aging agents like antioxidants are organic compounds, and the production
+This article is an open access article
+distributed under the terms and
+                                          of those compounds might cause environmental problem. Moreover, the above mentioned
+conditions of the Creative Commons
+                                          traditional antioxidants could be lost by volatilization and extraction, or diffusion onto the
+Attribution (CC BY) license (https://     rubber surface, leading to the decline of the long-term protection effect. Efforts have been
+creativecommons.org/licenses/by/          made to prevent the loss of long-term protection from antioxidants, like sustained release
+4.0/).                                    of antioxidant from inorganic fillers [14,15], but usually costly and time-consuming.
+
+
+
+
+Polymers 2022, 14, 1205. https://doi.org/10.3390/polym14061205                                             https://www.mdpi.com/journal/polymers
+Polymers 2022, 14, 1205                                                                                                2 of 11
+
+
+
+
+                                 In contrast, the inorganic fillers that possess the anti-aging function are more efficient
+                          to be applied in rubber industry, which also play a role as reinforcing filler [16–20]. There-
+                          fore, there has been much academic and industrial interest in the development of rubber
+                          nanocomposites filled with fillers that could improve the aging resistance, such as clay,
+                          carbon nanotubes (CNTs) and graphene, as a substitute for the traditional fillers includ-
+                          ing carbon black or silica [21–29]. CNTs is the most attractive filler and most intensively
+                          investigated among them due to its excellent radical scavenging ability. Ata et al. [30]
+                          reported that the heat-resistivity of fluorinated rubber was improved from 200 ◦ C to 340
+                          ◦ C by adding 1 wt% of CNTs. Guan et al. [31] reported the less change in tensile strength
+
+                          and elongation at break by adding CNTs in fluorosilicone rubber. Xu et al. [32] reported
+                          that 0.1~0.5 wt% CNTs could block the auto-oxidation degradation of fluorosilicone rubber
+                          by scavenging the alkyl radicals. Shimizu et al. [33] reported the rubbery elasticity of the
+                          silicone rubber with CNTs was well retained after 7 days at 280 ◦ C, while at same condition
+                          the pristine silicone rubber became brittle only after one day.
+                                 EPDM based on ethylidene-2-norbornene (ENB) is very sensitive to thermal oxidation,
+                          it is expected the addition of CNTs in EPDM would improve the thermal-oxidative aging
+                          performance of EPDM composites, which was rarely reported to best of our knowledge.
+                          Therefore, in this work, a small amount of CNTs was used to partially replace the silica
+                          in EPDM to prepare EPDM composites via traditional mechanical blending method. The
+                          variations of mechanical properties for EPDM composites were evaluated after aging for
+                          different times at evaluated temperature. The tensile fractured surface morphologies,
+                          crosslinking density and thermal stability of EPDM composites were systematically studied.
+                          In addition, the thermo-oxidative aging mechanism of EPDM, especially the positive effect
+                          of CNTs, was discussed.
+
+                          2. Materials and Methods
+                          2.1. Materials
+                                EPDM 4045 (vinyl content of 49~55 wt%, ENB content of 6.8~8.7 wt%) was provided
+                          by Jilin Chemical Industry Co., Ltd., Jilin, China. Fumed silica (HDKRV15) was purchased
+                          from Wacker Chemie AG, Munich, Germany. CNTs (Flotube 9000, purity: >98%, average
+                          length: ~10 µm, tap density: 0.03~0.15 g·cm−3 ) was bought from Beijing Cnano Technology
+                          Ltd., Beijing, China. Other ingredients were purchased from the chemical reagent shop of
+                          Beijing, China.
+
+                          2.2. Sample Preparation
+                               Silica, CNTs and other additives were subsequently mixed into the gum EPDM for
+                          25~30 min by a standard procedure in a 6-in. two-roll mill (XK-160, Huahan Rubber & Plas-
+                          tic Machinery Co. Ltd., Dalian, China) at room temperature to prepare EPDM/silica/CNTs
+                          compound. The compound was then cured in a standard mold using hydraulic hot press
+                          (XLB-D 350, Huzhou Dongfang Machinery, Co., Ltd., Huzhou, China) at 160 ◦ C and 15 MPa
+                          for optimal curing time (determined by MDR-2000, Dejie Machinery Co. Ltd., Shanghai,
+                          China) to obtain EPDM/silica/CNTs composites. The detailed recipe of the prepared
+                          EPDM/silica/CNTs composites is presented in Table 1.
+
+                          Table 1. Recipe of EPDM/silica/CNTs composites (unit: per hundred rubber, phr).
+
+                               Sample              C0                 C2                C4                C8    C10
+                               EPDM                100               100                100               100    100
+                                Silica              40               38                 36                 32     30
+                                CNT                 0                 2                  4                 8     10
+                                ZnO                 8                 8                  8                 8      8
+                                MgO                 4                 4                  4                 4      4
+                              4010NA a              2                 2                  2                 2      2
+                               TAIC b               2                 2                  2                 2      2
+                                DCP c              4.5               4.5                4.5               4.5    4.5
+                          a N-[4-(phenylamino)phenyl]maleimide; b triallyl isocyanurate; c dicumyl peroxide.
+Polymers 2022, 14, 1205                                                                                          3 of 11
+
+
+
+
+                          2.3. Measurements
+                                The morphologies of the CNTs powder and the tensile fracture surface of composites
+                          were observed on a Hitachi S-4700 scanning electron microscope (SEM) (Hitachi, Tokyo,
+                          Japan) with an acceleration voltage of 20 kV. The power samples were glued onto the
+                          observation stand with double-sided tape. All the samples were sputtered with gold
+                          before observation.
+                                Mechanical property measurements were conducted using a GT-TC2000 electrical
+                          tensile tester (Gotech Testing Machines Inc., Qingdao, China) at the speed of 500 mm·min−1
+                          at room temperature according to ASTM D412 and ASTM D624. Shore A hardness was
+                          measured using LX-A rubber hardness apparatus (Liuling Instrument, Shanghai, China)
+                          according to ASTM D2240.
+                                Thermogravimetric analysis (TGA) was conducted by STA 449 F5 (NETZSCH, Sable,
+                          Germany) under nitrogen atmosphere from room temperature to 600 ◦ C at a heating rate of
+                          20 ◦ C min−1 .
+                                The thermo-oxidative aging properties of the composites were characterized by the
+                          aging coefficient and the change rate of mechanical properties. The dumbbell-shaped
+                          specimens were placed in a 401A thermal-oxidative aging oven (Shanghai Laboratory
+                          Instrument Works Co., Ltd., Shanghai, China) at 150 ◦ C for various time, and then were
+                          kept at room temperature for at least 18 h before further tests. The tensile properties of
+                          aged specimens were obtained in the same manner as for the unaged specimens. The aging
+                          coefficient was calculated using the following equation:
+                                                                                                     
+                                             Aging coe f f icient = σaged · ε aged / σunaged · ε unaged
+
+                          where σaged and σunaged are the tensile strength of the aged and unaged specimens, and
+                          εaged and εunaged are the elongation at break of the aged and unaged specimens, respectively.
+                               The crosslinking density of was measured by equilibrium swelling method [34] and
+                          the equilibrium swelling condition was achieved by suspending cured samples in toluene
+                          at 25 ◦ C for 72 h. The swelling ratio Q can be calculated by equation:
+                                                                                     
+                                                                 1          ρr m2
+                                                           Q=       = 1+           −1
+                                                                 V2         ρ s m1
+
+                          where ρr and ρs are the densities of the rubber and solvent, respectively. m1 and m2 are the
+                          mass of the sample before and after being swollen, respectively. The crosslinking density vs
+                          (mol·m−3 ) of the sample can be calculated by Flory-Rehner equation:
+
+                                                                  ln(1 − V2 ) + V2 + χV2
+                                                         νs = −
+                                                                    V1 (V21/3 − 0.5V2 )
+
+                          χ is the Flory-Huggins interaction parameter between the rubber and the solvent (0.49 for
+                          EPDM-toluene), V 1 is the molar volume of solvent.
+
+                          3. Results and Discussion
+                          3.1. Microstructure of CNTs
+                               Figure 1 presented the SEM images of the CNTs. It can be seen from the figure that
+                          the diameter of CNT is 25 ± 4 nm (by measuring 30 tubes in the image). Due to the
+                          intertangling of CNTs, the specific length cannot be accurately distinguished from the
+                          SEM image, while it can be confirmed that the aspect ratio of CNTs is very large, which is
+                          also observed by previous researchers [35–37]. As a result, it is expected that aggregation
+                          of CNTs would occur when a large amount of CNTs was incorporated into the rubber
+                          matrix [38].
+Polymers 2022, 14, x FOR PEER REVIEW                                                                                                                4 of 12
+
+
+
+
+                                 observed by previous researchers [35–37]. As a result, it is expected that aggregation of
+Polymers 2022, 14, 1205                                                                                              4 of 11
+                                 CNTs would occur when a large amount of CNTs was incorporated into the rubber matrix
+                                 [38].
+
+
+
+
+                                Figure 1.
+                                Figure 1. SEM images of
+                                          SEM images    CNTs powder:
+                                                     of CNTs powder: (a) low magnification;
+                                                                             magnification; (b)
+                                                                     (a) low                    high magnification.
+                                                                                            (b) high magnification.
+
+                                3.2. Mechanical Properties of EPDM Composites
+                                       Table 22 lists the mechanical properties of EPDM composites filled with various CNTs
+                                       Table
+                                       silica. With
+                                and silica.     Withthe  theincrease
+                                                              increase ofofCNTsCNTs content,
+                                                                                        content,the the
+                                                                                                     Shore   A hardness
+                                                                                                          Shore    A hardness and stress    at 100%
+                                                                                                                                     and stress    at strain
+                                                                                                                                                      100%
+                                of  the composites
+                                strain                                while thewhile
+                                                          increase,increase,
+                                          of the composites                          elongation      at break decreases.
+                                                                                            the elongation                      MechanicalMechanical
+                                                                                                                                                properties
+                                                                                                                  at break decreases.
+                                of              of rubber are
+                                    rubber composite
+                                properties                         generally
+                                                               composite       areaffected
+                                                                                    generally      the difference
+                                                                                              by affected                 the filler-filler
+                                                                                                              by theindifference        in theinteraction,
+                                                                                                                                                filler-filler
+                                the  filler-rubber
+                                interaction,           interaction and
+                                                 the filler-rubber           the rubber
+                                                                        interaction      andnetwork
+                                                                                              the rubber [18].network
+                                                                                                                Because[18].CNTs     is tubular
+                                                                                                                                  Because    CNTs structure
+                                                                                                                                                     is tub-
+                                with   huge specific
+                                ular structure       withsurface      area and
+                                                             huge specific         high aspect
+                                                                                 surface    area and ratio,
+                                                                                                         hightheaspect
+                                                                                                                  filler-filler
+                                                                                                                          ratio,interaction      involving
+                                                                                                                                   the filler-filler  inter-
+                                CNTs     is  very   strong.     Therefore,      the   Shore   A   hardness      related
+                                action involving CNTs is very strong. Therefore, the Shore A hardness related to the small to  the   small   deformation
+                                mainly
+                                deformationaffected    by filler-filler
+                                                   mainly     affected by  interaction
+                                                                              filler-fillerrises               increase
+                                                                                                   with therises
+                                                                                             interaction            with theof CNTs
+                                                                                                                                 increasecontent.
+                                                                                                                                             of CNTsDuring
+                                                                                                                                                        con-
+                                the  stretching      process,    the  rubber     chains    are  stretched     via  slippage
+                                tent. During the stretching process, the rubber chains are stretched via slippage and           and   orientation    under
+                                                                                                                                                         ori-
+                                the  influence
+                                entation     under  ofthe
+                                                        filler  particles
+                                                            influence         fillermainly
+                                                                          of[39],     particlesfiller-rubber
+                                                                                                   [39], mainly  interaction.
+                                                                                                                    filler-rubber  Compared       with
+                                                                                                                                       interaction.      the
+                                                                                                                                                      Com-
+                                sphere
+                                pared with silica,the     CNTs silica,
+                                                    thesphere     with high       aspectwith
+                                                                           the CNTs         ratiohigh       stronger
+                                                                                                    has aaspect    ratiorestriction
+                                                                                                                           has a strongereffect restriction
+                                                                                                                                                on rubber
+                                macromolecular          chain   during    the   stretching    process    of composites
+                                effect on rubber macromolecular chain during the stretching process of composites            [21,25],   showing    a strong
+                                filler-rubber     interaction.    As   a result,   the  stress   at a certain   strain  such
+                                [21,25], showing a strong filler-rubber interaction. As a result, the stress at a certain strainas  stress  at 100%   strain
+                                becomes      higher    and    the  elongation      at  break   goes    lower.   When
+                                such as tress at 100% strain becomes higher and the elongation at break goes lower. When the   substitution     amount     of
+                                CNTs     is small,   the   tensile  strength     of  the  composites      is higher    than
+                                the substitution amount of CNTs is small, the tensile strength of the composites is higher    18.0   MPa,   but   when   the
+                                substitution
+                                than 18.0 MPa,   amount      of CNT
+                                                      but when             large (more than
+                                                                     theis substitution      amount 4 phr),  the tensile
+                                                                                                         of CNT     is largestrength
+                                                                                                                                (moredecreases,      which
+                                                                                                                                          than 4 phr),   the
+                                may    be   due  to  the   serious   aggregation       of  CNTs     and   poor   dispersion
+                                tensile strength decreases, which may be due to the serious aggregation of CNTs and poor         in  the  rubber   matrix.
+                                 dispersion in the rubber matrix.
+                                Table 2. Mechanical properties of EPDM/silica/CNTs composites.
+
+                                           Properties properties of EPDM/silica/CNTs
+                                 Table 2. Mechanical                  C0          C2 composites.
+                                                                                             C4                                 C8              C10
+                                            Properties
+                                      Hardness   (Shore A)                    66C0               C2
+                                                                                                71               C4
+                                                                                                                72               C8
+                                                                                                                                74               C10
+                                                                                                                                                 75
+                                  Stress at 100% strain
+                                      Hardness    (Shore(MPa)
+                                                          A)                  1.766             2.5
+                                                                                                 71             3.4
+                                                                                                                 72             4.8
+                                                                                                                                  74             6.5
+                                                                                                                                                  75
+                                    Elongation at break (%)                  863               748             568             382              328
+                                  Stress at 100% strain (MPa)                  1.7               2.5             3.4             4.8              6.5
+                                     Tensile strength (MPa)                  19.8              19.9            18.3            16.0             16.5
+                                    Elongation at break (%)           863          748      568                                  382             328
+                                    Tensile strength (MPa)           19.8          19.9     18.3                                 16.0            16.5
+                                3.3. Microstructure of Tensile Fractured Surface for EPDM Composites
+                                     The SEM images
+                                3.3. Microstructure            tensile fractured
+                                                        of theFractured
+                                                    of Tensile                    surface
+                                                                         Surface for EPDMfor   C0, C4 and C10 composites are
+                                                                                            Composites
+                                shown in Figure 2. The tensile fractured surface of composites without CNTs is smooth
+                                     The SEM images of the tensile fractured surface for C0, C4 and C10 composites are
+                                (Figure 2a,b), while the surfaces of composites with CNTs becomes rough (Figure 2c–f),
+                                shown in Figure 2. The tensile fractured surface of composites without CNTs is smooth
+                                and the more CNTs content, the coarser it becomes. At high magnification, it is clear that
+                                (Figure 2a,b), while the surfaces of composites with CNTs becomes rough (Figure 2c–f),
+                                the CNTs particles are inserted into EPDM matrix, because the CNTs particles are closely
+                                and the more
+                                connected  withCNTs
+                                                 EPDM content,  duecoarser
+                                                         matrixthe   to the it
+                                                                            high  aspect At
+                                                                               becomes.     high
+                                                                                         ratio,   magnification,
+                                                                                                resulting         it is clear
+                                                                                                          the rougher         that
+                                                                                                                        fractured
+                                surface. However, the serious aggregation of CNTs is found for the composite with more
+                                CNTs content. Compared with spherical silica nanoparticles, the presence of tubular CNTs
+Polymers 2022, 14, x FOR PEER REVIEW                                                                                               5 of 12
+
+
+
+
+                                the CNTs particles are inserted into EPDM matrix, because the CNTs particles are closely
+                                connected with EPDM matrix due to the high aspect ratio, resulting the rougher fractured
+Polymers 2022, 14, 1205                                                                                                     5 of 11
+                                surface. However, the serious aggregation of CNTs is found for the composite with more
+                                CNTs content. Compared with spherical silica nanoparticles, the presence of tubular
+                                CNTs makes the composite more prone to generate the stress concentration during the
+                                tensile the
+                                makes        composite
+                                         process,  so themore   prone
+                                                            tensile     to generate
+                                                                    strength  of thethe stress concentration
+                                                                                     composites               during
+                                                                                                                  the the
+                                                                                                  decrease with           tensile
+                                                                                                                      increasing
+                                process,  so
+                                CNTs content.the tensile strength  of the composites decrease  with the increasing CNTs  content.
+
+
+
+
+                                Figure 2. SEM images of tensile fractured surface for EPDM composites: (a,b) C0; (c,d) C4; (e,f) C10.
+                                Figure 2. SEM images of tensile fractured surface for EPDM composites: (a,b) C0; (c,d) C4; (e,f) C10.
+
+                                3.4. Aging Performance of EPDM Composites
+                                      The aging performance of EPDM composites is evaluated by the change of Shore A
+                                hardness, change ratio of elongation at break, change ratio of tensile strength and aging
+                                coefficient at
+                                coefficient                                                                     respectively. It is found
+                                             at various aging time, which are shown in Figure 3a–d, respectively.
+                                      the Shore
+                                that the            hardnessfor
+                                          ShoreAAhardness               theEPDM
+                                                             forallallthe    EPDM  composites
+                                                                                     composites  tend     increase
+                                                                                                      to to
+                                                                                                   tend            while
+                                                                                                             increase      thethe
+                                                                                                                        while  elongation
+                                                                                                                                  elonga-
+                                at break   tent to decrease after   aging.     The  tensile  strength  is  related to  the
+                                tion at break tent to decrease after aging. The tensile strength is related to the modulus modulus    and
+                                and elongation at break for the composites, so it is possible to observe either decreased or
+                                elongation    at break for the  composites,       so  it is possible to   observe   either  decreased
+                                increased tensile strength for the composites. Specifically, the tensile strength for the C8
+                                      C10 composites
+                                and C10                 changesvery
+                                           compositeschanges     verylittle
+                                                                          littleduring
+                                                                                 duringaging,
+                                                                                          aging,and the
+                                                                                                  and thetendency
+                                                                                                            tendencyof of
+                                                                                                                        decreased
+                                                                                                                          decreasedtensile
+                                                                                                                                      ten-
+                                strength        forand
+                                           for C0
+                                sile strength          C2 are
+                                                    C0 and  C2found
+                                                               are found afterafter
+                                                                                aging.   For C4
+                                                                                      aging.  Forcomposite,    the tensile
+                                                                                                   C4 composite,            strength
+                                                                                                                    the tensile       first
+                                                                                                                                 strength
+                                increases   and then
+                                first increases       decreases
+                                                 and then        over over
+                                                           decreases     the aging    time.time.
+                                                                                the aging
+                                      The increase in hardness and decrease in elongation at break indicate the crosslinking
+                                mechanism dominant during the thermal-oxidative aging for the EPDM composites, which
+                                is proposed in Figure 4. EPDM containing ethylidene-2-norbornene (ENB) is very sensitive
+                                to thermal oxidation. Under high temperature with the existence of oxygen, the chemical
+                                bonds with main chains or side groups (RH) can be dissociated to create the free radicals
+                                (R) and later to the peroxide radicals (ROO), which further react with labile hydrogens of
+                                the rubbers to form unstable hydroperoxides (ROOH). Then the radicals produced from
+                                the homolysis of the O–O bond causes the autocatalysis, which steadily abstract or remove
+                                hydrogens from the rubber chains to form rubber radicals. At last, antioxidation terminated
+                                by the formation of stable structures via the combination of rubber radicals to complete
+                                the crosslinking.
+ Polymers 2022, 14, x FOR PEER REVIEW                                                                                                  6 of 12
+Polymers 2022, 14, 1205                                                                                                                6 of 11
+
+
+
+
+Polymers 2022, 14, x FOR PEER REVIEW                                                                                                  7 of 12
+                                  Figure3.3.(a)
+                                 Figure      (a)Change
+                                                Changeof   ShoreAAhardness,
+                                                        ofShore               (b)change
+                                                                   hardness,(b)   changeratio  ofelongation
+                                                                                                  elongationatatbreak,
+                                                                                         ratioof                        (c)change
+                                                                                                                 break,(c)         ratioofof
+                                                                                                                            changeratio
+                                  tensilestrength
+                                 tensile  strengthand  (d)aging
+                                                   and(d)        coefficientfor
+                                                           agingcoefficient      EPDMcomposites
+                                                                                       compositesatatvarious
+                                                                             forEPDM                            agingtime.
+                                                                                                       variousaging    time.
+
+                                       The increase in hardness and decrease in elongation at break indicate the crosslinking
+                                  mechanism dominant during the thermal-oxidative aging for the EPDM composites,
+                                  which is proposed in Figure 4. EPDM containing ethylidene-2-norbornene (ENB) is very
+                                  sensitive to thermal oxidation. Under high temperature with the existence of oxygen, the
+                                  chemical bonds with main chains or side groups (RH) can be dissociated to create the free
+                                  radicals (R) and later to the peroxide radicals (ROO), which further react with labile hy-
+                                  drogens of the rubbers to form unstable hydroperoxides (ROOH). Then the radicals pro-
+                                  duced from the homolysis of the O–O bond causes the autocatalysis, which steadily ab-
+                                  stract or remove hydrogens from the rubber chains to form rubber radicals. At last, anti-
+                                  oxidation terminated by the formation of stable structures via the combination of rubber
+                                  radicals to complete the crosslinking.
+
+
+
+
+                                        4. Thermo-oxidative
+                                 Figure 4.
+                                 Figure                     aging mechanism
+                                           Thermo-oxidative aging           for EPDM.
+                                                                  mechanism for EPDM.
+
+                                        In addition,
+                                       In  addition, evidences           found to
+                                                       evidences are found       to demonstrate            improved aging
+                                                                                                                        aging resistance
+                                                                                     demonstrate the improved                              by
+                                                                                                                                resistance by
+                                 adding CNTs in the
+                                 adding                    EPDMcomposites,
+                                                      theEPDM       composites,including
+                                                                                    including the
+                                                                                                theless  change
+                                                                                                      less  changein Shore
+                                                                                                                      in ShoreA hardness, the
+                                                                                                                                 A hardness,
+                                 smaller
+                                 the        change
+                                      smaller        ratio
+                                                change      of elongation
+                                                         ratio              at break
+                                                                of elongation    at break    the the
+                                                                                         andand   lower    aging
+                                                                                                       lower       coefficient.
+                                                                                                               aging             With
+                                                                                                                       coefficient.    thethe
+                                                                                                                                           in-
+                                                                                                                                     With
+                                 increasing
+                                 creasing CNTs CNTs   content,
+                                                    content,     the
+                                                               the   change
+                                                                   change         of of
+                                                                               ratio
+                                                                            ratio         elongation
+                                                                                       elongation       at break
+                                                                                                    at break      mainly
+                                                                                                               mainly        decreases
+                                                                                                                        decreases       while
+                                                                                                                                    while the
+                                 the
+                                 agingaging   coefficient
+                                         coefficient       increases
+                                                      increases   overover   the aging
+                                                                        the aging    time.time.   agingaging
+                                                                                            AfterAfter           forthe
+                                                                                                           for 6 h,  6 h,  the elongation
+                                                                                                                        elongation          at
+                                                                                                                                        break
+                                 break
+                                 rapidly rapidly  decreases
+                                            decreases   by 49.0%    for C0for
+                                                                by 49.0%       C0 composite
+                                                                            composite      while while    only 29.0%
+                                                                                                  only 29.0%     for C10 forcomposite.
+                                                                                                                              C10 composite.
+                                                                                                                                        After
+                                 aging for 168 h, the elongation at break decreases by 73.0% for C0 composite while only
+                                 63.0% for C10 composite. Moreover, the aging coefficient of C0 composite decreases to
+                                 56.0% and 22.0% after aging for 6 h and 168 h, respectively, while that of C10 composite
+                                 still remains 87.0% and 43.0%.
+Polymers 2022, 14, 1205                                                                                                              7 of 11
+
+
+
+
+                                  After aging for 168 h, the elongation at break decreases by 73.0% for C0 composite while
+                                  only 63.0% for C10 composite. Moreover, the aging coefficient of C0 composite decreases to
+                                  56.0% and 22.0% after aging for 6 h and 168 h, respectively, while that of C10 composite
+                                  still remains 87.0% and 43.0%.
+                                         Since the thermal-oxidative aging of polymeric materials is a radical chain reaction, the
+                                  antioxidant effects of CNTs is likely to attribute to their radical scavenging abilities. Owing
+                                  to the strong absorbability of CNTs, groups such as hydroxyl groups on the CNTs surface
+                                  (containing some hydroxyl groups on the surface of the CNTs Flotube 9000 according to the
+                                  raw material information) may adsorb active free radicals generated in the aging process of
+                                  composite materials, and inhibit the post-crosslinking reaction of composite materials, thus
+                                  effectively improving the ability of EPDM to resist thermal-oxidative aging. The possible
+                                  reaction mechanism is shown in Figure 5. In the aging process of composite materials with
+                                  CNTs, hydroxyl groups on CNTs are attacked by oxygen and then oxidized into unstable
+                                  C-O-O-H, which then decomposes to form C-O· that could combine with the active free
+                                  radicals on rubber macromolecules. Such combination could reduce the content of 8active
+Polymers 2022, 14, x FOR PEER REVIEW                                                                                         of 12
+                                  free radicals in the rubber composite system to slow down the crosslinking process, so the
+                                  aging resistance of EPDM would be improved.
+
+
+
+
+                                Figure 5.
+                                Figure    Possible thermo-oxidative
+                                       5. Possible thermo-oxidative aging
+                                                                    aging mechanism
+                                                                          mechanism for
+                                                                                    for EPDM filled with
+                                                                                        EPDM filled with CNTs.
+                                                                                                         CNTs.
+
+                                     Microstructure of Tensile Fractured Surface for Aged EPDM
+                                3.5. Microstructure                                            Composites
+                                                                                          EPDM Composites
+                                      The SEM images
+                                     The         images of the tensile fractured surface                                   composites are
+                                                                                          surface for the aged EPDM composites
+                                shown in Figure 6. It      is found
+                                                       It is   found that  more and
+                                                                      that more         more CNTs
+                                                                                   and more   CNTs are exposed on the surface of the
+                                                which should
+                                composites, which      shouldbe    bedue
+                                                                      duetotothe
+                                                                               thebrittleness    thethe
+                                                                                              of of
+                                                                                    brittleness       aged  composites.
+                                                                                                         aged  composites. In addition, the
+                                                                                                                               In addition,
+                                fractured
+                                the         surface
+                                    fractured        becomes
+                                                surface   becomes coarser afterafter
+                                                                      coarser    aging.  AfterAfter
+                                                                                      aging.   aging,   due to
+                                                                                                     aging,    thetofree
+                                                                                                             due      theradical  capturing
+                                                                                                                          free radical cap-
+                                           CNTsofon
+                                effect ofeffect
+                                turing                EPDM
+                                                   CNTs      onmacromolecules,
+                                                                  EPDM macromolecules,more EPDMmoremacromolecules
+                                                                                                       EPDM macromoleculescan be bound    to
+                                                                                                                                     can be
+                                CNTs,   resulting   in the    stronger  filler-rubber    interfacial  interaction   [40,41], so
+                                bound to CNTs, resulting in the stronger filler-rubber interfacial interaction [40,41], so the   the tensile
+                                fractured
+                                tensile              becomes
+                                            surfacesurface
+                                        fractured                  rougher.
+                                                                becomes   rougher.
+                                        3.5. Microstructure of Tensile Fractured Surface for Aged EPDM Composites
+                                             The SEM images of the tensile fractured surface for the aged EPDM composites are
+                                        shown in Figure 6. It is found that more and more CNTs are exposed on the surface of the
+                                        composites, which should be due to the brittleness of the aged composites. In addition,
+                                        the fractured surface becomes coarser after aging. After aging, due to the free radical cap-
+Polymers 2022, 14, 1205                 turing effect of CNTs on EPDM macromolecules, more EPDM macromolecules can be 8 of 11
+                                        bound to CNTs, resulting in the stronger filler-rubber interfacial interaction [40,41], so the
+                                        tensile fractured surface becomes rougher.
+
+
+
+
+ Polymers 2022, 14, x FOR PEER REVIEW                                                                                                  9 of 12
+
+
+                                    Figure 6. SEM images of tensile fractured surface for aged EPDM composites (aging condition:
+                                    150 ◦6.CSEM
+                                  Figure     × 72images    of tensile
+                                                    h): (a,b)         fractured
+                                                              C0; (c,d)         surface
+                                                                                   C10. for aged EPDM composites (aging condition: 150
+                                                                         C4; (e,f)
+                                  °C × 72 h): (a,b) C0; (c,d) C4; (e,f) C10.
+                                    3.6. Crosslinking Density of EPDM Composites
+                                  3.6. Crosslinking Density of EPDM Composites
+                                           The degree of thermal-oxidative aging is always characterized by the variation of
+                                                       of thermal-oxidative
+                                        The degreedensity
+                                     crosslinking                for vulcanized    aging   is always
+                                                                                      rubber   beforecharacterized
+                                                                                                        and after aging. by the
+                                                                                                                              The variation    of
+                                                                                                                                     crosslinking     density
+                                  crosslinking density for vulcanized rubber before and after aging. The crosslinking den-
+                                     of the EPDM composites with various aging time is shown in Figure 7. It can be seen from
+                                  sity of the EPDM composites with various aging time is shown in Figure 7. It can be seen
+                                     Figure 7 that, the crosslinking density of composite materials shows an increasing trend
+                                  from Figure 7 that, the crosslinking density of composite materials shows an increasing
+                                     with  the extension of aging time, which also confirms that the crosslinking reaction of
+                                  trend with the extension of aging time, which also confirms that the crosslinking reaction
+                                     macromolecular
+                                  of macromolecular chains  chainsoccurs            EPDM
+                                                                       occursininEPDM         during
+                                                                                           during   thethe  thermal-oxidative
+                                                                                                         thermal-oxidative       agingaging
+                                                                                                                                         as de-as described
+                                     above.    In  addition,       it can   also
+                                  scribed above. In addition, it can also be seen from Figure 7 that the crosslinking density density of
+                                                                                   be  seen   from   Figure     7  that  the   crosslinking
+                                  of composites     containing
+                                      composites containing        CNTsCNTs     is always
+                                                                           is always   higher higher    than
+                                                                                                than that      that of composites
+                                                                                                           of composites      without CNTs.without CNTs.
+                                                 the the
+                                     Specifically,
+                                  Specifically,            crosslinking
+                                                      crosslinking            density
+                                                                        density          risesthe
+                                                                                 rises with     with  the increase
+                                                                                                  increase   of CNTs of    CNTsatcontent
+                                                                                                                                      the sameat the same
+                                                                                                                        content
+                                     aging
+                                  aging     condition.
+                                         condition.   ThisThis      is because
+                                                             is because           the specific
+                                                                           the specific  surfacesurface
+                                                                                                  area andarea     and
+                                                                                                              aspect     aspect
+                                                                                                                      ratio  of CNT    areofvery
+                                                                                                                                   ratio      CNT are very
+                                  large, andand
+                                     large,    CNTsCNTs      firmly
+                                                       can can         adhere
+                                                                   firmly       to theto
+                                                                            adhere      rubber   matrix. matrix.
+                                                                                          the rubber      As compared       to the interfacial
+                                                                                                                     As compared         to the interfacial
+                                  interaction
+                                     interactionbetween
+                                                   between   silica   and
+                                                                 silica  andEPDM,
+                                                                               EPDM,  thetheinteraction
+                                                                                              interaction between
+                                                                                                             between CNTsCNTs andand EPDM
+                                                                                                                                        EPDM   is is stronger,
+                                  stronger,  resulting   in the   more   extra crosslinking    points that  increase   the total
+                                     resulting in the more extra crosslinking points that increase the total crosslinking density crosslinking
+                                     of theofcomposites.
+                                  density      the composites.  This This is  alsoan
+                                                                           also     animportant     reasonfor
+                                                                                       important reason        forthe
+                                                                                                                    thehigher
+                                                                                                                         higher hardness
+                                                                                                                                    hardness and and lower
+                                  lower elongation at break of EPDM composite with more CNTs.
+                                     elongation at break of EPDM composite with more CNTs.
+
+
+
+
+                                    Figure
+                                  Figure     7. Crosslinking
+                                         7. Crosslinking     densities
+                                                         densities      of EPDM
+                                                                   of EPDM       composites
+                                                                            composites         at aging
+                                                                                       at various various  aging time.
+                                                                                                        time.
+
+                                  3.7. Thermal Stability of EPDM Composites
+                                       TGA curves of unaged and aged EPDM composites are shown in Figure 8, as well as
+                                  their derivative weight curves, and the related parameters are shown in Table 3. Accord-
+                                  ing to the literature [42], the slight weight loss for EPDM composites at low temperature
+                                  is due to the volatilization of small molecular ingredients, while the main weight loss
+                                  should be attributed to the scission of cross-linked EPDM. The temperature at maximum
+Polymers 2022, 14, 1205                                                                                                       9 of 11
+
+
+
+
+                                 3.7. Thermal Stability of EPDM Composites
+                                         TGA curves of unaged and aged EPDM composites are shown in Figure 8, as well as
+                                   their derivative weight curves, and the related parameters are shown in Table 3. According
+                                   to the literature [42], the slight weight loss for EPDM composites at low temperature is
+                                   due to the volatilization of small molecular ingredients, while the main weight loss should
+                                   be attributed to the scission of cross-linked EPDM. The temperature at maximum weight
+                                   loss rate (Tmax ) for C0 decreases by 2.5 ◦ C after aging, while that of C10 increases by 1.3 ◦ C
+                                   after aging. Moreover, both the temperature for 5% weight loss (T5% ) and residue mass
+                                   for C0 are lower than those for C10, indicating the improved thermal stability by adding
+                                   CNTs. After aging for 168 h, T5% for both C0 and C10 composites increases due to the
+                                   complete volatilization of small molecule compounds during aging, while Tmax 10
+Polymers 2022, 14, x FOR PEER REVIEW                                                                                               12
+                                                                                                                             forofthe
+                                   aged C0 composite drops and Tmax for the aged C10 composite rises. This indicates that
+                                   the thermal stability of C10 composite is better than that of C0 composite after aging, that
+                                   is, improved
+                                  Such           thermal
+                                         improvement               be was
+                                                            stability
+                                                          should      also found  for theto
+                                                                            contributed   EPDM     composite with
+                                                                                             the combination      CNTsand
+                                                                                                                        afterrubber
+                                                                                                              of CNTs         aging.
+                                   Such   improvement     should   be also  contributed
+                                  matrix to achieve stronger interfacial interaction.     to  the combination of CNTs  and   rubber
+                                   matrix to achieve stronger interfacial interaction.
+
+
+
+
+                                       8. TGA
+                                Figure 8. TGA curves of unaged
+                                              curves of        and aged
+                                                        unaged and      EPDM composites
+                                                                   aged EPDM composites (aging
+                                                                                        (aging condition: 150 °C
+                                                                                               condition: 150 ◦ C × 168 h).
+                                Figure                                                                           × 168 h).
+
+                                Table                                  aged EPDM
+                                Table 3. TGA parameters for unaged and aged EPDM composites  (agingcondition:
+                                                                                 composites (aging            150◦°C
+                                                                                                    condition:150  C×  168 h).
+                                                                                                                     × 168 h).
+
+                                          Sample
+                                         Sample                      T5%(◦ (°C)
+                                                                  T 5%     C)             TTmax(◦
+                                                                                           max  (°C)
+                                                                                                  C)          Residue  Mass(%)
+                                                                                                              Residue Mass   (%)
+                                        unagedC0C0
+                                       unaged                      430.8
+                                                                 430.8   ± 1.2
+                                                                       ± 1.2              488.5±±0.2
+                                                                                         488.5    0.2             33.6 ± 0.2
+                                                                                                                  33.6 ± 0.2
+                                               C0
+                                          agedC0
+                                         aged                      442.7
+                                                                 442.7   ± 1.1
+                                                                       ± 1.1              486.0±±0.3
+                                                                                         486.0    0.3             34.3 ±
+                                                                                                                       ± 0.3
+                                                                                                                  34.3
+                                       unaged
+                                       unagedC10C10              434.6 ± 0.9
+                                                                   434.6 ± 0.9            488.3±±0.3
+                                                                                         488.3    0.3             34.1 ±
+                                                                                                                  34.1   0.2
+                                                                                                                       ± 0.2
+                                        aged C10                 447.6 ± 1.0             489.6 ± 0.4              34.5 ± 0.1
+                                         aged C10                  447.6 ± 1.0            489.6 ± 0.4             34.5 ± 0.1
+
+                                   Conclusions
+                                4. Conclusions
+                                4.
+                                      In summary,
+                                     In  summary, CNTs     was used
+                                                    CNTs was    used to enhance the
+                                                                     to enhance   the thermal-oxidative   aging resistance
+                                                                                      thermal-oxidative aging               of
+                                                                                                                resistance of
+                                EPDM     composites. With   the increase of CNTs   content, the  hardness and stress
+                                EPDM composites. With the increase of CNTs content, the hardness and stress at 100%   at 100%
+                                strain of
+                                strain  of the  compositesincreased,
+                                            thecomposites              whilethe
+                                                           increased,while        elongation
+                                                                              thelongation  at at break
+                                                                                               break    decreased.
+                                                                                                     decreased.      Stronger
+                                                                                                                 Stronger  in-
+                                terfacial interaction was found in the EPDM composites with more CNTs. The increase in
+                                hardness and decrease in elongation at break for the EPDM composites indicate the cross-
+                                linking mechanism dominant during thermal-oxidative aging, as also proved by the cross-
+                                linking density results. Due to the excellent radical scavenging ability, the aging resistance
+Polymers 2022, 14, 1205                                                                                                            10 of 11
+
+
+
+
+                                  interfacial interaction was found in the EPDM composites with more CNTs. The increase
+                                  in hardness and decrease in elongation at break for the EPDM composites indicate the
+                                  crosslinking mechanism dominant during thermal-oxidative aging, as also proved by the
+                                  crosslinking density results. Due to the excellent radical scavenging ability, the aging
+                                  resistance of the EPDM composites was improved by addition of CNTs. After aging for
+                                  168 h, the aging coefficient of C0 composite decreases to 22.0% while that of C10 composite
+                                  still remains 43.0%. Better thermal stability was also found for the EPDM composite
+                                  containing CNTs as compared to that without CNTs. In a word, CNTs is highly effective
+                                  antioxidant filler for the EPDM, and thus would facilitate the wide application of EPDM
+                                  resistance to thermal-oxidative aging.
+
+                                  Author Contributions: Conceptualization, J.L. (Jun Lin); Data curation, X.Z., J.L. (Jian Li), Z.C. and
+                                  C.P.; Formal analysis, X.Z. and J.L. (Jian Li); Funding acquisition, S.H. and J.L. (Jun Lin); Investiga-
+                                  tion, X.Z.; Methodology, X.Z., J.L. (Jian Li) and Z.C.; Project administration, S.H.; Resources, S.H.;
+                                  Supervision, S.H. and J.L. (Jun Lin); Writing—original draft, X.Z.; Writing—review & editing, S.H.
+                                  and J.L. (Jun Lin). All authors have read and agreed to the published version of the manuscript.
+                                  Funding: This work was supported by the National Natural Science Foundation of China [grant
+                                  numbers 51973057, 51773058].
+                                  Institutional Review Board Statement: Not applicable.
+                                  Informed Consent Statement: Not applicable.
+                                  Data Availability Statement: Not applicable.
+                                  Conflicts of Interest: The authors declare no conflict of interest.
+
+References
+1.    Colombani, J.; Sidi, A.; Larché, J.-F.; Taviot-Gueho, C.; Rivaton, A. Thermooxidative degradation of crosslinked EVA/EPDM
+      copolymers: Impact of Aluminium TriHydrate (ATH) filler incorporation. Polym. Degrad. Stabil. 2018, 153, 130–144. [CrossRef]
+2.    He, S.J.; Lin, Y.K.; Chen, L.; Cao, S.Q.; Lin, J.; Du, X.Z. Improvement in thermal conductivity and mechanical properties of
+      ethylene-propylene-diene monomer rubber by expanded graphite. Polym. Compos. 2017, 38, 870–876. [CrossRef]
+3.    Baferani, M.A.; Wu, C.; Cao, Y. Charge transport and space charge dynamics in EPDM/2D-nanoclay composite dielectrics.
+      Compos. Sci. Technol. 2022, 219, 109241. [CrossRef]
+4.    Sarac, T.; Quievy, N.; Gusarov, A.; Konstantinovic, M.J. Influence of gamma-irradiation and temperature on the mechanical
+      properties of EPDM cable insulation. Radiat. Phys. Chem. 2016, 125, 151–155. [CrossRef]
+5.    Li, Z.Y.; Sun, W.F.; Zhao, H. Significantly Improved Electrical Properties of Photo-Initiated Auxiliary Crosslinking EPDM Used
+      for Cable Termination. Polymers 2019, 11, 2083. [CrossRef] [PubMed]
+6.    Pourmand, P.; Hedenqvist, M.S.; Furo, I.; Gedde, U.W. Deterioration of highly filled EPDM rubber by thermal ageing in air:
+      Kinetics and non-destructive monitoring. Polym. Test. 2017, 64, 267–276. [CrossRef]
+7.    Li, Z.H.; Chen, S.J.; Zhang, J.; Shi, D.Q. Influence of different antioxidants on cure kinetics and aging behaviours of ethylene
+      propylene diene rubber/low density polyethylene blends. Plast. Rubber Compos. 2009, 38, 187–194. [CrossRef]
+8.    Ning, N.; Ma, Q.; Zhang, Y.; Zhang, L.; Wu, H.; Tian, M. Enhanced thermo-oxidative aging resistance of EPDM at high temperature
+      by using synergistic antioxidants. Polym. Degrad. Stabil. 2014, 102, 1–8. [CrossRef]
+9.    Luo, Y.; Wang, J.-P.; Cui, X.; Fu, Y.; Li, G.L.; Wang, W. Surface-modified mesoporous silica nanorods for the highly aging resistance
+      rubber through controlled release of antioxidant. Polym. Adv. Technol. 2021, 32, 3384–3391. [CrossRef]
+10.   Sun, Y.; Huang, J.; He, J.; Tang, Z.; Zhu, L.; Liu, F. Effects of a novel hindered phenol samarium complex on the thermo-oxidative
+      aging of styrene-butadiene rubber/silica composites. Polym. Degrad. Stabil. 2021, 185, 109482. [CrossRef]
+11.   Yang, H.; Zhang, H.; Cheng, H.; Shentu, B. Effect of nano-TiO2 immobilized antioxidant on ageing resistance behavior of
+      thermoplastic vulcanizate exposed to UV/O3. Polym. Degrad. Stabil. 2018, 155, 95–102. [CrossRef]
+12.   Subramaniam, K.; Das, A.; Heinrich, G. Improved oxidation resistance of conducting polychloroprene composites. Compos. Sci.
+      Technol. 2013, 74, 14–19. [CrossRef]
+13.   Zhang, X.; Zhang, Q.; Zheng, J. Effect and mechanism of iron oxide modified carbon nanotubes on thermal oxidative stability of
+      silicone rubber. Compos. Sci. Technol. 2014, 99, 1–7. [CrossRef]
+14.   Fu, Y.; Zhao, D.; Yao, P.; Wang, W.; Zhang, L.; Lvov, Y. Highly Aging-Resistant Elastomers Doped with Antioxidant-Loaded Clay
+      Nanotubes. ACS Appl. Mater. Inter. 2015, 7, 8156–8165. [CrossRef] [PubMed]
+15.   Fu, Y.; Yang, C.; Lvov, Y.M.; Zhang, L.; Wang, W. Antioxidant sustained release from carbon nanotubes for preparation of highly
+      aging resistant rubber. Chem. Eng. J. 2017, 328, 536–545. [CrossRef]
+Polymers 2022, 14, 1205                                                                                                              11 of 11
+
+
+
+
+16.   He, S.J.; He, T.F.; Wang, J.Q.; Wu, X.H.; Xue, Y.; Zhang, L.Q.; Lin, J. A novel method to prepare acrylonitrile-butadiene rubber/clay
+      nanocomposites by compounding with clay gel. Compos. Part B Eng. 2019, 167, 356–361. [CrossRef]
+17.   Kausar, A. A review of fundamental principles and applications of polymer nanocomposites filled with both nanoclay and
+      nano-sized carbon allotropes—Graphene and carbon nanotubes. J. Plast. Film. Sheet. 2019, 36, 209–228. [CrossRef]
+18.   He, S.J.; Wang, J.Q.; Hu, J.B.; Zhou, H.F.; Nguyen, H.; Luo, C.M.; Lin, J. Silicone rubber composites incorporating graphitic carbon
+      nitride and modified by vinyl tri-methoxysilane. Polym. Test. 2019, 79, 106005–106010. [CrossRef]
+19.   Surya, I.; Muniyadi, M.; Ismail, H. A review on clay-reinforced ethylene propylene diene terpolymer composites. Polym. Compos.
+      2021, 42, 1698–1711. [CrossRef]
+20.   Xue, Y.; Li, X.F.; Zhang, D.H.; Wang, H.S.; Chen, Y.; Chen, Y.F. Comparison of ATH and SiO2 fillers filled silicone rubber
+      composites for HTV insulators. Compos. Sci. Technol. 2018, 155, 137–143. [CrossRef]
+21.   Chen, L.; Pang, X.; Kang, Y. Comparison between the effects of partial replacement of carbon black by carbon nanotubes and
+      graphene on the performances of natural rubber composites. J. Appl. Polym. Sci. 2022, 139, e51837. [CrossRef]
+22.   He, S.J.; Wang, Y.Q.; Xi, M.M.; Lin, J.; Xue, Y.; Zhang, L.Q. Prevention of oxide aging acceleration by nano-dispersed clay in
+      styrene-butadiene rubber matrix. Polym. Degrad. Stabil. 2013, 98, 1773–1779. [CrossRef]
+23.   Li, H.; Cheng, K.; Zhang, Z.; Zhao, L.; Zhou, H.; Wang, H.; Li, Z. Effect of carbon nanotubes on aging properties of hydrogenated
+      nitrile rubber in the dilute oxygen medium. J. Macromol. Sci. A 2021. [CrossRef]
+24.   Neelesh, A.; Vidhyashree, S.; Meera, B. The influence of MWCNT and hybrid (MWCNT/nanoclay) fillers on performance of
+      EPDM-CIIR blends in nuclear applications: Mechanical, hydrocarbon transport, and gamma-radiation aging characteristics. J.
+      Appl. Polym. Sci. 2020, 137, e49271. [CrossRef]
+25.   Poikelispaa, M.; Das, A.; Dierkes, W.; Vuorinen, J. The effect of partial replacement of carbon black by carbon nanotubes on the
+      properties of natural rubber/butadiene rubber compound. J. Appl. Polym. Sci. 2013, 130, 3153–3160. [CrossRef]
+26.   Han, S.W.; Choi, N.S.; Ryu, S.R.; Lee, D.J. Mechanical property behavior and aging mechanism of carbon-black-filled EPDM
+      rubber reinforced by carbon nano-tubes subjected to electro-chemical and thermal degradation. J. Mech. Sci. Technol. 2017, 31,
+      4073–4078. [CrossRef]
+27.   Ismail, N.I.N.; Ansarifar, M.A.; Song, M. Improving Heat Ageing and Thermal Properties of Silicone Rubber Using Montmoril-
+      lonite Clay. J. Appl. Polym. Sci. 2014, 131, 41061. [CrossRef]
+28.   Cadambi, R.M.; Ghassemieh, E. The ageing behaviour of hydrogenated nitrile butadiene rubber/nanoclay nanocomposites in
+      various mediums. J. Elastom. Plast. 2012, 44, 353–367. [CrossRef]
+29.   He, S.J.; Bai, F.J.; Liu, S.X.; Ma, H.F.; Hu, J.B.; Chen, L.; Lin, J.; Wei, G.S.; Du, X.Z. Aging properties of styrene-butadiene rubber
+      nanocomposites filled with carbon black and rectorite. Polym. Test. 2017, 64, 92–100. [CrossRef]
+30.   Ata, S.; Tomonoh, S.; Yamda, T.; Hata, K. Improvement in thermal durability of fluorinated rubber by the addition of single-walled
+      carbon nanotubes as a thermally stable radical scavenger. Polymer 2017, 119, 112–117. [CrossRef]
+31.   Guan, Y.; Yang, R.; Huang, Y.; Yu, C.; Li, X.; Wei, D.; Xu, X. Multi-walled carbon nanotubes acting as antioxidant for fluorosilicone
+      rubber. Polym. Degrad. Stabil. 2018, 156, 161–169. [CrossRef]
+32.   Xu, X.; You, Y.; Liu, X.; Wei, D.; Guan, Y.; Zheng, A. Experimental and density functional theory investigations on the antioxidant
+      mechanism of carbon nanotubes. Carbon 2021, 177, 189–198. [CrossRef]
+33.   Shimizu, T.; Kishi, R.; Kobashi, K.; Morimoto, T.; Okazaki, T.; Yamada, T.; Hata, K. Improved thermal stability of silicone rubber
+      nanocomposites with low filler content, achieved by well-dispersed carbon nanotubes. Compos. Commun. 2020, 22, 100482.
+      [CrossRef]
+34.   Wang, M.; Wang, R.; Chen, X.; Kong, Y.; Huang, Y.; Lv, Y.; Li, G. Effect of non-rubber components on the crosslinking structure
+      and thermo-oxidative degradation of natural rubber. Polym. Degrad. Stabil. 2022, 196, 109845. [CrossRef]
+35.   Wang, C.; Li, P.; Zong, Y.; Zhang, Y.; Li, S.; Wei, F. A high efficiency particulate air filter based on agglomerated carbon nanotube
+      fluidized bed. Carbon 2014, 79, 424–431. [CrossRef]
+36.   Lu, Y.; Liu, J.; Hou, G.; Ma, J.; Wang, W.; Wei, F.; Zhang, L. From nano to giant? Designing carbon nanotubes for rubber
+      reinforcement and their applications for high performance tires. Compos. Sci. Technol. 2016, 137, 94–101. [CrossRef]
+37.   Ku, B.K.; Birch, M.E. Aerosolization and characterization of carbon nanotube and nanofiber materials: Relationship between
+      aerosol properties and bulk density. J. Aerosol Sci. 2019, 127, 38–48. [CrossRef]
+38.   Ma, P.C.; Siddiqui, N.A.; Marom, G.; Kim, J.K. Dispersion and functionalization of carbon nanotubes for polymer-based
+      nanocomposites: A review. Compos. Part A Appl. Sci. Manuf. 2010, 41, 1345–1367. [CrossRef]
+39.   Wang, Z.; Liu, J.; Wu, S.; Wang, W.; Zhang, L. Novel percolation phenomena and mechanism of strengthening elastomers by
+      nanofillers. Phys. Chem. Chem. Phys. 2010, 12, 3014–3030. [CrossRef]
+40.   He, S.J.; Hu, J.B.; Zhang, C.; Wang, J.Q.; Chen, L.; Bian, X.M.; Lin, J.; Du, X.Z. Performance improvement in nano-alumina filled
+      silicone rubber composites by using vinyl tri-methoxysilane. Polym. Test. 2018, 67, 295–301. [CrossRef]
+41.   Liao, Y.F.; Weng, Y.X.; Wang, J.Q.; Zhou, H.F.; Lin, J.; He, S.J. Silicone rubber composites with high breakdown strength and low
+      dielectric loss based on polydopamine coated mica. Polymers 2019, 11, 2030–2038. [CrossRef] [PubMed]
+42.   Bouguedad, D.; Mekhaldi, A.; Jbara, O.; Rondot, S.; Hadjadj, A.; Douglade, J.; Dony, P. Physico-Chemical Study of Thermally
+      Aged EPDM Used in Power Cables Insulation. IEEE Trans. Dielectr. Electr. Insul. 2015, 22, 3207–3215. [CrossRef]
+

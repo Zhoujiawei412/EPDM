@@ -1,0 +1,2762 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>CN1783359A - 中压橡胶绝缘电缆用屏蔽料 
+        - Google Patents</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+    <meta name="referrer" content="origin-when-crossorigin">
+    <link rel="canonical" href="https://patents.google.com/patent/CN1783359A/zh">
+    <meta name="description" content="
+     本发明涉及绝缘与导电复合材料技术领域，尤指一种高柔软中压橡胶绝缘电缆用屏蔽料。以组分质量计算，其组分是：三元乙丙橡胶100份、导电炭黑50～100份、防老化剂1～3份、有机过氧化物2～4份、偶联剂1～2份、蜡2～8份、加工油5～20份。本发明克服了现有技术不能制备高柔软中压电缆的技术问题，尤其是解决制备弯曲直径为6倍电缆外径的技术问题。 
+   
+   ">
+    <meta name="DC.type" content="patent">
+    <meta name="DC.title" content="中压橡胶绝缘电缆用屏蔽料 
+       ">
+    <meta name="DC.date" content="2004-12-02" scheme="dateSubmitted">
+    <meta name="DC.description" content="
+     本发明涉及绝缘与导电复合材料技术领域，尤指一种高柔软中压橡胶绝缘电缆用屏蔽料。以组分质量计算，其组分是：三元乙丙橡胶100份、导电炭黑50～100份、防老化剂1～3份、有机过氧化物2～4份、偶联剂1～2份、蜡2～8份、加工油5～20份。本发明克服了现有技术不能制备高柔软中压电缆的技术问题，尤其是解决制备弯曲直径为6倍电缆外径的技术问题。 
+   
+   ">
+    <meta name="citation_patent_application_number" content="CN: 200410089024">
+    <meta name="citation_pdf_url" content="https://patentimages.storage.googleapis.com/53/11/c5/14385bc1d2fc72/CN1783359A.pdf">
+    <meta name="citation_patent_publication_number" content="CN:1783359:A">
+    <meta name="DC.date" content="2006-06-07">
+    <meta name="DC.contributor" content="曾纪刚" scheme="inventor">
+    <meta name="DC.contributor" content="刘旌平" scheme="inventor">
+    <meta name="DC.contributor" content="陈佶民" scheme="inventor">
+    <meta name="DC.contributor" content="Shanghai Electric Cable Research Institute" scheme="assignee">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:400,400italic,500,500italic,700">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Product+Sans">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700">
+
+    <style>
+      
+      #gb { position: absolute; top: 6px; left: auto; right: 0; width: auto; min-width: 135px !important; }   
+      body { transition: none; }
+    </style>
+    <script></script>
+
+    <script>
+      window.version = 'patent-search.search_20261106_RC00';
+
+      function sendFeedback() {
+        userfeedback.api.startFeedback({
+          'productId': '713680',
+          'bucket': 'patent-search-web',
+          'productVersion': window.version,
+        });
+      }
+
+      window.experiments = {};
+      window.experiments.patentCountries = "ae,ag,al,am,ao,ap,ar,at,au,aw,az,ba,bb,bd,be,bf,bg,bh,bj,bn,bo,br,bw,bx,by,bz,ca,cf,cg,ch,ci,cl,cm,cn,co,cr,cs,cu,cy,cz,dd,de,dj,dk,dm,do,dz,ea,ec,ee,eg,em,ep,es,fi,fr,ga,gb,gc,gd,ge,gh,gm,gn,gq,gr,gt,gw,hk,hn,hr,hu,ib,id,ie,il,in,ir,is,it,jo,jp,ke,kg,kh,km,kn,kp,kr,kw,kz,la,lc,li,lk,lr,ls,lt,lu,lv,ly,ma,mc,md,me,mg,mk,ml,mn,mo,mr,mt,mw,mx,my,mz,na,ne,ng,ni,nl,no,nz,oa,om,pa,pe,pg,ph,pl,pt,py,qa,ro,rs,ru,rw,sa,sc,sd,se,sg,si,sk,sl,sm,sn,st,su,sv,sy,sz,td,tg,th,tj,tm,tn,tr,tt,tw,tz,ua,ug,us,uy,uz,vc,ve,vn,wo,yu,za,zm,zw";
+      
+      
+      window.experiments.keywordWizard = true;
+      
+      
+      
+      window.experiments.definitions = true;
+      window.experiments.plogs = true;
+
+      window.Polymer = {
+        dom: 'shady',
+        lazyRegister: true,
+      };
+    </script>
+
+    <script src="//www.gstatic.com/patent-search/frontend/patent-search.search_20261106_RC00/scs/compiled_dir/webcomponentsjs/webcomponents-lite.min.js"></script>
+    <link rel="import" href="//www.gstatic.com/patent-search/frontend/patent-search.search_20261106_RC00/scs/compiled_dir/search-app-vulcanized.html">
+  </head>
+  <body unresolved>
+    
+    
+    <script></script>
+    <script src="//www.gstatic.com/patent-search/frontend/patent-search.search_20261106_RC00/scs/compiled_dir/search-app-vulcanized.js"></script>
+    <search-app>
+      
+      
+
+      <article class="result" itemscope itemtype="http://schema.org/ScholarlyArticle">
+  <h1 itemprop="pageTitle">CN1783359A - 中压橡胶绝缘电缆用屏蔽料 
+        - Google Patents</h1>
+  <span itemprop="title">中压橡胶绝缘电缆用屏蔽料 
+       </span>
+
+  <meta itemprop="type" content="patent">
+  <a href="https://patentimages.storage.googleapis.com/53/11/c5/14385bc1d2fc72/CN1783359A.pdf" itemprop="pdfLink">Download PDF</a>
+  <h2>Info</h2>
+
+  <dl>
+    <dt>Publication number</dt>
+    <dd itemprop="publicationNumber">CN1783359A</dd>
+    <meta itemprop="numberWithoutCodes" content="1783359">
+    <meta itemprop="kindCode" content="A">
+    <meta itemprop="publicationDescription" content="Unexaminded application">
+    <span>CN1783359A</span>
+    <span>CN 200410089024</span>
+    <span>CN200410089024A</span>
+    <span>CN1783359A</span>
+    <span>CN 1783359 A</span>
+    <span>CN1783359 A</span>
+    <span>CN 1783359A</span>
+    <span>CN 200410089024 </span>
+    <span>CN200410089024 </span>
+    <span>CN 200410089024</span>
+    <span>CN 200410089024 A</span>
+    <span>CN200410089024 A</span>
+    <span>CN 200410089024A</span>
+    <span>CN 1783359 A</span>
+    <span>CN1783359 A</span>
+    <span>CN 1783359A</span>
+
+    <dt>Authority</dt>
+    <dd itemprop="countryCode">CN</dd>
+    <dd itemprop="countryName">China</dd>
+
+    <dt>Prior art keywords</dt>
+    <dd itemprop="priorArtKeywords" repeat>cable</dd>
+    <dd itemprop="priorArtKeywords" repeat>parts</dd>
+    <dd itemprop="priorArtKeywords" repeat>wax</dd>
+    <dd itemprop="priorArtKeywords" repeat>rubber</dd>
+    <dd itemprop="priorArtKeywords" repeat>shielding material</dd>
+
+    <dt>Prior art date</dt>
+    <dd><time itemprop="priorArtDate" datetime="2004-12-02">2004-12-02</time></dd>
+
+    <dt>Legal status (The legal status is an assumption and is not a legal conclusion. Google has not performed a legal analysis and makes no representation as to the accuracy of the status listed.)</dt>
+    <dd itemprop="legalStatusIfi" itemscope>
+      <span itemprop="status">Granted</span>
+    </dd>
+  </dl>
+
+  <dt>Application number</dt>
+  <dd itemprop="applicationNumber">CN 200410089024</dd>
+
+  <dt>Other languages</dt>
+  <dd itemprop="otherLanguages" itemscope repeat>
+    <a href="/patent/CN1783359A/en">
+      <span itemprop="name">English</span> (<span itemprop="code">en</span>)
+    </a>
+  </dd>
+
+  <dt>Other versions</dt>
+  <dd itemprop="directAssociations" itemscope repeat>
+    <a href="/patent/CN100514507C/zh">
+      <span itemprop="publicationNumber">CN100514507C</span>
+      (<span itemprop="primaryLanguage">zh</span>
+    </a>
+  </dd>
+
+  <dt>Inventor</dt>
+  <dd itemprop="inventor" repeat>曾纪刚</dd>
+  <dd itemprop="inventor" repeat>刘旌平</dd>
+  <dd itemprop="inventor" repeat>陈佶民</dd>
+
+  <dt>Current Assignee (The listed assignees may be inaccurate. Google has not performed a legal analysis and makes no representation or warranty as to the accuracy of the list.)</dt>
+  <dd itemprop="assigneeCurrent" repeat>
+    Shanghai Kaibo Cable Special Material Co ltd
+  </dd>
+  <dd itemprop="assigneeCurrent" repeat>
+    Shanghai Electric Cable Research Institute
+  </dd>
+
+  <dt>Original Assignee</dt>
+  <dd itemprop="assigneeOriginal" repeat>Shanghai Electric Cable Research Institute</dd>
+
+  <dt>Priority date (The priority date is an assumption and is not a legal conclusion. Google has not performed a legal analysis and makes no representation as to the accuracy of the date listed.)</dt>
+  <dd><time itemprop="priorityDate" datetime="2004-12-02">2004-12-02</time></dd>
+
+  <dt>Filing date</dt>
+  <dd><time itemprop="filingDate" datetime="2004-12-02">2004-12-02</time></dd>
+
+  <dt>Publication date</dt>
+  <dd><time itemprop="publicationDate" datetime="2006-06-07">2006-06-07</time></dd>
+
+  
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2004-12-02">2004-12-02</time>
+    <span itemprop="title">Application filed by Shanghai Electric Cable Research Institute</span>
+    <span itemprop="type">filed</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    
+    <span itemprop="assigneeSearch">Shanghai Electric Cable Research Institute</span>
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2004-12-02">2004-12-02</time>
+    <span itemprop="title">Priority to CNB2004100890245A</span>
+    <span itemprop="type">priority</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    <span itemprop="documentId">patent/CN100514507C/zh</span>
+    
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2006-06-07">2006-06-07</time>
+    <span itemprop="title">Publication of CN1783359A</span>
+    <span itemprop="type">publication</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    <span itemprop="documentId">patent/CN1783359A/zh</span>
+    
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2009-07-15">2009-07-15</time>
+    <span itemprop="title">Application granted</span>
+    <span itemprop="type">granted</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    
+    
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2009-07-15">2009-07-15</time>
+    <span itemprop="title">Publication of CN100514507C</span>
+    <span itemprop="type">publication</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    <span itemprop="documentId">patent/CN100514507C/zh</span>
+    
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2024-12-02">2024-12-02</time>
+    <span itemprop="title">Anticipated expiration</span>
+    <span itemprop="type">legal-status</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    
+    
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date">Status</time>
+    <span itemprop="title">Expired - Lifetime</span>
+    <span itemprop="type">legal-status</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    <span itemprop="current" content="true" bool>Current</span>
+    
+    
+    
+  </dd>
+
+  <h2>Links</h2>
+  <ul>
+    
+
+    <li itemprop="links" itemscope repeat>
+        <meta itemprop="id" content="espacenetLink">
+        <a href="https://worldwide.espacenet.com/publicationDetails/biblio?CC=CN&amp;NR=1783359A&amp;KC=A&amp;FT=D" itemprop="url" target="_blank"><span itemprop="text">Espacenet</span></a>
+      </li>
+      
+
+    
+
+    <li itemprop="links" itemscope repeat>
+      <meta itemprop="id" content="globalDossierLink">
+      <a href="https://globaldossier.uspto.gov/result/application/CN/200410089024/1" itemprop="url" target="_blank"><span itemprop="text">Global Dossier</span></a>
+    </li>
+
+    
+
+      
+
+      
+
+      
+      <li itemprop="links" itemscope repeat>
+        <meta itemprop="id" content="stackexchangeLink">
+        <a href="https://patents.stackexchange.com/questions/tagged/CN1783359A" itemprop="url"><span itemprop="text">Discuss</span></a>
+      </li>
+  </ul>
+
+  <ul itemprop="concept" itemscope>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">239000000463</span>
+      <span itemprop="name">material</span>
+      <span itemprop="domain">Substances</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>title</span>
+      <span itemprop="sections" repeat>claims</span>
+      <span itemprop="sections" repeat>abstract</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">31</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">229920001971</span>
+      <span itemprop="name">elastomer</span>
+      <span itemprop="domain">Polymers</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>title</span>
+      <span itemprop="sections" repeat>claims</span>
+      <span itemprop="sections" repeat>abstract</span>
+      <span itemprop="count">5</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">238000009413</span>
+      <span itemprop="name">insulation</span>
+      <span itemprop="domain">Methods</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>title</span>
+      <span itemprop="sections" repeat>abstract</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">10</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">238000012216</span>
+      <span itemprop="name">screening</span>
+      <span itemprop="domain">Methods</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>title</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">VNWKTOKETHGBQD-UHFFFAOYSA-N</span>
+      <span itemprop="name">methane</span>
+      <span itemprop="domain">Chemical compound</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles">C</span>
+      <span itemprop="inchi_key">VNWKTOKETHGBQD-UHFFFAOYSA-N</span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>claims</span>
+      <span itemprop="sections" repeat>abstract</span>
+      <span itemprop="count">2</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">229920002943</span>
+      <span itemprop="name">EPDM rubber</span>
+      <span itemprop="domain">Polymers</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>claims</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">15</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">239000001993</span>
+      <span itemprop="name">wax</span>
+      <span itemprop="domain">Substances</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>claims</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">12</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">230000003712</span>
+      <span itemprop="name">anti-aging effect</span>
+      <span itemprop="domain">Effects</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>claims</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">11</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">239000003795</span>
+      <span itemprop="name">chemical substances by application</span>
+      <span itemprop="domain">Substances</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>claims</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">11</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">239000007822</span>
+      <span itemprop="name">coupling agent</span>
+      <span itemprop="domain">Substances</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>claims</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">11</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">150000001451</span>
+      <span itemprop="name">organic peroxides</span>
+      <span itemprop="domain">Chemical class</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>claims</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">11</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">238000012545</span>
+      <span itemprop="name">processing</span>
+      <span itemprop="domain">Methods</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>claims</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">10</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">XMNIXWIUMCBBBL-UHFFFAOYSA-N</span>
+      <span itemprop="name">2-(2-phenylpropan-2-ylperoxy)propan-2-ylbenzene</span>
+      <span itemprop="domain">Chemical group</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles">C=1C=CC=CC=1C(C)(C)OOC(C)(C)C1=CC=CC=C1</span>
+      <span itemprop="inchi_key">XMNIXWIUMCBBBL-UHFFFAOYSA-N</span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>claims</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">7</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">YHMYGUUIMTVXNW-UHFFFAOYSA-N</span>
+      <span itemprop="name">1,3-dihydrobenzimidazole-2-thione</span>
+      <span itemprop="domain">Chemical compound</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles">C1=CC=C2NC(S)=NC2=C1</span>
+      <span itemprop="inchi_key">YHMYGUUIMTVXNW-UHFFFAOYSA-N</span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>claims</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">5</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">239000004698</span>
+      <span itemprop="name">Polyethylene</span>
+      <span itemprop="domain">Substances</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>claims</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">4</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">-1</span>
+      <span itemprop="name">polyethylene</span>
+      <span itemprop="domain">Polymers</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>claims</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">4</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">229920000573</span>
+      <span itemprop="name">polyethylene</span>
+      <span itemprop="domain">Polymers</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>claims</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">4</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">NKSJNEHGWDZZQF-UHFFFAOYSA-N</span>
+      <span itemprop="name">ethenyl(trimethoxy)silane</span>
+      <span itemprop="domain">Chemical group</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles">CO[Si](OC)(OC)C=C</span>
+      <span itemprop="inchi_key">NKSJNEHGWDZZQF-UHFFFAOYSA-N</span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>claims</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">3</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">239000012188</span>
+      <span itemprop="name">paraffin wax</span>
+      <span itemprop="domain">Substances</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>claims</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">3</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">ZNRLMGFXSPUZNR-UHFFFAOYSA-N</span>
+      <span itemprop="name">2,2,4-trimethyl-1h-quinoline</span>
+      <span itemprop="domain">Chemical group</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles">C1=CC=C2C(C)=CC(C)(C)NC2=C1</span>
+      <span itemprop="inchi_key">ZNRLMGFXSPUZNR-UHFFFAOYSA-N</span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>claims</span>
+      <span itemprop="count">2</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">GYLXWHLPLTVIOP-UHFFFAOYSA-N</span>
+      <span itemprop="name">ethenyl(2,2,2-trimethoxyethoxy)silane</span>
+      <span itemprop="domain">Chemical compound</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles">COC(OC)(OC)CO[SiH2]C=C</span>
+      <span itemprop="inchi_key">GYLXWHLPLTVIOP-UHFFFAOYSA-N</span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>claims</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">238000005452</span>
+      <span itemprop="name">bending</span>
+      <span itemprop="domain">Methods</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>abstract</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">10</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">210000000056</span>
+      <span itemprop="name">organ</span>
+      <span itemprop="domain">Anatomy</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>abstract</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">239000012774</span>
+      <span itemprop="name">insulation material</span>
+      <span itemprop="domain">Substances</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">21</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">239000003921</span>
+      <span itemprop="name">oil</span>
+      <span itemprop="domain">Substances</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">12</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">229920000181</span>
+      <span itemprop="name">Ethylene propylene rubber</span>
+      <span itemprop="domain">Polymers</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">9</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">244000286663</span>
+      <span itemprop="name">Ficus elastica</span>
+      <span itemprop="domain">Species</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">8</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">RRHGJUQNOFWUDK-UHFFFAOYSA-N</span>
+      <span itemprop="name">Isoprene</span>
+      <span itemprop="domain">Chemical compound</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles">CC(=C)C=C</span>
+      <span itemprop="inchi_key">RRHGJUQNOFWUDK-UHFFFAOYSA-N</span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">8</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">230000032683</span>
+      <span itemprop="name">aging</span>
+      <span itemprop="domain">Effects</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">8</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">229920001195</span>
+      <span itemprop="name">polyisoprene</span>
+      <span itemprop="domain">Polymers</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">8</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">238000002360</span>
+      <span itemprop="name">preparation method</span>
+      <span itemprop="domain">Methods</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">7</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">238000012360</span>
+      <span itemprop="name">testing method</span>
+      <span itemprop="domain">Methods</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">7</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">238000000034</span>
+      <span itemprop="name">method</span>
+      <span itemprop="domain">Methods</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">6</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">238000005469</span>
+      <span itemprop="name">granulation</span>
+      <span itemprop="domain">Methods</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">5</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">230000003179</span>
+      <span itemprop="name">granulation</span>
+      <span itemprop="domain">Effects</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">5</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">239000000203</span>
+      <span itemprop="name">mixture</span>
+      <span itemprop="domain">Substances</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">5</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">WGRZHLPEQDVPET-UHFFFAOYSA-N</span>
+      <span itemprop="name">2-methoxyethoxysilane</span>
+      <span itemprop="domain">Chemical compound</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles">COCCO[SiH3]</span>
+      <span itemprop="inchi_key">WGRZHLPEQDVPET-UHFFFAOYSA-N</span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">4</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">238000001354</span>
+      <span itemprop="name">calcination</span>
+      <span itemprop="domain">Methods</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">3</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">239000004927</span>
+      <span itemprop="name">clay</span>
+      <span itemprop="domain">Substances</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">3</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">238000013007</span>
+      <span itemprop="name">heat curing</span>
+      <span itemprop="domain">Methods</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">3</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">239000002994</span>
+      <span itemprop="name">raw material</span>
+      <span itemprop="domain">Substances</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">3</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">238000005096</span>
+      <span itemprop="name">rolling process</span>
+      <span itemprop="domain">Methods</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">3</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">238000004381</span>
+      <span itemprop="name">surface treatment</span>
+      <span itemprop="domain">Methods</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">3</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">239000002390</span>
+      <span itemprop="name">adhesive tape</span>
+      <span itemprop="domain">Substances</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">2</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">238000005516</span>
+      <span itemprop="name">engineering process</span>
+      <span itemprop="domain">Methods</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">2</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">238000004898</span>
+      <span itemprop="name">kneading</span>
+      <span itemprop="domain">Methods</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">2</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">238000012856</span>
+      <span itemprop="name">packing</span>
+      <span itemprop="domain">Methods</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">2</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">125000000391</span>
+      <span itemprop="name">vinyl group</span>
+      <span itemprop="domain">Chemical group</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles">[H]C([*])=C([H])[H]</span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">2</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">229920002554</span>
+      <span itemprop="name">vinyl polymer</span>
+      <span itemprop="domain">Polymers</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">2</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">230000004888</span>
+      <span itemprop="name">barrier function</span>
+      <span itemprop="domain">Effects</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">238000003490</span>
+      <span itemprop="name">calendering</span>
+      <span itemprop="domain">Methods</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">239000006229</span>
+      <span itemprop="name">carbon black</span>
+      <span itemprop="domain">Substances</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">238000004140</span>
+      <span itemprop="name">cleaning</span>
+      <span itemprop="domain">Methods</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">239000002131</span>
+      <span itemprop="name">composite material</span>
+      <span itemprop="domain">Substances</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">150000001875</span>
+      <span itemprop="name">compounds</span>
+      <span itemprop="domain">Chemical class</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">239000000470</span>
+      <span itemprop="name">constituent</span>
+      <span itemprop="domain">Substances</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">230000002950</span>
+      <span itemprop="name">deficient</span>
+      <span itemprop="domain">Effects</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">238000011161</span>
+      <span itemprop="name">development</span>
+      <span itemprop="domain">Methods</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">230000018109</span>
+      <span itemprop="name">developmental process</span>
+      <span itemprop="domain">Effects</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">238000007599</span>
+      <span itemprop="name">discharging</span>
+      <span itemprop="domain">Methods</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">239000006185</span>
+      <span itemprop="name">dispersion</span>
+      <span itemprop="domain">Substances</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">230000000694</span>
+      <span itemprop="name">effects</span>
+      <span itemprop="domain">Effects</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">HQQADJVZYDDRJT-UHFFFAOYSA-N</span>
+      <span itemprop="name">ethene;prop-1-ene</span>
+      <span itemprop="domain">Chemical group</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles">C=C.CC=C</span>
+      <span itemprop="inchi_key">HQQADJVZYDDRJT-UHFFFAOYSA-N</span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">238000001125</span>
+      <span itemprop="name">extrusion</span>
+      <span itemprop="domain">Methods</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">239000004615</span>
+      <span itemprop="name">ingredient</span>
+      <span itemprop="domain">Substances</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">239000003112</span>
+      <span itemprop="name">inhibitor</span>
+      <span itemprop="domain">Substances</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">238000009434</span>
+      <span itemprop="name">installation</span>
+      <span itemprop="domain">Methods</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">239000011810</span>
+      <span itemprop="name">insulating material</span>
+      <span itemprop="domain">Substances</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">238000004519</span>
+      <span itemprop="name">manufacturing process</span>
+      <span itemprop="domain">Methods</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">239000000693</span>
+      <span itemprop="name">micelle</span>
+      <span itemprop="domain">Substances</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">238000002156</span>
+      <span itemprop="name">mixing</span>
+      <span itemprop="domain">Methods</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">230000007935</span>
+      <span itemprop="name">neutral effect</span>
+      <span itemprop="domain">Effects</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">239000002245</span>
+      <span itemprop="name">particle</span>
+      <span itemprop="domain">Substances</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">230000000704</span>
+      <span itemprop="name">physical effect</span>
+      <span itemprop="domain">Effects</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">239000000843</span>
+      <span itemprop="name">powder</span>
+      <span itemprop="domain">Substances</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">238000003825</span>
+      <span itemprop="name">pressing</span>
+      <span itemprop="domain">Methods</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">238000007670</span>
+      <span itemprop="name">refining</span>
+      <span itemprop="domain">Methods</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">238000000926</span>
+      <span itemprop="name">separation method</span>
+      <span itemprop="domain">Methods</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">239000000725</span>
+      <span itemprop="name">suspension</span>
+      <span itemprop="domain">Substances</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">229920001897</span>
+      <span itemprop="name">terpolymer</span>
+      <span itemprop="domain">Polymers</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">238000009423</span>
+      <span itemprop="name">ventilation</span>
+      <span itemprop="domain">Methods</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles"></span>
+      <span itemprop="inchi_key"></span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+    <li itemprop="match" itemscope repeat>
+      <span itemprop="id">XLYOFNOQVPJJNP-UHFFFAOYSA-N</span>
+      <span itemprop="name">water</span>
+      <span itemprop="domain">Substances</span>
+      <span itemprop="svg_large"></span>
+      <span itemprop="svg_small"></span>
+      <span itemprop="smiles">O</span>
+      <span itemprop="inchi_key">XLYOFNOQVPJJNP-UHFFFAOYSA-N</span>
+      <span itemprop="similarity">0.000</span>
+      <span itemprop="sections" repeat>description</span>
+      <span itemprop="count">1</span>
+    </li>
+  </ul>
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  <section>
+    <h2>Landscapes</h2>
+    <ul>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Organic Insulating Materials</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Compositions Of Macromolecular Compounds</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+    </ul>
+  </section>
+
+
+  <section itemprop="abstract" itemscope>
+    <h2>Abstract</h2>
+    
+    <div itemprop="content" html><abstract lang="ZH" load-source="patent-office" mxw-id="PA380071815">
+    <div class="abstract" num="0001">本发明涉及绝缘与导电复合材料技术领域，尤指一种高柔软中压橡胶绝缘电缆用屏蔽料。以组分质量计算，其组分是：三元乙丙橡胶100份、导电炭黑50～100份、防老化剂1～3份、有机过氧化物2～4份、偶联剂1～2份、蜡2～8份、加工油5～20份。本发明克服了现有技术不能制备高柔软中压电缆的技术问题，尤其是解决制备弯曲直径为6倍电缆外径的技术问题。</div>
+  </abstract>
+  </div>
+  </section>
+
+  <section itemprop="description" itemscope>
+    <h2>Description</h2>
+    
+    <div itemprop="content" html><div class="description" lang="ZH" load-source="patent-office" mxw-id="PDES404911521">
+    <invention-title id="tilte24" lang="ZH">中压橡胶绝缘电缆用屏蔽料</invention-title>
+    <technical-field>
+      <div class="description-paragraph" id="d0" num="0001">技术领域</div>
+      <div class="description-paragraph" id="d1" num="0002">本发明涉及绝缘与导电复合材料技术领域，尤指一种高柔软中压橡胶绝缘电缆用屏蔽料。</div>
+    </technical-field>
+    <background-art>
+      <div class="description-paragraph" id="d2" num="0003">背景技术</div>
+      <div class="description-paragraph" id="d3" num="0004">中压橡胶绝缘电缆是一个普遍使用的产品，如IEC60502和IEC92-354等都有相关的中压橡胶绝缘电缆的规定。它使用的范围很广，陆上、水中、民用、军用无所不及。乙丙橡胶有宽的使用温度，可在150℃仍保持性能，-40℃下仍然柔韧，耐温等级通常为105℃，紧急情况为140℃，这意味着可提高7～8％的载流量。乙丙橡胶有优异的电性能，其介电常数和介质损耗角正切都很小，有出众的抗水性和耐电晕性能，稳定的抗电脉冲强度。乙丙橡胶的热膨胀低，可防止绝缘层分离、接头或端部回缩、中性线嵌入绝缘，提高电缆与预制接头的匹配性。乙丙橡胶有优异的柔韧性能，使电缆具有很小的弯曲半径，安装、接头和封端更容易，缺陷忍耐性更高。所以，乙丙橡胶电缆料是电力电缆发展的趋势。</div>
+      <div class="description-paragraph" id="d4" num="0005">乙丙橡胶电缆所用的乙丙橡胶类型有普通乙丙橡胶和高模量乙丙橡胶两种，它们有不同的物理性能与电气性能规定，移动的电缆或有柔软要求的电缆采用的就是普通乙丙橡胶。一些特别的场合对电缆有更高的柔软要求，如磁悬浮用长定子电缆等，这就需要高柔软性能绝缘料和屏蔽料。</div>
+      <div class="description-paragraph" id="d5" num="0006">目前国内中高压电缆主要采用可交联聚乙烯绝缘料，如：中国专利02106022.3稳定的中电压和高电压电缆绝缘组合物，涉及一种用作电线和电缆绝缘材料的聚乙烯组合物，它具有改进的耐焦烧性，组合物包括：(a)聚乙烯，(b)在大气压下熔点低于50℃的焦烧抑制剂，和(c)有机过氧化物。但这种绝缘料由于本身硬度大，制成的电缆弯曲性能不好，电缆弯曲直径至少为20倍电缆外径。要满足高柔软电缆的要求，如弯曲直径为6倍电缆外径，需要采用新的绝缘料，同时，由于中高压电缆必须采用半导电屏蔽层，所以需提出一种新的屏蔽料以满足制备高柔软电缆的实际需要。</div>
+    </background-art>
+    <disclosure>
+      <div class="description-paragraph" id="d6" num="0007">发明内容</div>
+      <div class="description-paragraph" id="d7" num="0008">为了克服现有技术不能制备高柔软中压电缆的技术问题，尤其是解决制备弯曲直径为6倍电缆外径的技术问题，本发明提出一种高柔软中压橡胶绝缘电缆用屏蔽料。以组分质量配比计算，其具体方案如下：三元乙丙橡胶100份、导电炭黑50～100份、防老化剂1～3份、有机过氧化物2～4份、偶联剂1～2份、蜡2～8份、加工油5～20份。</div>
+      <div class="description-paragraph" id="d8" num="0009">本发明屏蔽料的制备工艺为密炼或捏炼、分散造粒或辗页等相关现有的工艺。由于本发明屏蔽料以中压电缆应用为主，所以相应的产品需要洁净的生产环境才能保证产品优良的电性能。最好采用通风设备送入净化后的空气，保持生产车间的正压。具体操作见如下：1.密炼、捏炼、开炼或其它分散方法，只要能保证各组分混合均匀即可。2.造粒或辗页，屏蔽料采用单螺杆挤出机或其它设备制成适当大小的粒子；也可采用辗页机或其它设备压延切割成大小适当的胶条。3.包装，无论是胶条还是胶粒，都要采用防潮防尘的包装，防止在贮存、运输时造成污染。</div>
+      <div class="description-paragraph" id="d9" num="0010">本发明的性能是：<tables> <patent-tables> <table class="description-table" cols="2" width="100%"> <tbody><tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      试验项目</td> <td class="description-td" morerows="1" rowspan="2">
+                                      屏蔽料</td> </tr>  </tbody></table> </patent-tables> </tables> <tables> <patent-tables> <table class="description-table" cols="2" width="100%"> <thead> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      抗张强度，MPa</td> <td class="description-td" morerows="1" rowspan="2">
+                                      7～15</td> </tr> </thead>  <tbody><tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      断裂伸长率，MPa</td> <td class="description-td" morerows="1" rowspan="2">
+                                      400～700</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      体积电阻率，Ω·m</td> <td class="description-td" morerows="1" rowspan="2">
+                                      0.1～50</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      邵氏A硬度，HA</td> <td class="description-td" morerows="1" rowspan="2">
+                                      60～80</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      135℃×168h热老化后抗张强度变化率，％</td> <td class="description-td" morerows="1" rowspan="2">-15～+15</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      135℃×168h热老化后断裂伸长率变化率，％</td> <td class="description-td" morerows="1" rowspan="2">-15～+15</td> </tr>  </tbody></table> </patent-tables> </tables> </div>
+    </disclosure>
+    <mode-for-invention>
+      <div class="description-paragraph" id="d10" num="0011">具体实施方式</div>
+      <div class="description-paragraph" id="d11" num="0012">本发明选用低硬度、高柔软的三元乙丙(EPDM)橡胶混合物作为绝缘料，即可达到电缆高柔软的要求，而且三元乙丙橡胶电气性能好，完全可以满足中压电缆的要求。</div>
+      <div class="description-paragraph" id="d12" num="0013">实施例1：绝缘料和屏蔽料原料组分如下：<tables> <patent-tables> <table class="description-table" cols="3" width="100%"> <thead> <tr class="description-tr"> <td class="description-td" morerows="2" rowspan="3">材料</td> <td class="description-td" colspan="2" morerows="1" nameend="c003" namest="c002" rowspan="2">
+                                      质量份数</td> </tr> </thead>  <tbody><tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      绝缘料</td> <td class="description-td" morerows="1" rowspan="2">
+                                      屏蔽料</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      三元乙丙橡胶</td> <td class="description-td" morerows="1" rowspan="2">
+                                      100</td> <td class="description-td" morerows="1" rowspan="2">
+                                      100</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      导电炭黑</td> <td class="description-td" morerows="1" rowspan="2">
+                                      0</td> <td class="description-td" morerows="1" rowspan="2">
+                                      40</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      煅烧陶土</td> <td class="description-td" morerows="1" rowspan="2">
+                                      50</td> <td class="description-td" morerows="1" rowspan="2">
+                                      0</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      防老化剂</td> <td class="description-td" morerows="1" rowspan="2">
+                                      1.5</td> <td class="description-td" morerows="1" rowspan="2">
+                                      1.5</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      有机过氧化物</td> <td class="description-td" morerows="1" rowspan="2">
+                                      2.7</td> <td class="description-td" morerows="1" rowspan="2">
+                                      2.7</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      偶联剂</td> <td class="description-td" morerows="1" rowspan="2">
+                                      1</td> <td class="description-td" morerows="1" rowspan="2">
+                                      1</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      蜡</td> <td class="description-td" morerows="1" rowspan="2">
+                                      6</td> <td class="description-td" morerows="1" rowspan="2">
+                                      6</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      加工油</td> <td class="description-td" morerows="1" rowspan="2">
+                                      5</td> <td class="description-td" morerows="1" rowspan="2">
+                                      15</td> </tr>  </tbody></table> </patent-tables> </tables> </div>
+      <div class="description-paragraph" id="d13" num="0014">其中三元乙丙橡胶(EPDM)是采用荷兰国家矿业公司(DSM)的产品，牌号为Keltan2470。导电炭黑为卡博特公司(CABOT)生产的VXC-72。煅烧陶土为安格公司(ENGELHARD)生产的煅烧及表面处理陶土Translink37。防老化剂为2，2，4-三甲基-1，2-二氢化喹啉(RD)。有机过氧化物为过氧化二异丙苯(DCP)偶联剂为乙烯基三(甲氧乙氧基)硅烷(A-172)。蜡为石蜡。加工油为太阳油公司(SUNOCO)生产的SUNPAR2280。</div>
+      <div class="description-paragraph" id="d14" num="0015">制备方法如下：先将EPDM橡胶和防老化剂投入密炼机，密炼3min后加入煅烧陶土(绝缘料)或导电炭黑(屏蔽料)，再加入蜡和加工油，继续密炼2min后加入偶联剂，密炼1min后卸料。在两辊开炼机上打三个三角包后加入有机过氧化物，薄通8次后辗页或造粒。</div>
+      <div class="description-paragraph" id="d15" num="0016">用加工好的绝缘料和屏蔽料压制成试片后经过160℃×40min热硫化后测得其性能如下：<tables> <patent-tables> <table class="description-table" cols="3" width="100%"> <thead> <tr class="description-tr"> <td class="description-td" morerows="2" rowspan="3">试验项目</td> <td class="description-td" colspan="2" morerows="1" nameend="c003" namest="c002" rowspan="2">
+                                              试验结果</td> </tr> </thead>  <tbody><tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      绝缘料</td> <td class="description-td" morerows="1" rowspan="2">
+                                      屏蔽料</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      抗张强度，MPa</td> <td class="description-td" morerows="1" rowspan="2">
+                                      7.1</td> <td class="description-td" morerows="1" rowspan="2">
+                                      13.5</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      断裂伸长率，MPa</td> <td class="description-td" morerows="1" rowspan="2">
+                                      360</td> <td class="description-td" morerows="1" rowspan="2">
+                                      660</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      体积电阻率，Ω·m</td> <td class="description-td" morerows="1" rowspan="2">
+                                      5.5×10<sup>14</sup> </td> <td class="description-td" morerows="1" rowspan="2">
+                                      18</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      邵氏A硬度，H<sub>A</sub> </td> <td class="description-td" morerows="1" rowspan="2">
+                                      62</td> <td class="description-td" morerows="1" rowspan="2">
+                                      65</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      135℃×168h热老化后抗张强度变化率，％</td> <td class="description-td" morerows="1" rowspan="2">0</td> <td class="description-td" morerows="1" rowspan="2">+7</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      135℃×168h热老化后断裂伸长率变化率，％</td> <td class="description-td" morerows="1" rowspan="2">-14</td> <td class="description-td" morerows="1" rowspan="2">-5</td> </tr>  </tbody></table> </patent-tables> </tables> </div>
+      <div class="description-paragraph" id="d16" num="0017">实施例2：绝缘料和屏蔽料原料组分如下：<tables> <patent-tables> <table class="description-table" cols="3" width="100%"> <thead> <tr class="description-tr"> <td class="description-td" morerows="2" rowspan="3">材料</td> <td class="description-td" colspan="2" morerows="1" nameend="c003" namest="c002" rowspan="2">
+                                           质量份数</td> </tr> </thead>  <tbody><tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      绝缘料</td> <td class="description-td" morerows="1" rowspan="2">
+                                      屏蔽料</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      三元乙丙橡胶</td> <td class="description-td" morerows="1" rowspan="2">
+                                      100</td> <td class="description-td" morerows="1" rowspan="2">
+                                      100</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      导电炭黑</td> <td class="description-td" morerows="1" rowspan="2">
+                                      0</td> <td class="description-td" morerows="1" rowspan="2">
+                                      60</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      煅烧陶土</td> <td class="description-td" morerows="1" rowspan="2">
+                                      60</td> <td class="description-td" morerows="1" rowspan="2">
+                                      0</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      防老化剂</td> <td class="description-td" morerows="1" rowspan="2">
+                                      1.5</td> <td class="description-td" morerows="1" rowspan="2">
+                                      1.5</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      有机过氧化物</td> <td class="description-td" morerows="1" rowspan="2">
+                                      2.7</td> <td class="description-td" morerows="1" rowspan="2">
+                                      2.7</td> </tr>  </tbody></table> </patent-tables> </tables> <tables> <patent-tables> <table class="description-table" cols="3" width="100%"> <thead> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      偶联剂</td> <td class="description-td" morerows="1" rowspan="2">
+                                      1</td> <td class="description-td" morerows="1" rowspan="2">
+                                      1</td> </tr> </thead>  <tbody><tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      蜡</td> <td class="description-td" morerows="1" rowspan="2">
+                                      8</td> <td class="description-td" morerows="1" rowspan="2">
+                                      7</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      加工油</td> <td class="description-td" morerows="1" rowspan="2">
+                                      8</td> <td class="description-td" morerows="1" rowspan="2">
+                                      20</td> </tr>  </tbody></table> </patent-tables> </tables> </div>
+      <div class="description-paragraph" id="d17" num="0018">其中三元乙丙橡胶(EPDM)是采用JSR公司的产品，牌号为EP21。导电炭黑为卡博特公司(CABOT)生产的BP2000。煅烧陶土为安格公司(ENGELHARD)生产的煅烧及表面处理陶土Translink77。防老化剂为1，2-巯基苯并咪唑(MB)。有机过氧化物为过氧化二异丙苯(DCP)。偶联剂为乙烯基三甲氧基硅烷(A-171)。蜡为聚乙烯蜡。加工油为太阳油公司(SUNOCO)生产的SUNPAR2280。</div>
+      <div class="description-paragraph" id="d18" num="0019">制备方法如下：先将EPDM橡胶和防老化剂投入两辊开炼机，包辊后加入煅烧陶土(绝缘料)或导电炭黑(屏蔽料)，再加入蜡和加工油，粉料吃完后加入偶联剂，再加入有机过氧化物，薄通8次后辗页或造粒。</div>
+      <div class="description-paragraph" id="d19" num="0020">用加工好的绝缘料和屏蔽料压制成试片后经过160℃×40min热硫化后测得其性能如下：<tables> <patent-tables> <table class="description-table" cols="3" width="100%"> <thead> <tr class="description-tr"> <td class="description-td" morerows="2" rowspan="3">试验项目</td> <td class="description-td" colspan="2" morerows="1" nameend="c003" namest="c002" rowspan="2">
+                                               试验结果</td> </tr> </thead>  <tbody><tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      绝缘料</td> <td class="description-td" morerows="1" rowspan="2">
+                                      屏蔽料</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      抗张强度，MPa</td> <td class="description-td" morerows="1" rowspan="2">
+                                      7.4</td> <td class="description-td" morerows="1" rowspan="2">
+                                      9.8</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      断裂伸长率，MPa</td> <td class="description-td" morerows="1" rowspan="2">
+                                      436</td> <td class="description-td" morerows="1" rowspan="2">
+                                      582</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      体积电阻率，Ω·m</td> <td class="description-td" morerows="1" rowspan="2">
+                                      3.1×10<sup>14</sup> </td> <td class="description-td" morerows="1" rowspan="2">
+                                      1.23</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      邵氏A硬度，H<sub>A</sub> </td> <td class="description-td" morerows="1" rowspan="2">
+                                      62</td> <td class="description-td" morerows="1" rowspan="2">
+                                      71</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      135℃×168h热老化后抗张强度变化率，％</td> <td class="description-td" morerows="1" rowspan="2">-4</td> <td class="description-td" morerows="1" rowspan="2">+10</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      135℃×168h热老化后断裂伸长率变化率，％</td> <td class="description-td" morerows="1" rowspan="2">-15</td> <td class="description-td" morerows="1" rowspan="2">-2</td> </tr>  </tbody></table> </patent-tables> </tables> </div>
+      <div class="description-paragraph" id="d20" num="0021">实施例3：绝缘料和屏蔽料原料组分如下：<tables> <patent-tables> <table class="description-table" cols="3" width="100%"> <thead> <tr class="description-tr"> <td class="description-td" morerows="2" rowspan="3">材料</td> <td class="description-td" colspan="2" morerows="1" nameend="c003" namest="c002" rowspan="2">
+                                          质量份数</td> </tr> </thead>  <tbody><tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      绝缘料</td> <td class="description-td" morerows="1" rowspan="2">
+                                      屏蔽料</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      三元乙丙橡胶</td> <td class="description-td" morerows="1" rowspan="2">
+                                      100</td> <td class="description-td" morerows="1" rowspan="2">
+                                      100</td> </tr>  </tbody></table> </patent-tables> </tables> <tables> <patent-tables> <table class="description-table" cols="3" width="100%"> <thead> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      导电炭黑</td> <td class="description-td" morerows="1" rowspan="2">
+                                      0</td> <td class="description-td" morerows="1" rowspan="2">
+                                      70</td> </tr> </thead>  <tbody><tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      煅烧陶土</td> <td class="description-td" morerows="1" rowspan="2">
+                                      70</td> <td class="description-td" morerows="1" rowspan="2">
+                                      0</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      防老化剂</td> <td class="description-td" morerows="1" rowspan="2">
+                                      2</td> <td class="description-td" morerows="1" rowspan="2">
+                                      2</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      有机过氧化物</td> <td class="description-td" morerows="1" rowspan="2">
+                                      2.7</td> <td class="description-td" morerows="1" rowspan="2">
+                                      2.7</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      偶联剂</td> <td class="description-td" morerows="1" rowspan="2">
+                                      1</td> <td class="description-td" morerows="1" rowspan="2">
+                                      1</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      蜡</td> <td class="description-td" morerows="1" rowspan="2">
+                                      8</td> <td class="description-td" morerows="1" rowspan="2">
+                                      8</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      加工油</td> <td class="description-td" morerows="1" rowspan="2">
+                                      8</td> <td class="description-td" morerows="1" rowspan="2">
+                                      22</td> </tr>  </tbody></table> </patent-tables> </tables> </div>
+      <div class="description-paragraph" id="d21" num="0022">其中三元乙丙橡胶(EPDM)是采用ExxonMobil公司的产品，牌号为Vistalon1703P。导电炭黑为天津炭黑厂的N220。煅烧陶土为国产的煅烧及表面处理陶土Glc。防老化剂为1，2-巯基苯并咪唑(MB)。有机过氧化物为过氧化二异丙苯(DCP)偶联剂为乙烯基三(甲氧乙氧基)硅烷(A-172)。蜡为石蜡。加工油为太阳油公司(SUNOCO)生产的SUNPAR2280。</div>
+      <div class="description-paragraph" id="d22" num="0023">制备方法如下：将配方组分分组装在相应料斗中，采用连续混炼双螺杆造粒机组分散造粒。</div>
+      <div class="description-paragraph" id="d23" num="0024">用加工好的绝缘料和屏蔽料压制成试片后经过160℃×40min热硫化后测得其性能如下：<tables> <patent-tables> <table class="description-table" cols="3" width="100%"> <thead> <tr class="description-tr"> <td class="description-td" morerows="2" rowspan="3">试验项目</td> <td class="description-td" colspan="2" morerows="1" nameend="c003" namest="c002" rowspan="2">
+                                             试验结果</td> </tr> </thead>  <tbody><tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      绝缘料</td> <td class="description-td" morerows="1" rowspan="2">
+                                      屏蔽料</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      抗张强度，MPa</td> <td class="description-td" morerows="1" rowspan="2">
+                                      10.0</td> <td class="description-td" morerows="1" rowspan="2">
+                                      8.9</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      断裂伸长率，MPa</td> <td class="description-td" morerows="1" rowspan="2">
+                                      434</td> <td class="description-td" morerows="1" rowspan="2">
+                                      474</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      体积电阻率，Ω·m</td> <td class="description-td" morerows="1" rowspan="2">
+                                      1.7×10<sup>14</sup> </td> <td class="description-td" morerows="1" rowspan="2">
+                                      0.61</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      邵氏A硬度，H<sub>A</sub> </td> <td class="description-td" morerows="1" rowspan="2">
+                                      64</td> <td class="description-td" morerows="1" rowspan="2">
+                                      70</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      135℃×168h热老化后抗张强度变化率，％</td> <td class="description-td" morerows="1" rowspan="2">+15</td> <td class="description-td" morerows="1" rowspan="2">+8</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      135℃×168h热老化后断裂伸长率变化率，％</td> <td class="description-td" morerows="1" rowspan="2">0</td> <td class="description-td" morerows="1" rowspan="2">-9</td> </tr>  </tbody></table> </patent-tables> </tables> </div>
+      <div class="description-paragraph" id="d24" num="0025">本发明的技术效果：</div>
+      <div class="description-paragraph" id="d25" num="0026">用本发明绝缘料和屏蔽料生产的10/17.5(20)kV橡胶绝缘电缆完全满足GB/T 12706.2(等同采用IEC 60502-2)《额定电压1kV(Um＝1.2kV)到30kV(Um＝36kV)的挤压绝缘电力电缆及其附件第2部分：额定电缆从1kV(Um＝1.2kV)到30kV(Um＝36kV)的电缆》中相关要求。特别需要说明的是本发明电缆最小弯曲直径可达1.5D(D为电缆外径)。</div>
+      <div class="description-paragraph" id="d26" num="0027">用本发明绝缘料和屏蔽料生产的10/17.5(20)kV橡胶绝缘电缆在弯曲直径为1.5D弯曲前后24kV局部放电试验结果：<tables> <patent-tables> <table class="description-table" cols="2" width="100%"> <thead> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2"> </td> <td class="description-td" morerows="1" rowspan="2">
+                                      局部放电</td> </tr> </thead>  <tbody><tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      弯曲前</td> <td class="description-td" morerows="1" rowspan="2">
+                                      2.5pC</td> </tr> <tr class="description-tr"> <td class="description-td" morerows="1" rowspan="2">
+                                      弯曲后</td> <td class="description-td" morerows="1" rowspan="2">
+                                      3.5pC</td> </tr>  </tbody></table> </patent-tables> </tables> </div>
+      <div class="description-paragraph" id="d27" num="0028">而GB/T 12706.2中规定的单芯电缆最小弯曲直径为24D，局部放电要求不大于20pC。可见采用本发明生产的橡胶绝缘电缆十分柔软，弯曲后电性能依然良好。</div>
+    </mode-for-invention>
+  </div>
+  </div>
+  </section>
+
+  <section itemprop="claims" itemscope>
+    <h2>Claims (<span itemprop="count">2</span>)</h2>
+    
+    <div itemprop="content" html><div class="claims" lang="ZH" load-source="patent-office" mxw-id="PCLM400462892">
+    <div class="claim"> <div class="claim" id="zh-ci1" num="0001">
+      <div class="claim-text">1.一种中压橡胶绝缘电缆用屏蔽料，以组分质量计算，其组分是：三元乙丙橡胶100份、导电炭黑50～100份、防老化剂1～3份、有机过氧化物2～4份、偶联剂1～2份、蜡2～8份、加工油5～20份。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-ci2" num="0002">
+      <div class="claim-text">
+        <claim-ref idref="zh-ci1"> </claim-ref>
+      </div>
+      <div class="claim-text">2.根据权利要求1所述的中压橡胶绝缘电缆用屏蔽料，其特征在于所述的防老化剂为2，2，4-三甲基-1，2-二氢化喹啉或1，2-巯基苯并咪唑；有机过氧化物为过氧化二异丙苯，偶联剂为乙烯基三甲氧基硅烷或乙烯基三甲氧乙氧基硅烷；蜡为石蜡或聚乙烯蜡。</div>
+    </div>
+  </div> </div>
+  </div>
+  </section>
+
+  <section itemprop="application" itemscope>
+
+    <section itemprop="metadata" itemscope>
+      <span itemprop="applicationNumber">CNB2004100890245A</span>
+      <span itemprop="priorityDate">2004-12-02</span>
+      <span itemprop="filingDate">2004-12-02</span>
+      <span itemprop="title">中压橡胶绝缘电缆用屏蔽料 
+       </span>
+      <span itemprop="ifiStatus">Expired - Lifetime</span>
+      
+      <a href="/patent/CN100514507C/zh">
+        <span itemprop="representativePublication">CN100514507C</span>
+        (<span itemprop="primaryLanguage">zh</span>)
+      </a>
+    </section>
+
+    <h2>Priority Applications (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Application Number</th>
+          <th>Priority Date</th>
+          <th>Filing Date</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="priorityApps" itemscope repeat>
+          <td>
+            <span itemprop="applicationNumber">CNB2004100890245A</span>
+            
+            <a href="/patent/CN100514507C/zh">
+              <span itemprop="representativePublication">CN100514507C</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="priorityDate">2004-12-02</td>
+          <td itemprop="filingDate">2004-12-02</td>
+          <td itemprop="title">中压橡胶绝缘电缆用屏蔽料 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Applications Claiming Priority (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Application Number</th>
+          <th>Priority Date</th>
+          <th>Filing Date</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="appsClaimingPriority" itemscope repeat>
+          <td>
+            <span itemprop="applicationNumber">CNB2004100890245A</span>
+            <a href="/patent/CN100514507C/zh">
+              <span itemprop="representativePublication">CN100514507C</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="priorityDate">2004-12-02</td>
+          <td itemprop="filingDate">2004-12-02</td>
+          <td itemprop="title">中压橡胶绝缘电缆用屏蔽料 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+
+    
+
+    <h2>Publications (2)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Publication Number</th>
+          <th>Publication Date</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="pubs" itemscope repeat>
+          <td>
+            <span itemprop="publicationNumber">CN1783359A</span>
+            
+            <span itemprop="thisPatent">true</span>
+            <a href="/patent/CN1783359A/zh">
+              CN1783359A
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="publicationDate">2006-06-07</td>
+        </tr>
+        <tr itemprop="pubs" itemscope repeat>
+          <td>
+            <span itemprop="publicationNumber">CN100514507C</span>
+            
+            <a href="/patent/CN100514507C/zh">
+              CN100514507C
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="publicationDate">2009-07-15</td>
+        </tr>
+      </tbody>
+    </table>
+
+  </section>
+
+  <section itemprop="family" itemscope>
+    <h1>Family</h1>
+    <h2>ID=36773375</h2>
+
+    <h2>Family Applications (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Application Number</th>
+          <th>Title</th>
+          <th>Priority Date</th>
+          <th>Filing Date</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="applications" itemscope repeat>
+          <td>
+            <span itemprop="applicationNumber">CNB2004100890245A</span>
+            <span itemprop="ifiStatus">Expired - Lifetime</span>
+            
+            <a href="/patent/CN100514507C/zh">
+              <span itemprop="representativePublication">CN100514507C</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="priorityDate">2004-12-02</td>
+          <td itemprop="filingDate">2004-12-02</td>
+          <td itemprop="title">中压橡胶绝缘电缆用屏蔽料 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+
+    
+
+    <h2>Country Status (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Country</th>
+          <th>Link</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="countryStatus" itemscope repeat>
+          <td>
+            <span itemprop="countryCode">CN</span>
+            (<span itemprop="num">1</span>)
+            <meta itemprop="thisCountry" content="true">
+          </td>
+          <td>
+            <a href="/patent/CN100514507C/zh">
+              <span itemprop="representativePublication">CN100514507C</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Cited By (9)</h2>
+    <table>
+      <caption>* Cited by examiner, † Cited by third party</caption>
+      <thead>
+        <tr>
+          <th>Publication number</th>
+          <th>Priority date</th>
+          <th>Publication date</th>
+          <th>Assignee</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN101221836B/zh">
+              <span itemprop="publicationNumber">CN101221836B</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2007-12-21</td>
+          <td itemprop="publicationDate">2010-12-29</td>
+          <td><span itemprop="assigneeOriginal">江苏中煤电缆股份有限公司</span></td>
+          <td itemprop="title">风力发电用耐低温、抗开裂橡套软电缆 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN102382377A/zh">
+              <span itemprop="publicationNumber">CN102382377A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2011-09-29</td>
+          <td itemprop="publicationDate">2012-03-21</td>
+          <td><span itemprop="assigneeOriginal">江苏亨通电力电缆有限公司</span></td>
+          <td itemprop="title">中压乙丙橡胶绝缘材料及制备方法 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN102838801A/zh">
+              <span itemprop="publicationNumber">CN102838801A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2012-09-27</td>
+          <td itemprop="publicationDate">2012-12-26</td>
+          <td><span itemprop="assigneeOriginal">四川明星电缆股份有限公司</span></td>
+          <td itemprop="title">一种半导电导体屏蔽电缆材料 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN102977289A/zh">
+              <span itemprop="publicationNumber">CN102977289A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2012-11-05</td>
+          <td itemprop="publicationDate">2013-03-20</td>
+          <td><span itemprop="assigneeOriginal">安徽金桥电缆有限公司</span></td>
+          <td itemprop="title">一种城市轨道用epdm中压绝缘料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN103819820A/zh">
+              <span itemprop="publicationNumber">CN103819820A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2014-02-10</td>
+          <td itemprop="publicationDate">2014-05-28</td>
+          <td><span itemprop="assigneeOriginal">上海蓝昊电气江苏有限公司</span></td>
+          <td itemprop="title">一种矿用电缆橡皮导体屏蔽材料 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN104356519A/zh">
+              <span itemprop="publicationNumber">CN104356519A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2014-11-11</td>
+          <td itemprop="publicationDate">2015-02-18</td>
+          <td><span itemprop="assigneeOriginal">无锡市明珠电缆有限公司</span></td>
+          <td itemprop="title">一种无卤低烟环保中压矿用电缆导体屏蔽胶及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN105367918A/zh">
+              <span itemprop="publicationNumber">CN105367918A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2015-12-04</td>
+          <td itemprop="publicationDate">2016-03-02</td>
+          <td><span itemprop="assigneeOriginal">四川明星电缆股份有限公司</span></td>
+          <td itemprop="title">一种无卤耐高温导体屏蔽料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN107868348A/zh">
+              <span itemprop="publicationNumber">CN107868348A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2017-12-03</td>
+          <td itemprop="publicationDate">2018-04-03</td>
+          <td><span itemprop="assigneeOriginal">深圳市罗庚电气有限公司</span></td>
+          <td itemprop="title">一种高阻燃性能导电三元乙丙橡胶及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN109438857A/zh">
+              <span itemprop="publicationNumber">CN109438857A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2018-09-30</td>
+          <td itemprop="publicationDate">2019-03-08</td>
+          <td><span itemprop="assigneeOriginal">远东电缆有限公司</span></td>
+          <td itemprop="title">可有效交联的乙丙橡胶半导电外屏蔽料及其制备方法 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+
+    
+
+    
+
+    <ul>
+      <li itemprop="applicationsByYear" itemscope repeat>
+        <span itemprop="year">2004</span>
+        <ul>
+          <li itemprop="application" itemscope repeat>
+            <span itemprop="filingDate">2004-12-02</span>
+            <span itemprop="countryCode">CN</span>
+            <span itemprop="applicationNumber">CNB2004100890245A</span>
+            <a href="/patent/CN100514507C/zh"><span itemprop="documentId">patent/CN100514507C/zh</span></a>
+            <span itemprop="legalStatusCat">not_active</span>
+            <span itemprop="legalStatus">Expired - Lifetime</span>
+            <span itemprop="thisApp" content="true" bool></span>
+          </li>
+        </ul>
+      </li>
+    </ul>
+
+    </section>
+
+  
+
+  
+
+  <h2>Cited By (10)</h2>
+  <table>
+    <caption>* Cited by examiner, † Cited by third party</caption>
+    <thead>
+      <tr>
+        <th>Publication number</th>
+        <th>Priority date</th>
+        <th>Publication date</th>
+        <th>Assignee</th>
+        <th>Title</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN101221836B/zh">
+            <span itemprop="publicationNumber">CN101221836B</span>
+            (<span itemprop="primaryLanguage">zh</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2007-12-21</td>
+        <td itemprop="publicationDate">2010-12-29</td>
+        <td><span itemprop="assigneeOriginal">江苏中煤电缆股份有限公司</span></td>
+        <td itemprop="title">风力发电用耐低温、抗开裂橡套软电缆 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN102382377A/zh">
+            <span itemprop="publicationNumber">CN102382377A</span>
+            (<span itemprop="primaryLanguage">zh</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2011-09-29</td>
+        <td itemprop="publicationDate">2012-03-21</td>
+        <td><span itemprop="assigneeOriginal">江苏亨通电力电缆有限公司</span></td>
+        <td itemprop="title">中压乙丙橡胶绝缘材料及制备方法 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN102838801A/zh">
+            <span itemprop="publicationNumber">CN102838801A</span>
+            (<span itemprop="primaryLanguage">zh</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2012-09-27</td>
+        <td itemprop="publicationDate">2012-12-26</td>
+        <td><span itemprop="assigneeOriginal">四川明星电缆股份有限公司</span></td>
+        <td itemprop="title">一种半导电导体屏蔽电缆材料 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN102838801B/zh">
+            <span itemprop="publicationNumber">CN102838801B</span>
+            (<span itemprop="primaryLanguage">zh</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2012-09-27</td>
+        <td itemprop="publicationDate">2014-06-25</td>
+        <td><span itemprop="assigneeOriginal">四川明星电缆股份有限公司</span></td>
+        <td itemprop="title">一种半导电导体屏蔽电缆材料 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN102977289A/zh">
+            <span itemprop="publicationNumber">CN102977289A</span>
+            (<span itemprop="primaryLanguage">zh</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2012-11-05</td>
+        <td itemprop="publicationDate">2013-03-20</td>
+        <td><span itemprop="assigneeOriginal">安徽金桥电缆有限公司</span></td>
+        <td itemprop="title">一种城市轨道用epdm中压绝缘料及其制备方法 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN103819820A/zh">
+            <span itemprop="publicationNumber">CN103819820A</span>
+            (<span itemprop="primaryLanguage">zh</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2014-02-10</td>
+        <td itemprop="publicationDate">2014-05-28</td>
+        <td><span itemprop="assigneeOriginal">上海蓝昊电气江苏有限公司</span></td>
+        <td itemprop="title">一种矿用电缆橡皮导体屏蔽材料 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN104356519A/zh">
+            <span itemprop="publicationNumber">CN104356519A</span>
+            (<span itemprop="primaryLanguage">zh</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2014-11-11</td>
+        <td itemprop="publicationDate">2015-02-18</td>
+        <td><span itemprop="assigneeOriginal">无锡市明珠电缆有限公司</span></td>
+        <td itemprop="title">一种无卤低烟环保中压矿用电缆导体屏蔽胶及其制备方法 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN105367918A/zh">
+            <span itemprop="publicationNumber">CN105367918A</span>
+            (<span itemprop="primaryLanguage">zh</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2015-12-04</td>
+        <td itemprop="publicationDate">2016-03-02</td>
+        <td><span itemprop="assigneeOriginal">四川明星电缆股份有限公司</span></td>
+        <td itemprop="title">一种无卤耐高温导体屏蔽料及其制备方法 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN107868348A/zh">
+            <span itemprop="publicationNumber">CN107868348A</span>
+            (<span itemprop="primaryLanguage">zh</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2017-12-03</td>
+        <td itemprop="publicationDate">2018-04-03</td>
+        <td><span itemprop="assigneeOriginal">深圳市罗庚电气有限公司</span></td>
+        <td itemprop="title">一种高阻燃性能导电三元乙丙橡胶及其制备方法 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN109438857A/zh">
+            <span itemprop="publicationNumber">CN109438857A</span>
+            (<span itemprop="primaryLanguage">zh</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2018-09-30</td>
+        <td itemprop="publicationDate">2019-03-08</td>
+        <td><span itemprop="assigneeOriginal">远东电缆有限公司</span></td>
+        <td itemprop="title">可有效交联的乙丙橡胶半导电外屏蔽料及其制备方法 
+       </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <section>
+    <h2>Also Published As</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Publication number</th>
+          <th>Publication date</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="docdbFamily" itemscope repeat>
+          <td>
+            <a href="/patent/CN100514507C/zh">
+              <span itemprop="publicationNumber">CN100514507C</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="publicationDate">2009-07-15</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Similar Documents</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Publication</th>
+          <th>Publication Date</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            
+            <meta itemprop="isScholar" content="true">
+              <meta itemprop="scholarID" content="4738299152450136556">
+              <a href="/scholar/4738299152450136556"><span itemprop="scholarAuthors">Zhou et al.</span></a>
+            
+          </td>
+          <td>
+            
+            <time itemprop="publicationDate" datetime="2017">2017</time>
+            
+          </td>
+          <td itemprop="title">Polymeric insulation materials for HVDC cables: Development, challenges and future perspective</td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/RU2628332C2/ru">
+                <span itemprop="publicationNumber">RU2628332C2</span>
+                (<span itemprop="primaryLanguage">ru</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2017-08-16">2017-08-16</time>
+            
+            
+          </td>
+          <td itemprop="title">Изоляционный состав, изоляционное изделие, способ их изготовления и комплектующее изделие для электрического кабеля на их основе 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CA2641266C/en">
+                <span itemprop="publicationNumber">CA2641266C</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2014-02-04">2014-02-04</time>
+            
+            
+          </td>
+          <td itemprop="title">Semiconductive compositions 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/US20140079952A1/en">
+                <span itemprop="publicationNumber">US20140079952A1</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2014-03-20">2014-03-20</time>
+            
+            
+          </td>
+          <td itemprop="title">Strippable semiconducting shield compositions 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN105367869B/zh">
+                <span itemprop="publicationNumber">CN105367869B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2018-02-23">2018-02-23</time>
+            
+            
+          </td>
+          <td itemprop="title">一种防污闪超高压绝缘材料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN102509573A/zh">
+                <span itemprop="publicationNumber">CN102509573A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2012-06-20">2012-06-20</time>
+            
+            
+          </td>
+          <td itemprop="title">一种高压直流电缆用超光滑半导电屏蔽材料 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN102746586A/zh">
+                <span itemprop="publicationNumber">CN102746586A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2012-10-24">2012-10-24</time>
+            
+            
+          </td>
+          <td itemprop="title">拖链用高柔性电缆绝缘橡胶及其制造方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN117316502A/zh">
+                <span itemprop="publicationNumber">CN117316502A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2023-12-29">2023-12-29</time>
+            
+            
+          </td>
+          <td itemprop="title">一种热塑性电缆及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN102504421B/zh">
+                <span itemprop="publicationNumber">CN102504421B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2013-06-19">2013-06-19</time>
+            
+            
+          </td>
+          <td itemprop="title">海洋工程用耐火中压电力电缆绝缘橡胶及其制造方法 
+     </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN100514507C/zh">
+                <span itemprop="publicationNumber">CN100514507C</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2009-07-15">2009-07-15</time>
+            
+            
+          </td>
+          <td itemprop="title">中压橡胶绝缘电缆用屏蔽料 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CA2831301A1/en">
+                <span itemprop="publicationNumber">CA2831301A1</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2012-10-04">2012-10-04</time>
+            
+            
+          </td>
+          <td itemprop="title">Semiconductive shield composition with improved strippability 
+     </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN103601985B/zh">
+                <span itemprop="publicationNumber">CN103601985B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2015-09-02">2015-09-02</time>
+            
+            
+          </td>
+          <td itemprop="title">一种中压电缆用乙丙绝缘料的制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN1783356A/zh">
+                <span itemprop="publicationNumber">CN1783356A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2006-06-07">2006-06-07</time>
+            
+            
+          </td>
+          <td itemprop="title">中压橡胶绝缘电缆用绝缘料 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN107857959A/zh">
+                <span itemprop="publicationNumber">CN107857959A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2018-03-30">2018-03-30</time>
+            
+            
+          </td>
+          <td itemprop="title">水下探测用高强度复合电缆及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/EP3542375B1/en">
+                <span itemprop="publicationNumber">EP3542375B1</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2022-02-23">2022-02-23</time>
+            
+            
+          </td>
+          <td itemprop="title">Electrical field grading material and use thereof in electrical cable accessories 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN119301703A/zh">
+                <span itemprop="publicationNumber">CN119301703A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2025-01-10">2025-01-10</time>
+            
+            
+          </td>
+          <td itemprop="title">海底电缆 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN105355308A/zh">
+                <span itemprop="publicationNumber">CN105355308A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2016-02-24">2016-02-24</time>
+            
+            
+          </td>
+          <td itemprop="title">一种电力电缆 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN105802247B/zh">
+                <span itemprop="publicationNumber">CN105802247B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2019-04-19">2019-04-19</time>
+            
+            
+          </td>
+          <td itemprop="title">一种耐候性电缆绝缘材料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN103545045A/zh">
+                <span itemprop="publicationNumber">CN103545045A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2014-01-29">2014-01-29</time>
+            
+            
+          </td>
+          <td itemprop="title">一种具有可剥离半导电外屏蔽材料的高压电缆结构 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN121064543A/zh">
+                <span itemprop="publicationNumber">CN121064543A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2025-12-05">2025-12-05</time>
+            
+            
+          </td>
+          <td itemprop="title">一种绝缘电缆料及其在中压铠装电缆的应用 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN103937114A/zh">
+                <span itemprop="publicationNumber">CN103937114A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2014-07-23">2014-07-23</time>
+            
+            
+          </td>
+          <td itemprop="title">一种低成本高性能绝缘橡皮材料 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/EP3785281B1/en">
+                <span itemprop="publicationNumber">EP3785281B1</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2023-06-07">2023-06-07</time>
+            
+            
+          </td>
+          <td itemprop="title">Flame retardant electrical cable 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/KR102354984B1/ko">
+                <span itemprop="publicationNumber">KR102354984B1</span>
+                (<span itemprop="primaryLanguage">ko</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2022-01-26">2022-01-26</time>
+            
+            
+          </td>
+          <td itemprop="title">내트래킹성 절연 조성물 및 이를 포함하는 고전압 케이블 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/AU2020239160B2/en">
+                <span itemprop="publicationNumber">AU2020239160B2</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2023-08-24">2023-08-24</time>
+            
+            
+          </td>
+          <td itemprop="title">Elastomeric material 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN106531316A/zh">
+                <span itemprop="publicationNumber">CN106531316A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2017-03-22">2017-03-22</time>
+            
+            
+          </td>
+          <td itemprop="title">一种抗电枝老化型交联聚乙烯电力电缆 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Legal Events</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Code</th>
+          <th>Title</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2006-06-07">2006-06-07</time></td>
+          <td itemprop="code">C06</td>
+          <td itemprop="title">Publication</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2006-06-07">2006-06-07</time></td>
+          <td itemprop="code">PB01</td>
+          <td itemprop="title">Publication</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2008-01-02">2008-01-02</time></td>
+          <td itemprop="code">C10</td>
+          <td itemprop="title">Entry into substantive examination</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2008-01-02">2008-01-02</time></td>
+          <td itemprop="code">SE01</td>
+          <td itemprop="title">Entry into force of request for substantive examination</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2009-07-15">2009-07-15</time></td>
+          <td itemprop="code">C14</td>
+          <td itemprop="title">Grant of patent or utility model</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2009-07-15">2009-07-15</time></td>
+          <td itemprop="code">GR01</td>
+          <td itemprop="title">Patent grant</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2010-06-09">2010-06-09</time></td>
+          <td itemprop="code">EE01</td>
+          <td itemprop="title">Entry into force of recordation of patent licensing contract</td>
+          <td>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Application publication date</strong>:
+              <span itemprop="value">20060607</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Assignee</strong>:
+              <span itemprop="value">JIANGSU SANJIAOZHOU PLASTIC Co.,Ltd.</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Assignor</strong>:
+              <span itemprop="value">Shanghai Electric Cable Research Institute</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Contract record no.</strong>:
+              <span itemprop="value">2010320000352</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Denomination of invention</strong>:
+              <span itemprop="value">Screening material for medium voltage rubber insulation cable</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Granted publication date</strong>:
+              <span itemprop="value">20090715</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">License type</strong>:
+              <span itemprop="value">Exclusive License</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Record date</strong>:
+              <span itemprop="value">20100412</span>
+            </p>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2020-12-18">2020-12-18</time></td>
+          <td itemprop="code">CP01</td>
+          <td itemprop="title">Change in the name or title of a patent holder</td>
+          <td>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Address after</strong>:
+              <span itemprop="value">200093 No. 1000, military road, Shanghai, Yangpu District</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Patentee after</strong>:
+              <span itemprop="value">SHANGHAI ELECTRIC CABLE RESEARCH INSTITUTE Co.,Ltd.</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Address before</strong>:
+              <span itemprop="value">200093 No. 1000, military road, Shanghai, Yangpu District</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Patentee before</strong>:
+              <span itemprop="value">SHANGHAI ELECTRIC CABLE Research Institute</span>
+            </p>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2020-12-18">2020-12-18</time></td>
+          <td itemprop="code">CP01</td>
+          <td itemprop="title">Change in the name or title of a patent holder</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2020-12-18">2020-12-18</time></td>
+          <td itemprop="code">TR01</td>
+          <td itemprop="title">Transfer of patent right</td>
+          <td>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Effective date of registration</strong>:
+              <span itemprop="value">20201208</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Address after</strong>:
+              <span itemprop="value">201802 Shanghai City, Jiading District Nanxiang Town Yongle Village No. 271</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Patentee after</strong>:
+              <span itemprop="value">Shanghai Kaibo cable special material Co.,Ltd.</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Address before</strong>:
+              <span itemprop="value">200093 No. 1000, military road, Shanghai, Yangpu District</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Patentee before</strong>:
+              <span itemprop="value">SHANGHAI ELECTRIC CABLE RESEARCH INSTITUTE Co.,Ltd.</span>
+            </p>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2020-12-18">2020-12-18</time></td>
+          <td itemprop="code">TR01</td>
+          <td itemprop="title">Transfer of patent right</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2024-12-20">2024-12-20</time></td>
+          <td itemprop="code">CX01</td>
+          <td itemprop="title">Expiry of patent term</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2024-12-20">2024-12-20</time></td>
+          <td itemprop="code">CX01</td>
+          <td itemprop="title">Expiry of patent term</td>
+          <td>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Granted publication date</strong>:
+              <span itemprop="value">20090715</span>
+            </p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+</article>
+
+    </search-app>
+    
+    <script></script>
+    <script type="text/javascript" src="//www.gstatic.com/feedback/api.js"></script>
+    <script type="text/javascript" src="//www.gstatic.com/feedback/js/help/prod/service/lazy.min.js"></script>
+    <script type="text/javascript">
+      if (window.help && window.help.service) {
+        helpApi = window.help.service.Lazy.create(0, {apiKey: 'AIzaSyDTEI_0tLX4varJ7bwK8aT-eOI5qr3BmyI', locale: 'en-US'});
+        window.requestedSurveys = new Set();
+        window.requestSurvey = function(triggerId) {
+          if (window.requestedSurveys.has(triggerId)) {
+            return;
+          }
+          window.requestedSurveys.add(triggerId);
+          helpApi.requestSurvey({
+            triggerId: triggerId,
+            enableTestingMode: false,
+            callback: (requestSurveyCallbackParam) => {
+              if (!requestSurveyCallbackParam.surveyData) {
+                return;
+              }
+              helpApi.presentSurvey({
+                productData: {
+                  productVersion: window.version,
+                  customData: {
+                    "experiments": "",
+                  },
+                },
+                surveyData: requestSurveyCallbackParam.surveyData,
+                colorScheme: 1,
+                customZIndex: 10000,
+              });
+            }
+          });
+        };
+
+        window.requestSurvey('YXTwAsvoW0kedxbuTdH0RArc9VhT');
+      }
+    </script>
+    <script src="/sw/null_loader.js"></script>
+  </body>
+</html>
