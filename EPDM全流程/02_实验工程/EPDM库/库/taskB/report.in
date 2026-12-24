@@ -1,0 +1,53 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EPDM｜任务 B 审阅与计算说明</title>
+<style>
+*{box-sizing:border-box}body{background:#edf3f3;color:#173844;max-width:1140px;margin:auto;padding:24px 3%;font:15px/1.72 'Microsoft YaHei',sans-serif}header,section{background:white;border-radius:14px;padding:22px 26px;margin:15px 0}header{background:#103a49;color:white}h1,h2,h3,p{margin:6px 0 13px}h2{font-size:21px}button,select{font:inherit;color:#135955;background:white;border:1px solid #abcac3;border-radius:6px;padding:6px 12px;cursor:pointer}header button{float:right}small{color:#486878}.pair,.flow{display:flex;gap:14px;flex-wrap:wrap}.pair>div{flex:1;min-width:270px}.flow span{background:#ebf5f2;border-left:4px solid #218178;padding:9px;flex:1;min-width:125px}.bar{display:grid;grid-template-columns:78px 1fr 72px;align-items:center;gap:9px;margin:13px 0}.bar i{background:#e4eeec;height:19px;border-radius:4px;overflow:hidden}.bar b{display:block;height:100%;background:#188276}.bar strong{text-align:right}.warn{background:#fff4df;padding:12px;border-left:4px solid #da913e}table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:7px;border-bottom:1px solid #dbe6e6;text-align:left}th{background:#edf4f4}td:not(:first-child){overflow-wrap:anywhere}#heat td:not(:first-child){text-align:center;border:3px solid white}#heat th{text-align:center}.scroll{overflow:auto}summary{cursor:pointer;color:#086a62}code{display:block;padding:9px 13px;background:#edf4f4;font:15px/1.7 Consolas,monospace;overflow-wrap:anywhere}a{color:teal}@media print{body{padding:0;background:white;font-size:12px}button,select{display:none}section{break-inside:avoid;padding:12px}*{print-color-adjust:exact}td,th{font-size:11px;padding:4px}}
+</style>
+<header><button onclick="print()">打印 / PDF</button>EPDM　 /　A2 数据快照　 /　任务 B<h1>从中文需求到可复核证据</h1>2026-12-13　·　离线规则与接口模拟审阅　·　真实在线模型未测</header>
+<section><h2>01　检索方法比较</h2><div class="pair"><div><h3>30 个自拟问题 · 首位命中</h3><div id="score"></div></div><div><h3>切换题组查看泛化差异</h3><select id="set"><option>词典相近问法 · 20 题</option><option selected>口语改写 · 10 题</option></select><div id="slice"></div></div></div>
+<p class="warn">混合检索在前 20 题中全部命中，换成口语后只命中 5/10，与关键词相同。不能据此认定混合检索在新用户或新文献上稳定优于关键词。</p>
+<p>10 个摘要来自 A2 公开来源，目标编号由开发者按问题主题指定。三种方法共用问题与摘要。每题一个目标，以下 0 表示前三未找到。这里的语义检索使用人工概念词典，不调用向量模型。</p>
+<details><summary>查看逐题排名与摘要编号</summary><div id="rank"></div><div id="docs"></div></details></section>
+<section><h2>02　功能测试和程序流程</h2><div class="flow"><span>1　原句与场景<br>本地或在线提取</span><span>2　需求卡<br>逐项修改与确认</span><span>3　单位与冲突<br>缺条件则追问</span><span>4　SQLite 联查<br>摘要独立检索</span><span>5　原文与编号<br>保存并复算</span></div><div id="checks"></div>
+<p>通过数对应固定回归用例。模拟测试含无密钥、超时、服务异常、无效结构和错误引用，未验证外部服务实际延迟、费用或准确率。</p><details><summary>展开全部验收用例</summary><div id="tests"></div></details></section>
+<section><h2>03　场景与五维证据</h2><small>426 条组内观测 · 按维度计不同牌号键。括号内为观测数，空白表示没有纳入的数据。各列不可相加。</small><div class="scroll" id="heat"></div><p>中间接头的四个导热率来自一个基体的四种配方。终端电学记录是电导曲线系数。界面记录是电压增量。热氧老化的水接触角只描述表面润湿性。均不表示附件达标。</p></section>
+<section><h2>案例　矿缆两项客户要求回查</h2><div id="mine"></div><p>拉伸强度与体积电阻率分别按 9 MPa、10¹⁶ Ω·cm 设下限，取两组牌号的交集。单项计数不代表先后筛选步骤。唯一交集为 2032PM，13.5 MPa、1.90 × 10¹⁶ Ω·cm。客户要求来自表 8，观测来自表 2，限案例回顾。</p></section>
+<section><h2>04　程序原理与公式</h2>
+<h3>A　公开资料与材料证据</h3><p>collect.py 检查访问规则、缓存文件并计算 SHA-256。discover.py 按 DOI 合并题录。build.py 核对版本、定位、试样和单位，保留原值及缺失。文件哈希一致只证明字节一致。场景、维度相同的可描述记录按牌号键去重。</p>
+<code>N(s,d) = |{g : 存在场景 s、维度 d、牌号键 g 的可描述记录}|</code>
+<p>主表的空白充油量不等于零。“非充油”允许原厂声明或零 phr。“零充油”仅取有零数值的记录。材料体积电阻率不由成缆绝缘电阻换算。</p>
+<h3>B　解析、比较和摘要检索</h3>
+<code>x标准 = x原始 × f　　kPa → MPa，f = 0.001　　Ω·m → Ω·cm，f = 100<br>G = ∩ᵢ Gᵢ　　每个层级还需 ∩ᵢ Sᵢ(g) ≠ ∅</code>
+<p>Gᵢ 是符合第 i 条硬条件的牌号键集合，Sᵢ 是该牌号该层级的样品键集合。原胶和试片按牌号关联，不能证明同一批次。样品键含来源、配方及处理信息，可能保守漏掉跨来源同一试样。偏好仅列证据。目标不是阈值。模型只起草需求和转述摘要。</p>
+<code>cos(X,Y) = |X ∩ Y| / √(|X| |Y|)　　空集合记 0<br>L = cos(问题词集, 摘要词集)　　C = cos(命中概念集, 文档概念集)<br>H = (L + C) / 2　　Hit@1 = 首位正确题数 / 题数<br>MRR@3 = Σᵢ 1/rᵢ ÷ n　　前三未命中贡献 0</code>
+<p>词集由相邻汉字对与英文数字串组成，概念集按同义词表匹配。按分数降序，零分不返回，同分按摘要编号。三种方法 MRR@3 分别为 0.567、0.667、0.833。本次没有目标落在第二、三位，故与首位命中率相同。等权是本次实现选择，未做权重优化。</p>
+<h3>既有研究程序　从原胶到性能</h3>
+<p>epdm/search.py 的旧目标接近度使用默认缺失分 0.35。任务 B 不沿用该缺失分。research/models.py 使用门尼和 ENB，在训练折内标准化。电阻率使用 log₁₀(ρ / Ω·cm)，拉伸在贝叶斯模型中使用 (y−10)/4。</p>
+<code>u = max(0, 1 − |x−t|/δ)　　旧检索分 = Σwⱼuⱼ / Σwⱼ　　z = (x−μ训练)/σ训练<br>岭回归 β = (ZᵀZ + I)⁻¹ Zᵀ(y−ȳ)　　ŷ = ȳ + zᵀβ<br>贝叶斯精度 P = XᵀX + D⁻¹　　m = P⁻¹Xᵀy<br>a = 2 + n/2　　b = 1 + (yᵀy − mᵀPm)/2<br>预测尺度² = (b/a)(1 + xᵀP⁻¹x)，自由度 2a</code>
+<p>X 含截距、标准化特征及可选研究截距。D 对角为 100、1、1 及各组 t²。t 取 0.125、0.25、0.5、1、2、4，按边际似然加权。用 6000 次混合预测抽样取 5% 和 95% 分位数，未校准为工程达标概率。</p>
+<code>研究模型权重 ∝ |D|⁻¹ᐟ² |P|⁻¹ᐟ² b⁻ᵃ<br>稳态导电 ∇·(σ∇V) = 0　　E = −∇V<br>Kᵉᵢⱼ ∝ σᵉ rᵉ Aᵉ ∇Nᵢ·∇Nⱼ　　网格差 = |E₄₀/E₂₀ − 1|</code>
+<p>research/terminal.py 用轴对称线性三角单元，r 为单元中心半径，A 为截面积。固定电导率、等温条件下取指定区域场强峰值。输入有图读近似，网格差不代表实验误差。旧模型本轮未重新训练。</p></section>
+<section><h2>05　C 至 E 的计算建议 · 尚未实施</h2>
+<p>C 先分满足、违反、缺证据和冲突。硬条件不由偏好补偿。若偏好效用 u 在 0 至 1 内，固定权重和为 1，可同时报告下界与上界。缺失不删权重。</p>
+<code>S下 = Σ已知 wⱼuⱼ　　S上 = S下 + Σ缺失 wⱼ<br>覆盖率 = Σ已知 wⱼ　　稳定性 = 扰动后进入前 K 的次数 / 总次数</code>
+<p>D 锁定数据库、规则和随机种子，对比网页、离线与导出表。先比候选集合和状态，再查顺序、并列和数值偏差。E 需由独立核对者建立答案，隔离同源改写与同牌号数据。</p>
+<code>Precision@K = 前 K 中可核可行数 / 实际返回数（最多 K）<br>Recall@K = 前 K 中可核可行数 / 已知可行总数<br>误荐率 = 至少一项硬违例的正式推荐数 / 可独立核验的正式推荐数</code>
+<p>分母为零记 NA。未核实比例另列。按场景报告覆盖、风险与召回，确定目标风险之后再比较方法。本页的摘要命中率不评价材料推荐。</p></section>
+<section><h2>06　审阅与改进优先级</h2>
+<table><tr><th>优先级</th><th>已发现的限制</th><th>建议与验收方向</th></tr>
+<tr><td>高</td><td>数字范围、双重否定、或选逻辑和跨句指代可能被漏读。未识别内容不会自动补齐。</td><td>增加原文覆盖检查，未知片段逐条确认。暂按单次 AND 联查，备选方案分开查询。</td></tr>
+<tr><td>高</td><td>真实模型未测，结构有效仍可能误读意图。摘要引用编号存在不保证语义正确。</td><td>用冻结需求做独立双人复核，记录模型版本、提示词、延迟、费用、错误与重试。</td></tr>
+<tr><td>高</td><td>只对3722P示范跨阈值冲突。其他来源差异尚未形成全库自动判断。</td><td>逐项复查版本、单位、组成分母、牌号后缀与厂家。同配方同条件才合并。</td></tr>
+<tr><td>高</td><td>历史记录、目录和预印本仍待核。直流附件基体单一，未覆盖五维同条件真值。</td><td>优先扩充同配方多牌号对照、界面压力、场强温度曲线和长期寿命。严禁以重复试样扩大牌号数。</td></tr>
+<tr><td>中</td><td>工况按文本匹配，温度区间、老化时间与施压波形缺独立结构字段。国产偏好无生产地核验。</td><td>拆分试验、加工及老化条件，实现量纲审查和生产地证据表。暂不按供应商名称判断产地。</td></tr>
+<tr><td>中</td><td>摘要只有 10 条，概念词典和测试问题由同一开发者编写。口语改写仍漏检。</td><td>先扩充独立长尾问题和未命中问题，比较 BM25、稠密向量和重排模型，按召回提升与成本决定是否部署。</td></tr>
+<tr><td>中</td><td>网页版与旧离线版功能不同。查询文件仍依赖相同程序及快照。</td><td>统一规则，增加数据哈希、版本迁移测试、浏览器导入复算与导出一致性测试。</td></tr>
+<tr><td>中</td><td>尚未进行并发、网络中断恢复、费用上限与大规模缓存测试。</td><td>服务只监听本机。扩展前补限流、脱敏日志、接口契约和负载基准。</td></tr></table></section>
+<script>
+const data=DATA_HERE,$=s=>document.getElementById(s),modes=data.scores.map(x=>x[0]);
+function bar(id,name,n,total){let d=document.createElement('div');d.className='bar';d.innerHTML='<span>'+name+'</span><i><b style="width:'+100*n/total+'%"></b></i><strong>'+n+'/'+total+'</strong>';$(id).append(d)}
+function table(id,rows){let t=document.createElement('table');rows.forEach((r,i)=>{let tr=t.insertRow();for(let x of r){let td=document.createElement(i?'td':'th');td.textContent=x;tr.append(td)}});$(id).append(t);return t}
+data.mine.forEach(([n,v])=>bar('mine',n,v,9));data.scores.forEach(r=>bar('score',r[0],r[1],30));data.groups.forEach(r=>bar('checks',...r));
+$('set').onchange=()=>{let a=$('set').selectedIndex?data.rows.slice(20):data.rows.slice(0,20);$('slice').replaceChildren();modes.forEach((m,i)=>bar('slice',m,a.filter(r=>r[i+2]===1).length,a.length))};$('set').onchange();
+table('tests',[['类型','输入','预期','实得','通过'],...data.tests]);table('rank',[['问题','目标',...modes],...data.rows]);table('docs',[['编号','来源','定位','核读摘要'],...data.docs.map((d,i)=>[i,...d.slice(0,3)])]);
+let dims=['电学','热学','力学','加工','长期可靠性'],t=table('heat',[['场景',...dims]]);for(let s of new Set(data.coverage.map(a=>a[0]))){let r=t.insertRow();r.insertCell().textContent=s;for(let d of dims){let a=data.coverage.find(x=>x[0]===s&&x[1]===d),c=r.insertCell();if(a){c.textContent=a[2]+' ('+a[3]+')';c.style.background='rgba(23,150,130,'+(0.1+0.55*Math.sqrt(a[2]/28))+')'}}}
+</script></html>

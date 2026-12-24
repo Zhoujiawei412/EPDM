@@ -1,0 +1,15 @@
+<style>
+#out td,#out th{padding:7px 5px;font-size:13px}#out button{max-width:206px;overflow:hidden;text-overflow:ellipsis}#out td:last-child{white-space:normal;min-width:84px}.scroll{max-height:560px}
+#draftBox{padding:18px 24px}#draftBox textarea{width:100%;border:1px solid #a1b8c0;border-radius:8px;padding:10px;font:inherit}#draftBox select{max-width:200px}#draftBox input{width:104px}#draftBox input[type=checkbox]{display:inline;width:auto}.line{background:#eff5f5;border-radius:9px;padding:9px 14px;margin:8px 0}.line .row{margin:0;gap:8px}#commit{background:#00695e;color:white}#warnD{white-space:pre-line;color:#963b14}#badge{float:right;color:#087567}#old span{color:#845416}#old .track{height:17px;overflow:hidden;display:flex}#old .track i{height:17px}#old{margin-bottom:16px}#draftBox .line select{max-width:156px}#guide{font-size:14px}#metaD{overflow-wrap:anywhere}
+</style>
+<section id="draftBox"><b id="badge"></b><h2>需求工作台</h2>
+<div id="network" hidden><textarea id="request" maxlength="2000" rows="2">采煤机拉伸强度≥9 MPa，体积电阻率≥1e16 Ω·cm</textarea>
+<div class="row"><button id="parseD">解析需求</button><label><input id="apiD" type="checkbox"> 允许将原句发送到已配置的模型 API</label><a href="/manage">返回管理页</a>　<a href="/download/selection">下载独立离线版</a></div></div>
+<p id="guide">可直接编辑结构化条件，也可以从下方案例载入。确认后按同一份材料快照查证。新条件会保留在当前页面，关闭前请导出结果。</p>
+<div class="row"><label>应用场景<select id="sceneD"></select></label><label>牌号关键词<input id="gradeD"></label><button id="copyD">载入下方当前案例</button><button id="newD">重填</button></div>
+<div id="itemsD"></div><div class="row"><button id="plusD">＋ 条件</button><button id="commit">确认需求并选型</button></div>
+<div id="warnD" role="status"></div><small id="metaD"></small>
+<details><summary>查阅本地文献摘要和定位</summary><input id="findD" placeholder="例如 导热"><div id="docsD"></div></details>
+</section>
+<section id="old"><h3>原胶筛选口径　·　主表与证据库分开统计</h3><div id="oldText"></div><div class="track" id="oilBar"></div><div id="oilKey"></div><small>主表按 ENB、排除 EPM、排除已知充油筛选。未披露不计入明确零充油。A2 仅按有原文依据的活动记录判定。</small>
+<details><summary>核对宽松筛选明细</summary><div class="scroll"><table id="oldTable"></table></div></details></section>

@@ -1,0 +1,120 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';img-src data:;connect-src 'none';base-uri 'none'">
+<title>EPDM 选型实验室 · C1</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1300px;padding:24px 3%;background:#eff3f4;color:#183746;font:15px/1.65 "Microsoft YaHei",sans-serif}header,article,section{background:white;border-radius:16px;padding:20px 25px;margin-bottom:16px;min-width:0}header{background:#10364a;color:white;border-top:5px solid #1aa492}header small{color:#90e4cf;letter-spacing:2px}h1,h2,h3,p{margin:4px 0 10px}h1{font-size:29px}h2{font-size:20px}h3{font-size:16px}small,.sub{color:#536e7b}b,a,summary{color:#006e64}summary,button{cursor:pointer}.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}.bar{display:grid;grid-template-columns:60px 1fr 60px;align-items:center;gap:10px;margin:10px 0}.track{background:#e9eff2;border-radius:4px}.track i{display:block;background:#07887b;height:15px;border-radius:4px}.row{display:flex;gap:12px;align-items:end;flex-wrap:wrap;margin:10px 0}label{font-size:13px;color:#45606b;max-width:100%}button,select,input{border:1px solid #acc5ca;border-radius:7px;background:white;color:#16394b;padding:8px;font:inherit;max-width:100%}button:hover{border-color:#00736a}input,select{display:block}input{width:100px}#apply{background:#006f64;color:white}.scroll{overflow:auto;max-height:670px}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:14px}th,td{text-align:left;border-bottom:1px solid #e1eaeb;padding:9px}th{background:#e7f1ef;position:sticky;top:0;z-index:1}.bad,#err{color:#ae461f}.ok{color:#007363}.wait{color:#855b12}.metric{border-radius:8px;padding:9px 15px;background:#edf5f4;flex:1;min-width:125px}.metric b{font-size:24px;display:block}.stack{display:flex;width:120px}.stack i{height:13px}.block{padding:12px;background:#f1f6f6;margin:10px 0;overflow-wrap:anywhere}.note{padding:10px 14px;border-left:4px solid #cf8330;background:#fff5e6}details{margin:10px 0}#compare{overflow-wrap:anywhere}#trail{max-height:180px;overflow:auto}svg{width:100%;display:block}strong{color:#155887}#controls{scroll-margin:10px}code{overflow-wrap:anywhere}@media(max-width:760px){.pair{display:block}header,section,article{padding:16px}h1{font-size:22px}body{font-size:14px}}@media print{.scroll{max-height:none}button{display:none}article{break-inside:avoid}}
+</style>
+<header><small>EPDM　/　C1　·　2026.12.14　　离线实验版</small><h1>直流附件证据与多目标选型</h1>先核对工况与试样，再比较同组方案。下列直流研究各涉及一个牌号键，展示配方或温度变化，不作跨牌号排名。</header>
+<div class="pair"><article><h2>中间接头　·　30 ℃ 导热率</h2><small>均质 ZnOk 质量分数　/　导热率 W/(m·K)</small><div id="heat"></div><p>0 到 30 wt.% 的两端相差 <b id="delta"></b>。未填充对照的制样条件待核，不能由此认定最佳填充量。</p><div id="ref1"></div></article>
+<article><h2>直流终端　·　J–E 分区拟合</h2><small>EPDM-g-GMO　/　双对数斜率，无量纲</small><div id="line"></div><div id="ref2"></div><small>原文场强表头与测试范围的单位不一致，未换算。斜率不能单独证明绝缘性能达标。</small></article></div>
+<section id="controls"><h2>01　确认需求与排序参数</h2><div class="row"><label>场景与 B3 确认卡<select id="case"></select></label><label>同组排序<select id="method"><option value="sum">加权效用</option><option value="ideal">固定理想点 TOPSIS</option></select></label><label>稳定性前 K<select id="k"><option>3</option><option>2</option><option>1</option></select></label></div>
+<div id="quote"></div><div class="row" id="bounds"></div><div class="row" id="weights"></div>
+<div class="row"><button id="apply">确认并计算</button><button id="reset">恢复本例默认值</button><button id="save">导出结果与变更 JSON</button><button id="flip">切换矿缆双门槛 / 仅查值</button></div><div id="err" role="alert"></div>
+<small>权重按总和归一化。探索案例仅要求存在观测。查值没有达标阈值，偏好不能消除违反。切换案例会加载该例的原始条件。</small></section>
+<section id="results"><h2>02　证据分组与同组名次</h2><div id="counts" class="row"></div><p id="scope" class="note"></p><div id="key"></div><div class="row"><label>查看分组<select id="filter"><option>全部</option><option>逐项有据</option><option>科研待核</option><option>排除</option><option>Pareto 前沿</option></select></label></div>
+<div class="scroll"><table id="out"></table></div><small>以样品键计数。同牌号不同来源或配方可有多行。完整度按可判断条件条数计算，前 K 频率仅表示权重扰动下的稳定性。破折号表示未计算。</small>
+<h3>并排核对　·　选择任意两个样品</h3><div class="row"><select id="left"></select><select id="right"></select></div><div class="pair" id="compare"></div>
+<details><summary>查看本次会话的需求、来源与名次变化</summary><div id="trail"></div></details></section>
+<section><h2>03　审阅与复算</h2>
+<h3>潜油泵　·　权重变化后谁排第一</h3><p class="sub">固定使用本例默认参数，三项权重分别为 40%、40%、20%。条长表示 500 次扰动中排第一的比例。</p><div id="stability" class="pair"></div><div id="review"></div>
+<details><summary>分项效用、权重与并列规则</summary><div id="formula"></div>
+<p>正向效用为 (x−a)/(b−a)，负向为 1 减正向值，均截断至 [0,1]。电阻率先取 log₁₀。目标区间效用为 max(0,1−到区间距离 / 容差)，点目标为退化区间。二元偏好按证据计 1 或 0。区间硬条件包含端点。</p>
+<p>加权分为 Σwᵢuᵢ。固定理想点法使用 D⁺=√Σ[wᵢ(1−uᵢ)]² 和 D⁻=√Σ(wᵢuᵢ)²，得分 D⁻/(D⁺+D⁻)。Pareto 前沿按全部目标的效用判断，即使权重为零亦保留该维。缺项不重分权重，不参加排序。</p>
+<p>分数保留 9 位小数比较，同分按样品键 UTF-16 升序排位。500 次独立权重扰动，每项乘以 [0.7,1.3) 的均匀系数后归一，随机种子 20261214。前 K 频率受并列规则影响。K 大于等于组规模时频率恒为 100%。没有模型预测区间或达标概率。</p></details>
+<details><summary>数据与程序指纹</summary><code id="hash"></code></details>
+</section>
+<script>
+/*ENGINE*/
+const D=/*DATA*/;
+const $=s=>document.getElementById(s), E=D.evidence;
+function add(p,tag,text='',cls=''){let n=document.createElement(tag);n.textContent=text;n.className=cls;p.append(n);return n}
+function clear(id){let p=$(id);p.replaceChildren();return p}
+function ref(p,o){let a=add(p,'a',o.编号+' · '+o.来源+' '+o.定位);a.href=o.网址;a.target='_blank';a.rel='noopener'}
+function intro(){
+ let heat=D.ids.map(i=>E[i]).filter(o=>o.场景==='直流中间接头'&&o.指标==='lambda');
+ heat.forEach(o=>{let r=add($('heat'),'div','','bar');add(r,'span',o.配方.match(/\d+/)[0]+' %');add(add(r,'div','','track'),'i').style.width=100*o.标准值/.22+'%';add(r,'b',o.标准值)});
+ $('delta').textContent=(heat.at(-1).标准值-heat[0].标准值).toFixed(3)+' W/(m·K)';ref($('ref1'),heat[0]);
+ let svg='<svg viewBox="0 0 470 172" font-size="13" fill="#244455">';
+ for(let n=0;n<4;n++)svg+='<path stroke="#dbe5e9" d="M35 '+(143-40*n)+'h385"/><text x="14" y="'+(147-40*n)+'">'+n+'</text>';
+ for(let m of ['beta1','beta2']){
+ let a=D.ids.map(i=>E[i]).filter(o=>o.场景==='直流终端'&&o.指标===m),color=m==='beta1'?'#008477':'#2059a2',pts=[];
+ for(let o of a){let t=parseInt(o.测试温度),x=55+8.5*(t-30),y=143-40*o.标准值;pts.push(x+','+y);
+ svg+='<circle cx="'+x+'" cy="'+y+'" r="4" fill="'+color+'"/><text text-anchor="middle" x="'+x+'" y="'+(y-9)+'">'+Number(o.标准值)+'</text>';
+ if(m==='beta1')svg+='<text x="'+(x-14)+'" y="164">'+t+'℃</text>'}
+ svg+='<polyline points="'+pts.join(' ')+'" stroke="'+color+'" fill="none" stroke-width="2"/><text x="422" y="'+(143-40*a.at(-1).标准值)+'" fill="'+color+'">'+(m==='beta1'?'低场':'高场')+'</text>';
+ if(m==='beta1')ref($('ref2'),a[0])
+ }
+ $('line').innerHTML=svg+'</svg>';
+ $('hash').textContent='快照 '+D.hash+'　引擎 '+D.engine+'　A2 '+D.inputs['materials.sqlite'];
+}
+let idx=0,res,history=[],colors=['#057d70','#245681','#e39537','#986490','#55725c'],pct=x=>x==null?'—':(x*100).toFixed(1)+'%',num=x=>x==null?'—':x.toFixed(4);
+function input(id,title,value,i,min){
+ let n=add(add($(id),'label',title),'input');n.type='number';n.step='any';n.value=value;n.dataset.i=i;if(min!=null)n.min=min;n.oninput=dirty
+}
+function dirty(){$('err').textContent='参数已修改，确认后刷新结果';$('results').hidden=true;$('save').disabled=true}
+function rule(r){return [r.kind,D.metrics[r.metric][0],r.ml&&'ML('+r.ml+')',r.temp&&r.temp+'℃',r.op,r.value,r.upper&&'至'+r.upper,r.unit,r.condition,r.ageC&&'空气'+r.ageC+'℃',r.hours&&r.hours+'h',r.pressure&&r.pressure+' MPa',r.layer].filter(Boolean).join(' ')}
+function load(){
+ idx=$('case').selectedIndex;let c=D.cases[idx],r=C1.evaluate(D,idx);
+ clear('bounds');clear('weights');$('quote').textContent='原句　'+c.card.text;
+ r.rules.forEach((t,j)=>{if(['>=','<=','>','<','=','目标'].includes(t.op))input('bounds',rule({...t,value:''}),t.value,j);else add($('bounds'),'span',rule(t),'block')});
+ r.objectives.forEach(([m,w],i)=>input('weights',D.metrics[m][0]+' 权重',w,i,0));
+ $('filter').selectedIndex=0;$('method').selectedIndex=0;$('k').selectedIndex=0;compute()
+}
+function compute(){
+ try{
+ let bounds={},weights=[];for(let n of document.querySelectorAll('#bounds input,#weights input')){
+ if(!n.checkValidity()||n.value==='')throw Error('请填写有效数值，权重须非负');
+ (n.closest('#bounds')?bounds:weights)[n.dataset.i]=n.valueAsNumber}
+ let opts={bounds,weights,k:+$('k').value,method:$('method').value},next=C1.evaluate(D,idx,opts);
+ let mark=r=>[r.group,r.rank??null,r.details.map(t=>[t.state,t.ids])],before=new Map((res?.rows||[]).map(r=>[r.key,mark(r)])),after=new Map(next.rows.map(r=>[r.key,mark(r)]));
+ let changes=[...new Set([...before.keys(),...after.keys()])].filter(k=>JSON.stringify(before.get(k))!==JSON.stringify(after.get(k))).map(k=>[k,before.get(k)??null,after.get(k)??null]);
+ history.push({idx,title:next.title,opts,changes});
+ add($('trail'),'div',history.length+' · '+next.title+'　'+JSON.stringify(opts)+'　变化 '+changes.length+' 行');
+ res=next;$('results').hidden=false;$('save').disabled=false;$('err').textContent='';render()
+ }catch(e){dirty();$('err').textContent=e.message}
+}
+function render(){
+ let a=res.rows,counts=clear('counts');
+ for(let s of ['逐项有据','科研待核','排除','可排名'])add(add(counts,'div',s,'metric'),'b',a.filter(x=>s==='可排名'?x.rank:x.group===s).length);
+ $('scope').textContent=(a.some(x=>x.rank)?'仅在同来源、配方、处理历史与目标方法一致的组内排名。':'当前没有可排名的同组样品。请查看待核原因，系统没有自动放宽条件。')+' '+(D.cases[idx].card.questions.concat(D.cases[idx].unresolved).join('　'))+(D.cases[idx].title==='B3 · 矿缆'?' 如需比较未过线样品，请主动切换仅查值案例。':'')+' 本页只评已列项目，不认定整机合格。';
+ let key=clear('key'),f=clear('formula');
+ res.objectives.forEach(([m,w,l,h,t],i)=>{let n=add(key,'span','● '+D.metrics[m][0]+' '+pct(res.weights[i]/res.weights.reduce((a,b)=>a+b,0))+'　');n.style.color=colors[i%5];
+ add(f,'p',D.metrics[m][0]+'　'+({binary:'二元偏好',band:'目标 '+l+'，容差 '+(m==='mooney_value'?20:Math.abs(l)*.2||1),log:'log₁₀ 正向',min:'负向'}[t]||'正向')+(['binary','band'].includes(t)?'':'　端点 '+l+' 至 '+h)+'　'+D.metrics[m][1])});
+ for(let id of ['left','right']){let n=clear(id);a.forEach((r,i)=>n.add(new Option((i+1)+' · '+r.grade+' / '+(r.source||'—')+' '+(r.formula||'').slice(0,22),i)))}
+ $('right').selectedIndex=Math.min(1,a.length-1);table();compare()
+}
+function table(){
+ let t=clear('out'),h=t.insertRow();for(let s of ['组内名次','样品 / 来源','状态','加权分项','加权分','理想点分','前沿','完整度','前 '+res.k+' 频率','说明'])add(h,'th',s);
+ res.rows.forEach((r,i)=>{let filter=$('filter').value;if(filter!=='全部'&&filter!==r.group&&!(filter==='Pareto 前沿'&&r.front))return;
+ let tr=t.insertRow();tr.insertCell().textContent=r.rank??'—';let b=add(tr.insertCell(),'button',(i+1)+' · '+r.grade+' / '+(r.source||'—'));b.onclick=()=>{$('left').selectedIndex=i;compare()};
+ add(tr.insertCell(),'b',r.group,r.group==='排除'?'bad':r.group==='科研待核'?'wait':'ok');
+ let p=add(tr.insertCell(),'div','','stack');if(r.sum!=null)r.parts.forEach((t,j)=>{let n=add(p,'i');n.style.width=100*r.weightsPart[j]+'%';n.style.background=colors[j%5]});else p.textContent='—';
+ for(let v of [num(r.sum),num(r.ideal),r.front==null?'—':r.front?'是':'否',pct(r.coverage),pct(r.stability),r.reasons.join('，')||'同组可比'])tr.insertCell().textContent=v})
+}
+function compare(){
+ let p=clear('compare');for(let id of ['left','right']){
+ let r=res.rows[$(id).selectedIndex];if(!r)continue;let n=add(p,'div','','block');add(n,'h3',r.grade+'　'+r.group);add(n,'small',r.key);
+ add(n,'p',r.reasons.join('，'));if(r.weightsPart){let losses=r.u.map((u,j)=>[j,(1-u)*res.weights[j]/res.weights.reduce((x,y)=>x+y,0)]).sort((a,b)=>b[1]-a[1]);let [j,v]=losses[0];if(v>0)add(n,'p','加权分最大扣分项 · '+D.metrics[r.parts[j].metric][0]+'　−'+num(v))}let ids=new Set();
+ r.details.forEach((t,i)=>{add(n,'div',rule(res.rules[i])+'　'+t.state+' · '+t.reason+' '+t.ids.join(' / '),t.state==='违反'?'bad':'');t.ids.forEach(x=>ids.add(x));for(let v of t.reviews){add(n,'small',v.status+'　'+v.ids.join(' '));v.ids.forEach(x=>ids.add(x))}});
+ r.parts.forEach((t,j)=>{add(n,'p',D.metrics[t.metric][0]+' '+(t.x??'—')+' '+D.metrics[t.metric][1]+'　效用 '+num(t.u)+'　贡献 '+num(r.weightsPart?.[j]));t.ids.forEach(x=>ids.add(x))});
+ let z=add(n,'details');add(z,'summary','核对 '+ids.size+' 条原文定位与工况');for(let i of ids){let o=E[i];add(z,'p',[o.名称,o.标准值,o.单位,o.测试温度,o.方法,o.场强,o.处理历史,o.用途,o.核对,o.说明].filter(Boolean).join(' '));ref(z,o)}
+ }}
+$('save').onclick=()=>{let ids=new Set(res.rows.flatMap(r=>[...r.details.flatMap(t=>[...t.ids,...t.reviews.flatMap(v=>v.ids)]),...r.parts.flatMap(t=>t.ids)]));
+ let blob=new Blob([JSON.stringify({result:res,card:D.cases[idx].card,history,evidence:Object.fromEntries([...ids].map(i=>[i,E[i]]))},null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='EPDM-C1-'+idx+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+intro();D.cases.forEach(c=>$('case').add(new Option(c.title)));
+$('case').onchange=load;$('apply').onclick=compute;$('reset').onclick=load;$('k').onchange=$('method').onchange=dirty;$('filter').onchange=table;$('left').onchange=$('right').onchange=compare;
+$('flip').onclick=()=>{$('case').selectedIndex=D.cases.findIndex(c=>c.title===(D.cases[idx].title==='B3 · 矿缆'?'采煤机 · 同组探索':'B3 · 矿缆'));load()};
+load();
+let pump=D.cases.findIndex(c=>c.title==='潜油泵 · 三项比较');
+for(let method of ['sum','ideal']){
+ let z=add($('stability'),'div','','block');add(z,'b',method==='sum'?'加权效用':'固定理想点 TOPSIS');
+ for(let r of C1.evaluate(D,pump,{method,k:1}).rows){
+   let line=add(z,'div','','bar');line.style.gridTemplateColumns='minmax(95px,1fr) 1.25fr 56px';
+   add(line,'small',r.grade.split('|').at(-1));let i=add(add(line,'div','','track'),'i');i.style.width=pct(r.stability);if(method==='ideal')i.style.background='#225685';add(line,'span',pct(r.stability))
+ }}
+let review=$('review');
+for(let name of ['采煤机 · 同组探索','潜油泵 · 三项比较','充电电缆 · 含介损']){
+ let i=D.cases.findIndex(c=>c.title===name),a=C1.evaluate(D,i).rows,b=C1.evaluate(D,i,{method:'ideal'}).rows;
+ add(review,'p',name+'　加权前三为 '+a.slice(0,3).map(x=>x.grade.split('|').at(-1)).join('、')+'。理想点法前三为 '+b.slice(0,3).map(x=>x.grade.split('|').at(-1)).join('、')+'。')}
+add(review,'p','同文献内描述性比较，空白方法和试验温度仍待核实。权重和效用端点是演示参数。三组各只有一个来源，无法开展来源隔离的组内预测验证。');
+</script></html>

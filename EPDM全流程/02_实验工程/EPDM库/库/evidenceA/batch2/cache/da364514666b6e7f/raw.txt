@@ -1,0 +1,1519 @@
+             polymers
+Article
+Electrical Breakdown Mechanism of ENB-EPDM Cable
+Insulation Based on Density Functional Theory
+Zhiyi Pang 1 , Yi Li 2, *               and Yiyi Zhang 3
+
+                                            1   Faculty of Intelligent Manufacturing, Nanning University, Nanning 530200, China
+                                            2   School of Mechanical and Electrical Engineering, Liuzhou Vocational & Technical College,
+                                                Liuzhou 545000, China
+                                            3   School of Electrical Engineering, Guangxi University, Nanning 530004, China
+                                            *   Correspondence: yili665143@163.com
+
+
+                                            Abstract: The ethylene propylene diene monomer (EPDM) is utilized in high voltage direct current
+                                            (HVDC) cable accessories due to its exceptional insulation properties. The microscopic reactions
+                                            and space charge characteristics of EPDM under electric fields are studied using density functional
+                                            theory. The results indicate that as the electric field intensity increases, the total energy decreases
+                                            while the dipole moment and polarizability increase, leading to a decrease in the stability of EPDM.
+                                            The molecular chain elongates under the stretching effect of the electric field and the stability of the
+                                            geometric structure decreases, resulting in a decline in its mechanical and electrical properties. With
+                                            increased electric field intensity, the energy gap of the front orbital decreases, and its conductivity
+                                            improves. Additionally, the active site of the molecular chain reaction shifts, leading to different
+                                            degrees of hole trap and electron trap energy level distribution in the area where the front track
+                                            of the molecular chain is located, making EPDM more susceptible to trapping free electrons or
+                                            injecting charge. When the electric field intensity reaches 0.0255 a.u., the EPDM molecular structure
+                                            is destroyed, and its infrared spectrum undergoes significant changes. These findings provide a basis
+                                            for future modification technology, and theoretical support for high voltage experiments.
+
+                                            Keywords: electrical insulation; external electric field; density functional theory; molecular simulation
+
+
+
+Citation: Pang, Z.; Li, Y.; Zhang, Y.
+Electrical Breakdown Mechanism of           1. Introduction
+ENB-EPDM Cable Insulation Based                   A high voltage direct current (HVDC) cable transmission system possesses several
+on Density Functional Theory.               advantages, including low cost, reactive power compensation, and compatibility [1], so as
+Polymers 2023, 15, 1217. https://           to solve the interconnection problem between the new energy power generation system
+doi.org/10.3390/polym15051217               and the alternating current (AC) backbone grid [2]. As a critical component of the smart
+Academic Editor: Brendan Howlin             grid and future global energy interconnection grids, the HVDC cable is deemed to be an
+                                            indispensable aspect of the direct current (DC) power grid [3]. The utilization of extruded
+Received: 12 December 2022                  polymer insulated DC cables in new energy grid-connected projects that employ flexible DC
+Revised: 20 February 2023
+                                            transmission technology is driven by the cables’ superior electrical performance, weather
+Accepted: 23 February 2023
+                                            resistance, and thermal stability in environments of high humidity, strong electric fields, and
+Published: 28 February 2023
+                                            temperature fluctuations [4]. Currently, the insulation materials utilized in extruded HVDC
+                                            cables primarily consist of low density polyethylene (LDPE) [5], high density polyethylene
+                                            (HDPE) [6], crosslinked polyethylene (XLPE) [7], ethylene propylene rubber (EPR) [8], and
+Copyright: © 2023 by the authors.
+                                            ethylene polypropylene (PP) [9].
+Licensee MDPI, Basel, Switzerland.                In the pursuit of advancements in high voltage grade transmission lines, the design
+This article is an open access article      and implementation of high voltage cable accessories constitutes a crucial aspect [10].
+distributed under the terms and             Studies have indicated that insulation failure of cable accessories is a leading cause of
+conditions of the Creative Commons          frequent faults in DC cable lines [11]. HVDC cables need to withstand a long-term unipolar
+Attribution (CC BY) license (https://       strong electric field [12], which makes the insulation material age, and undergo partial
+creativecommons.org/licenses/by/            discharge and even insulation breakdown [13]. Currently, EPDM is widely utilized as
+4.0/).                                      the main insulating material for HVDC cable attachments due to its low dielectric loss,
+
+
+
+Polymers 2023, 15, 1217. https://doi.org/10.3390/polym15051217                                                https://www.mdpi.com/journal/polymers
+Polymers 2023, 15, 1217                                                                                            2 of 13
+
+
+
+
+                          resistance to partial discharge, and resistance to inter-molecular ionization [14]. EPDM
+                          cables have been applied in the insulation and shielding of mining, nuclear power, and
+                          marine cables, and they have demonstrated a service life that is 10 times longer than other
+                          rubbers [15]; meanwhile, in terms of ultra-high voltage leads and wiring, EPDM insulated
+                          cables cannot be replaced by other rubbers [16]. With advancements in rubber processing
+                          technology, the reliability of EPDM in HVDC cable accessories continues to improve. A
+                          study conducted by DU investigated the growth characteristics of EPDM electrical branches
+                          under different tensile and compression rates [17], finding that the length and cumulative
+                          damage failure area increased with an increase in tensile rate, and decreased with an
+                          increase in compression rate [18]. DU find that the addition of polyhedral oligomeric
+                          silsesquioxane (POSS) to EPDM could inhibit electrical branches well [19]. Furthermore,
+                          SU’s study demonstrated that the synergistic effects caused by EPDM electrical branches
+                          can be inhibited through the rational combination of main and auxiliary antioxidants [20].
+                          The internal insulation of EPDM materials is vulnerable to breaking under the prolonged
+                          effect of electric fields, leading to the accelerated aging of the insulation [21,22]. Hence,
+                          investigating the structure and properties of EPDM under external electric fields is of
+                          immense significance.
+                                Molecular simulation technology, as an emerging research tool, offers a unique ca-
+                          pability to simulate and to calculate experiments that are impossible to achieve under
+                          real experimental conditions [23]. Furthermore, it provides insights into the underlying
+                          mechanisms of physical and chemical microscopic processes, and in some instances, it may
+                          even result in more accurate calculations compared to experimental measurements [24].
+                          Now, the molecular simulation method has been widely used in the study of insulating
+                          oil [25] and insulating paper aging [26]. Density functional theory, a quantum mechanical-
+                          based electronic structure theory [27], is commonly used to study multi-electron systems by
+                          utilizing electron density as the basic parameter, rather than wave function. This method
+                          finds widespread applications in the fields of physics, chemistry, and materials science,
+                          particularly in the area of molecular and condensed matter research. The molecular simula-
+                          tion method presents promising prospects for a wide range of applications, and provides a
+                          new avenue for investigating the thermal aging and electrical breakdown mechanisms of
+                          insulation under electric fields.
+                                In order to obtain the weak sites inside the material, and to provide theoretical support
+                          for high-voltage experimental evidence, and avoid blindly adding electric fields in high-
+                          voltage experiments, this study uses quantum chemistry methods for theoretical research.
+                          The method studied in this paper is based on density functional theory. The process begins
+                          with the establishment of an EPDM molecular model and its geometric optimization, which
+                          is carried out using the Gaussian 09W software. Subsequently, the electrostatic potential
+                          surface of the EPDM molecule is analyzed through the use of Multiwfn [28] software, in
+                          order to identify the internal active reaction sites. The microstructure, total energy, dipole
+                          moment, and polarizability of the EPDM molecules are calculated under various external
+                          electric fields. Finally, the electric breakdown mechanism of EPDM when subjected to
+                          electric fields is thoroughly analyzed by examining the infrared spectrum and space charge
+                          characteristics of the EPDM molecules.
+
+                          2. Methods
+                          2.1. Model Construction
+                                In this experiment, the ethylene propylene diene monomer (EPDM) material utilized
+                          is composed of ethylene, propylene, and a third monomer, namely ethylene-norbornene
+                          (ENB), with an unsaturated olefin bond on its side chain that accelerates the vulcanization
+                          rate. The vulcanized EPDM boasts high strength, filling, and extrusion performance [29],
+                          and is commonly utilized in the production of molded products such as sealing strips,
+                          rubber tubes, and electrical wires and cables. Its monomer molecular structure is shown in
+                          Figure 1. In this study, a semi-empirical method is used to solve the simplified Schrodinger
+                          equation, which can describe the electron distribution, molecular structure, and properties.
+Polymers 2023, 14, x FOR PEER REVIEW                                                                                                  3 of 13
+
+
+
+
+Polymers 2023, 15, 1217         rubber tubes, and electrical wires and cables. Its monomer molecular structure is shown              3 of 13
+                                in Figure 1. In this study, a semi-empirical method is used to solve the simplified
+                                Schrodinger equation, which can describe the electron distribution, molecular structure,
+                                      properties.
+                                andelectrical
+                                Its               andItsmechanical
+                                                         electrical and  mechanical
+                                                                      properties  makeproperties    make
+                                                                                          it an ideal      it an ideal
+                                                                                                        insulating       insulating
+                                                                                                                     material         mate-
+                                                                                                                                for high-
+                                rial for high-voltage      DC  cable accessories.  Semi-empirical     methods     play an
+                                voltage DC cable accessories. Semi-empirical methods play an important role in analyzing   important    role
+                                in analyzing
+                                molecular         molecular
+                                              structures,   andstructures, and they
+                                                                 they are suitable forare            for molecular
+                                                                                           suitablestructures
+                                                                                       molecular                 such structures
+                                                                                                                       as ENB-EPDM suchin  as
+                                ENB-EPDM
+                                this             in thiswith
+                                     study. Models        study.  Models
+                                                              different    with
+                                                                         DPs    different
+                                                                             were  selectedDPsfor were  selected for
+                                                                                                  pre-simulation       pre-simulation
+                                                                                                                    as shown   in Table 1, as
+                                shown
+                                and   theinresults
+                                             Table 1,   and thethat
+                                                    showed       results showedofthat
+                                                                    the degree         the degree of polymerization
+                                                                                    polymerization     had little effect had   little
+                                                                                                                           on the     effect
+                                                                                                                                   results.
+                                on theonly
+                                Thus,   results.   Thus,
+                                               a single    only a single
+                                                         ENB-EPDM         ENB-EPDM
+                                                                       molecule         molecule
+                                                                                 was selected    forwas  selected
+                                                                                                    in-depth        for in-depthanalysis
+                                                                                                                                   compu-
+                                                                                                                computational
+                                tational   analysis    while  still meeting  the accuracy    requirements.     This
+                                while still meeting the accuracy requirements. This paper aims to construct the modelpaper   aims   to con-
+                                                                                                                                          of
+                                struct
+                                the     the modelmolecule
+                                     ENB-EPDM           of the ENB-EPDM
+                                                                 and simulatemolecule    and simulate
+                                                                               its microscopic            its microscopic
+                                                                                                  mechanism                   mechanism
+                                                                                                                 under the influence      of
+                                electric
+                                under the fields.
+                                              influence of electric fields.
+
+
+
+
+                                                         structure of
+                                 Figure 1. The molecular structure    ENB-EPDM(Ethylene-propene-ethylene-norbornene).
+                                                                   of ENB-EPDM (Ethylene-propene-ethylene-norbornene).
+
+                                Table    Breakdownof
+                                      1. Breakdown
+                                Table 1.           ofmolecules withdifferent
+                                                     moleculeswith  differentDPs  underelectric
+                                                                              DPsunder  electricfield
+                                                                                                  field(EF).
+                                                                                                        (EF).
+                                         EF
+                                        EF          Monomer
+                                                    Monomer              Dimer
+                                                                          Dimer             C1
+                                                                                            C1            Monomer
+                                                                                                          Monomer              Dimer
+                                                                                                                               Dimer
+                                        (a.u.)
+                                       (a.u.)
+                                         00              No
+                                                         No                No
+                                                                            No             0.006
+                                                                                           0.006              No
+                                                                                                              No                 No
+                                                                                                                                 No
+                                        0.001
+                                       0.001             No                No
+                                                                            No             0.007
+                                                                                           0.007              No
+                                                                                                              No                 No
+                                                                                                                                 No
+                                       0.002
+                                        0.002            No                 No
+                                                                           No              0.008
+                                                                                           0.008              No
+                                                                                                              No                 No
+                                                                                                                                 No
+                                       0.003
+                                        0.003            No
+                                                         No                 No
+                                                                           No              0.009
+                                                                                           0.009              No
+                                                                                                              No                 No
+                                                                                                                                 No
+                                       0.004
+                                        0.004            No
+                                                         No                 No
+                                                                           No              0.010
+                                                                                           0.010              No
+                                                                                                              No                 No
+                                                                                                                                 No
+                                       0.005
+                                        0.005
+                                                         No
+                                                         No
+                                                                            No
+                                                                           No
+                                                                                           0.011
+                                                                                           0.011
+                                                                                                              No
+                                                                                                              No
+                                                                                                                                  No
+                                                                                                                                 No
+
+                                2.2. Theoretical Calculations and Methods
+                                2.2. Theoretical Calculations and Methods
+                                      The Hamiltonian H of ENB-EPDM molecules under an external electric field can be
+                                      The Hamiltonian H of ENB-EPDM molecules under an external electric field can be
+                                expressed as Equation (1). H0 is the Hamiltonian of the molecule without an electric field;
+                                expressed as Equation (1). H0 is the Hamiltonian of the molecule without an electric field;
+                                Hint is the Hamiltonian when the external electric field interacts with the molecular system.
+                                Hint is the Hamiltonian when the external electric field interacts with the molecular system.
+                                In the
+                                In       case of
+                                   the case   of dipole
+                                                 dipole approximation,
+                                                         approximation, the     interaction energy
+                                                                            the interaction  energybetween
+                                                                                                    betweenthe     molecularsystem
+                                                                                                              themolecular     system
+                                and   the  external   electric field can  be  expressed   as  Equation (2). μ  is the electric
+                                and the external electric field can be expressed as Equation (2). µ is the electric dipole      dipole
+                                moment      and  F is the external  electric field
+                                moment and F is the external electric field force. force.
+
+                                                                              𝐻 = 𝐻0 + 𝐻𝑖𝑛𝑡                                            (1)
+                                                                            H = H0 +     Hint                                         (1)
+                                                                              𝐻𝑖𝑛𝑡 = −𝜇 × 𝐹                                            (2)
+                                                                            Hint = −µ × F                                             (2)
+                                      The molecular dynamics method is used to simulate the evolution of an electronic
+                                      The molecular
+                                structure,              dynamicscore
+                                            and the molecular       method    is used
+                                                                        skeleton       to simulateSpecific
+                                                                                  of ENB-EPDM.       the evolution    of an
+                                                                                                              steps: The      electronic
+                                                                                                                           B3LYP    func-
+                                tional [30] and
+                                structure,   and the   molecular
+                                                   6-31G*           core
+                                                            basis sets    skeleton
+                                                                       [31] based on     ENB-EPDM.
+                                                                                     of density           Specific
+                                                                                                 functional        steps:
+                                                                                                                       [32]The
+                                                                                                              theory         are B3LYP
+                                                                                                                                  used to
+                                functional
+                                optimize the      and 6-31G*
+                                             [30]geometric      basis sets [31]
+                                                             configuration   ofbased   on density functional
+                                                                                 the ENB-EPDM                     model [32]
+                                                                                                     molecular theory          are used
+                                                                                                                          to obtain   the
+                                to optimize   the  geometric   configuration   of the ENB-EPDM       molecular    model
+                                stable conformation of a molecule with the lowest energy [33]. Neutral and singlet chargesto obtain  the
+                                stable
+                                and spinconformation    of a molecule
+                                           states are assumed           with
+                                                                  for the                 energy and
+                                                                             the loweststudied,
+                                                                           compound                [33]. the
+                                                                                                          Neutral  and singlet
+                                                                                                             unrestricted        charges
+                                                                                                                            Kohn-Sham
+                                and   spin states  are assumed    for the compound      studied,  and  the  unrestricted
+                                formalism is used in the calculation. The optimized molecular model is shown in Figure     Kohn-Sham
+                                formalism is used in the calculation. The optimized molecular model is shown in Figure 2,
+                                2, where the gray represents a carbon atom C, and the white represents a hydrogen atom
+                                where the gray represents a carbon atom C, and the white represents a hydrogen atom H.
+                                Its total energy is at its lowest, there is no imaginary frequency, and the results of Maximum
+                                Force, RMS Force, Maximum Displacement, and RMS Displacement in the calculation
+Polymers 2023, 14, x FOR PEER REVIEW                                                                                                                4 of 13
+
+
+
+
+    Polymers 2023, 15, 1217      H. Its total energy is at its lowest, there is no imaginary frequency, and the results                  of13Max-
+                                                                                                                                      4 of
+                                 imum Force, RMS Force, Maximum Displacement, and RMS Displacement in the calcula-
+                                 tion result all converge. At present, the voltage level of the transmission grid is becoming
+                                 higher,   and
+                                    result all   the requirements
+                                               converge.                thethe
+                                                           At present, of       insulation
+                                                                             voltage level ofmaterials     are gradually
+                                                                                               the transmission             increasing.
+                                                                                                                 grid is becoming          There-
+                                                                                                                                     higher,
+                                         the requirements
+                                    andwhen
+                                 fore,          extreme power        insulation
+                                                              of the failure      materials
+                                                                              occurs,        are gradually
+                                                                                        the electric   field increasing.
+                                                                                                             generated Therefore,
+                                                                                                                           may exceed when the air
+                                    extreme power
+                                 breakdown            failure
+                                                 electric       occurs,
+                                                           field.        the electric
+                                                                   The same     method      generated
+                                                                                      fieldand           may exceed
+                                                                                                 base group    are usedthetoairapply
+                                                                                                                                breakdown
+                                                                                                                                     an electric
+                                    electric field. The  same    method    and  base  group   are used   to apply  an electric
+                                 dipole field in the X direction from 0 to 0.0255 a.u. (1 a.u. = 5.142 × 10 V/m) of the  11     dipole field
+                                                                                                                                           molec-
+                                    in the X  direction  from   0 to 0.0255  a.u. (1 a.u. = 5.142  ×  10 11 V/m) of the molecular chain,
+                                 ular chain, respectively, and the optimization and single point energy calculation are con-
+                                    respectively, and the optimization and single point energy calculation are conducted to
+                                 ducted to study the microscopic mechanism of the electrical aging of the ENB-EPDM ma-
+                                    study the microscopic mechanism of the electrical aging of the ENB-EPDM materials. All
+                                 terials. All simulation calculations are carried out in the Gaussian 09W software package.
+                                    simulation calculations are carried out in the Gaussian 09W software package. Multiwfn
+                                 Multiwfn      3.7 software
+                                    3.7 software   [34] and VMD      1.9.3VMD
+                                                               [34] and                    aresoftware
+                                                                                  1.9.3 [35]
+                                                                           [35] software                  are used
+                                                                                                used for further     for further analysis.
+                                                                                                                  analysis.
+
+
+
+
+                                   Figure 2. Monomeric molecular model of EPDM.
+                                 Figure 2. Monomeric molecular model of EPDM.
+                                    3. Simulation Results and Discussion
+                                 3. 3.1.              Externaland
+                                         Effect of anResults
+                                    Simulation                 Electric Field on Molecular Dipole Moment and Energy
+                                                                   Discussion
+                                         Figure
+                                 3.1. Effect     3 shows
+                                             of an       that
+                                                   External   the total
+                                                            Electric    energy
+                                                                     Field     of a molecular
+                                                                           on Molecular Dipolesystem
+                                                                                               Momentgradually decreases with
+                                                                                                        and Energy
+                                    the increase in the electric field intensity, and the decrease is more and more large, because
+                                    theFigure
+                                        electron  3 transfer
+                                                     shows thatoccurs     total energy
+                                                                     thealong              of afield
+                                                                                the electric     molecular      system
+                                                                                                       direction,    making gradually
+                                                                                                                                the charge decreases
+                                                                                                                                               on each with
+                                      increase
+                                 theatom    in thein  the electric
+                                                    electric          field intensity,
+                                                             field direction                   the increasing
+                                                                                         andthen
+                                                                               larger, and           decrease isthe   more   anddipole
+                                                                                                                        electric   more moment
+                                                                                                                                            large, because
+                                                                                                                                                      µ
+                                 theofelectron     transfer    occurs    along   the   electric  field   direction,      making
+                                       the ENB-EPDM molecule. Equation (2) shows that with the increase in the electric field        the  charge    on each
+                                 atom    in thethe
+                                    intensity,    electric
+                                                     absolutefield   direction
+                                                                 value           larger,
+                                                                        of electric              then increasing
+                                                                                           andmolecular
+                                                                                    field and                 interaction     electric
+                                                                                                                         theenergy        dipole
+                                                                                                                                       Hint        moment
+                                                                                                                                             increases,
+                                 μ and
+                                    of the    interaction energy
+                                          its ENB-EPDM                 is negative,
+                                                               molecule.             resulting
+                                                                              Equation            in a decrease
+                                                                                           (2) shows      that with  in the
+                                                                                                                          thetotal  energyinHthe
+                                                                                                                               increase          of the
+                                                                                                                                                     electric
+                                    molecular     system.    Figure    3  shows   the  change    of  the  dipole    moment
+                                 field intensity, the absolute value of electric field and molecular interaction energy Hint    of the   ENB-EPDM
+                                    moleculeand
+                                 increases,      underits an              energyfield.
+                                                             external electric
+                                                          interaction                     The dipole
+                                                                                   is negative,          moment
+                                                                                                    resulting     inincreases
+                                                                                                                      a decrease  within the
+                                                                                                                                          the increase
+                                                                                                                                               total energy
+                                    in the electric field intensity, which indicates that with an increase in the X-axis forward
+                                 H of the molecular system. Figure 3 shows the change of the dipole moment of the ENB-
+                                    electric field intensity, the molecular polarity becomes larger. The molecular polarizability
+                                 EPDM molecule under an external electric field. The dipole moment increases with the
+                                    of ENB-EPDM varies with the electric field intensity, as shown in Figure 3. The degree of
+                                 increase              electricthe
+                                              in the reflects
+                                    polarizability                field  intensity,
+                                                                     degree           whichforindicates
+                                                                              of difficulty                   that to
+                                                                                                  the dielectric     with   an increase
+                                                                                                                        polarize   under the  in action
+                                                                                                                                                 the X-axis
+                                    of an electric field. A high polarizability denotes that the dielectric polarization occurs po-
+                                 forward      electric   field  intensity,   the  molecular      polarity     becomes      larger.    The   molecular
+                                 larizability    of ENB-EPDM
+                                    easily, on the    contrary, andvaries
+                                                                       a smallwith    the electric
+                                                                                polarizability        field that
+                                                                                                 denotes     intensity,    as shown
+                                                                                                                   it is difficult        in dielectric
+                                                                                                                                    for the  Figure 3. The
+                                 degree     of polarizability
+                                    to polarize.                             the degree of
+                                                                   reflectsmacroscopic
+                                                    The corresponding                           difficulty for
+                                                                                             phenomenon             the the
+                                                                                                               is that   dielectric    to polarize
+                                                                                                                             polarization     strengthunder
+                                 the action of an electric field. A high polarizability denotes that the dielectric polarization
+                                    of the   cable   material    increases.   An   ultrahigh    electric   field  intensity    leads    the  dielectric
+                                           easily, seriously.
+                                    polarization
+                                 occurs                           When the
+                                                     on the contrary,       andapplied
+                                                                                  a small electric  field reaches
+                                                                                            polarizability            a certain
+                                                                                                                 denotes     thatvalue,    the bound
+                                                                                                                                    it is difficult  for the
+                                    charge intothe
+                                 dielectric            dielectric
+                                                   polarize.     Thematerial   of the cable
+                                                                       corresponding           will break out
+                                                                                            macroscopic             of the molecular
+                                                                                                               phenomenon          is thatrange    and
+                                                                                                                                             the polariza-
+                                    become
+                                 tion  strength      charge,
+                                               free of        thus material
+                                                        the cable    making the    dielectricAn
+                                                                                 increases.     material    lose insulation
+                                                                                                     ultrahigh     electric fieldperformance.
+                                                                                                                                      intensity leads the
+                                 dielectric polarization seriously. When the applied electric field reaches a certain value,
+                                 the bound charge in the dielectric material of the cable will break out of the molecular
+                                 range and become free charge, thus making the dielectric material lose insulation perfor-
+                                 mance.
+Polymers 2023, 14, x FOR PEER REVIEW                                                                                                                                                                                                                                5 of 13
+
+
+
+
+                    -547.79
+Polymers 2023, 15, 1217                                                       185                                                 12                                                                                                                                5 of 13
+                                                Polymers 2023, 14, x FOR PEER REVIEW                                                                                                                                           Dipole moment                        5 of 13
+
+                                                                              180                                                                                                                                              Polarizability
+
+               The total energy (Hartree)
+                                            -547.80                                   10                                                                                                                                       The total energy
+
+
+
+
+                                                                                                              Dipole moment (Debye)
+                                                                              175 -547.79                                                                         185                       12
+
+
+
+
+                                                      Polarizability (a.u.)
+                                                                                                                                                                                                                                       Dipole moment
+                                            -547.81                           170                                                     8                           180                                                                  Polarizability
+
+
+
+
+                                                                                The total energy (Hartree)
+                                                                                                             -547.80                                                                        10                                         The total energy
+
+
+
+
+                                                                                                                                                                        Dipole moment (Debye)
+                                                                                                                                                                  175
+                                                                              165
+
+
+
+
+                                                                                                                                          Polarizability (a.u.)
+                                            -547.82                                                               6
+                                                                                                             -547.81                                              170                           8
+                                                                              160
+                                                                                                                                                                  165
+                                            -547.83                           155 -547.82
+                                                                                       4                                                                                                        6
+                                                                                                                                                                  160
+
+                                                                              150 -547.83                                                                         155                           4
+                                            -547.84                                    2
+                                                                              145                                                                                 150
+                                                                                                             -547.84                                                                            2
+                                                                                                                                                                  145
+                                            -547.85                           140                                                     0
+                                                                                                             -547.85                                               0.000
+                                                                                                                                                                  140                           0     0.005            0.010           0.015              0.020
+                                                                                                                                                                                                    0.000      0.005           0.010           0.015        0.020
+                                                                                                                                                                                                        External electric field (a.u.)
+                                                                                                                                                                                                                 External electric field (a.u.)
+                                                                                                Figure 3. of
+                                                                                Figure 3. The variation   Thethe total energy,
+                                                                                                              variation              energy,moment,
+                                                                                                                                  dipole
+                                                                                                                        of the total                  and polarizability.
+                                                                                                                                             dipole moment, and polarizability.
+                                                                                Figure 3. The variation of  the total energy,    dipole   moment,    and polarizability.                                                                                                      批
+                                                                                                                                                                                                                                                                              mi
+                                                                                 3.2. Effect
+                                                                                3.2.  Effect of  the3.2.
+                                                                                             of the       Effect of Electric
+                                                                                                      External
+                                                                                                     External       the External
+                                                                                                                   Electric        Electric
+                                                                                                                                Field
+                                                                                                                              Field    onthe
+                                                                                                                                      on     Field
+                                                                                                                                            the    on the Geometry
+                                                                                                                                                 Geometry
+                                                                                                                                               Geometry        ofofthe   ofMolecule
+                                                                                                                                                                             the Molecule
+                                                                                                                                                                     theMolecule
+                                                                                                           After optimizing the ENB-EPDM molecule to obtain a stable spatial structure, the                                                                                   “−
+                                                                                       After optimizing
+                                                                                       After   optimizing the     the ENB-EPDM molecule     moleculeto      toobtain
+                                                                                                                                                                 obtainaastable  stablespatial       structure,the
+                                                                                                                                                                                          spatialstructure,         the
+                                                                                                    variation trendENB-EPDM
+                                                                                                                         of distance R [1,30] between          the leftmost      C1 atom   and the rightmost C30
+                                                                                 variation trend
+                                                                                variation    trendatom of distance       RR [1,30]
+                                                                                                                             [1,   30]between
+                                                                                                                                        between     thetheleftmost
+                                                                                                                                                              leftmost   C1    atom
+                                                                                                                                                                              C1   atom and   the
+                                                                                                                                                                                            and    rightmost
+                                                                                                                                                                                                  the   rightmost   C30                                                       批
+                                                                                                            of the molecular chain under different external electric fields (0~0.0255 a.u.) is shown
+                                                                                 atomatom
+                                                                                C30     of the
+                                                                                             ofmolecular
+                                                                                                 thein molecular
+                                                                                                       Figure 4, chain    under
+                                                                                                                        chain
+                                                                                                                    which           different
+                                                                                                                                  under
+                                                                                                                            gradually       different
+                                                                                                                                         becomes  external
+                                                                                                                                                    larger       electric
+                                                                                                                                                          external
+                                                                                                                                                             with             fieldsin
+                                                                                                                                                                     the electric
+                                                                                                                                                                         increase      (0~0.0255
+                                                                                                                                                                                      fields
+                                                                                                                                                                                        the electric a.u.)
+                                                                                                                                                                                              (0~0.0255         shown
+                                                                                                                                                                                                            isa.u.)
+                                                                                                                                                                                                     field intensity.is
+                                                                                 in Figure   4, which
+                                                                                                    Due    gradually
+                                                                                                           to the  effect  becomes
+                                                                                                                          of an          larger
+                                                                                                                                  electric field,  with
+                                                                                                                                                   the     the
+                                                                                                                                                        positive  increase
+                                                                                                                                                                    and
+                                                                                shown in Figure 4, which gradually becomes larger with the increase in the electric field       in
+                                                                                                                                                                          negative  the  electric
+                                                                                                                                                                                      charges      field
+                                                                                                                                                                                               transfer    intensity.
+                                                                                                                                                                                                          in  the mo-
+                                                                                 Due to theDue
+                                                                                intensity.          lecular
+                                                                                                effect   of an
+                                                                                                    to the    system,
+                                                                                                                  electric
+                                                                                                               effect   which
+                                                                                                                        of  an   produces
+                                                                                                                              field,         a certain
+                                                                                                                                       the positive
+                                                                                                                                 electric    field,   thestretch
+                                                                                                                                                          and
+                                                                                                                                                            positive        on the
+                                                                                                                                                                    effectand
+                                                                                                                                                                   negative         molecular
+                                                                                                                                                                                  charges
+                                                                                                                                                                                  negative      chain and
+                                                                                                                                                                                             transfer
+                                                                                                                                                                                               charges       reduces
+                                                                                                                                                                                                         intransfer
+                                                                                                                                                                                                               the mo-
+                                                                                                    the stability of the molecular geometric structure. The dynamic changes of the ENB-EPDM
+                                                                                 lecular
+                                                                                in  the molecular     which
+                                                                                          system,molecular
+                                                                                                        system,  produces
+                                                                                                                      which     a  certain
+                                                                                                                                produces      stretch
+                                                                                                                                               a  certaineffect     on
+                                                                                                                                                               stretch  the    molecular
+                                                                                                                                                                            effect   on   the chain
+                                                                                                                                                                                               molecular
+                                                                                                                  chain under different electric field intensities are shown in Figure 5, where the
+                                                                                                                                                                                                       and    reduces
+                                                                                                                                                                                                                chain
+                                                                                and   reduces of
+                                                                                 the stability    the  stability
+                                                                                                     the   molecular  of the    molecular
+                                                                                                                           geometric            geometric
+                                                                                                                                           structure.      The    structure.
+                                                                                                                                                                   dynamic         The
+                                                                                                                                                                                  changes dynamic
+                                                                                                                                                                                              of
+                                                                                                    direction of the applied electric field is the trend of the molecular chain extension. When  the   changes
+                                                                                                                                                                                                       ENB-EPDM     of
+                                                                                the   ENB-EPDM
+                                                                                 molecular    chain themolecular
+                                                                                                          electric different
+                                                                                                        under       fieldchain
+                                                                                                                          intensityunder
+                                                                                                                                 electric
+                                                                                                                                      reaches different
+                                                                                                                                             field           electric
+                                                                                                                                                     intensities
+                                                                                                                                                0.0255    a.u.,        are
+                                                                                                                                                                 the C-H   field
+                                                                                                                                                                              shown
+                                                                                                                                                                              bond intensities
+                                                                                                                                                                                         in ENB-EPDM
+                                                                                                                                                                                     of the Figure are5,shown
+                                                                                                                                                                                                          where
+                                                                                                                                                                                                           molecule in
+                                                                                                                                                                                                                    the
+                                                                                Figure    5, where  is  the
+                                                                                                       broken,direction
+                                                                                                                  as  shown  ofin the
+                                                                                                                                  Figureapplied
+                                                                                                                                           5c.       electric      field
+                                                                                 direction of the applied electric field is the trend of the molecular chain extension. Whenis  the   trend   of  the   molecular
+                                                                                chain           field When
+                                                                                        extension.
+                                                                                 the electric            intensity      electric field
+                                                                                                                  the reaches       0.0255     a.u., thereaches
+                                                                                                                                           intensity         C-H bond   0.0255  of a.u.,  the C-H bond
+                                                                                                                                                                                   the ENB-EPDM                 of the
+                                                                                                                                                                                                            molecule
+                                                                                 is broken, asmolecule
+                                                                                ENB-EPDM           shown inisFigure broken,  5c.as shown in Figure 5c.
+
+
+                                                                                                                                                                                                                                                                              批
+                                                                                                                                                                                                                                                                              or
+
+
+                                                                                                                                                                                                                                                                              If i
+
+
+                                                                                                                                                                                                                                                                              if i
+                                                                                                                                                                                                                                                                              ha
+                                                                                                                                                                                                                                                                              If c
+                                                                                                                                                                                                                                                                              the
+                                                                                                                                                                                                                                                                              pe
+                                                                                                                                                                    Figure 4. The trend of distance R [1,30] between the C1 and C30 atoms.                                    rig
+                                                                                                                                                                                                                                                                              an
+                                                                                                                                                                                                                                                                              lin
+
+                                                                                                                                                                                                                                                                              批
+
+
+                                                                                Figure4.4. The
+                                                                                Figure     Thetrend  ofdistance
+                                                                                               trendof             [1,30]
+                                                                                                        distanceRR[1,     between the
+                                                                                                                      30] between        andC30
+                                                                                                                                      C1and
+                                                                                                                                   theC1    C30atoms.
+                                                                                                                                                atoms.
+
+                                                                                3.3. Effect of an Electric Field on the Space Charge Properties of ENB-EPDM
+                                                                                     Under the long-term polarization of electric field, the geometry of the ENB-EPDM
+                                                                                molecular chain will be gradually stretched. When the internal field strength reaches
+                                                                                a certain value, the molecular chemical bond will break, resulting in the breakdown of
+                                                                                insulation. The space charge distortion in the molecular chain under the continuous action
+Polymers 2023, 15, 1217                                                                                                                      6 of 13
+
+
+
+
+                                   of the electric field is the main reason for the increase in the internal field intensity 6inofthe
+Polymers 2023, 14, x FOR PEER REVIEW                                                                                                13
+                                 insulating material.
+
+
+                                    (a) 0.01 a.u.
+
+
+
+
+                                    (b) 0.02 a.u.
+
+
+
+
+                                     (c) 0.0255 a.u.
+
+
+
+
+                                 Figure 5.
+                                 Figure    ENB-EPDM molecule
+                                        5. ENB-EPDM molecule at
+                                                             at different          electric fields.
+                                                                          external electric
+                                                                different external          fields.
+
+                                 3.3. Effect            to the Field
+                                             of an Electric
+                                        According                     on the
+                                                                 frontier    Spacetheory,
+                                                                          orbital   Chargethe      energy of
+                                                                                               Properties   ofENB-EPDM
+                                                                                                               the highest electron occupied
+                                  orbital  (HOMO)         in  a  molecule   is  the highest,     the  electron
+                                       Under the long-term polarization of electric field, the geometry           is the leastof bound,   and the
+                                                                                                                                  the ENB-EPDM
+                                  transition  is the   most    likely to occur.  The lowest     unoccupied     orbital
+                                 molecular chain will be gradually stretched. When the internal field strength reaches   (LUMO)     has the lowesta
+                                  energy   of all unoccupied         orbitals  and
+                                 certain value, the molecular chemical bond will break, resulting in the breakdown ofgap
+                                                                                    accepts    electrons    the most     easily. The   energy    in-
+                                  (Eg) between
+                                 sulation.         the HOMO
+                                             The space       chargeand   the LUMO
+                                                                      distortion       of molecular
+                                                                                  in the   the front orbital
+                                                                                                          chain isunder
+                                                                                                                    a measure    of the electron’s
+                                                                                                                          the continuous     action
+                                  ability
+                                 of       to move
+                                     the electric      from
+                                                   field       an occupied
+                                                            is the            orbital
+                                                                    main reason         theanincrease
+                                                                                   for to      empty one,     and
+                                                                                                         in the     it is often
+                                                                                                                internal    fieldused  to measure
+                                                                                                                                   intensity in the
+                                  the  molecule   conductivity.
+                                 insulating material.                 The smaller   Eg   is, the  better  the conductivity     of  the molecule   is,
+                                  and the   easier  it  is for  electrons to transition    from   the HOMO       to  LUMO
+                                       According to the frontier orbital theory, the energy of the highest electron occupied  orbitals. As  shown
+                                  in Figure 6, the HOMO orbital energy level is −5.99 eV and the LUMO orbital energy
+                                 orbital (HOMO) in a molecule is the highest, the electron is the least bound, and the tran-
+                                  level is 0.87 eV without an external electric field. When the electric field intensity reaches
+                                 sition is the most likely to occur. The lowest unoccupied orbital (LUMO) has the lowest
+                                  0.022 a.u., the HOMO orbital energy level becomes −3.11 eV, and the LUMO orbital energy
+                                 energy of all unoccupied orbitals and accepts electrons the most easily. The energy gap
+                                  level becomes −2.37 eV. At the same time, Eg between the HOMO and LUMO orbitals
+                                 (Eg) between the HOMO and the LUMO of the front orbital is a measure of the electron’s
+                                  is constantly decreasing, so that the electrons bound in the molecular orbital are easier
+                                 ability to move from an occupied orbital to an empty one, and it is often used to measure
+                                  to transition from the HOMO orbital to the LUMO orbital, and the conductivity of the
+                                 the molecule conductivity. The smaller Eg is, the better the conductivity of the molecule
+                                  molecule is becoming better and better. When Eg is reduced to a certain value, the electrons
+                                 is, and the easier it is for electrons to transition from the HOMO to LUMO orbitals. As
+                                 shown in Figure 6, the HOMO orbital energy level is −5.99 eV and the LUMO orbital en-
+                                 ergy level is 0.87 eV without an external electric field. When the electric field intensity
+                                 reaches 0.022 a.u., the HOMO orbital energy level becomes −3.11 eV, and the LUMO or-
+                                 bital energy level becomes −2.37 eV. At the same time, Eg between the HOMO and LUMO
+Polymers 2023, 14, x FOR PEER REVIEW                                                                                                            7 of 13
+
+
+
+
+                                 orbitals is constantly decreasing, so that the electrons bound in the molecular orbital are
+   Polymers 2023, 15, 1217                                                                                                   7 of 13
+                                 easier to transition from the HOMO orbital to the LUMO orbital, and the conductivity of
+                                 the molecule is becoming better and better. When Eg is reduced to a certain value, the
+                                 electrons can move freely inside the material to form a current. Atoms or groups at the
+                                   can move freely inside the material to form a current. Atoms or groups at the locations of
+                                 locations of HOMO and LUMO orbitals have the highest reaction activities, and are more
+                                   HOMO and LUMO orbitals have the highest reaction activities, and are more likely to react
+                                 likely  to react with other molecules or free radicals, resulting in the breakage of molecular
+                                   with other molecules or free radicals, resulting in the breakage of molecular chemical bonds
+                                 chemical    bonds and the
+                                   and the disintegration    disintegration
+                                                          of molecular  chains,ofresulting
+                                                                                  molecular    chains,
+                                                                                           in the      resulting
+                                                                                                  decline          in theproperties
+                                                                                                                           decline of in-
+                                                                                                          of insulating
+                                 sulating   properties
+                                   of insulating       of insulating materials.
+                                                 materials.
+
+
+
+
+                                  Figure6.6.The
+                                 Figure            variationsofofmolecular
+                                             Thevariations                   frontier orbital
+                                                                  molecular frontier  orbital energy level and
+                                                                                                           and energy
+                                                                                              energy level            gapwith
+                                                                                                               energygap      electric field
+                                                                                                                         withelectric
+                                 intensity.
+                                  field intensity.
+
+                                            order to
+                                         In order
+                                        In              analyzethe
+                                                    toanalyze       themicroscopic
+                                                                         microscopic  variation   characteristics
+                                                                                            variation               of the space
+                                                                                                                           of thecharge
+                                                                                                        characteristics             spaceinside
+                                                                                                                                             charge in-
+                                   the ENB-EPDM under the continuous electric field, the changes of trap energy level and
+                                 side the ENB-EPDM under the continuous electric field, the changes of trap energy level
+                                   the orbital cloud map can be used to discuss. It can be seen from the distribution of the
+                                 and the orbital cloud map can be used to discuss. It can be seen from the distribution of
+                                   molecular orbits (MOs) map that before the electric field is applied, the HOMO orbital
+                                 the   molecular
+                                   is mainly         orbits (MOs)
+                                                concentrated      to themapleftthat   of the the
+                                                                                endbefore          electricchain,
+                                                                                                            field iswhich
+                                                                                               molecular              applied,    the HOMO
+                                                                                                                            is easily   attackedorbital
+                                 isbymainly    concentrated       to  the  left  end  of  the  molecular      chain,  which
+                                       electrophile reagents and lectrophilic reactions that occur. Additionally, the LUMO     is easily   attacked by
+                                 electrophile     reagents    and     electrophilic     reactions    that  occur.   Additionally,
+                                   orbital is mainly concentrated to the left end of the molecular chain, which is vulnerable          the  LUMOto or-
+                                 bital  is mainly
+                                   nucleophile        concentrated
+                                                   attack                to the left
+                                                           and nucleophilic            end of
+                                                                                  reaction.     the molecular
+                                                                                              However,              chain,
+                                                                                                           the effect       which
+                                                                                                                       of the        is vulnerable
+                                                                                                                              external    electric     to
+                                 nucleophile
+                                   field makes theattack    and nucleophilic
+                                                       distribution                 reaction.
+                                                                       of the molecular     frontHowever,
+                                                                                                  track change theobviously,
+                                                                                                                    effect of and    external
+                                                                                                                                the the  reactionelectric
+                                   active
+                                 field     site ofthe
+                                        makes      molecule              of theaccordingly,
+                                                                also changes
+                                                       distribution                             as shown
+                                                                                  molecular front       trackin change     At the electric
+                                                                                                                Figure 7.obviously,     andfield
+                                                                                                                                              the reac-
+                                   strength
+                                 tion  activeofsite
+                                                 0.015   a.u., LUMO
+                                                      of molecule      alsoorbital  shiftsaccordingly,
+                                                                              changes       in the opposite    direction.
+                                                                                                          as shown          When 7.
+                                                                                                                        in Figure   theAtelectric
+                                                                                                                                            the electric
+                                         reaches 0.022
+                                   fieldstrength
+                                 field                     a.u.,a.u.,
+                                                    of 0.015          LUMO orbital
+                                                                 the LUMO        orbitalmoves     towards
+                                                                                           shifts in                   of the molecular
+                                                                                                             the enddirection.
+                                                                                                     the opposite                  When chain.
+                                                                                                                                            the electric
+                                   Thus, electrophilic and nucleophilic activities are shown on the left and right sides of the
+                                 field reaches 0.022 a.u., the LUMO orbital moves towards the end of the molecular chain.
+                                   molecular chain, respectively. This phenomenon indicates that the applied electric field
+                                 Thus,    electrophilic and nucleophilic activities are shown on the left and right sides of the
+                                   leads to the continuous decrease in the LUMO orbital energy level, and the continuous
+                                   increase inchain,
+                                 molecular               respectively.
+                                                  the HOMO         orbital This
+                                                                             energyphenomenon
+                                                                                      level, and it indicates
+                                                                                                       also changesthatthe    applied
+                                                                                                                         theactive         of the field
+                                                                                                                                     siteelectric
+                                 leads            continuous
+                                          to thechain
+                                   molecular            reaction. decrease in the LUMO orbital energy level, and the continuous
+                                 increase    in the
+                                         As can       HOMO
+                                                  be seen   fromorbital     energy
+                                                                    the energy        level,
+                                                                                  level        and it also
+                                                                                         distribution         changes
+                                                                                                        diagram          the active
+                                                                                                                   in Figure          site of the mo-
+                                                                                                                              7, the molecular
+                                   orbital chain
+                                 lecular    energyreaction.
+                                                     gap can reach 6.86 eV before the electric field is applied, while the energy
+                                   gap width of the insulator is generally larger than 4.5 eV. When the continuous action of
+                                   the electric field reaches 0.022 a.u., the change of energy level distribution is more obvious,
+                                   and the HOMO and LUMO orbital energy levels are very close; Eg between the highest
+                                   electron occupied orbital and the lowest empty orbital is only 0.75 eV. At this time, the
+                                   insulating paper will be in the semiconductor state. It indicates that with the continuous
+                                   action of electric field, the electron trap energy level will become larger and larger, and the
+                                   ability of molecular orbitals to capture free electrons will become stronger. At the same
+                                   time, the energy level of the hole trap will become larger and larger in the position of the
+                                   HOMO orbital where the electrons are more active. The HOMO orbital is related to the top
+                                   position of the valence band, and the LUMO orbital is related to the bottom position of the
+                                   conduction band. Under the long-term action of the electric field, the HOMO orbital energy
+                                   level gradually increases and the LUMO orbital energy level gradually decreases, which
+                                   makes the frontier orbital energy gap gradually decrease, and the molecular conductivity
+                                   goes up. When the energy gap is reduced to a certain value, the molecular chemical bond
+                                   will break. As a result, the insulating properties of the material decrease.
+Polymers 2023, 14, x FOR PEER REVIEW                                                                                                                            8 of 13
+        Polymers 2023, 15, 1217                                                                                                                                 8 of 13
+
+
+
+
+                                                                   (0 a.u.)                    (0.015 a.u.)                    (0.022 a.u.)
+
+
+
+                                                                              LUMO
+                                                         0.87 eV
+                                                                                     1.46 eV                                                    VL
+                                                                                                          LUMO       3.24 eV
+                                                                                               3.47 eV                                   LUMO
+                                                             6.86 eV                                             0.75 eV
+                                                                                                                                         HOMO
+                                                                                                          HOMO       2.87 eV
+                                                                                     1.93 eV
+                                                         5.99 eV
+                                                                              HOMO
+
+
+
+
+                                                                   (0 a.u.)                    (0.015 a.u.)                    (0.022 a.u.)
+
+
+
+
+                                                  The energy
+                                  FigureFigure
+                                         7. The7.energy levellevel distribution
+                                                              distribution       thethe
+                                                                             andand     frontier
+                                                                                     frontier    orbitofofENB-EPDM.
+                                                                                                           ENB-EPDM.
+                                                                                               orbit
+
+                                                The results calculated using the Gaussian software are then processed using Multiwfn
+                                        As can    be seen from the energy level distribution diagram in Figure 7, the molecular
+                                        software using the default parameters, with each orbital having a strength value of 1, and
+                                  orbital energy gap can reach 6.86 eV before the electric field is applied, while the energy
+                                        the degeneracy using the default 0.005 eV threshold. Figure 8 shows the molecular chain of
+                                  gap width
+                                        ENB-EPDM of the before
+                                                           insulatorthe is           field larger
+                                                                             generally
+                                                                           electric                   thanand
+                                                                                            is applied,            eV.electric
+                                                                                                              4.5the      When fieldthe continuous
+                                                                                                                                            strength is 0.022action a.u.of
+                                  the electric   field   reaches     0.022    a.u.,  the   change     of energy      level   distribution
+                                        From the density of states (DOS) distribution, it can be seen that under the action of an                is more      obvious,
+                                  and the     HOMO
+                                        electric    field,and    LUMOamount
+                                                             a certain       orbitalofenergy       levels
+                                                                                           deep trap     andare   very close;
+                                                                                                               shallow               Eg between
+                                                                                                                            trap energy                   the highest
+                                                                                                                                               level distribution
+                                  electron    occupied       orbital    and    the   lowest     empty      orbital
+                                        appears near the valence band and the conduction band of the ENB-EPDM molecularis only     0.75   eV.   At    this   time,    the
+                                                                                                                                                                 chain.
+                                  insulating
+                                        With the paper                in the of
+                                                           will be action
+                                                     continuous                    an electric field,state.
+                                                                                semiconductor                   It indicates
+                                                                                                          the density      of trapthat    withlevels
+                                                                                                                                     energy        the continuous
+                                                                                                                                                          formed by
+                                  actionmolecular
+                                           of electric  orbitals   the further
+                                                           field, will    electron  increase.    The HOMO
+                                                                                       trap energy                orbital
+                                                                                                          level will         energylarger
+                                                                                                                          become        level shifts
+                                                                                                                                                  and to     a higher
+                                                                                                                                                          larger,    and
+                                        energy     level,   which   introduces       more    hole   traps   near  the   valence
+                                  the ability of molecular orbitals to capture free electrons will become stronger. At the same     band.     The   LUMO       orbital
+                                  time, energy
+                                         the energylevel level
+                                                           movesoftothe       lower
+                                                                         thehole           willlevel
+                                                                                      energy
+                                                                                   trap          become       largermore
+                                                                                                        direction,       and electron
+                                                                                                                               larger in    traps
+                                                                                                                                              the are    introduced
+                                                                                                                                                    position      of the
+                                        near the conduction band, and the number of electron traps is more than the number of
+                                  HOMO orbital where the electrons are more active. The HOMO orbital is related to the
+                                        hole traps. The difference between the number of holes and electron traps indicates that
+                                  top position      of the valence band, and the LUMO orbital is related to the bottom position
+                                        the effect of the electric field will make the molecular chain of the ENB-EPDM more likely
+                                  of theto   capture freeband.
+                                          conduction                Under
+                                                              electrons         the long-term
+                                                                            or injected    charges,action      of the
+                                                                                                       resulting    in aelectric
+                                                                                                                          distortion field,   the HOMO
+                                                                                                                                         of local               orbital
+                                                                                                                                                      field strength
+                                  energy    level   gradually
+                                        inside the material.       increases       and    the  LUMO        orbital    energy      level   gradually         decreases,
+                                  which makes   Figurethe9 shows
+                                                            frontier      surfaceenergy
+                                                                    theorbital                 gap potential
+                                                                                    electrostatic     gradually       decrease,ofand
+                                                                                                                  distribution               the molecular
+                                                                                                                                        ENB-EPDM                    con-
+                                                                                                                                                           molecules,
+                                  ductivity
+                                        which     canup.
+                                               goes      be When
+                                                             used tothe     energy
+                                                                          predict   the gap
+                                                                                          reaction    activetosite.
+                                                                                                                 a certain
+                                                                                              is reduced                        value,corresponding
+                                                                                                                        The atoms          the molecularto       chem-
+                                                                                                                                                                    the
+                                        positions     with   more   negative     electrostatic     potential   on  the
+                                  ical bond will break. As a result, the insulating properties of the material decrease.  molecular     surface     are  more    likely
+                                        to have
+                                        The         electrophilic
+                                               results    calculated   reactions,
+                                                                           using the        the atomsoftware
+                                                                                      andGaussian          correspondingare then  to more     positive
+                                                                                                                                      processed             positions
+                                                                                                                                                        using    Multi-
+                                        are   more     likely   to have     nucleophilic       reactions.     The    depth
+                                  wfn software using the default parameters, with each orbital having a strength value of 1,   of  color     on  the    electrostatic
+                                        potential map of the molecular surface reflects the strength of the electrostatic potential. The
+                                  and the     degeneracy using the default 0.005 eV threshold. Figure 8 shows the molecular
+                                        positive electrostatic potential region is represented by red, and the negative electrostatic
+                                  chain of ENB-EPDM before the electric field is applied, and the electric field strength is
+                                        potential region is represented by blue. The yellow sphere corresponds to the point of
+                                         a.u. From electrostatic
+                                  0.022 maximum                           of states and
+                                                        the densitypotential,          (DOS)thedistribution,        it can be seen
+                                                                                                 green sphere corresponds                        under
+                                                                                                                                          thatpoint
+                                                                                                                                      to the                the action
+                                                                                                                                                        of minimum
+                                         electric field,
+                                  of an electrostatic         a  certain    amount       of  deep    trap   and    shallow       trap
+                                                          potential. It can be seen from the molecular electrostatic potential surface  energy       level   distribu-
+                                                                                                                                                                   that
+                                  tion appears
+                                        the global  near    the valence
+                                                        minimum      valueband of theand                potentialband
+                                                                                             the conduction
+                                                                                        electrostatic                            the ENB-EPDM
+                                                                                                                      of theofmolecular        surface ismolecular
+                                                                                                                                                             near the
+                                  chain.C=CWith bondtheofcontinuous
+                                                            the carbon ring, action    of an aelectric
+                                                                                  showing         relativelyfield,
+                                                                                                               strong thedegree
+                                                                                                                            density      of trap energy levels
+                                                                                                                                    of electronegativity,         with
+                                  formedmore     molecular orbitals
+                                             by surrounding        electrons   will
+                                                                                 and further
+                                                                                        a higherincrease.
+                                                                                                     density,ThewhichHOMO          orbital energy
+                                                                                                                          has electrophilic                leveland
+                                                                                                                                                                  shifts
+                                                                                                                                                    activity           is
+                                        prone toenergy
+                                  to a higher        electrophilic
+                                                               level, reactions.     The global more
+                                                                        which introduces             maximum         trapsofnear
+                                                                                                             holevalue                 the valencepotential
+                                                                                                                                the electrostatic           band. Theon
+                                  LUMO        molecular
+                                        theorbital     energysurface
+                                                                  level    near thetohydrogen
+                                                                        is moves         the lower   atom    on the
+                                                                                                        energy         surface,
+                                                                                                                   level           indicating
+                                                                                                                            direction,       morethat     this region
+                                                                                                                                                      electron     traps
+                                  are introduced near the conduction band, and the number of electron traps is more than
+                                  the number of hole traps. The difference between the number of holes and electron traps
+                                  indicates that the effect of the electric field will make the molecular chain of the ENB-
+   Polymers 2023, 15, 1217                                                                                                   9 of 13
+
+
+
+
+                                   has a high degree of nucleophilicity and is prone to nucleophilic reactions. When the electric
+                                   field intensity reaches 0.022 a.u., the electrostatic potential distribution of the molecular
+                                   surface shows a great difference, and the positive electrostatic potential and the negative
+                                   electrostatic potential are displayed on the left and right sides of the chain, respectively.
+                                   The above results can be speculated that when the ENB-EPDM molecules are subjected
+                                   to an external electric field, the chemical bond is broken at the maximum or minimum
+                                   electrostatic potential due to its strong reaction activity. When the insulating material
+                                   is subjected to an extreme field strength, the chemical bond in the weak position inside
+                                   the material gradually breaks, which causes the change of the dielectric constant of the9 of 13
+Polymers 2023, 14, x FOR PEER REVIEW
+                                   material, and finally the overall insulation performance of the material decreases, breaking
+                                   through the insulation level of the electrical material, resulting in electrical breakdown. In
+                                   electrical engineering, even if the insulation level of the insulating materials decreases at
+                                  EPDM     more likely
+                                   one location,          to to
+                                                  it is easy capture  free electrons
+                                                                cause electrical           injected
+                                                                                 failureorand        charges,
+                                                                                              electrical       resulting
+                                                                                                         breakdown       in awaiting
+                                                                                                                    without  distortion of
+                                   until field
+                                  local        strength
+                                         the overall              the material.
+                                                          inside level
+                                                       insulation       of the insulating materials decreases.
+
+
+
+
+                                                 densityofofstates
+                                          8. The density
+                                   Figure 8.
+                                  Figure                     statesatat0 a.u. and
+                                                                         0 a.u.   0.022
+                                                                                and     a.u.a.u.
+                                                                                     0.022
+
+                                       Figure 9 shows the surface electrostatic potential distribution of ENB-EPDM mole-
+                                  cules, which can be used to predict the reaction active site. The atoms corresponding to
+                                  the positions with more negative electrostatic potential on the molecular surface are more
+                                  likely to have electrophilic reactions, and the atoms corresponding to more positive posi-
+                                  tions are more likely to have nucleophilic reactions. The depth of color on the electrostatic
+                                  potential map of the molecular surface reflects the strength of the electrostatic potential.
+                                  The positive electrostatic potential region is represented by red, and the negative electro-
+                          lectric constant of the material, and finally the overall insulation performance of the ma-
+                          terial decreases, breaking through the insulation level of the electrical material, resulting
+                          in electrical breakdown. In electrical engineering, even if the insulation level of the insu-
+                          lating materials decreases at one location, it is easy to cause electrical failure and electrical
+Polymers 2023, 15, 1217   breakdown without waiting until the overall insulation level of the insulating           13
+                                                                                                              10 ofmaterials
+
+                          decreases.
+
+
+
+
+                          Figure9.9.Molecular
+                          Figure    Molecular   electrostatic
+                                              electrostatic    potential
+                                                            potential     surface
+                                                                      surface      at 0 and
+                                                                              at 0 a.u. a.u.0.022 a.u. a.u.
+                                                                                             and 0.022
+                          3.4. Molecular IR Spectra under Different Electric Field Intensities
+                          3.4. Molecular IR Spectra under Different Electric Field Intensities
+                                Finally, Multiwfn software is used to further process the results calculated using
+                                 Finally,
+                          Gaussian            Multiwfn
+                                       software.            software
+                                                     The default         is used istoused,
+                                                                     parameter           further
+                                                                                               and process     the results
+                                                                                                    the frequency            calculated
+                                                                                                                                  factor using
+                                                                                                                     correction
+                          Gaussian
+                          is 0.9614. Thesoftware.
+                                              infraredThe    default
+                                                          spectra       parameter
+                                                                    obtained              used, andofthe
+                                                                                via aisimulation          thefrequency
+                                                                                                               ENB-EPDM   correction
+                                                                                                                             molecules factor is
+                          0.9614.    The   infrared    spectra    obtained
+                          at different electric field intensities are shown in Figure 10. Under the electric field of at dif-
+                                                                               via a  simulation     of  the ENB-EPDM        molecules
+                                    electric
+                          ferent a.u.,
+                          0~0.02          the field   intensities
+                                                infrared   spectrogramare shown
+                                                                            does not      Figure 10.
+                                                                                     in change          Under
+                                                                                                   greatly,      the electric
+                                                                                                              indicating  that field  of 0~0.02
+                                                                                                                                the low
+                          a.u., thefield
+                          electric         intensity
+                                      infrared          has little influence
+                                                   spectrogram                  on the structure
+                                                                     does not change                  of the ENB-EPDM
+                                                                                                                   that the molecules,
+                                                                                           greatly, indicating               low electric field
+                          and   that the
+                          intensity     hasmolecular     system still
+                                              little influence          maintains
+                                                                   on the            its structural
+                                                                             structure                stability. However,
+                                                                                           of the ENB-EPDM          molecules,under
+                                                                                                                                  andthethat the
+                          electric  field  of 0.0255  a.u.,  the infrared   spectrograms      have  a  large difference,
+                          molecular system still maintains its structural stability. However, under the electric field    and  the main
+                          difference is that the peak value of the absorption peak fluctuates greatly, the infrared
+                          of 0.0255 a.u., the infrared spectrograms have a large difference, and the main difference
+                          activity of the vibration mode in more intervals is significantly enhanced, the peak value of
+                          is that the peak value of the absorption peak fluctuates greatly, the infrared activity of the
+                          the corresponding absorption peak is significantly increased, and the C-H stretch vibration
+                          vibration
+                          at  2555.15 cmmode−1 isinthemore         at the is
+                                                              intervals
+                                                       strongest           endsignificantly
+                                                                                of the molecularenhanced,      the peak
+                                                                                                      chain. With         value of
+                                                                                                                    the increase     the corre-
+                                                                                                                                  in the
+                          sponding       absorption       peak    is  significantly     increased,     and   the  C-H
+                          external electric field, the corresponding absorption peak appears to split. This indicates    stretch   vibration  at
+                          2555.15
+                          that        cm is skeletons
+                                          −1
+                                the nuclear      the strongest      at the endstructures
+                                                              and electronic       of the molecular        chain. With
+                                                                                               of the ENB-EPDM             the increase
+                                                                                                                       molecules   have in the
+                                       electricunder
+                          externalgreatly
+                          changed                         theaction
+                                                  field,the    corresponding        absorption
+                                                                     of a strong electric           peak appears
+                                                                                             field, which             to split.
+                                                                                                            leads to the        This indicates
+                                                                                                                          enhancement
+                          of
+                          that     infrared
+                              thethe   nuclear activity   of vibration
+                                                   skeletons                           more intervals,
+                                                                          modes instructures
+                                                                 and electronic                      of theand   the shift ofmolecules
+                                                                                                               ENB-EPDM        resonant have
+                          frequency. When the electric field intensity continues to increase, the virtual frequency
+                          appears in the infrared spectrum of the ENB-EPDM molecule, indicating that the molecular
+                          structure is not stable. In this unstable state, the structure of the ENB-EPDM molecule
+                          is easily destroyed. The inflection point where the internal molecular structure of the
+                          ENB-EPDM dielectric changes is the starting point of the electrical branch aging of the
+                          insulating materials. The internal molecular structure of ENB-EPDM is destroyed, and a
+                          large number of free radicals are formed. Free radicals will attack groups on other chains,
+                          resulting in bond breaking and the cracking of more molecular chains. The breakage of the
+                          molecular chain must lead to the destruction of the ENB-EPDM material, thus reducing the
+                          electrical strength of the cable, and finally the polymer insulation breakdown phenomenon.
+                          It is of great significance for studying the mechanism of electrical aging.
+                          easily destroyed. The inflection point where the internal molecular structure of the ENB-
+                          EPDM dielectric changes is the starting point of the electrical branch aging of the insulat-
+                          ing materials. The internal molecular structure of ENB-EPDM is destroyed, and a large
+                          number of free radicals are formed. Free radicals will attack groups on other chains, re-
+                          sulting in bond breaking and the cracking of more molecular chains. The breakage of the
+Polymers 2023, 15, 1217   molecular chain must lead to the destruction of the ENB-EPDM material, thus reducing                            11 of 13
+                          the electrical strength of the cable, and finally the polymer insulation breakdown phenom-
+                          enon. It is of great significance for studying the mechanism of electrical aging.
+
+
+
+
+                                                                                                                                      批注 [M39]: Please
+                                                                                                                                      sands for numbers
+                                                                                                                                      four digits) in the p
+                                                                                                                                      “10,000”.
+                              Figure
+                          Figure              spectraspectra
+                                       10. Infrared
+                                 10. Infrared                of ENB-EPDM
+                                                     of ENB-EPDM            molecules
+                                                                  molecules with        with
+                                                                                 different     different
+                                                                                           electric         electric field intensities.
+                                                                                                    field intensities.
+                                                                                                                                      批注 [A40R39]: We
+                              4. Conclusions
+                          4. Conclusions
+                               In this
+                                    Instudy,  the molecular
+                                        this study,           model ofmodel
+                                                                       ENB-EPDM
+                                                      the molecular                            wasusing
+                                                                                    was constructed
+                                                                              of ENB-EPDM                  a molecular
+                                                                                                      constructed              批注 [M41]: Please
+                                                                                                                     using a molecular
+                          simulation   approach
+                              simulation         based on
+                                             approach       quantum
+                                                          based       mechanicsmechanics
+                                                                 on quantum      to analyze and to calculate
+                                                                                             to analyze      thetoinflu-
+                                                                                                           and                 minus
+                                                                                                                    calculate the    sign (−, “U+2
+                                                                                                                                  influ-
+                                of external
+                          enceence          electricelectric
+                                     of external     fields on the internal
+                                                             fields  on themicroscopic  characteristics
+                                                                            internal microscopic        of ENB-EPDM of ENB-EPDM
+                                                                                                      characteristics          “−1”.
+                          molecules. The results reveal changes in the insulation properties of ENB-EPDM materials
+                              molecules. The results reveal changes in the insulation properties of ENB-EPDM materials
+                          at the molecular level. The key findings are:                                                        批注 [A42R41]: We
+                              at the molecular level. The key findings are:
+                                    (1) The electrostatic potential surface analysis of ENB-EPDM molecules shows that the
+                              C=C bond and the H atoms near the carbon ring have strong reactivity and are prone to
+                              reaction, providing evidence for the initial bond breaking of ENB-EPDM under strong electric
+                              field conditions, and a theoretical basis for modifying ENB-EPDM insulation materials.
+                                    (2) With an increasing external electric field, the dipoles of the ENB-EPDM molecules
+                              will rotate in a directional manner, forming equivalent polarized space charges inside
+                              the ENB-EPDM molecules. The stronger the electric field, the higher the polarization
+                              rate and space charge density, leading to an increase in molecular activity and instability,
+                              or even the destruction of the molecular spatial structure. The analysis of the space
+                              charge characteristics shows that the energy gap decreases, leading to better molecular
+                              conductivity. When the energy gap decreases to a certain level, the chemical bond breaks.
+                              The electric field changes the reactive sites of the molecular chain, leading to electrophilic
+                              and nucleophilic activities at both ends of the chain, and the uneven distribution of trap
+                              energy levels along the front track of the molecular chain, resulting in a distorted local field
+                              strength inside the molecule.
+                                    (3) The inflection point in the molecular structural characteristics is the starting point
+                              of electric branch formation. When the electric field intensity reaches 0.0255 a.u., ENB-
+                              EPDM molecules undergo electrical breakdown, with the hydrogen atom at the end of
+Polymers 2023, 15, 1217                                                                                                             12 of 13
+
+
+
+
+                                   the molecular chain breaking first and generating free radicals, which in turn affects
+                                   the internal microscopic characteristics of ENB-EPDM. This results in changes in the
+                                   corresponding infrared spectrogram, providing a theoretical basis for evaluating the state
+                                   of insulation. This is due to the increasing voltage level of the transmission network, the
+                                   high requirements for insulation materials, and the breakdown of the ultra-high voltage of
+                                   power failures. Based on the above situation, molecular simulation can provide theoretical
+                                   support for the subsequent engineering practical tests of this project. It is targeted and
+                                   avoids blindly carrying out experiments. Through the theoretical research of molecular
+                                   simulation, it will be able to save the considerable costs of a strong electric field. It can also
+                                   provide support for our subsequent material modification technology.
+
+                                   Author Contributions: Conceptualization, Z.P. and Y.L.; methodology, Y.Z.; software, Y.L; validation,
+                                   Z.P. and Y.L.; formal analysis, Y.L.; investigation, Z.P.; resources, Z.P.; data curation, Z.P.; writing—
+                                   original draft preparation, Y.L.; writing—review and editing, Z.P.; visualization, Z.P.; supervision,
+                                   Y.Z.; project administration, Y.Z.; funding acquisition, Y.Z. All authors have read and agreed to the
+                                   published version of the manuscript.
+                                   Funding: This research was funded by the National Natural Science Foundation of China (52277138).
+                                   Institutional Review Board Statement: Not applicable.
+                                   Data Availability Statement: The data that support the findings of this study are available from the
+                                   cor-responding author upon reasonable request.
+                                   Acknowledgments: The authors gratefully acknowledge the National Natural Science Foundation
+                                   of China for the financial support provided for this work.
+                                   Conflicts of Interest: The authors declare no conflict of interest.
+
+References
+1.    Bahrman, M.P.; Johnson, B.K. The ABCs of HVDC transmission technologies. IEEE Power Energy Mag. 2007, 5, 32–44. [CrossRef]
+2.    Stan, A.; Costinas, , S.; Ion, G. Overview and Assessment of HVDC Current Applications and Future Trends. Energies 2022, 15, 1193.
+      [CrossRef]
+3.    Du, B.; Li, J. Effects of ambient temperature on surface charge and flashover of heat-shrinkable polymer under polarity reversal
+      voltage. IEEE Trans. Dielectr. Electr. Insul. 2016, 23, 1190–1197. [CrossRef]
+4.    Chen, G.; Hao, M.; Xu, Z.; Vaughan, A.; Cao, J.; Wang, H. Review of high voltage direct current cables. CSEE J. Power Energy Syst.
+      2015, 1, 9–21. [CrossRef]
+5.    Li, J.; Du, B.; Xu, H. Suppressing interface charge between LDPE and EPDM for HVDC cable accessory insulation. IEEE Trans.
+      Dielectr. Electr. Insul. 2017, 24, 1331–1339. [CrossRef]
+6.    Cárdenas, N.O.; Machado, I.F.; Gonçalves, E. Cyclic loading and marine environment effects on the properties of HDPE umbilical
+      cables. J. Mater. Sci. 2007, 42, 6935–6941. [CrossRef]
+7.    Rosle, N.; Muhamad, N.A.; Rohani, M.N.K.H.; Jamil, M.K.M. Partial discharges classification methods in xlpe cable: A review.
+      IEEE Access 2021, 9, 133258–133273. [CrossRef]
+8.    Verardi, L.; Fabiani, D.; Montanari, G. Electrical aging markers for EPR-based low-voltage cable insulation wiring of nuclear
+      power plants. Radiat. Phys. Chem. 2014, 94, 166–170. [CrossRef]
+9.    Montanari, G.C.; Seri, P. HVDC and UHVDC polymeric cables: Feasibility and material development. IEEE Electr. Insul. Mag.
+      2019, 35, 28–35. [CrossRef]
+10.   Zhu, X.; Li, W.; Li, H.; Yuan, J.; Qiao, B.; Zhou, Y. Improvement of the DC electrical performance of silicone rubber for cable
+      accessories through aromatic hydrocarbon voltage stabilizer. J. Appl. Polym. Sci. 2022, 139, 52174. [CrossRef]
+11.   Yagi, Y.; Sakai, Y.; Mori, H.; Niinobe, H.; Tanaka, H. Development of HVDC XLPE cable and accessories. Trans.-Inst. Electr. Eng.
+      Jpn. B 2014, 134, 665–672. [CrossRef]
+12.   Hanley, T.L.; Burford, R.P.; Fleming, R.J.; Barber, K.W. A general review of polymeric insulation for use in HVDC cables.
+      IEEE Electr. Insul. Mag. 2003, 19, 13–24. [CrossRef]
+13.   Chahal, J.; Reddy, C. Dependence of space charge dynamics in LDPE on history of voltage application. IEEE Trans. Dielectr.
+      Electr. Insul. 2016, 23, 683–691. [CrossRef]
+14.   Saleem, M.Z.; Akbar, M. Review of the performance of high-voltage composite insulators. Polymers 2022, 14, 431. [CrossRef]
+      [PubMed]
+15.   Planes, E.; Chazeau, L.; Vigier, G.; Chenal, J.M.; Stuhldreier, T. Crystalline microstructure and mechanical properties of crosslinked
+      EPDM aged under gamma irradiation. J. Polym. Sci. Part B Polym. Phys. 2010, 48, 97–105. [CrossRef]
+Polymers 2023, 15, 1217                                                                                                                   13 of 13
+
+
+
+
+16.   Mazzanti, G.; Chen, G.; Fothergill, J.; Hozumi, N.; Li, J.; Marzinotto, M.; Mauseth, F.; Morshuis, P.; Reed, C.; Tzimas, A. A protocol
+      for space charge measurements in full-size HVDC extruded cables. IEEE Trans. Dielectr. Electr. Insul. 2015, 22, 21–34. [CrossRef]
+17.   Du, B.; Su, J.; Han, T. Effects of mechanical stretching on electrical treeing characteristics in EPDM. IEEE Trans. Dielectr. Electr. Insul.
+      2018, 25, 84–93. [CrossRef]
+18.   Du, B.; Su, J.; Han, T. Compressive stress dependence of electrical tree growth characteristics in EPDM. IEEE Trans. Dielectr.
+      Electr. Insul. 2018, 25, 13–20. [CrossRef]
+19.   Du, B.; Su, J.; Tian, M.; Han, T.; Li, J. Understanding trap effects on electrical treeing phenomena in EPDM/POSS composites.
+      Sci. Rep. 2018, 8, 8481. [CrossRef]
+20.   Su, J.; Du, B.; Han, T.; Li, Z.; Xiao, M.; Li, J. Multistep and multiscale electron trapping for high-efficiency modulation of electrical
+      degradation in polymer dielectrics. J. Phys. Chem. C 2019, 123, 7045–7053. [CrossRef]
+21.   Zhou, L.; Liu, C.; Quan, S.; Zhang, X.; Wang, D. Experimental study on ageing characteristics of electric locomotive ethylene
+      propylene rubber cable under mechanical–thermal combined action. High Volt. 2022, 7, 792–801. [CrossRef]
+22.   Bai, L.; Su, M.; Sun, L.; Fan, S.; Xun, S.; Huang, M.; Peng, H. Mechanism Characterization and Nondestructive Inspection Method
+      of Thermal Degradation Faults in EPDM Cable Termination. IEEE Trans. Instrum. Meas. 2022, 71, 1–12. [CrossRef]
+23.   Peng, X.; Su, Z.; Li, C.; Tang, C. High mechanical and thermal performance of insulating paper cellulose modified with appropriate
+      h-BN doping amount: A molecular simulation study. Adv. Eng. Mater. 2022, 25, 2200949. [CrossRef]
+24.   McGreevy, R.; Pusztai, L. Reverse Monte Carlo simulation: A new technique for the determination of disordered structures.
+      Mol. Simul. 1988, 1, 359–367. [CrossRef]
+25.   Zhang, Y.; Li, Y.; Zheng, H.; Zhu, M.; Liu, J.; Yang, T.; Zhang, C.; Li, Y. Microscopic reaction mechanism of the production of
+      methanol during the thermal aging of cellulosic insulating paper. Cellulose 2020, 27, 2455–2467. [CrossRef]
+26.   Zheng, H.; Yang, E.; Wu, S.; Lv, W.; Yang, H.; Li, X.; Luo, X.; Hu, W. Investigation on Formation Mechanisms of Carbon Oxides
+      During Thermal Aging of Cellulosic Insulating Paper. IEEE Trans. Dielectr. Electr. Insul. 2022, 29, 1226–1233. [CrossRef]
+27.   Parr, R.G. Density functional theory. Photosynth. Res. 1983, 34, 631–656. [CrossRef]
+28.   Lu, T.; Chen, F. Multiwfn: A multifunctional wavefunction analyzer. J. Comput. Chem. 2012, 33, 580–592. [CrossRef]
+29.   Rahman Parathodika, A.; Raju, A.T.; Das, M.; Bhattacharya, A.B.; Neethirajan, J.; Naskar, K. Exploring hybrid vulcanization
+      system in high-molecular weight EPDM rubber composites: A statistical approach. J. Appl. Polym. Sci. 2022, 139, e52721.
+      [CrossRef]
+30.   Avcı, D.; Bahçeli, S.; Tamer, Ö.; Atalay, Y. Comparative study of DFT/B3LYP, B3PW91, and HSEH1PBE methods applied to
+      molecular structures and spectroscopic and electronic properties of flufenpyr and amipizone. Can. J. Chem. 2015, 93, 1147–1156.
+      [CrossRef]
+31.   Petersson, G.A.; Bennett, A.; Tensfeldt, T.G.; Al-Laham, M.A.; Shirley, W.A.; Mantzaris, J. A complete basis set model chemistry. I.
+      The total energies of closed-shell atoms and hydrides of the first-row elements. J. Chem. Phys. 1988, 89, 2193–2218. [CrossRef]
+32.   Torrejos, R.E.C.; Nisola, G.M.; Song, H.S.; Limjuco, L.A.; Lawagon, C.P.; Parohinog, K.J.; Koo, S.; Han, J.W.; Chung, W.-J. Design of
+      lithium selective crown ethers: Synthesis, extraction and theoretical binding studies. Chem. Eng. J. 2017, 326, 921–933. [CrossRef]
+33.   Yuan, G.; Tian, Y.; Liu, J.; Tu, H.; Liao, J.; Yang, J.; Yang, Y.; Wang, D.; Liu, N. Schiff base anchored on metal-organic framework for
+      Co (II) removal from aqueous solution. Chem. Eng. J. 2017, 326, 691–699. [CrossRef]
+34.   Lu, T.; Chen, F. Quantitative analysis of molecular surface based on improved Marching Tetrahedra algorithm. J. Mol.
+      Graph. Model. 2012, 38, 314–323. [CrossRef] [PubMed]
+35.   Humphrey, W.; Dalke, A.; Schulten, K. VMD: Visual molecular dynamics. J. Mol. Graph. 1996, 14, 33–38. [CrossRef]
+
+Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the individual
+author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to
+people or property resulting from any ideas, methods, instructions or products referred to in the content.
+

@@ -1,0 +1,682 @@
+Received December 3, 2019, accepted December 13, 2019, date of publication December 18, 2019,
+date of current version December 27, 2019.
+Digital Object Identifier 10.1109/ACCESS.2019.2960470
+
+
+
+
+Effect of XLPE/EPDM Interface on Space Charge
+Behavior in Cable Accessory
+MINGXIAO ZHU 1 , YING GAO 1 , JIMING CHEN                                          1 , JIACAI LI        1,
+
+QIANYU YU 1 , AND CHAOLIN LI 2
+1 College of New Energy, China University of Petroleum (East China), Qingdao 266580, China
+2 Qingdao Ruinengda Electrical Technology Limited Company, Qingdao 266580, China
+
+Corresponding author: Mingxiao Zhu (zhumx@upc.edu.cn)
+This work was supported in part by the Natural Science Foundation of Shandong Province of China under Grant ZR2019QEE014, and in
+part by the Fundamental Research Funds for the Central Universities under Grant 19CX02015A.
+
+
+  ABSTRACT Space charges accumulate easily at insulation interface of cable accessories, which cause
+  different electric field distribution and aging characteristics compared to single-layered cable. To explore
+  the space charge behavior in double-layered insulation of cable accessories, a one-dimensional (1D)
+  axisymmetric model for bipolar charge transport is built in this work, in which the effects of temperature
+  gradient and electric field gradient in the radial direction are considered. Then the influences of electric
+  field/temperature gradient and interface position on transport behavior of space charges are investigated.
+  The simulation results suggest that the charges accumulate easily at the interface, which severely reduce
+  the electric field in the inner layer of insulation and further inhibit the injection and migration processes of
+  charges. The charge density at the interface increases with temperature and voltage, which accelerates the
+  decay of the charge injection, furthers the interface charges to reach the dynamic equilibrium state quickly.
+  The charge density at the interface and the electric field distribution are closely related to the interface
+  position, and the electric field is more uniform when XLPE occupies the 1/3 to 1/2 inner part of the whole
+  insulation.
+
+  INDEX TERMS Double-layered insulation, bipolar charge transport model, electric field gradient, temper-
+  ature gradient, interface position.
+I. INTRODUCTION                                                                                    The Pulsed Electro Acoustic (PEA) measurement
+High voltage direct current (HVDC) cables are widely used                                       technique is generally employed to investigate the charge
+in key fields such as long-distance transmission, submarine                                     accumulation characteristics at the interface of composite
+cables and power links in isolated areas [1], [2]. However,                                     insulation [8]–[10]. The results indicate that the polarity and
+physical or chemical defects are probably generated in the                                      distribution of space charges at the interface are dependent on
+production and operation of DC cables, which lead to the                                        the nature and polarity of the electrodes [8]. W.X. Sima et al
+accumulation of space charges in the insulating medium.                                         explored the influence of thermal aging on interface charges,
+Charge accumulation causes distortion of electric field, which                                  and they found that the interface acts as charge traps and
+further accelerates insulation aging and even breakdown [3].                                    the space charges at interfaces are changed by thermal aging
+Space charges are prone to accumulate at interfaces between                                     [9], [10]. B.X. Du et al. found that the approximate direct
+double-layered dielectrics of HVDC cable terminations and                                       fluorination can effectively suppress the interface charge
+joints, i.e., between the rubbery field control layer (EPDM)                                    accumulation of cable accessories, which is mainly attributed
+and the main polyethylene insulation (XLPE) [4], [5]. Since                                     to surface state improvement [11]. Despite some works have
+EPDM and XLPE present different electrical properties,                                          been performed, almost no experimental researches have
+the interface plays an important role in space charge dynam-                                    been focused on the space charge behavior in double-layered
+ics, which causes different electric field distribution and aging                               cable accessory, and the influence of interface is not fully
+characteristics compared to single-layer cable [6], [7].                                        understood yet.
+                                                                                                   As an effective supplementary method to experiments,
+                                                                                                numerical simulations are also adopted to characterize the
+   The associate editor coordinating the review of this manuscript and                          space charge characteristics. Early researches were generally
+approving it for publication was Muhammad Zubair                .                               based on the Maxwell-Wagner-Sillar (MWS) theory, in which
+
+                      This work is licensed under a Creative Commons Attribution 4.0 License. For more information, see http://creativecommons.org/licenses/by/4.0/
+183554                                                                                                                                                                VOLUME 7, 2019
+M. Zhu et al.: Effect of XLPE/EPDM Interface on Space Charge Behavior in Cable Accessory
+
+
+
+
+macroscopic parameters such as electrical conductivity were
+adopted [12], [13]. S. Delpino et al. investigated the charge
+distribution in XLPE/EPR double-layered insulation, and
+the results show that when the electric field is lower than
+the threshold electric field of charge injection, the interface
+charge density is mainly determined by the permittivity and
+conductivity [14]. However, the macro conductivity model
+of charge transfer cannot accurately reflect the transport
+mechanism of various carriers. When the DC voltage is not
+large enough, the charge formation is mainly dominated by
+the Maxwell-Wagner polarization effect. When the voltage
+                                                                                  FIGURE 2. Schematic representation of the bipolar charge transport
+increases to a certain threshold, the charge formation is                         model.
+mainly caused by the charge injection and migration char-
+acteristics [15], [16]. In the view of this, a bipolar charge
+transport model is introduced to investigate the interface                        charge transport model, which considers the temperature
+charge behavior of composite insulation [17], [18]. Four                          dependent properties of some parameters and realizes the
+kinds of charges, namely free electrons, trapped electrons,                       coupling of charge transport mechanism and temperature
+free holes and trapped holes are considered in the model.                         field. In Section 3, the charge and electric field distribution
+J. Li et al. investigated the space charge and electric field                     characteristics of single-layered and double-layered insula-
+distribution characteristics of cable accessories considering                     tions are compared. The interface charge behaviours under
+the interface effect, and the results show that the charge dis-                   different electric field/temperature gradients are analyzed,
+tribution could be improved by reducing the interface barrier                     and the effects of interface position on the space charge and
+and matching the charge mobility of the two materials [17].                       the electric field distribution are investigated. The research
+L. Lan. discussed the influence of temperature gradient on                        results provide guidance for the layered design of cable
+polymer insulation, and the results indicate that the space                       accessories.
+charge accumulation is mainly due to the temperature depen-
+dence of the charge injection and conduction. Meanwhile, the                      II. BIPOLAR CHARGE TRANSPORT MODEL
+introduction of interface barrier can better describe the space                   One-dimensional model with thickness of 150-500µm is
+charge behavior [18]. Traditional one-dimensional models                          usually used to investigate the dynamic behavior of space
+with a uniform electric field and temperature was usually                         charges in dielectric materials [21]–[23]. However, since
+used to investigate the charge behavior in existing researches,                   these models are different from the geometric characteristics
+but the structural characteristics of these models are not in                     of cables, the temperature gradient and electric field gradient
+accordance with the cable, which was pointed out in [19],                         in the radial direction are rarely considered. Therefore, a 1D
+[20]. Therefore, a more realistic model for bipolar charge                        axisymmetric space charge transport model is built, as shown
+transport is needed.                                                              in Fig. 1. The circular cross-section of the cable accessory
+   Based on the geometrical characteristic of DC cables,                          can be formed by rotating the radial line O-M 360 degrees
+a 1D axisymmetric model for the bipolar charge transport in                       around the cable center. The outer insulation layer is set as
+double-layered insulation cable accessory structure is built,                     Ethylene Propylene Diene Monomer (EPDM) and the inner
+in which the gradient distributions of temperature and electric                   one is Cross-linked polyethylene (XLPE). In the following
+field in the radial direction are considered. Section 2 intro-                    simulation, space charge and electric field distributions of
+duces the proposed simulation model of charge transport.                          line segment A-C-B of insulation layer are mainly discussed.
+Fourier’s law is introduced on the basis of the traditional                       As shown in Fig. 1, A-B is the radial line segment of insula-
+                                                                                  tion layer, point A is the anode, B is the cathode, and C is the
+                                                                                  insulation interface.
+                                                                                     A schematic representation of the bipolar charge trans-
+                                                                                  port model is shown in Fig. 2. During the operation of the
+                                                                                  cable, electrons and holes are injected from the cathode
+                                                                                  and the anode following the Schottky law. Under the effect
+                                                                                  of an electric field, they move to the opposite electrodes,
+                                                                                  forming the conduction current. Chemical and physical traps
+                                                                                  are generated in the production and operation of the insu-
+                                                                                  lating medium, which capture mobile charges to form the
+                                                                                  trapped charges. Moreover, charges trapped in deep traps can
+                                                                                  escape by overcoming a potential barrier. Therefore, there
+                                                                                  are four species considered in the model, including mobile
+FIGURE 1. Geometric model used for the simulation.                                electrons, mobile holes, trapped electrons and trapped holes.
+
+VOLUME 7, 2019                                                                                                                                    183555
+                                                            M. Zhu et al.: Effect of XLPE/EPDM Interface on Space Charge Behavior in Cable Accessory
+
+
+
+
+                                                                                                                      dna (r, t)
+The recombination of different pairs of free and trapped                              ja (r, t) = ue,h na (r, t) − Df
+carriers is characterized by a coefficient Si . Specifically,                                                            dr
+                                                                                                                      dna (r, t)
+the recombination coefficient of trapped electrons and                                 = µe,h E (r, t) na (r, t) − Df                    (5)
+trapped holes is S0 , the recombination coefficient of trapped                                                           dr
+electrons and free holes is S1 , the recombination coefficient          where the subscript a represents four kinds of carriers (includ-
+of free electrons and trapped holes is S2 , and the recombi-            ing mobile electrons ‘‘ec’’, trapped electrons ‘‘et’’, mobile
+nation coefficient of free electrons and free holes is S3 . The         holes ‘‘hc’’ and trapped holes ‘‘ht’’). The position within the
+recombination reaction between free electrons and free holes            insulation layer is r. The conduction current density is ja , and
+in the process of migration is extremely difficult and the prob-        na (r, t) is the carrier density with a negative sign for electrons.
+ability is very low. Therefore, the reaction coefficient of free        The transfer velocity of charges is ue,h , µe,h is the effective
+electrons and free holes is approximately 0. The parameters             mobility of charges and E(r, t) is the electric field intensity.
+Be , Bh and De , Dh are trapping and de-trapping coefficients           The source terms si represents the dynamic reaction term of
+for electrons and holes, respectively. In summary, the whole            carriers in the medium, which reflects the changes of carrier
+transport process includes four processes: charge injection,            density in the local area under the combined action of trap-
+trapping, de-trapping and recombination [22].                           ping, de-trapping and recombination. Specifically, the change
+    Electrons and holes are injected into the dielectric from           of the local free electrons is s1 , the change of the local trapped
+electrodes under the DC voltage when the applied electric               electrons is s2 , the change of the local free holes is s3 , and
+field is higher than the threshold field, forming the injec-            the change of the local trapped holes is s4 . The diffusion
+tion current, which can be described by the Schottky law.               coefficient is Df .
+Specifically, electrons and holes in the electrode overcome                The conduction current is affected by the process of charge
+the surface potential barrier through thermal excitation and            transfer within the insulation, as shown in equation (5). The
+enter the medium to form free charges.                                  migration velocity of electrons and holes can be expressed as
+                                              s                !                                 ue,h = µe,h E (r, t)                           (6)
+                              ϕ                     (R    ,
+                                 
+                                           e    eE          t)
+   jh (Rin , t) = AT 2 exp −
+                               ih
+                                    exp
+                                                       in               where µe,h is the effective mobility.
+                             kB T        kB T     4πε0 εr                  During the charge migration, the local carrier concen-
+                                                            (1)         tration changes through processes including trapping, de-
+                                                                        trapping and recombination.
+                                            s               !
+                             ϕie              eE (Rout , t)
+                                
+                                        e
+ je (Rout , t) = AT 2 exp −        exp                                        ∂nec
+                                                                                                                    
+                                                                                                                        net
+                                                                                                                            
+                            kB T       kB T     4πε0 εr                  s1 =      = −S1 nec nht −S3 nec nhc −Be nec 1−       +De net
+                                                                               ∂t                                       Ne
+                                                              (2)
+                                                                                                                                   (7)
+                                                                              ∂net
+                                                                                                                           
+where je (Rout , t) and jh (Rin , t) are the electron and hole                                                          net
+                                                                         s2 =      = −S2 net nhc −S0 net nhc +Be nec 1−       −De net
+injection current density respectively, A = 1.2 · 106 A/(m2 K2 )               ∂t                                       Ne
+is Richardson constant. The absolute temperature is T , e is                                                                       (8)
+the elementary charge, ϕie and ϕih are the injection barrier                  ∂nhc
+                                                                                                                            
+                                                                                                                         nht
+                                                                         s3 =      = −S2 net nhc −S3 nec nhc −Bh nhc 1−        +Dh nht
+heights of electrons and holes, respectively. The Boltzmann                    ∂t                                        Nh
+constant is kB = 1.38 · 10−23 J/K, E(Rout ,t) and E(Rin ,t)                                                                        (9)
+                                                                              ∂nht
+                                                                                                                           
+are the electric field intensity at the cathode and the anode,                                                          nht
+ε0 = 8.854 · 10−12 As/(Vm) is the dielectric constant and εr             s4 =      = −S1 nht nec −S0 net nht +Bh nhc 1−       −Dh nht
+                                                                               ∂t                                       Nh
+is the relative permittivity. It is worth noting that the planar-                                                                 (10)
+geometry Schottky emission model is used for charge injec-
+tion in this paper, which has some limitations for cylindrical          where nec , net , nhc and nht represent the density of mobile
+charge emission. Therefore, a more appropriate model maybe              electrons, trapped electrons, mobile holes and trapped holes
+desired for the ‘‘co-axial’’ cylindrical geometry. Furthermore,         respectively and the sign for electrons is negative. The trap
+the experimental measurement methods of cylindrical mod-                density of electrons and holes is represented by Ne and Nh ,
+els need further breakthrough, which will provide a strong              the trapping coefficients are Be and Bh and the de-trapping
+support for the research of space charges in cables.                    coefficients are De and Dh .
+   The charge transfer and recombination are described by                  The charge injection and migration are greatly affected
+Poisson’s equation (3), transport equation (4) and current              by the temperature, which are considered in this work. The
+continuity equation (II)                                                current flowing in the conductor varies with the transmission
+                                                                        power. Heat losses are generated by the current within the
+  ∂E (r, t)    nec (r, t) + nhc (r, t) + net (r, t) + nht (r, t)        conductor, resulting in a temperature gradient in the cable sec-
+            =
+    ∂r                               ε0 εr                              tion. Fourier’s law is introduced to describe the heat transfer
+                                                               (3)      equation of solids, which satisfies the equation (11).
+              ∂na (r, t) ∂ja (r, t)                                                     ∂T (r, t) ∂q (r, t)
+                          +             = si (r, t)            (4)                ρd Cp           +           =Q                    (11)
+                  ∂t            ∂r                                                          ∂t         ∂r
+183556                                                                                                                               VOLUME 7, 2019
+M. Zhu et al.: Effect of XLPE/EPDM Interface on Space Charge Behavior in Cable Accessory
+
+
+
+
+TABLE 1. Parameter values in numerical simulation.
+
+
+
+
+TABLE 2. Structure and physical parameters of the cable.                          FIGURE 3. Radial temperature distribution along the segment A-C-B as
+                                                                                  labeled in Fig. 1.
+
+
+
+
+                                                                                  shielding layer are T1 = 313K and T2 = 293K respec-
+                                                                                  tively, forming a radial temperature gradient of 20K as shown
+                                                                                  in Fig. 3. In the following simulations, the results on a radial
+                                                                                  line A-C-B in the cable section as shown in Fig. 1 is taken for
+                                                                                  analysis, where position A is anode, position B is cathode,
+                                                                                  and position C is the interface.
+                                                  ∂T (r, t)                          Fig. 4 compares distributions of space charge and electric
+                                   q (r, t) = −k                      (12)        field for neat XLPE and double-layered insulations. Since
+                                                     ∂r
+                                             I 2 ρal                              the electric field and temperature at cable core is higher than
+                                          Q=                          (13)        that at insulating shield, more holes are injected and migrate
+                                               N2
+                                                                                  into the insulation compared to electrons. The charge den-
+where ρd is the density of the material, Cp is heat capacity                      sity increases with time. For double-layered insulation, large
+at constant pressure, k is the thermal conductivity, q is the                     quantities of charges are accumulated at the interface, and the
+heat flux density of conduction, Q is the heat source, N is the                   charge density at the interface is highest along the radial line
+cross-section area of the conductor, I is the DC current within                   when the time is long enough. Moreover, the charge density in
+the conductor and ρal is the resistivity of the cable core.                       other areas tends to increase when the interface is introduced.
+                                                                                  Owing to the difference of charge transport behavior on both
+III. RESULTS AND DISCUSSION                                                       sides of the interface and the semi-blocking effect of the inter-
+In this section, the influences of electric field/temperature                     face, the charges gradually accumulate at the interface and the
+gradient and interface position on the space charge dis-                          charge density increases with time. In addition, compared to
+tribution in the DC cable are investigated with the pre-                          the single-layered cable (XLPE), the electron injection barrier
+sented model. The parameters for the bipolar charge transport                     in outer insulation of the cable accessory (EPDM, 1.26eV)
+model in the cable accessory with double-layered insulation                       is lower than that of XLPE (1.3eV), and the electric field
+are shown in Table 1. The geometrical parameters and the                          at cathode of the double-layered cable is higher. As a result,
+material parameters required for thermal conduction calcu-                        the double-layered cable has more electrons injected from the
+lation are shown in Table 2. The simulation parameters are                        cathode.
+selected based on the parameter range estimated by previous                          As can be seen from Fig. 4(b), for the single-layered
+researchers and the guidance of relevant simulation litera-                       insulation, the electric field decreases from the cable core to
+tures [17], [18], [21], [24]–[28].                                                insulation shield at t = 0s. After that, some holes gradually
+                                                                                  accumulate near the cable core, which generate electric field
+A. INFLUENCE OF INTERFACE                                                         opposite to that of external voltage leading to the reduction of
+In this section, the charge distribution for single-layered                       the electric field in the inner side of insulation. For the double-
+insulation (XLPE) cable and double-layered insulation                             layered insulation, the electric field in XLPE intensifies
+(XLPE/EPDM) cable are compared, in which the interface                            before 1600s, which is caused by the permittivity difference
+position of the double-layered insulation is at R = 140µm.                        of XLPE and EPDM. After 1600s, more charges accumulate
+The external voltage U = 3kV is applied to the cable core                         at the interface, which significantly reduce the electric field
+and the insulation shielding layer is earthed at the outside.                     in XLPE layer with the value smaller than that of single-layer
+The temperatures applied on the cable core and insulation                         insulation. The position with maximum electric field shifts
+
+VOLUME 7, 2019                                                                                                                                   183557
+                                                                     M. Zhu et al.: Effect of XLPE/EPDM Interface on Space Charge Behavior in Cable Accessory
+
+
+
+
+                                                                                 FIGURE 5. Incipient electric field distribution.
+
+
+
+
+                                                                                 dynamic process of different carriers in more detail. How-
+                                                                                 ever, there are few studies focusing on the interface charge
+                                                                                 behavior by using bipolar charge transport model, which
+                                                                                 characterizes the mechanism of space charge accumulation in
+                                                                                 a more fundamental perspective. Therefore, the characteristic
+                                                                                 of bipolar charge transport in double-layered insulation needs
+                                                                                 further exploration.
+
+                                                                                 B. INFLUENCE OF ELECTRIC FIELD/TEMPERATURE
+                                                                                 GRADIENT ON INTERFACE CHARGE
+                                                                                 The electric field and temperature have significant effect
+                                                                                 on the injection and migration of space charges. Hence the
+                                                                                 influences of electric field/temperature gradient on interface
+FIGURE 4. Comparison of space charge and electric field between                  charge are discussed in this section.
+single-layered cable and double-layered cable at different times. a) space
+charge and b) electric field. Applied voltage 3000V, with 20K temperature
+gradient in insulation. XLPE insulation to the left, EPDM insulation to the      1) INFLUENCE OF ELECTRIC FIELD GRADIENT
+right.
+                                                                                 The circular structure of cable section produces a decaying
+                                                                                 electric field in the radial direction of insulation layer, which
+                                                                                 causes an electric field gradient between anode and cathode.
+to the outside of the insulation. Since the amount of injected                   In this section, the external voltage is set as 1kV, 1.5kV, 2kV,
+charges is dependent on the electric field, the decrease of                      2.5kV and 3kV. The electric field gradients under different
+the electric field in XLPE layer suppresses the injection of                     applied voltages are 6.6, 9.9, 13.2, 16.5 and 19.8kV/mm
+holes. As a result, the charge density at A of single-layered                    respectively. In order to analyze the influence of electric field
+insulation is 7.13 C/m3 at 3200s, while that of double-layered                   gradient and avoid the disturbance of temperature gradient,
+insulation drops to 6.9 C/m3 . By contrast, the positive charge                  the temperature gradient is set as 0K, specifically T1 =
+at the interface enhances the electric field in EPDM, leading                    T2 = 313K. When no charge is injected into the insulation
+to the more injected electrons at cathode in the double-layered                  layer (t = 0s), the external electric field distribution is
+insulation.                                                                      demonstrated in Fig. 5. As can be seen, the electric field gra-
+   As described above, the high temperature and the electric                     dient increases with the external voltage, which presents the
+field of anode promote the injection and migration of holes.                     attenuation distribution from inside to outside. The electric
+The built model is able to reproduce some specific features                      field is suddenly changed at interface due to the permittivity
+observed experimentally in cables, such as the location of the                   difference of XLPE and EPDM.
+maximal electric field moves to the outer electrode, or the                         The space charge and electric field distributions at t =
+electric field distortion [19]. Therefore, Fig. 4 shows that the                 3500s are shown in Fig. 6. The injection rate of holes is obvi-
+variation rules of the simulated charge and electric field in                    ously larger than that of electrons, which is more prominent
+this paper conform to the results verified by predecessors.                      than the traditional one-dimensional model [6]. As presented
+   The conduction current in insulating materials is sub-                        in Fig. 6(a), the charge densities at the electrode/dielectric
+stantially caused by migration of various kinds of charges.                      and XLPE/EPDM interfaces both increase with external elec-
+As a result, the bipolar charge transport model describes the                    tric field, which are caused by the higher injection rate and
+
+183558                                                                                                                                        VOLUME 7, 2019
+M. Zhu et al.: Effect of XLPE/EPDM Interface on Space Charge Behavior in Cable Accessory
+
+
+
+
+                                                                                  FIGURE 7. Interface charges with time under different voltages.
+
+
+
+
+FIGURE 6. Space charge and electric field distributions of double-layered
+cable at different voltages for a) space charge and b) electric field.
+                                                                                  FIGURE 8. Maximum electric field with time under different voltages.
+
+
+
+
+migration rate of charges. As shown in Fig. 6(b), the non-                        voltage, the more the interface charges accumulate at the
+uniform distribution of electric field is aggravated by the                       same time. The growth rate of interface charges increases
+accumulated charges at the interface. The interface charges                       at first and then decreases with time. Finally, the interface
+lead to the more significant decrease of the electric field                       charges tend to be stable. This phenomenon can be explained
+in XLPE and increase of that in EPDM. Moreover, the                               by the principle of interface charge accumulation. The charge
+non-uniformity degree is increased with the applied voltage.                      transfer process is semi-blocked by the interface and only
+Specifically, the difference between the maximum and min-                         part of the holes moving from the anode can pass through
+imum values of electric field intensity is 5.6kV/mm under                         the interface. A large number of holes are injected into XLPE
+voltage of 1kV, while that value goes up to 20.1kV/mm under                       under high electric field near the anode and migrate to the
+3kV. When the applied voltage is less than 1.5kV, the charge                      interface rapidly, resulting in fast interface charges accumu-
+density is smaller than 4C/m3 , which is not enough to cause                      lation. These interface charges cause the electric field to
+serious distortion of the electric field. Therefore, the posi-                    decay quickly in XLPE, which inhibit the charge injection
+tion with maximum electric field is located at inner side of                      and migration processes. Therefore, the charges transferring
+insulation. When the external voltage is larger than 1.5kV,                       to the interface decreases rapidly and the interface can enter
+the superimposed electric field generated by the accumulated                      a state of slow growth, further gradually stabilize.
+holes makes the position with maximum electric field gradu-                          From Fig. 8, the maximum electric field under different
+ally move towards the cathode.                                                    voltages decreases at first and then increases with time. This
+   To further investigate the effects of voltage on interface                     is caused by the gradual migration of space charges and the
+charges and maximum electric field, the interface charge                          maximum electric field position moving to the cathode. In the
+densities under different times are calculated, as presented                      initial operation of the cable, the position with maximum
+in Fig. 7. The evolution of maximum electric field along the                      electric field is located at inner side of the insulation layer.
+radial line with time is demonstrated in Fig. 8.                                  The positive charges are gradually injected from the anode,
+   As can be seen from Fig. 7, the interface charges at dif-                      leading to the reduction of electric field inside the insulation,
+ferent voltages gradually increase with time. The higher the                      but the maximum electric field remains at the anode for a
+
+VOLUME 7, 2019                                                                                                                                      183559
+                                                           M. Zhu et al.: Effect of XLPE/EPDM Interface on Space Charge Behavior in Cable Accessory
+
+
+
+
+FIGURE 9. Radial temperature distributions.
+
+
+
+
+while. When the charge density is large enough, the electric
+field inside the insulation layer attenuates seriously. The
+maximum electric field appears at the middle part of the
+insulation layer, which increases gradually with the charge
+accumulation. In addition, the higher voltages cause the larger
+injection rate of charges, which accelerates the decay of the
+internal electric field. Therefore, the maximum electric field
+is still decreasing until 5000s under 1kV voltage, while the
+maximum electric field has reduced to the minimum at t =
+2000s under 3kV voltage.
+
+2) INFLUENCE OF TEMPERATURE GRADIENT                                   FIGURE 10. Simulated space charge density and electric field vs. position
+                                                                       for different temperature gradient for a) space charge and b) electric
+Ohm heat is generated during the operation of cables, and the          field. Applied voltage 3kV. Inside insulation to the left, outside insulation
+different carrying capacities of the cable cause different tem-        to the right.
+
+perature gradients in the insulation layer. Since temperature
+has significant effect on charge injection and migration pro-
+cesses, the effect of temperature gradient on interface charge
+behavior is investigated in this section. All the studies in this
+section are completed under the 3kV voltage. Assuming that
+the temperatures applied on the cable core and insulation
+shielding layer are T1 and T2 respectively. The temperature of
+T2 is fixed at 293K, the temperature T1 is changed to 293, 297,
+301, 305, 309 and 313K, which form different temperature
+gradients as shown in Fig. 9.
+   Fig. 10 presents the space charge and electric field distri-
+butions under different temperature gradients at t = 3500s.
+Both the total accumulated charges in the insulation and
+the interface charges increase with the temperature gradi-
+ent. Compared to negative charges, the temperature gradi-              FIGURE 11. The interface charges under different temperature gradients.
+ent shows the more prominent effect on positive charge.
+The interface charge density increases with the rising of
+temperature gradient as shown in Fig. 10(a). As presented              electric field gradually moves from the inside of the insulation
+in Fig. 10(b), the electric field intensity in XLPE decreases          layer to the outside with the rising of temperature gradient.
+and that in EPDM increases with the increase of temperature               The interface charge density and the maximum electric
+gradient. When the temperature gradient is low, the low-               field with time under different temperature gradients are
+density space charges have little effect and the electric field        presented in Fig. 11 and Fig. 12 respectively. The inter-
+still follows the initial distribution shown in Fig. 5. When           face charge density increases with temperature gradient. It is
+the temperature gradient reaches a certain degree, the electric        worth noting that the increment of interface charges 1q
+field at cathode is higher than that at anode, showing a trend         increases at first and then decreases under different tem-
+of electric field to flip. Besides, the position with maximum          perature gradients at the same time, as shown in Fig. 11.
+
+183560                                                                                                                               VOLUME 7, 2019
+M. Zhu et al.: Effect of XLPE/EPDM Interface on Space Charge Behavior in Cable Accessory
+
+
+
+
+FIGURE 12. The maximum electric field with time under different
+temperature gradients.
+
+
+
+
+This can be explained by the mechanism of charge injection
+and migration. The higher temperature at anode accelerates
+the injection of holes as Schottky law description and a large
+amount of charges accumulate near the anode in a short
+time. Meanwhile, high temperature expedites the transfer of
+charges to the interface and promotes the accumulation of
+interface charges. Therefore, 1q increases with the tempera-
+ture gradient within a certain range of temperature gradient.
+However, the 1q decreases with the rising of the temperature
+gradient when the temperature gradient reaches a certain
+level. This is because high temperatures encourage large
+amounts of charges to accumulate at the interface, resulting                      FIGURE 13. Comparison of space charge and electric field distribution at
+                                                                                  different interface locations (R = 130µm, R = 160µm, R = 190µm,
+in the sharp decrease of electric field at the inner side of                      R = 220µm, R = 250µm) for a) space charge and b) electric field.
+insulation layer, which inhibits the injection of charges at
+anode. Meanwhile, the reduction of the electric field reduces
+the charge migration velocity. The growth rate of interface
+charges is slowed down by the above two reasons. In addition,                     the simulation. Five different interface positions including
+the higher the temperature gradient, the faster the maximum                       130, 160, 190, 220 and 250µm are considered. The space
+electric field decreases, as shown in Fig. 12, which can accel-                   charge and electric field distributions under different interface
+erate the interface charges into the dynamic equilibrium state.                   positions at t = 4800s are compared, as shown in Fig. 13. As
+   It is worth noting that the maximum temperature gradient                       presented in Fig. 13(a), charges accumulate at all interface
+adopted in this paper reaches 20K, but such temperature                           positions. Specifically, the interface near the anode accumu-
+difference will not appear in the actual cable. The size of                       lates a large amount of positive charges, while the interface
+actual cable is larger and the temperature gradient in the                        near cathode accumulates a small amount of negative charges.
+insulation is lower. In this case, longer simulation time is                      This means that the density and polarity of interface charges
+needed to achieve the same charge density. Since this work                        are closely related to the position of the interface. Fig. 13(b)
+mainly focuses on the distribution of charges and electric                        compares electric field distributions at different interface
+field, the higher or lower temperature gradient will not change                   locations. As the interface moves to the cathode, the electric
+its variation trend and distribution rule. The higher tempera-                    field difference on both sides of the interface increases at
+ture gradient can accelerate the charge transfer process and                      first and then decreases, and the biggest difference occurs
+greatly reduce the time and memory used in simulation.                            at R = 190µm. The maximum electric field for different
+Therefore, the temperature gradient is set as 20K in the                          interface positions are located in the middle part of insulation
+following research.                                                               layer at t = 4800s. The maximum electric field appears at
+                                                                                  R = 190µm in all cases.
+3) INFLUENCE OF INTERFACE LOCATION                                                   Fig. 14 shows the transient distribution of the maximum
+To guide the design of double-layered insulation cable acces-                     electric field intensity in the cable section with different
+sory, the influences of interface position on space charge                        interface positions. The simulation time is extended to 15000s
+and electric field distributions are discussed. The voltage is                    in order to show the electric field changes more compre-
+set as 3kV and the temperature gradient is set as 20K in                          hensively. In all cases, the maximum electric field decreases
+
+VOLUME 7, 2019                                                                                                                                     183561
+                                                                    M. Zhu et al.: Effect of XLPE/EPDM Interface on Space Charge Behavior in Cable Accessory
+
+
+
+
+                                                                                FIGURE 16. The waveform of external voltage.
+FIGURE 14. The maximum electric field distribution diagram of the
+insulation layer with time at different interface positions.
+
+
+
+
+FIGURE 15. Insulation utilization coefficient.
+                                                                                FIGURE 17. Electric field distribution of different interface positions at
+                                                                                t = 4200s.
+
+at first and then increases with time. For the interface at
+R = 190µm, the electric field starts to strengthen from
+t = 6000s. For the interfaces at R = 220µm and R = 250µm,                       η is to one, the more uniform the electric field distribution
+the electric field is minimum during 1000-4000s and reaches                     appears. The η for the different interface positions at t =
+the maximum value of 45kV/mm at 15000s. This is called                          2000s, t = 8000s, t = 15000s are calculated as shown in
+the inversion of the electric field, which is caused by the                     Fig. 15. As can be seen, the η decreases with time, which
+temperature gradient and the behavior of homo-charges and                       indicates that the electric field distortion degree is gradually
+hetero-charges. The position with maximum electric field                        aggravated. In addition, the variation trend of η greatly varies
+gradually moves towards the cathode with time. The interface                    at different time. Specifically, when the simulation time is
+near outside of insulation increases electric field distortion.                 2000s, the η slightly increases with the interface moving
+In the whole process of cable operation, the non-uniformity                     to the cathode. When the simulation time is 8000s, the η
+of the electric field is strongest when the interface is near the               decreases at first and then increases, in which the η reaches
+outside of the insulation layer, which is more likely to cause                  the minimum value when the interface is located in the middle
+insulation damage.                                                              of the insulation layer, i.e., R = 190µm. The variation rule of
+   To optimize the interface location in the double-layered                     η at t = 15000s is opposite to that at t = 2000s, which is the
+insulation, the insulation utilization factor η is introduced.                  minimum η appears at R = 250µm.
+The ratio of average field intensity to the maximum field                          In summary, the position where the minimum η appears
+intensity is defined as the insulation utilization factor η [23].               gradually moves from the anode to the cathode with time.
+It is a physical quantity describing the uniformity of electric                 In particular, when the interface position is set at R ≥ 190µm,
+field distribution. Its expression is                                           the η decreases rapidly at t = 15000s. The higher η is benefi-
+                                                                                cial to the safe and stable operation of cables. It is suggested
+                         η = Eav Emax
+                                 
+                                                             (14)
+                                                                                that the composite insulation interface should avoid setting at
+where Eav is the average value of electric field intensity, Emax                the outside of insulation layer and should be set at less than
+is the maximum value of electric field intensity. The closer                    half of the insulation layer. Therefore, the thickness of outer
+
+183562                                                                                                                                        VOLUME 7, 2019
+M. Zhu et al.: Effect of XLPE/EPDM Interface on Space Charge Behavior in Cable Accessory
+
+
+
+
+TABLE 3. The insulation utilization coefficients under polarity reversal          characteristics of charge transport and electric field distribu-
+voltage and dc voltage.
+                                                                                  tion. Moreover, the conclusion obtained by using the small
+                                                                                  model to analyze the cable accessories has reliability and
+                                                                                  universal applicability.
+
+                                                                                  IV. CONCLUSION
+                                                                                  A 1D axisymmetric model for bipolar charge transport is
+                                                                                  presented to simulate the space charge distribution in double-
+                                                                                  layered insulation cable accessory. The effects of interface
+                                                                                  position and electric field/temperature gradient on charge
+                                                                                  migration are investigated.
+                                                                                     (1) Compared to single-layered cables, large quantities of
+                                                                                  charges accumulate at the interface of double-layered cable
+insulation should be appropriately increased in the layered                       accessories. These interface charges reduce the electric field
+design of double-layer insulation.                                                in the inner insulation layer, which inhibit the injection of
+   Except for DC stable operation, bilateral power flow is                        holes.
+a common and necessary operation mode in HVDC trans-                                 (2) More charges accumulate at the interface under higher
+mission system, which can be implemented through voltage                          temperature and electric field gradients, which further reduce
+polarity reversal. The electric field is dramatically enhanced                    the electric field in the inner insulation layer and lead to
+by the residual charges accumulated before polarity reversal                      more serious electric field distortion. Meanwhile, the high
+and the maximum transient electric field appears at the HV                        temperature gradient accelerates the interface charges into the
+electrode after polarity reversal [29], [30]. A polarity reversal                 dynamic equilibrium state.
+voltage from positive to negative is applied to the model, as                        (3) The density and polarity of interface charges are closely
+shown in Fig. 16. Except for voltage, the settings of other                       related to the position of the interface. The interface charge
+parameters are the same as above. The electric field distri-                      exhibits negative polarity when the interface is near the
+bution when polarity reversal is completed (t = 4200s) is                         cathode. In addition, when the interface is located near the
+shown in Fig. 17. As can be seen, when the interface is set at                    outer side of the insulation, the distortion degree of electric
+R = 130µm, the electric field intensity at the inner side of                      field is the largest, which is more likely to cause insulation
+insulation is the greatest. Therefore, it is more likely to cause                 breakdown under the DC voltage. Moreover, the character-
+insulation damage under polarity reversal voltage when the                        istics of electric field distortion under DC steady state and
+interface is located inside the insulation layer, which should                    polarity reversal are both investigated, it is suggested that the
+be avoided in insulation design.                                                  XLPE/EPDM interface should be placed at 1/3 to 1/2 part of
+   The insulation utilization coefficients at different interface                 the insulation from the central conductor in the layered design
+positions under polarity reversal voltage and DC voltage                          of cable accessory.
+are shown in Table 3, where k represents the proportion of
+interface position to radius. As can be seen from the average                     REFERENCES
+insulation utilization coefficient η’, it tends to increase at
+                                                                                   [1] Y. Zhou, J. L. He, J. Hu, X. Y. Huang, and P. K. Jiang, ‘‘Evaluation of
+first and then decrease as the interface moves outwards. Con-                          polypropylene/polyolefin elastomer blends for potential recyclable HVDC
+sidering the phenomenon of electric field increases sharply                            cable insulation applications,’’ IEEE Trans. Dielectr. Electr. Insul., vol. 22,
+at the inside of the insulation layer under polarity reversal                          no. 2, pp. 673–681, Apr. 2015.
+                                                                                   [2] H. Ghorbani, M. Jeroense, C.-O. Olsson, and M. Saltzer, ‘‘HVDC cable
+voltage, it is necessary to avoid the interface near the cable                         systems-highlighting extruded technology,’’ IEEE Trans. Power Del.,
+core, although the average utilization coefficient is higher                           vol. 29, no. 1, pp. 414–421, Feb. 2014.
+when R = 130µm. Therefore, synthesizing the distribution                           [3] T. L. Hanley, R. P. Burford, R. J. Fleming, and K. W. Barber, ‘‘A general
+                                                                                       review of polymeric insulation for use in HVDC cables,’’ IEEE Elect. Insul.
+characteristics of electric field under the DC voltage and                             Mag., vol. 19, no. 1, pp. 13–24, Jan. 2003.
+polarity reversal voltage, the interface is set at 1/3 to 1/2 of                   [4] D. Li, Z. E. Zhu, and L. M. Yang, ‘‘Interface charge behaviors between
+the insulation layer in layered design, which is conducive to                          XLPE and EPDM with different conductivity,’’ in Proc. Condition Monit.
+                                                                                       Diagnosis (CMD), Perth, WA, Australia, 2018.
+safe and stable operation.
+                                                                                   [5] W. C. Choi, J. Y. Yoon, and K. S. Park, ‘‘Electrical characteristics of the
+   In order to verify the accuracy of the results, a cable                             XLPE/EPDM double layered interface at the power cable joint,’’ in Proc.
+model with realistic dimensions was used for comparison.                               IEEE Int. Symp. Elect. Insul., Arlington, VA, USA, Jun. 1998, pp. 122–125.
+Simulation results show that the distribution and variation                        [6] G. C. Li, M. Y. Liu, and C. C. Hao, ‘‘Conductivity and interface charge
+                                                                                       accumulation between XLPE and SIR for HVDC cable accessory,’’
+law of space charges and electric field for the two models                             J. Mater. Sci., Mater. Electron., vol. 30, pp. 1450–1457, Jan. 2019.
+are consistent. Due to the enlargement of the volume for                           [7] G. Chen, Y. Tanaka, T. Takada, and L. Zhong, ‘‘Effect of polyethylene
+realistic dimension, the charge transmits to a longer distance                         interface on space charge formation,’’ IEEE Trans. Dielectr. Electr. Insul.,
+                                                                                       vol. 11, no. 1, pp. 113–121, Feb. 2004.
+and cannot accumulate easily, so the charge accumulation
+                                                                                   [8] F. Rogti, ‘‘Space charge dynamic at the physical interface in cross-linked
+needs longer simulation time. Therefore, the size of the model                         polyethylene under DC field,’’ IEEE Trans. Dielectr. Electr. Insul., vol. 15,
+has an effect on the simulation time and does not affect the                           no. 5, pp. 1478–1485, Jun. 2008.
+
+VOLUME 7, 2019                                                                                                                                               183563
+                                                                           M. Zhu et al.: Effect of XLPE/EPDM Interface on Space Charge Behavior in Cable Accessory
+
+
+
+
+ [9] X. Jiang, W. X. Sima, and Q. J. Peng, ‘‘Effect of thermal ageing on                                         MINGXIAO ZHU was born in Rizhao, China,
+     space charge characteristics in double-layered polyester film,’’ IEEE Trans.                                in 1988. He received the B.Sc. and M.Sc. degrees
+     Dielectr. Electr. Insul., vol. 23, no. 5, pp. 3156–3164, Oct. 2016.                                         in electrical engineering from the China Univer-
+[10] X. Jiang, Q. Peng, W. Sima, P. Sun, and M. Yang, ‘‘Space charge behavior                                    sity of Petroleum (East China), in 2010 and 2013,
+     evolution of thermal-aged double-layered polyimide films,’’ IEEE Trans.                                     respectively, and the Ph.D. degree from Xi’an
+     Dielectr. Electr. Insul., vol. 24, no. 6, pp. 3801–3810, Dec. 2017.                                         Jiaotong University, in 2017. He is currently a
+[11] J. Li, B. X. Du, and H. Xu, ‘‘Suppressing interface charge between LDPE                                     Lecturer with the China University of Petroleum
+     and EPDM for HVDC cable accessory insulation,’’ IEEE Trans. Dielectr.
+                                                                                                                 (East China). His research interests include insu-
+     Electr. Insul., vol. 24, no. 3, pp. 1331–1339, Jun. 2017.
+                                                                                                                 lating materials, electrical insulation, and partial
+[12] X. R. Chen, J. Z. Yu, and L. W. Yu, ‘‘Numerical analysis of thermo-electric
+     field for AC XLPE cable in DC operation based on conduction current                                         discharge measurement.
+     measurement,’’ IEEE Access, vol. 7, no. 6, pp. 8226–8234, 2019.
+[13] R. Bodega, ‘‘Space charge accumulation in polymeric high voltage
+     DC cable systems,’’ Ph.D. dissertation, Delft Univ. Technol., Delft,                                        YING GAO was born in Tangshan, China, in 1993.
+     Netherlands, 2006.                                                                                          She received the B.Sc. degree in electrical engi-
+[14] S. Delpino, D. Fabiani, and G. C. Montanari, ‘‘Polymeric HVDC cable                                         neering from the Qingdao University of Technol-
+     design and space charge accumulation. Part 2: Insulation interfaces,’’ IEEE                                 ogy, Qingdao, China, in 2016. She is currently
+     Electr. Insul. Mag., vol. 24, no. 1, pp. 14–24, Feb. 2008.                                                  pursuing the M.Sc. degree with the China Uni-
+[15] K. Wu and C. Cheng, ‘‘Interface charges between insulating materi-                                          versity of Petroleum (East China). Her research
+     als,’’ IEEE Trans. Dielectr. Electr. Insul., vol. 24, no. 4, pp. 2633–2642,                                 interests are space charge and insulation materials
+     Aug. 2017.                                                                                                  for HVDC cables.
+[16] W. X. Sima, B. Cai, and Q. J. Peng, ‘‘Effects of electric field and tem-
+     perature on space charge characteristics in double-layered polytetraflu-
+     oroethylene films,’’ IEEE Trans. Dielectr. Electr. Insul., vol. 25, no. 4,
+     pp. 1518–1525, Aug. 2018.                                                                                    JIMING CHEN was born in Dongying, China,
+[17] J. Li, X. Y. Qi, and B. X. Du, ‘‘Simulation of interface charge behaviors in                                 in 1970. He received the B.Sc. and M.Sc. degrees
+     HVDC cable accessory based on bipolar carrier transportation model,’’ in
+                                                                                                                  in electrical engineering from the Shandong Uni-
+     Proc. 2nd IEEE Int. Conf. Dielectr. (ICD), Budapest, Hungary, Jul. 2018,
+                                                                                                                  versity of Technology, Jinan, China, in 1992 and
+     pp. 1–4.
+[18] L. Lan, ‘‘Effect of temperature on space charge distribution in poly-                                        2000, respectively, and the Ph.D. degree in
+     mer insulation,’’ Ph.D. dissertation, Shanghai Jiao Tong Univ., Shanghai,                                    mechanical design and theory from the China Uni-
+     China, 2015.                                                                                                 versity of Petroleum (East China), China, in 2011.
+[19] S. L. Roy, G. Teyssèdre, and C. Laurent, ‘‘Modelling space charge in                                         He is currently an Associate Professor with the
+     a cable geometry,’’ IEEE Trans. Dielectr. Electr. Insul., vol. 23, no. 4,                                    Department of Electrical Engineering, China Uni-
+     pp. 2361–2367, Aug. 2016.                                                                                    versity of Petroleum (East China). His current
+[20] Y. P. Zhan, G. Chen, and M. Hao, ‘‘Space charge modelling in HVDC                 research interests include condition monitoring and diagnosis of high voltage
+     extruded cable insulation,’’ IEEE Trans. Dielectr. Electr. Insul., vol. 26,       insulation, and electromagnetic transient calculation.
+     no. 1, pp. 43–50, Feb. 2019.
+[21] F. Baudoin, S. L. Roy, and G. Teyssedre, ‘‘Bipolar charge transport model
+     with trapping and recombination: An analysis of the current versus applied                                  JIACAI LI was born in Yantai, China, in 1994. He
+     electric field characteristic in steady state conditions,’’ J. Phys. D, Appl.                               received the B.Sc. degree in electrical engineer-
+     Phys., vol. 41, no. 2, 2008, Art. no. 025306.                                                               ing from the China University of Petroleum (East
+[22] F. Boufayed, G. Teyssèdree, and C. Laurent, ‘‘Models of bipolar charge                                      China), Qingdao, China, in 2017. He is currently
+     transport in polyethylene,’’ J. Appl. Phys., vol. 100, no. 10, Nov. 2006,
+                                                                                                                 pursuing the M.Sc. degree with the School of Elec-
+     Art. no. 104105.
+                                                                                                                 trical engineering. His research interests are dete-
+[23] Y. S. Zheng, X. Y. Zhong, and X. Miao, ‘‘Numerical simulation of spatial
+     charge dynamic characteristics of low-density polyethylene under polarity
+                                                                                                                 rioration and modification of electrical insulation.
+     reversal,’’ High Voltage Eng., vol. 43, no. 2, pp. 385–390, 2017.
+[24] B. Hamed and F. Rogti, ‘‘Simulation of space charge dynamic in polyethy-
+     lene under DC continuous electrical stress,’’ J. Electron. Mater., vol. 45,
+     no. 10, pp. 5334–5340, Jun. 2016.
+[25] S. L. Roy, G. Teyssedre, and C. Laurent, ‘‘Charge transport and dissipative                                 QIANYU YU was born in Yantai, China, in 1994.
+     processes in insulating polymers: Experiments and model,’’ IEEE Trans.                                      She received the B.Sc. degree in electrical engi-
+     Dielectr. Electr. Insul., vol. 12, no. 4, pp. 644–654, Aug. 2005.                                           neering from the China University of Petroleum
+[26] Z. Lv, J. Cao, and X. Wang, ‘‘Mechanism of space charge forma-                                              (East China), Qingdao, China, in 2017. She is
+     tion in cross linked polyethylene (XLPE) under temperature gradient,’’                                      currently pursuing the M.Sc. degree with the
+     IEEE Trans. Dielectr. Electr. Insul., vol. 22, no. 6, pp. 3186–3196,                                        School of Electrical engineering. Her current
+     Dec. 2015.                                                                                                  research interests include voltage sag, AC/DC
+[27] F. Zhou, J. Li, and Z. Yan, ‘‘Investigation of charge trapping                                              power flow calculation, and stability analysis of
+     and detrapping dynamics in LDPE, HDPE and XLPE,’’ IEEE                                                      AC/DC hybrid distribution systems.
+     Trans. Dielectr. Electr. Insul., vol. 23, no. 6, pp. 3742–3751,
+     Dec. 2016.
+[28] E. Belgaroui, I. Boukhris, A. Kallel, G. Teyssedre, and C. Laurent, ‘‘A new
+     numerical model applied to bipolar charge transport, trapping and recom-
+                                                                                                                 CHAOLIN LI was born in Feicheng, China,
+     bination under low and high DC voltages,’’ J. Phys. D, Appl. Phys., vol. 40,
+     no. 21, pp. 6760–6767, 2007.                                                                                in 1988. He received the B.Sc. degree in power
+[29] B. Qi, X. Zhao, C. Li, and H. Wu, ‘‘Transient electric field characteris-                                   plants and power systems from the Shandong Elec-
+     tics in oil-pressboard composite insulation under voltage polarity rever-                                   tric Power College, Jinan, China, in 2009. He
+     sal,’’ IEEE Trans. Dielectr. Electr. Insul., vol. 22, no. 4, pp. 2148–2155,                                 is currently working on the Qingdao Ruinengda
+     Aug. 2015.                                                                                                  Electrical Technology Limited Company, Qing-
+[30] Y. S. Zheng, X. Y. Zhong, and B. Dang, ‘‘Numerical simulations of                                           dao, China. His research interests include voltage
+     dynamic space charge characteristics in low density polyethylene under                                      tag, live detection, and electrical insulation.
+     polarity reversal,’’ High Voltage Eng., vol. 43, no. 2, pp. 385–390,
+     2017.
+
+
+183564                                                                                                                                                VOLUME 7, 2019
+

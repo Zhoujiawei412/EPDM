@@ -1,0 +1,98 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EPDM · 需求与证据检索</title>
+<style>
+*{box-sizing:border-box}body{background:#f0f5f5;color:#153843;max-width:1160px;margin:30px auto;padding:0 4%;font:15px/1.6 "Microsoft YaHei",sans-serif}section{background:white;padding:20px;border-radius:12px;margin:14px 0}h1,h2,p{margin:4px 0 12px}h2{font-size:18px}textarea,input,select,button{font:inherit;padding:7px 10px;border:1px solid #98b3b5;border-radius:6px;background:white;color:inherit;width:100%}button{width:auto;cursor:pointer;margin:3px}button.primary{background:#04655e;color:white}label{font-size:13px}#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}#note{color:#8d4c0a;margin:12px 0}a,small{color:teal}table{border-collapse:collapse;min-width:800px;width:100%;font-size:14px}td,th{text-align:left;padding:9px;border-bottom:1px solid #d7e4e4}th{background:#e1f1ec;position:sticky;top:0}.results{max-height:580px;overflow:auto}summary{cursor:pointer}#counts{display:flex;gap:6px;flex-wrap:wrap}#counts button{font-size:13px}#out{white-space:pre-line}strong{color:#a3480c}
+</style>
+<small>EPDM　 /　第二批证据快照　 /　任务 B 本地原型</small><h1>需求与证据检索</h1>
+<p>426 条原文组内观测，另列 2 条门尼冲突证据。限科研查证，不作产品合格判定。</p>
+<section><h2>01　输入需求</h2>
+<textarea id="q" rows="2">中间接头 4725P，查 30℃ 导热率</textarea>
+<button class="primary" id="parse">生成需求卡</button><span id="examples"></span>
+</section><section><h2>02　核对需求卡</h2><p>规则识别仅支持单指标。未识别的文字请对照原句补充。场景仅筛选文献，不自动关联未测试的原胶。</p>
+<div id="grid">
+<label>应用场景<select id="scene"></select></label>
+<label>牌号关键词<input id="grade"></label>
+<label>指标<select id="metric"></select></label>
+<label>温度 ℃<input id="temp" type="number" step="any"></label>
+<label>门尼程序<select id="ml"><option value="">未指定</option><option>1+4</option><option>1+8</option></select></label>
+<label>下限（含）<input type="number" id="lo" step="any"></label>
+<label>上限（含）<input type="number" id="hi" step="any"></label>
+<label>充油要求<select id="oil"><option value="">未指定</option><option>必须非充油</option><option>优先非充油</option><option>明确充油</option></select></label>
+<label>证据内关键词<input id="word" placeholder="例如 ZnOk"></label>
+</div><div id="note"></div><button class="primary" id="go">确认并查证</button><button id="reset">清空</button><button id="save">保存查询与证据编号</button>
+</section><section><h2>03　证据明细</h2><p id="out"></p><div class="results" id="records"></div></section>
+<section><h2>五维覆盖 · 点击场景或数字查原文</h2><p>数字按独立牌号键去重，同一维度有任一观测即计入。加工含组成，长期可靠性含热老化。圆点表示无可纳入记录。</p><div class="results" id="counts"></div></section>
+<script>
+const rows=DATA_HERE,$=id=>document.getElementById(id),ids=['scene','grade','metric','temp','ml','lo','hi','oil','word'],val=k=>$(k).value.trim(),unique=a=>[...new Set(a)],norm=s=>s.toUpperCase().replace(/[\s|_-]/g,'');
+let snapshot=null,warning='';
+function clear(){snapshot=null;$('records').replaceChildren();$('out').textContent='请核对后查证。'}
+function reset(){dimension='';for(let id of ids)$(id).value='';warning='';$('note').textContent='';clear()}
+const scenes=unique(rows.map(r=>r.场景));
+$('scene').add(new Option('全部',''));$('metric').add(new Option('全部',''));
+for(let s of scenes){$('scene').add(new Option(s,s));let b=document.createElement('button');b.textContent=s+' · '+rows.filter(r=>r.场景===s&&r.用途!=='暂缓').length;b.onclick=()=>{reset();$('q').value=s;$('scene').value=s;search()};$('counts').append(b)}
+for(let k of unique(rows.map(r=>r.指标))){let r=rows.find(o=>o.指标===k);$('metric').add(new Option(r.名称+' / '+r.单位,k))}
+const dims=['电学','热学','力学','加工','长期可靠性'];
+const heat=document.createElement('table');heat.innerHTML='<tr><th>场景</th>'+dims.map(d=>'<th>'+d+'</th>').join('')+'</tr>';
+let dimension='';
+for(const s of scenes){
+ let tr=heat.insertRow();
+ let btn=[...$('counts').children].find(b=>b.textContent.startsWith(s+' · '));tr.insertCell().append(btn);
+ for(const d of dims){
+ let n=unique(rows.filter(r=>r.场景===s&&r.维度===d&&r.用途!=='暂缓').map(r=>r.牌号键)).length,cell=tr.insertCell();
+ if(!n){cell.textContent='·';continue}
+ let b=document.createElement('button');b.textContent=n;b.style.background=n>=8?'#13695f':'#c4eae0';if(n>=8)b.style.color='white';
+ b.onclick=()=>{reset();$('q').value=s+' · '+d;$('scene').value=s;dimension=d;$('note').textContent='当前限定维度为'+d+'。清空后可取消。';search();$('out').scrollIntoView()};cell.append(b)
+ }}
+$('counts').append(heat);
+function parse(){
+ reset();let q=val('q').normalize('NFKC').replace(/\s+/g,'');
+ $('scene').value=scenes.find(s=>q.includes(s))||(/吉林.*4045/.test(q)?'吉林4045复合试片':/中间接头|中间接续/.test(q)?'直流中间接头':/终端|应力锥/.test(q)?'直流终端':/矿缆/.test(q)?'采煤机':'');
+ $('grade').value=q.match(/(?:EP\d+[A-Z]*|\d{4}PM|\d{4}P|\d{3}A|KEP-?\d+)/i)?.[0]||'';
+ $('temp').value=q.match(/(-?\d+(?:\.\d+)?)°?C/i)?.[1]||'';
+ $('ml').value=q.match(/1\+[48]/)?.[0]||'';
+ let hits=[[/接触角/,'water_angle'],[/门尼|MOONEY|ML\(/i,'mooney_value'],[/击穿电压增量/,'delta_v'],[/击穿场强/,'breakdown'],[/导热率|热导率/,'lambda'],[/体积电阻率/,'rho'],[/拉伸|抗张/,q.includes('老化')?'aged':'strength'],[/断裂伸长/,'elongation'],[/充油量/,'oil_phr'],[/ENB含量/i,'diene_wt']].filter(([r])=>r.test(q));
+ $('metric').value=hits[0]?.[1]||'';
+ $('oil').value=/不要求非充油|不限充油|充油不限|不排除充油|无需非充油/.test(q)?'':/不充油|非充油|零充油|排除充油|不要充油/.test(q)?(/优先(?:非充油|不充油)/.test(q)?'优先非充油':'必须非充油'):/必须充油|只要充油|明确充油/.test(q)?'明确充油':'';
+ let warn=[];
+ if(hits.length>1)warn.push('识别到多个指标，请拆分查证。');
+ for(const m of q.matchAll(/(不超过|不高于|至多|≤|<=|不少于|不低于|至少|≥|>=)(\d+(?:\.\d+)?(?:e[+-]?\d+)?)(kPa|MPa|Pa|MU|°C|%|phr)?/ig)){
+ let x=Number(m[2]);if(/pa$/i.test(m[3]||'')&&['strength','aged'].includes(val('metric')))x*=({kpa:.001,mpa:1,pa:1e-6})[m[3].toLowerCase()];
+ else if(m[3]&&!(val('metric')==='mooney_value'&&/^MU$/i.test(m[3])||val('metric')==='oil_phr'&&m[3]==='phr'||val('metric')==='diene_wt'&&m[3]==='%')){warn.push('单位需要确认，请手填。');continue}
+ $(/少于|低于|至少|≥|>=/.test(m[1])?'lo':'hi').value=x}
+ if(/优先|偏好|目标|耐热老化/.test(q))warn.push('偏好仅保留在原句，未参与排序。');
+ if(/耐热老化/.test(q))warn.push('请确认老化介质、温度、时间和评价指标。');
+ if(/(?<![不])大于|(?<![不])小于|(?<![不])高于|(?<![不])低于|[<>](?!=)/.test(q))warn.push('严格不等式暂不支持，请先核对边界。');
+ if(/\d+(?:℃|°C)/i.test(q)&&/老化/.test(q)&&!hits.some(h=>h[1]==='mooney_value')){$('temp').value='';warn.push('老化温度与测试温度分列，老化工况请查处理历史。')}
+ if(!hits.length&&!val('oil'))warn.push('未识别数值指标，请手选。');
+ warning=warn.join(' ');$('note').textContent=warning
+}
+function search(){
+ clear();let m=val('metric'),lo=val('lo'),hi=val('hi'),t=val('temp'),oil=val('oil'),g=norm(val('grade')),bounded=lo!==''||hi!=='';
+ let fail=s=>$('out').textContent=s;
+ if(lo!==''&&hi!==''&&+lo>+hi)return fail('上下限冲突，请修改。');
+ if(warning.includes('严格不等式'))return fail('当前表单仅支持包含边界的上下限，请修改原句。');
+ if(warning.includes('多个指标'))return fail('检测到多个指标，请拆分输入后分别查询。');
+ if(bounded&&!m)return fail('请指定比较指标。');
+ if(m!=='mooney_value'&&val('ml'))return fail('门尼程序只适用于门尼指标。');
+ if(m==='mooney_value'&&(!t||!val('ml')))return fail('请补齐门尼程序和测试温度。');
+ const oilRows=rows.filter(r=>['oil_phr','oil_status'].includes(r.指标)),oilMatch=r=>r.指标==='oil_status'||+r.标准值===0;
+ const ok=new Set(oilRows.filter(r=>oil==='明确充油'?!oilMatch(r):oilMatch(r)).map(r=>r.牌号键));
+ let a=rows.filter(r=>(!dimension||r.维度===dimension)&&(!val('scene')||r.场景===val('scene'))&&(!g||norm(r.牌号键).includes(g))&&(!m||r.指标===m)&&(!t||/^-?\d+(?:\.\d+)?℃$/.test(r.测试温度)&&parseFloat(r.测试温度)===+t)&&(!val('ml')||r.方法.includes('ML('+val('ml')+')'))&&(!oil||oil.startsWith('优先')||ok.has(r.牌号键))&&norm([r.名称,r.方法,r.配方,r.处理历史,r.层级,r.定位].join(' ')).includes(norm(val('word'))));
+ let conflict=a.filter(r=>r.用途==='暂缓');
+ a=a.filter(r=>r.用途!=='暂缓'&&(lo===''||+r.标准值>=+lo)&&(hi===''||+r.标准值<=+hi));
+ if(oil&&!oil.startsWith('优先')&&!m&&!val('scene'))a=a.filter(r=>oilRows.includes(r));
+ let detail=[...conflict,...a];$('out').textContent=(a.length?a.length+' 条组内观测 · '+unique(a.map(r=>r.牌号键)).length+' 个牌号键':'无可用结果。请核对场景、测试条件及单位，未自动放宽。')+(conflict.length?'　另有 3722P 门尼来源冲突，未作阈值判断。':'');
+ snapshot={维度:dimension,原句:val('q'),条件:Object.fromEntries(ids.map(k=>[k,val(k)])),观测:a.map(r=>r.编号),暂缓:conflict.map(r=>r.编号),版本:'A2-20261213'};
+ if(!detail.length)return;
+ let table=document.createElement('table');table.innerHTML='<tr><th>牌号 / 层级</th><th>指标与数值</th><th>方法与工况</th><th>来源</th></tr>';
+ for(let r of detail){let tr=table.insertRow();tr.insertCell().textContent=r.牌号键+' · '+r.层级;let v=tr.insertCell();v.textContent=(r.用途==='暂缓'?'⚠ 暂缓 ':'')+r.名称+' '+(r.原值.includes('±')?r.原值:r.标准值)+' '+r.单位;
+ tr.insertCell().textContent=[r.方法,r.测试温度,r.场强,r.配方,r.处理历史].filter(Boolean).join(' · ')||'未核实';
+ let a=document.createElement('a');a.href=r.网址;a.target='_blank';a.rel='noopener';a.textContent=r.编号+' '+r.定位;tr.insertCell().append(a)}
+ $('records').append(table)
+}
+$('parse').onclick=parse;$('go').onclick=search;$('reset').onclick=()=>{reset();$('q').value=''};
+$('save').onclick=()=>{if(!snapshot)return alert('请先确认查证');let a=document.createElement('a');a.download='EPDM查询.json';a.href=URL.createObjectURL(new Blob([JSON.stringify(snapshot,null,2)]));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+for(let k of ids)$(k).oninput=clear;$('q').oninput=reset;
+for(let q of ['吉林4045 拉伸强度不低于18MPa','门尼 ML(1+4) 125℃ 不超过 45，必须非充油','3722P 门尼 ML(1+4)125℃≤19','矿缆拉伸强度不低于9000 kPa','中间接头 4725P 30℃ 导热率']){let b=document.createElement('button');b.textContent=q;b.onclick=()=>{$('q').value=q;parse()};$('examples').append(b)}
+parse();
+</script></html>
+

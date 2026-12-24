@@ -1,0 +1,1569 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>CN105255022B - 用于高压直流电缆附件的半导电三元乙丙橡胶材料及制备方法 
+        - Google Patents</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+    <meta name="referrer" content="origin-when-crossorigin">
+    <link rel="canonical" href="https://patents.google.com/patent/CN105255022B/zh">
+    <meta name="description" content="
+     本发明提供了一种用于高压直流电缆附件的半导电三元乙丙橡胶材料及制备方法，该用于高压直流电缆附件的半导电三元乙丙橡胶材料，以三元乙丙橡胶为基料，加入导电填料、氧化剂、硫化剂、防老剂、操作油、其他橡胶以及纳米改性材料混炼硫化而成。本发明的有益效果是：本发明提出一种新型的用于高压直流电缆附件的半导电材料配方及其制备方案，通过在半导电材料如三元乙丙橡胶材料中添加纳米碳化硅和纳米石墨，采用纳米改性手段调控半导电三元乙丙橡胶的电导率，使使其材料性质发生改变，可在高压直流输电过程中将电导率控制在一个合理的范围，确保高压直流输电线路及其电缆附件安全可靠。 
+     
+   
+   ">
+    <meta name="DC.type" content="patent">
+    <meta name="DC.title" content="用于高压直流电缆附件的半导电三元乙丙橡胶材料及制备方法 
+       ">
+    <meta name="DC.date" content="2015-11-04" scheme="dateSubmitted">
+    <meta name="DC.description" content="
+     本发明提供了一种用于高压直流电缆附件的半导电三元乙丙橡胶材料及制备方法，该用于高压直流电缆附件的半导电三元乙丙橡胶材料，以三元乙丙橡胶为基料，加入导电填料、氧化剂、硫化剂、防老剂、操作油、其他橡胶以及纳米改性材料混炼硫化而成。本发明的有益效果是：本发明提出一种新型的用于高压直流电缆附件的半导电材料配方及其制备方案，通过在半导电材料如三元乙丙橡胶材料中添加纳米碳化硅和纳米石墨，采用纳米改性手段调控半导电三元乙丙橡胶的电导率，使使其材料性质发生改变，可在高压直流输电过程中将电导率控制在一个合理的范围，确保高压直流输电线路及其电缆附件安全可靠。 
+     
+   
+   ">
+    <meta name="citation_patent_application_number" content="CN:201510746373.8A">
+    <meta name="citation_pdf_url" content="https://patentimages.storage.googleapis.com/2f/59/80/dbc9f407e465a7/CN105255022B.pdf">
+    <meta name="citation_patent_number" content="CN:105255022:B">
+    <meta name="DC.date" content="2018-06-19" scheme="issue">
+    <meta name="DC.contributor" content="钟海杰" scheme="inventor">
+    <meta name="DC.contributor" content="王锦明" scheme="inventor">
+    <meta name="DC.contributor" content="黄洪" scheme="inventor">
+    <meta name="DC.contributor" content="高飞" scheme="inventor">
+    <meta name="DC.contributor" content="罗继辉" scheme="inventor">
+    <meta name="DC.contributor" content="徐明良" scheme="inventor">
+    <meta name="DC.contributor" content="CHANGYUAN ELECTRIC TECHNOLOGY Co Ltd" scheme="assignee">
+    <meta name="DC.relation" content="CN:103214747:A" scheme="references">
+    <meta name="DC.relation" content="CN:103289214:A" scheme="references">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:400,400italic,500,500italic,700">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Product+Sans">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700">
+
+    <style>
+      
+      #gb { position: absolute; top: 6px; left: auto; right: 0; width: auto; min-width: 135px !important; }   
+      body { transition: none; }
+    </style>
+    <script></script>
+
+    <script>
+      window.version = 'patent-search.search_20261106_RC00';
+
+      function sendFeedback() {
+        userfeedback.api.startFeedback({
+          'productId': '713680',
+          'bucket': 'patent-search-web',
+          'productVersion': window.version,
+        });
+      }
+
+      window.experiments = {};
+      window.experiments.patentCountries = "ae,ag,al,am,ao,ap,ar,at,au,aw,az,ba,bb,bd,be,bf,bg,bh,bj,bn,bo,br,bw,bx,by,bz,ca,cf,cg,ch,ci,cl,cm,cn,co,cr,cs,cu,cy,cz,dd,de,dj,dk,dm,do,dz,ea,ec,ee,eg,em,ep,es,fi,fr,ga,gb,gc,gd,ge,gh,gm,gn,gq,gr,gt,gw,hk,hn,hr,hu,ib,id,ie,il,in,ir,is,it,jo,jp,ke,kg,kh,km,kn,kp,kr,kw,kz,la,lc,li,lk,lr,ls,lt,lu,lv,ly,ma,mc,md,me,mg,mk,ml,mn,mo,mr,mt,mw,mx,my,mz,na,ne,ng,ni,nl,no,nz,oa,om,pa,pe,pg,ph,pl,pt,py,qa,ro,rs,ru,rw,sa,sc,sd,se,sg,si,sk,sl,sm,sn,st,su,sv,sy,sz,td,tg,th,tj,tm,tn,tr,tt,tw,tz,ua,ug,us,uy,uz,vc,ve,vn,wo,yu,za,zm,zw";
+      
+      
+      window.experiments.keywordWizard = true;
+      
+      
+      
+      window.experiments.definitions = true;
+      window.experiments.plogs = true;
+
+      window.Polymer = {
+        dom: 'shady',
+        lazyRegister: true,
+      };
+    </script>
+
+    <script src="//www.gstatic.com/patent-search/frontend/patent-search.search_20261106_RC00/scs/compiled_dir/webcomponentsjs/webcomponents-lite.min.js"></script>
+    <link rel="import" href="//www.gstatic.com/patent-search/frontend/patent-search.search_20261106_RC00/scs/compiled_dir/search-app-vulcanized.html">
+  </head>
+  <body unresolved>
+    
+    
+    <script></script>
+    <script src="//www.gstatic.com/patent-search/frontend/patent-search.search_20261106_RC00/scs/compiled_dir/search-app-vulcanized.js"></script>
+    <search-app>
+      
+      
+
+      <article class="result" itemscope itemtype="http://schema.org/ScholarlyArticle">
+  <h1 itemprop="pageTitle">CN105255022B - 用于高压直流电缆附件的半导电三元乙丙橡胶材料及制备方法 
+        - Google Patents</h1>
+  <span itemprop="title">用于高压直流电缆附件的半导电三元乙丙橡胶材料及制备方法 
+       </span>
+
+  <meta itemprop="type" content="patent">
+  <a href="https://patentimages.storage.googleapis.com/2f/59/80/dbc9f407e465a7/CN105255022B.pdf" itemprop="pdfLink">Download PDF</a>
+  <h2>Info</h2>
+
+  <dl>
+    <dt>Publication number</dt>
+    <dd itemprop="publicationNumber">CN105255022B</dd>
+    <meta itemprop="numberWithoutCodes" content="105255022">
+    <meta itemprop="kindCode" content="B">
+    <meta itemprop="publicationDescription" content="Granted patent for invention">
+    <span>CN105255022B</span>
+    <span>CN201510746373.8A</span>
+    <span>CN201510746373A</span>
+    <span>CN105255022B</span>
+    <span>CN 105255022 B</span>
+    <span>CN105255022 B</span>
+    <span>CN 105255022B</span>
+    <span>  </span>
+    <span> </span>
+    <span> </span>
+    <span>CN 201510746373 A</span>
+    <span>CN201510746373 A</span>
+    <span>CN 201510746373A</span>
+    <span>CN 105255022 B</span>
+    <span>CN105255022 B</span>
+    <span>CN 105255022B</span>
+
+    <dt>Authority</dt>
+    <dd itemprop="countryCode">CN</dd>
+    <dd itemprop="countryName">China</dd>
+
+    <dt>Prior art keywords</dt>
+    <dd itemprop="priorArtKeywords" repeat>parts</dd>
+    <dd itemprop="priorArtKeywords" repeat>ethylene propylene</dd>
+    <dd itemprop="priorArtKeywords" repeat>propylene diene</dd>
+    <dd itemprop="priorArtKeywords" repeat>rubber</dd>
+    <dd itemprop="priorArtKeywords" repeat>semiconductive</dd>
+
+    <dt>Prior art date</dt>
+    <dd><time itemprop="priorArtDate" datetime="2015-11-04">2015-11-04</time></dd>
+
+    <dt>Legal status (The legal status is an assumption and is not a legal conclusion. Google has not performed a legal analysis and makes no representation as to the accuracy of the status listed.)</dt>
+    <dd itemprop="legalStatusIfi" itemscope>
+      <span itemprop="status">Active</span>
+    </dd>
+  </dl>
+
+  <dt>Application number</dt>
+  <dd itemprop="applicationNumber">CN201510746373.8A</dd>
+
+  <dt>Other languages</dt>
+  <dd itemprop="otherLanguages" itemscope repeat>
+    <a href="/patent/CN105255022B/en">
+      <span itemprop="name">English</span> (<span itemprop="code">en</span>)
+    </a>
+  </dd>
+
+  <dt>Other versions</dt>
+  <dd itemprop="directAssociations" itemscope repeat>
+    <a href="/patent/CN105255022A/zh">
+      <span itemprop="publicationNumber">CN105255022A</span>
+      (<span itemprop="primaryLanguage">zh</span>
+    </a>
+  </dd>
+
+  <dt>Inventor</dt>
+  <dd itemprop="inventor" repeat>钟海杰</dd>
+  <dd itemprop="inventor" repeat>王锦明</dd>
+  <dd itemprop="inventor" repeat>黄洪</dd>
+  <dd itemprop="inventor" repeat>高飞</dd>
+  <dd itemprop="inventor" repeat>罗继辉</dd>
+  <dd itemprop="inventor" repeat>徐明良</dd>
+
+  <dt>Current Assignee (The listed assignees may be inaccurate. Google has not performed a legal analysis and makes no representation or warranty as to the accuracy of the list.)</dt>
+  <dd itemprop="assigneeCurrent" repeat>
+    CHANGYUAN ELECTRIC TECHNOLOGY Co Ltd
+  </dd>
+
+  <dt>Original Assignee</dt>
+  <dd itemprop="assigneeOriginal" repeat>CHANGYUAN ELECTRIC TECHNOLOGY Co Ltd</dd>
+
+  <dt>Priority date (The priority date is an assumption and is not a legal conclusion. Google has not performed a legal analysis and makes no representation as to the accuracy of the date listed.)</dt>
+  <dd><time itemprop="priorityDate" datetime="2015-11-04">2015-11-04</time></dd>
+
+  <dt>Filing date</dt>
+  <dd><time itemprop="filingDate" datetime="2015-11-04">2015-11-04</time></dd>
+
+  <dt>Publication date</dt>
+  <dd><time itemprop="publicationDate" datetime="2018-06-19">2018-06-19</time></dd>
+
+  
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2015-11-04">2015-11-04</time>
+    <span itemprop="title">Application filed by CHANGYUAN ELECTRIC TECHNOLOGY Co Ltd</span>
+    <span itemprop="type">filed</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    
+    <span itemprop="assigneeSearch">CHANGYUAN ELECTRIC TECHNOLOGY Co Ltd</span>
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2015-11-04">2015-11-04</time>
+    <span itemprop="title">Priority to CN201510746373.8A</span>
+    <span itemprop="type">priority</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    <span itemprop="documentId">patent/CN105255022B/zh</span>
+    
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2016-01-20">2016-01-20</time>
+    <span itemprop="title">Publication of CN105255022A</span>
+    <span itemprop="type">publication</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    <span itemprop="documentId">patent/CN105255022A/zh</span>
+    
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2018-06-19">2018-06-19</time>
+    <span itemprop="title">Application granted</span>
+    <span itemprop="type">granted</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    
+    
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2018-06-19">2018-06-19</time>
+    <span itemprop="title">Publication of CN105255022B</span>
+    <span itemprop="type">publication</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    <span itemprop="documentId">patent/CN105255022B/zh</span>
+    
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date">Status</time>
+    <span itemprop="title">Active</span>
+    <span itemprop="type">legal-status</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    <span itemprop="current" content="true" bool>Current</span>
+    
+    
+    
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2035-11-04">2035-11-04</time>
+    <span itemprop="title">Anticipated expiration</span>
+    <span itemprop="type">legal-status</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    
+    
+  </dd>
+
+  <h2>Links</h2>
+  <ul>
+    
+
+    <li itemprop="links" itemscope repeat>
+        <meta itemprop="id" content="espacenetLink">
+        <a href="https://worldwide.espacenet.com/publicationDetails/biblio?CC=CN&amp;NR=105255022B&amp;KC=B&amp;FT=D" itemprop="url" target="_blank"><span itemprop="text">Espacenet</span></a>
+      </li>
+      
+
+    
+
+    <li itemprop="links" itemscope repeat>
+      <meta itemprop="id" content="globalDossierLink">
+      <a href="https://globaldossier.uspto.gov/result/application/CN/201510746373/1" itemprop="url" target="_blank"><span itemprop="text">Global Dossier</span></a>
+    </li>
+
+    
+
+      
+
+      
+
+      
+      <li itemprop="links" itemscope repeat>
+        <meta itemprop="id" content="stackexchangeLink">
+        <a href="https://patents.stackexchange.com/questions/tagged/CN105255022B" itemprop="url"><span itemprop="text">Discuss</span></a>
+      </li>
+  </ul>
+
+  
+
+  
+
+  <section>
+    <h2>Classifications</h2>
+    <ul>
+      <li>
+        <ul itemprop="classifications" itemscope repeat>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C</span>&mdash;<span itemprop="Description">CHEMISTRY; METALLURGY</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08</span>&mdash;<span itemprop="Description">ORGANIC MACROMOLECULAR COMPOUNDS; THEIR PREPARATION OR CHEMICAL WORKING-UP; COMPOSITIONS BASED THEREON</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L</span>&mdash;<span itemprop="Description">COMPOSITIONS OF MACROMOLECULAR COMPOUNDS</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L23/00</span>&mdash;<span itemprop="Description">Compositions of homopolymers or copolymers of unsaturated aliphatic hydrocarbons having only one carbon-to-carbon double bond; Compositions of derivatives of such polymers</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L23/02</span>&mdash;<span itemprop="Description">Compositions of homopolymers or copolymers of unsaturated aliphatic hydrocarbons having only one carbon-to-carbon double bond; Compositions of derivatives of such polymers not modified by chemical after-treatment</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L23/16</span>&mdash;<span itemprop="Description">Ethylene-propylene or ethylene-propylene-diene copolymers</span>
+            <meta itemprop="Leaf" content="true"><meta itemprop="FirstCode" content="true"><meta itemprop="IsCPC" content="true">
+          </li>
+        </ul>
+      </li>
+      <li>
+        <ul itemprop="classifications" itemscope repeat>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C</span>&mdash;<span itemprop="Description">CHEMISTRY; METALLURGY</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08</span>&mdash;<span itemprop="Description">ORGANIC MACROMOLECULAR COMPOUNDS; THEIR PREPARATION OR CHEMICAL WORKING-UP; COMPOSITIONS BASED THEREON</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08K</span>&mdash;<span itemprop="Description">Use of inorganic or non-macromolecular organic substances as compounding ingredients</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08K2201/00</span>&mdash;<span itemprop="Description">Specific properties of additives</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08K2201/011</span>&mdash;<span itemprop="Description">Nanostructured additives</span>
+            <meta itemprop="Leaf" content="true"><meta itemprop="Additional" content="true"><meta itemprop="IsCPC" content="true">
+          </li>
+        </ul>
+      </li>
+      <li>
+        <ul itemprop="classifications" itemscope repeat>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C</span>&mdash;<span itemprop="Description">CHEMISTRY; METALLURGY</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08</span>&mdash;<span itemprop="Description">ORGANIC MACROMOLECULAR COMPOUNDS; THEIR PREPARATION OR CHEMICAL WORKING-UP; COMPOSITIONS BASED THEREON</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08K</span>&mdash;<span itemprop="Description">Use of inorganic or non-macromolecular organic substances as compounding ingredients</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08K2201/00</span>&mdash;<span itemprop="Description">Specific properties of additives</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08K2201/014</span>&mdash;<span itemprop="Description">Additives containing two or more different additives of the same subgroup in C08K</span>
+            <meta itemprop="Leaf" content="true"><meta itemprop="Additional" content="true"><meta itemprop="IsCPC" content="true">
+          </li>
+        </ul>
+      </li>
+      <li>
+        <ul itemprop="classifications" itemscope repeat>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C</span>&mdash;<span itemprop="Description">CHEMISTRY; METALLURGY</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08</span>&mdash;<span itemprop="Description">ORGANIC MACROMOLECULAR COMPOUNDS; THEIR PREPARATION OR CHEMICAL WORKING-UP; COMPOSITIONS BASED THEREON</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L</span>&mdash;<span itemprop="Description">COMPOSITIONS OF MACROMOLECULAR COMPOUNDS</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L2203/00</span>&mdash;<span itemprop="Description">Applications</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L2203/20</span>&mdash;<span itemprop="Description">Applications use in electrical or conductive gadgets</span>
+            <meta itemprop="Leaf" content="true"><meta itemprop="Additional" content="true"><meta itemprop="IsCPC" content="true">
+          </li>
+        </ul>
+      </li>
+      <li>
+        <ul itemprop="classifications" itemscope repeat>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C</span>&mdash;<span itemprop="Description">CHEMISTRY; METALLURGY</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08</span>&mdash;<span itemprop="Description">ORGANIC MACROMOLECULAR COMPOUNDS; THEIR PREPARATION OR CHEMICAL WORKING-UP; COMPOSITIONS BASED THEREON</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L</span>&mdash;<span itemprop="Description">COMPOSITIONS OF MACROMOLECULAR COMPOUNDS</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L2205/00</span>&mdash;<span itemprop="Description">Polymer mixtures characterised by other features</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L2205/03</span>&mdash;<span itemprop="Description">Polymer mixtures characterised by other features containing three or more polymers in a blend</span>
+            <meta itemprop="Leaf" content="true"><meta itemprop="Additional" content="true"><meta itemprop="IsCPC" content="true">
+          </li>
+        </ul>
+      </li>
+    </ul>
+  </section>
+
+  
+
+  
+
+  
+
+  <section>
+    <h2>Landscapes</h2>
+    <ul>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Chemical &amp; Material Sciences</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Health &amp; Medical Sciences</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Chemical Kinetics &amp; Catalysis</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Medicinal Chemistry</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Polymers &amp; Plastics</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Organic Chemistry</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Compositions Of Macromolecular Compounds</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Conductive Materials</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+    </ul>
+  </section>
+
+
+  <section itemprop="abstract" itemscope>
+    <h2>Abstract</h2>
+    
+    <div itemprop="content" html><abstract lang="ZH" load-source="patent-office" mxw-id="PA317893021">
+    <div class="abstract" num="0001">本发明提供了一种用于高压直流电缆附件的半导电三元乙丙橡胶材料及制备方法，该用于高压直流电缆附件的半导电三元乙丙橡胶材料，以三元乙丙橡胶为基料，加入导电填料、氧化剂、硫化剂、防老剂、操作油、其他橡胶以及纳米改性材料混炼硫化而成。本发明的有益效果是：本发明提出一种新型的用于高压直流电缆附件的半导电材料配方及其制备方案，通过在半导电材料如三元乙丙橡胶材料中添加纳米碳化硅和纳米石墨，采用纳米改性手段调控半导电三元乙丙橡胶的电导率，使使其材料性质发生改变，可在高压直流输电过程中将电导率控制在一个合理的范围，确保高压直流输电线路及其电缆附件安全可靠。</div>
+    </abstract>
+  </div>
+  </section>
+
+  <section itemprop="description" itemscope>
+    <h2>Description</h2>
+    
+    <div itemprop="content" html><div class="description" lang="ZH" load-source="patent-office" mxw-id="PDES355601078">
+    <invention-title id="title1" lang="ZH">用于高压直流电缆附件的半导电三元乙丙橡胶材料及制备
+方法</invention-title>
+    <technical-field>
+      <div class="description-paragraph" id="p0001" num="0001">技术领域</div>
+      <div class="description-paragraph" id="p0002" num="0002">本发明涉及半导电材料，尤其涉及用于高压直流电缆附件的半导电三元乙丙橡胶材料及制备方法。</div>
+    </technical-field>
+    <background-art>
+      <div class="description-paragraph" id="p0003" num="0003">背景技术</div>
+      <div class="description-paragraph" id="p0004" num="0004">高压直流输电具有线路损耗小、传输容量大、运行稳定性高等优点，主要用于远距离大容量输电、远距离海底电缆或大城市地下电缆送电、配电网络等方面，目前越来越受国内重视。但相比于较成熟的高压交流输电，高压直流输电的应用受电缆附件技术发展水平限制。</div>
+      <div class="description-paragraph" id="p0005" num="0005">高压输电电缆附件中用的半导电橡胶材料在高电压环境应用时，能优化电场分布，缓和高压部位电场场强集中的现象，降低运行故障概率，是电缆及其附件在高压输电过程中的作为均化电缆附件电场的关键部件，其能恰当地改善金属屏蔽(或护套)断开处和线芯接续处的电场，使得电缆附件的场强均匀合理分布,从而可大大减少金属屏蔽层附近的电场集中，防止电缆附件被击穿，因此其性能能否达到要求至关重要,这关系到电缆附件的实际使用效果。</div>
+      <div class="description-paragraph" id="p0006" num="0006">目前高压交流电缆附件的半导电材料主要采用硅橡胶材料和三元乙丙橡胶材料。传统的电缆附件在交流电场下，其电场分布主要取决于橡胶介质的介电常数，而介电常数随温度、电场以及频率变化很小，但是在直流电场下，其电场分布主要取决于材料的电导率，且电导率随温度、电场的变化非常明显，有时能达几个数量级的差异。而电缆附件的半导电材料的电导率变化将大大削弱其均化电场分布的作用，导致电缆附件的电场分布显著改变，使绝缘层外径处的电场强度大大超过设计允许的正常工作场强，导致电缆附件在使用过程中被击穿。因此，在高压直流电缆附件的研制过程中，如何减小半导电材料的电导率受温度、电场的影响，使其电导特性不出现大幅的呈数量级的跃变成为高压直流输电安全稳定的关键要素。</div>
+      <div class="description-paragraph" id="p0007" num="0007">专利1，CN102942792A一种移动式电缆用半导电硅橡胶屏蔽材料及其制备方法；专利2，CN102504540A一种高介电常数硅橡胶及其制备方法。</div>
+      <div class="description-paragraph" id="p0008" num="0008">目前应用于电缆附件的半导电材料主要采用硅橡胶和三元乙丙橡胶注压成型，如应力锥、应力管等，且主要用于高压交流输电系统中。随着近年国内开始应用高压直流输电，由于直流输电与交流输电对附件材料属性的要求不同，导致许多在高压交流输电系统中能良好应用的附件不适合高压直流输电系统。</div>
+      <div class="description-paragraph" id="p0009" num="0009">专利1所述的专利指的是一种移动式电缆用半导电硅橡胶屏蔽材料及其制备方法，主要基于硅橡胶塑性高、柔软度好，做为半导电屏蔽材料的基体材料，可避免因导电炭黑结构性强而导致胶片变硬的弊端，从而使得半导电屏蔽材料具有良好的生产加工性能等方面因素考虑。</div>
+      <div class="description-paragraph" id="p0010" num="0010">专利2所述的是一种高介电常数硅橡胶及其制备方法，从高压直流输电和高压交流输电对材料的属性要求来看，其制备的材料主要关注改善材料的介电常数用于均化高压交流输电的电场，而对于直流输电对材料电导率的要求，其制备方案明显不实用。</div>
+      <div class="description-paragraph" id="p0011" num="0011">综上，若将现有的半导电材料用于高压直流输电系统，由于温度、电场导致材料的电导率发生变化，影响直流高压电缆附件电场均布能力。</div>
+      <div class="description-paragraph" id="p0012" num="0012">高压直流输电主要用于远距离大容量输电、电力系统联网、远距离海底电缆或大城市地下电缆送电、配电网络的直流输电等方面，由于输电线路损耗小，输电距离不受限制，传输容量大、可实现电网非同步互联等优点，将会在输电网得到越来越广泛的应用。直流输电与交流输电相互配合，构成现代电力传输系统。</div>
+      <div class="description-paragraph" id="p0013" num="0013">高压直流电缆附件是高压直流输电过程中不可或缺的关键元件，其技术发展水平直接影响高压直流输电的安全和稳定性。然而，高压直流输电一直未得到推广使用，这是因为在直流高电压下，直流电缆附件的电场问题比较复杂，电缆绝缘层中极易积累空间电荷，导致绝缘层局部电场畸变，达到正常工作场强的7～8倍，可能导致绝缘的击穿，因此需采用半导电橡胶材料制成特定的形状如应力锥、应力管等对电缆附件的电场进行均化。但是在直流电场下，其电场分布主要取决于材料的电导率，且电导率随温度、电场的变化非常明显，有时能达几个数量级的差异，而材料电导率的变化会影响应力锥和应力管均化电场的能力，导致均化电场的效果受到影响。因此，若在高压直流输电系统中电缆附件的半导电材料依然采用交流高压输电用的材料，会导致其均化电场能力变差，且随着使用时间延长和环境温度升高，易出现电缆附件击穿现象。</div>
+    </background-art>
+    <disclosure>
+      <div class="description-paragraph" id="p0014" num="0014">发明内容</div>
+      <div class="description-paragraph" id="p0015" num="0015">为了解决现有技术中的问题，本发明提供了一种用于高压直流电缆附件的半导电三元乙丙橡胶材料，采用纳米改性手段调控半导电三元乙丙橡胶的电导率，使其材料性质发生改变，可在高压直流输电过程中将电导率控制在一个合理的范围。</div>
+      <div class="description-paragraph" id="p0016" num="0016">本发明提供了一种用于高压直流电缆附件的半导电三元乙丙橡胶材料，以三元乙丙橡胶为基料，加入导电填料、氧化剂、硫化剂、防老剂、操作油、其他橡胶以及纳米改性材料混炼硫化而成；半导电三元乙丙橡胶材料具体的材料配比以重量份进行计量，配比如下：三元乙丙橡胶基料120份，导电填料80～100份，氧化剂5～10份，硫化剂1～5份，操作油为10～20份，其他橡胶为1～5份，纳米改性材料为15～30份，所述防老剂为1至5份。</div>
+      <div class="description-paragraph" id="p0017" num="0017">作为本发明的进一步改进，所述纳米改性材料为纳米碳化硅、纳米石墨的一种或两种。</div>
+      <div class="description-paragraph" id="p0018" num="0018">作为本发明的进一步改进，所述导电填料为乙炔炭黑、碳纤维、超导电炭黑中的一种或几种，所述氧化剂为氧化镁和氧化锌中的一种，所述硫化剂为DCP硫化剂，所选防老剂为防老剂NBC，所述操作油选择环烷基油。</div>
+      <div class="description-paragraph" id="p0019" num="0019">作为本发明的进一步改进，所述环烷基油的相对密度为0.7～1.0，分子量为550～750，粘度比重常数为0.75～0.85。</div>
+      <div class="description-paragraph" id="p0020" num="0020">作为本发明的进一步改进，三元乙丙橡胶100份，乙炔炭黑100份，氧化锌6份，DCP硫化剂1份，防老剂NBC3份，环烷基油20份，气相法白炭黑20份，纳米碳化硅20份，纳米石墨5份，其他橡胶2份。</div>
+      <div class="description-paragraph" id="p0021" num="0021">作为本发明的进一步改进，三元乙丙橡胶110份，乙炔炭黑90份，氧化镁6份，DCP硫化剂1份，防老剂NBC3份，环烷基油20份，气相法白炭黑20份，纳米碳化硅15份，纳米石墨10份，其他橡胶2份。</div>
+      <div class="description-paragraph" id="p0022" num="0022">作为本发明的进一步改进，三元乙丙橡胶120份，乙炔炭黑80份，氧化镁6份，DCP硫化剂1份，防老剂NBC3份，环烷基油20份，气相法白炭黑20份，纳米碳化硅10份，纳米石墨15份，其他橡胶2份。</div>
+      <div class="description-paragraph" id="p0023" num="0023">作为本发明的进一步改进，所述其他橡胶为天然橡胶或丁腈橡胶中的一种。</div>
+      <div class="description-paragraph" id="p0024" num="0024">本发明还提供了一种半导电三元乙丙橡胶材料的制备方法，包括如下步骤：</div>
+      <div class="description-paragraph" id="p0025" num="0025">(1)按所述半导电三元乙丙橡胶材料的配方选择材料和比重备用；</div>
+      <div class="description-paragraph" id="p0026" num="0026">(2)将三元乙丙橡胶基料与导电填料、纳米改性材料、氧化剂、防老剂、操作油、其他橡胶等材料放入混料罐进行均匀混合，混合均匀后并采用共混法在密炼机中混炼成半导电三元乙丙橡胶母胶，密炼机混炼要求温度不高于45℃，转速不低于80rad/m；</div>
+      <div class="description-paragraph" id="p0027" num="0027">(3)混炼后的半导电三元乙丙橡胶母胶经停放，停放时间不少于24小时，然后在室温下进行返炼，要求室温不高于35℃，返炼采用开炼机，需通循环水冷却，避免发生先期硫化，待胶料变软，表面光滑平整后即可；</div>
+      <div class="description-paragraph" id="p0028" num="0028">(4)开炼完成后加入的硫化剂进行硫化操作，在硫化机的模具中硫化得到硫化后的半导电三元乙丙橡胶材料，要求硫化机的温度150℃～180℃，硫化时间不少于15分钟，硫化期间模腔压力5～10MPa。</div>
+      <div class="description-paragraph" id="p0029" num="0029">本发明还提供了一种高压直流电缆附件，该高压直流电缆附件的半导电材料采用所述的半导电三元乙丙橡胶材料。</div>
+      <div class="description-paragraph" id="p0030" num="0030">本发明的有益效果是：本发明提出一种新型的用于高压直流电缆附件的半导电材料配方及其制备方案，通过在半导电材料如三元乙丙橡胶材料中添加纳米碳化硅和纳米石墨，使其材料性质发生改变，可在高压直流输电过程中将电导率控制在一个合理的范围，确保高压直流输电线路及其电缆附件安全可靠。</div>
+    </disclosure>
+    <description-of-drawings>
+      <div class="description-paragraph" id="p0031" num="0031">附图说明</div>
+      <div class="description-paragraph" id="p0032" num="0032">图1是本发明第一个实施例的半导电三元乙丙橡胶电导特性曲线图。</div>
+      <div class="description-paragraph" id="p0033" num="0033">图2是本发明第二个实施例的半导电三元乙丙橡胶电导特性曲线图。</div>
+      <div class="description-paragraph" id="p0034" num="0034">图3是本发明第三个实施例的半导电三元乙丙橡胶电导特性曲线图。</div>
+    </description-of-drawings>
+    <mode-for-invention>
+      <div class="description-paragraph" id="p0035" num="0035">具体实施方式</div>
+      <div class="description-paragraph" id="p0036" num="0036">本发明公开了一种用于高压直流电缆附件的半导电三元乙丙橡胶材料，以三元乙丙橡胶为基料，加入导电填料、氧化剂、硫化剂、防老剂、操作油、其他橡胶以及纳米改性材料混炼硫化而成；半导电三元乙丙橡胶材料具体的材料配比以重量份进行计量，配比如下：三元乙丙橡胶基料120份，导电填料80～100份，氧化剂5～10份，硫化剂1～5份，操作油为10～20份，其他橡胶为1～5份，纳米改性材料为15～30份，所述防老剂为1至5份。</div>
+      <div class="description-paragraph" id="p0037" num="0037">所述纳米改性材料为纳米碳化硅、纳米石墨的一种或两种。</div>
+      <div class="description-paragraph" id="p0038" num="0038">所述导电填料为乙炔炭黑、碳纤维、超导电炭黑中的一种或几种，所述氧化剂为氧化镁和氧化锌中的一种，所述硫化剂为DCP硫化剂，所选防老剂为防老剂NBC，所述操作油选择环烷基油。</div>
+      <div class="description-paragraph" id="p0039" num="0039">所述环烷基油的相对密度为0.7～1.0，分子量为550～750，粘度比重常数为0.75～0.85。</div>
+      <div class="description-paragraph" id="p0040" num="0040">作为本发明的第一个实施例，三元乙丙橡胶100份，乙炔炭黑100份，氧化锌6份，DCP硫化剂1份，防老剂NBC3份，环烷基油20份，气相法白炭黑20份，纳米碳化硅20份，纳米石墨5份，其他橡胶2份。</div>
+      <div class="description-paragraph" id="p0041" num="0041">作为本发明的第二个实施例，三元乙丙橡胶110份，乙炔炭黑90份，氧化镁6份，DCP硫化剂1份，防老剂NBC3份，环烷基油20份，气相法白炭黑20份，纳米碳化硅15份，纳米石墨10份，其他橡胶2份。</div>
+      <div class="description-paragraph" id="p0042" num="0042">作为本发明的第三个实施例，三元乙丙橡胶120份，乙炔炭黑80份，氧化镁6份，DCP硫化剂1份，防老剂NBC3份，环烷基油20份，气相法白炭黑20份，纳米碳化硅10份，纳米石墨15份，其他橡胶2份。</div>
+      <div class="description-paragraph" id="p0043" num="0043">所述其他橡胶为天然橡胶或丁腈橡胶中的一种。</div>
+      <div class="description-paragraph" id="p0044" num="0044">以上的数据均为质量份。</div>
+      <div class="description-paragraph" id="p0045" num="0045">本发明还公开了一种半导电三元乙丙橡胶材料的制备方法，包括如下步骤：</div>
+      <div class="description-paragraph" id="p0046" num="0046">(1)按本发明所述半导电三元乙丙橡胶材料的配方选择材料和比重备用；</div>
+      <div class="description-paragraph" id="p0047" num="0047">(2)将三元乙丙橡胶基料与导电填料、纳米改性材料、氧化剂、防老剂、操作油、其他橡胶等材料放入混料罐进行均匀混合，混合均匀后并采用共混法在密炼机中混炼成半导电三元乙丙橡胶母胶，密炼机混炼要求温度不高于45℃，转速不低于80rad/m；</div>
+      <div class="description-paragraph" id="p0048" num="0048">(3)混炼后的半导电三元乙丙橡胶母胶经停放，停放时间不少于24小时，然后在室温下进行返炼，要求室温不高于35℃，返炼采用开炼机，需通循环水冷却，避免发生先期硫化，待胶料变软，表面光滑平整后即可；</div>
+      <div class="description-paragraph" id="p0049" num="0049">(4)开炼完成后加入的硫化剂进行硫化操作，在硫化机的模具中硫化得到硫化后的半导电三元乙丙橡胶材料，要求硫化机的温度150℃～180℃，硫化时间不少于15分钟，硫化期间模腔压力5～10MPa。</div>
+      <div class="description-paragraph" id="p0050" num="0050">验证本发明的三元乙丙橡胶的电导特性，采用电极法试验方案分别测试其单层介质的电导电流，通过电导电流得到其电导率在不同温度下电场关系变化关系。</div>
+      <div class="description-paragraph" id="p0051" num="0051">本发明还公开了一种高压直流电缆附件，该高压直流电缆附件的半导电材料采用本发明所述的半导电三元乙丙橡胶材料。</div>
+      <div class="description-paragraph" id="p0052" num="0052">测得应力锥半导电三元乙丙橡胶的电导特性与温度和场强关系如下图1～图3所示。</div>
+      <div class="description-paragraph" id="p0053" num="0053">图1至图3半导电三元乙丙橡胶电导特性曲线可以看出，第一个实施例在30℃、20KV电场强度下电导率为2.845×10<sup>-4</sup>s/m，80℃、20KV电场强度下电导率为7.55×10<sup>-4</sup>s/m。第二个实施例在30℃、20KV电场强度下电导率为4.691×10<sup>-4</sup>s/m，80℃、20KV电场强度下电导率为1.024×10<sup>-3</sup>s/m。第三个实施例在30℃、20KV电场强度下电导率为3.941×10<sup>-4</sup>s/m，80℃、20KV电场强度下电导率为9.499×10<sup>-4</sup>s/m。</div>
+      <div class="description-paragraph" id="p0054" num="0054">综上，在温度升高的情况下，材料的电导率未出现数量级的跃变。因此，高压直流输电用的电缆附件可通过以上纳米改性手段调控电缆附件半导电橡胶电导率，降低温度所引起不同材料电导率变化的差异，实现应力锥在高压直流输电工况下对电缆接头附近电场的良好均化。</div>
+      <div class="description-paragraph" id="p0055" num="0055">根据本发明所述的材料配方制备的产品目前分别在在30°～80°工况下进行高压直流输电试验，可验证配备的半导电三元乙丙的电导特性通过纳米改性手段得到良好优化，其在不同温度和场强工况下，电导率呈线性变化趋势，且未出现较大程度跃变。</div>
+      <div class="description-paragraph" id="p0056" num="0056">本发明提出一种新型的用于高压直流电缆附件的半导电材料配方及其制备方案，通过在半导电材料如三元乙丙橡胶材料中添加纳米碳化硅和纳米石墨，使其材料性质发生改变，可在高压直流输电过程中将电导率控制在一个合理的范围，确保高压直流输电线路及其电缆附件安全可靠。</div>
+      <div class="description-paragraph" id="p0057" num="0057">以上内容是结合具体的优选实施方式对本发明所作的进一步详细说明，不能认定本发明的具体实施只局限于这些说明。对于本发明所属技术领域的普通技术人员来说，在不脱离本发明构思的前提下，还可以做出若干简单推演或替换，都应当视为属于本发明的保护范围。</div>
+    </mode-for-invention>
+  </div>
+  </div>
+  </section>
+
+  <section itemprop="claims" itemscope>
+    <h2>Claims (<span itemprop="count">7</span>)</h2>
+    
+    <div itemprop="content" html><div class="claims" lang="ZH" load-source="patent-office" mxw-id="PCLM351087497">
+    <div class="claim"> <div class="claim" id="zh-cl0001" num="0001">
+      <div class="claim-text">1.一种用于高压直流电缆附件的半导电三元乙丙橡胶材料，其特征在于，以三元乙丙橡胶为基料，加入导电填料、氧化剂、硫化剂、防老剂、操作油、其他橡胶以及纳米改性材料混炼硫化而成；半导电三元乙丙橡胶材料具体的材料配比以重量份进行计量，配比如下：三元乙丙橡胶基料120份，导电填料80~100份，氧化剂5~10份，硫化剂1~5份，操作油为10~20份，其他橡胶为1~5份，纳米改性材料为15~30份，所述防老剂为1至5份；</div>
+      <div class="claim-text">所述纳米改性材料为纳米碳化硅、纳米石墨的一种或两种；</div>
+      <div class="claim-text">所述导电填料为乙炔炭黑、碳纤维、超导电炭黑中的一种或几种，所述氧化剂为氧化镁和氧化锌中的一种，所述硫化剂为DCP硫化剂，所选防老剂为防老剂NBC，所述操作油选择环烷基油；</div>
+      <div class="claim-text">所述环烷基油的相对密度为0.7~1.0，分子量为550~750，粘度比重常数为0.75 ~0.85。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0002" num="0002">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </div>
+      <div class="claim-text">2.根据权利要求1所述的半导电三元乙丙橡胶材料，其特征在于，</div>
+      <div class="claim-text">三元乙丙橡胶100份，乙炔炭黑100份，氧化锌6份，DCP硫化剂1份，防老剂NBC3份，环烷基油20份，气相法白炭黑20份，纳米碳化硅20份，纳米石墨5份，其他橡胶2份。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0003" num="0003">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </div>
+      <div class="claim-text">3.根据权利要求1所述的半导电三元乙丙橡胶材料，其特征在于，三元乙丙橡胶110份，乙炔炭黑90份，氧化镁6份，DCP硫化剂1份，防老剂NBC3份，环烷基油20份，气相法白炭黑20份，纳米碳化硅15份，纳米石墨10份，其他橡胶2份。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0004" num="0004">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </div>
+      <div class="claim-text">4.根据权利要求1所述的半导电三元乙丙橡胶材料，其特征在于，三元乙丙橡胶120份，乙炔炭黑80份，氧化镁6份，DCP硫化剂1份，防老剂NBC3份，环烷基油20份，气相法白炭黑20份，纳米碳化硅10份，纳米石墨15份，其他橡胶2份。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0005" num="0005">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+        <claim-ref idref="zh-cl0002"> </claim-ref>
+        <claim-ref idref="zh-cl0003"> </claim-ref>
+        <claim-ref idref="zh-cl0004"> </claim-ref>
+      </div>
+      <div class="claim-text">5.根据权利要求1至4任一项所述的半导电三元乙丙橡胶材料，其特征在于，所述其他橡胶为天然橡胶或丁腈橡胶中的一种。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0006" num="0006">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+        <claim-ref idref="zh-cl0002"> </claim-ref>
+        <claim-ref idref="zh-cl0003"> </claim-ref>
+        <claim-ref idref="zh-cl0004"> </claim-ref>
+        <claim-ref idref="zh-cl0005"> </claim-ref>
+      </div>
+      <div class="claim-text">6.一种权利要求1至5任一项所述半导电三元乙丙橡胶材料的制备方法，其特征在于，包括如下步骤：</div>
+      <div class="claim-text">（1）按权利要求1至5中任一项所述半导电三元乙丙橡胶材料的配方选择材料和比重备用；</div>
+      <div class="claim-text">（2）将三元乙丙橡胶基料与导电填料、纳米改性材料、氧化剂、防老剂、操作油、其他橡胶材料放入混料罐进行均匀混合，混合均匀后并采用共混法在密炼机中混炼成半导电三元乙丙橡胶母胶，密炼机混炼要求温度不高于45℃，转速不低于80 rad/m；</div>
+      <div class="claim-text">（3）混炼后的半导电三元乙丙橡胶母胶经停放，停放时间不少于24小时，然后在室温下进行返炼，要求室温不高于35℃，返炼采用开炼机，需通循环水冷却，避免发生先期硫化，待胶料变软，表面光滑平整后即可；</div>
+      <div class="claim-text">（4）开炼完成后加入的硫化剂进行硫化操作，在硫化机的模具中硫化得到硫化后的半导电三元乙丙橡胶材料，要求硫化机的温度150℃~180℃，硫化时间不少于15分钟，硫化期间模腔压力5~10MPa。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0007" num="0007">
+      <div class="claim-text">7.一种高压直流电缆附件，其特征在于，该高压直流电缆附件的半导电材料采用权利要求1至5任一项所述的半导电三元乙丙橡胶材料。</div>
+    </div>
+  </div> </div>
+  </div>
+  </section>
+
+  <section itemprop="application" itemscope>
+
+    <section itemprop="metadata" itemscope>
+      <span itemprop="applicationNumber">CN201510746373.8A</span>
+      <span itemprop="priorityDate">2015-11-04</span>
+      <span itemprop="filingDate">2015-11-04</span>
+      <span itemprop="title">用于高压直流电缆附件的半导电三元乙丙橡胶材料及制备方法 
+       </span>
+      <span itemprop="ifiStatus">Active</span>
+      
+      <a href="/patent/CN105255022B/zh">
+        <span itemprop="representativePublication">CN105255022B</span>
+        (<span itemprop="primaryLanguage">zh</span>)
+      </a>
+    </section>
+
+    <h2>Priority Applications (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Application Number</th>
+          <th>Priority Date</th>
+          <th>Filing Date</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="priorityApps" itemscope repeat>
+          <td>
+            <span itemprop="applicationNumber">CN201510746373.8A</span>
+            
+            <a href="/patent/CN105255022B/zh">
+              <span itemprop="representativePublication">CN105255022B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="priorityDate">2015-11-04</td>
+          <td itemprop="filingDate">2015-11-04</td>
+          <td itemprop="title">用于高压直流电缆附件的半导电三元乙丙橡胶材料及制备方法 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Applications Claiming Priority (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Application Number</th>
+          <th>Priority Date</th>
+          <th>Filing Date</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="appsClaimingPriority" itemscope repeat>
+          <td>
+            <span itemprop="applicationNumber">CN201510746373.8A</span>
+            <a href="/patent/CN105255022B/zh">
+              <span itemprop="representativePublication">CN105255022B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="priorityDate">2015-11-04</td>
+          <td itemprop="filingDate">2015-11-04</td>
+          <td itemprop="title">用于高压直流电缆附件的半导电三元乙丙橡胶材料及制备方法 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+
+    
+
+    <h2>Publications (2)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Publication Number</th>
+          <th>Publication Date</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="pubs" itemscope repeat>
+          <td>
+            <span itemprop="publicationNumber">CN105255022A</span>
+            
+            <a href="/patent/CN105255022A/zh">
+              CN105255022A
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="publicationDate">2016-01-20</td>
+        </tr>
+        <tr itemprop="pubs" itemscope repeat>
+          <td>
+            <span itemprop="publicationNumber">CN105255022B</span>
+            
+            <span itemprop="thisPatent">true</span>
+            <a href="/patent/CN105255022B/zh">
+              CN105255022B
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="publicationDate">2018-06-19</td>
+        </tr>
+      </tbody>
+    </table>
+
+  </section>
+
+  <section itemprop="family" itemscope>
+    <h1>Family</h1>
+    <h2>ID=55094989</h2>
+
+    <h2>Family Applications (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Application Number</th>
+          <th>Title</th>
+          <th>Priority Date</th>
+          <th>Filing Date</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="applications" itemscope repeat>
+          <td>
+            <span itemprop="applicationNumber">CN201510746373.8A</span>
+            <span itemprop="ifiStatus">Active</span>
+            
+            <a href="/patent/CN105255022B/zh">
+              <span itemprop="representativePublication">CN105255022B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="priorityDate">2015-11-04</td>
+          <td itemprop="filingDate">2015-11-04</td>
+          <td itemprop="title">用于高压直流电缆附件的半导电三元乙丙橡胶材料及制备方法 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+
+    
+
+    <h2>Country Status (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Country</th>
+          <th>Link</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="countryStatus" itemscope repeat>
+          <td>
+            <span itemprop="countryCode">CN</span>
+            (<span itemprop="num">1</span>)
+            <meta itemprop="thisCountry" content="true">
+          </td>
+          <td>
+            <a href="/patent/CN105255022B/zh">
+              <span itemprop="representativePublication">CN105255022B</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+
+    <h2>Families Citing this family (4)</h2>
+    <table>
+      <caption>* Cited by examiner, † Cited by third party</caption>
+      <thead>
+        <tr>
+          <th>Publication number</th>
+          <th>Priority date</th>
+          <th>Publication date</th>
+          <th>Assignee</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="forwardReferencesFamily" itemscope repeat>
+          <td>
+            <a href="/patent/CN107622836A/zh">
+              <span itemprop="publicationNumber">CN107622836A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2017-08-23</td>
+          <td itemprop="publicationDate">2018-01-23</td>
+          <td><span itemprop="assigneeOriginal">天津大学</span></td>
+          <td itemprop="title">高压直流电缆附件绝缘界面电荷抑制材料及抑制方法 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesFamily" itemscope repeat>
+          <td>
+            <a href="/patent/CN107945969A/zh">
+              <span itemprop="publicationNumber">CN107945969A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2017-12-26</td>
+          <td itemprop="publicationDate">2018-04-20</td>
+          <td><span itemprop="assigneeOriginal">无锡市明珠电缆有限公司</span></td>
+          <td itemprop="title">一种轨道交通直流牵引组合柔性软电缆及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesFamily" itemscope repeat>
+          <td>
+            <a href="/patent/CN111793159B/zh">
+              <span itemprop="publicationNumber">CN111793159B</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2020-01-16</td>
+          <td itemprop="publicationDate">2021-04-06</td>
+          <td><span itemprop="assigneeOriginal">深圳市沃尔电力技术有限公司</span></td>
+          <td itemprop="title">高压绝缘直流电缆附件材料生产方法及其加工设备 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesFamily" itemscope repeat>
+          <td>
+            <a href="/patent/CN112574517A/zh">
+              <span itemprop="publicationNumber">CN112574517A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2020-11-25</td>
+          <td itemprop="publicationDate">2021-03-30</td>
+          <td><span itemprop="assigneeOriginal">长缆电工科技股份有限公司</span></td>
+          <td itemprop="title">一种电缆附件用半导电材料及其制备方法 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Citations (2)</h2>
+    <table>
+      <caption>* Cited by examiner, † Cited by third party</caption>
+      <thead>
+        <tr>
+          <th>Publication number</th>
+          <th>Priority date</th>
+          <th>Publication date</th>
+          <th>Assignee</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="backwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN103214747A/zh">
+              <span itemprop="publicationNumber">CN103214747A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2013-05-13</td>
+          <td itemprop="publicationDate">2013-07-24</td>
+          <td>
+            <span itemprop="assigneeOriginal">哈尔滨理工大学</span>
+          </td>
+          <td itemprop="title">一种三元乙丙橡胶基电导非线性绝缘材料 
+       </td>
+        </tr>
+        <tr itemprop="backwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN103289214A/zh">
+              <span itemprop="publicationNumber">CN103289214A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2013-06-27</td>
+          <td itemprop="publicationDate">2013-09-11</td>
+          <td>
+            <span itemprop="assigneeOriginal">上海三原电缆附件有限公司</span>
+          </td>
+          <td itemprop="title">高压直流电缆附件用三元乙丙橡胶绝缘材料及其制备方法 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+
+    <ul>
+      <li itemprop="applicationsByYear" itemscope repeat>
+        <span itemprop="year">2015</span>
+        <ul>
+          <li itemprop="application" itemscope repeat>
+            <span itemprop="filingDate">2015-11-04</span>
+            <span itemprop="countryCode">CN</span>
+            <span itemprop="applicationNumber">CN201510746373.8A</span>
+            <a href="/patent/CN105255022B/zh"><span itemprop="documentId">patent/CN105255022B/zh</span></a>
+            <span itemprop="legalStatusCat">active</span>
+            <span itemprop="legalStatus">Active</span>
+            <span itemprop="thisApp" content="true" bool></span>
+          </li>
+        </ul>
+      </li>
+    </ul>
+
+    </section>
+
+  <section>
+    <h2>Patent Citations (2)</h2>
+    <table>
+      <caption>* Cited by examiner, † Cited by third party</caption>
+      <thead>
+        <tr>
+          <th>Publication number</th>
+          <th>Priority date</th>
+          <th>Publication date</th>
+          <th>Assignee</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="backwardReferences" itemscope repeat>
+          <td>
+            <a href="/patent/CN103214747A/zh">
+              <span itemprop="publicationNumber">CN103214747A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2013-05-13</td>
+          <td itemprop="publicationDate">2013-07-24</td>
+          <td><span itemprop="assigneeOriginal">哈尔滨理工大学</span></td>
+          <td itemprop="title">一种三元乙丙橡胶基电导非线性绝缘材料 
+       </td>
+        </tr>
+        <tr itemprop="backwardReferences" itemscope repeat>
+          <td>
+            <a href="/patent/CN103289214A/zh">
+              <span itemprop="publicationNumber">CN103289214A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2013-06-27</td>
+          <td itemprop="publicationDate">2013-09-11</td>
+          <td><span itemprop="assigneeOriginal">上海三原电缆附件有限公司</span></td>
+          <td itemprop="title">高压直流电缆附件用三元乙丙橡胶绝缘材料及其制备方法 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  
+
+  
+
+  <section>
+    <h2>Also Published As</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Publication number</th>
+          <th>Publication date</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="docdbFamily" itemscope repeat>
+          <td>
+            <a href="/patent/CN105255022A/zh">
+              <span itemprop="publicationNumber">CN105255022A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="publicationDate">2016-01-20</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Similar Documents</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Publication</th>
+          <th>Publication Date</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN103259239B/zh">
+                <span itemprop="publicationNumber">CN103259239B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2016-03-30">2016-03-30</time>
+            
+            
+          </td>
+          <td itemprop="title">一种塑料绝缘高压直流电缆终端用应力控制体 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN115322472B/zh">
+                <span itemprop="publicationNumber">CN115322472B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2023-09-12">2023-09-12</time>
+            
+            
+          </td>
+          <td itemprop="title">基于复配树脂的半导电屏蔽料及其制备方法和应用 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN101619148A/zh">
+                <span itemprop="publicationNumber">CN101619148A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2010-01-06">2010-01-06</time>
+            
+            
+          </td>
+          <td itemprop="title">线缆用复合绝缘料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN107266863B/zh">
+                <span itemprop="publicationNumber">CN107266863B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2020-02-18">2020-02-18</time>
+            
+            
+          </td>
+          <td itemprop="title">非线性电导率环氧树脂复合绝缘材料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN109265791B/zh">
+                <span itemprop="publicationNumber">CN109265791B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2020-07-10">2020-07-10</time>
+            
+            
+          </td>
+          <td itemprop="title">一种高压直流电缆绝缘材料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN105255022A/zh">
+                <span itemprop="publicationNumber">CN105255022A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2016-01-20">2016-01-20</time>
+            
+            
+          </td>
+          <td itemprop="title">用于高压直流电缆附件的半导电三元乙丙橡胶材料及制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN114031945A/zh">
+                <span itemprop="publicationNumber">CN114031945A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2022-02-11">2022-02-11</time>
+            
+            
+          </td>
+          <td itemprop="title">一种具有良好憎水性及阻燃性的硅橡胶材料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN111363229A/zh">
+                <span itemprop="publicationNumber">CN111363229A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2020-07-03">2020-07-03</time>
+            
+            
+          </td>
+          <td itemprop="title">一种高压橡皮电缆绝缘半导电屏蔽料 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN108299830B/zh">
+                <span itemprop="publicationNumber">CN108299830B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2021-02-23">2021-02-23</time>
+            
+            
+          </td>
+          <td itemprop="title">硅橡胶基柔性石墨烯发热膜及其制备方法、发热器件和应用 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            
+            <meta itemprop="isScholar" content="true">
+              <meta itemprop="scholarID" content="9433350381474304214">
+              <a href="/scholar/9433350381474304214"><span itemprop="scholarAuthors">Gill et al.</span></a>
+            
+          </td>
+          <td>
+            
+            <time itemprop="publicationDate" datetime="2022">2022</time>
+            
+          </td>
+          <td itemprop="title">A novel two-step melt blending method to prepare nano-silanized-silica reinforced crosslinked polyethylene (XLPE) nanocomposites</td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN110770990A/zh">
+                <span itemprop="publicationNumber">CN110770990A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2020-02-07">2020-02-07</time>
+            
+            
+          </td>
+          <td itemprop="title">高压直流输电线缆的线缆附件 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            
+            <meta itemprop="isScholar" content="true">
+              <meta itemprop="scholarID" content="7523304543696648891">
+              <a href="/scholar/7523304543696648891"><span itemprop="scholarAuthors">Xin et al.</span></a>
+            
+          </td>
+          <td>
+            
+            <time itemprop="publicationDate" datetime="2020">2020</time>
+            
+          </td>
+          <td itemprop="title">Simulation calculation of thermal stress distribution of composite interface in operation of high voltage cable joint under electro-thermal coupling.</td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN108766622A/zh">
+                <span itemprop="publicationNumber">CN108766622A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2018-11-06">2018-11-06</time>
+            
+            
+          </td>
+          <td itemprop="title">一种导电bmc团状模塑料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN105295382A/zh">
+                <span itemprop="publicationNumber">CN105295382A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2016-02-03">2016-02-03</time>
+            
+            
+          </td>
+          <td itemprop="title">高压直流电缆附件用绝缘材料 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN1923898A/zh">
+                <span itemprop="publicationNumber">CN1923898A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2007-03-07">2007-03-07</time>
+            
+            
+          </td>
+          <td itemprop="title">半导体均压层和中导电性硅橡胶及制备合成绝缘子的工艺 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN103694581A/zh">
+                <span itemprop="publicationNumber">CN103694581A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2014-04-02">2014-04-02</time>
+            
+            
+          </td>
+          <td itemprop="title">一种耐臭氧型绝缘胶板橡胶及制作方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN109251398A/zh">
+                <span itemprop="publicationNumber">CN109251398A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2019-01-22">2019-01-22</time>
+            
+            
+          </td>
+          <td itemprop="title">一种绝缘用半导电屏蔽料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN106243521A/zh">
+                <span itemprop="publicationNumber">CN106243521A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2016-12-21">2016-12-21</time>
+            
+            
+          </td>
+          <td itemprop="title">一种建筑用高强度抗拉耐磨电缆护套 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN110328828A/zh">
+                <span itemprop="publicationNumber">CN110328828A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2019-10-15">2019-10-15</time>
+            
+            
+          </td>
+          <td itemprop="title">交联型eva复合半导电应力控制锥及制作方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/JP3779840B2/ja">
+                <span itemprop="publicationNumber">JP3779840B2</span>
+                (<span itemprop="primaryLanguage">ja</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2006-05-31">2006-05-31</time>
+            
+            
+          </td>
+          <td itemprop="title">架橋ポリエチレン絶縁電力ケーブルの接続部。 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN105504827A/zh">
+                <span itemprop="publicationNumber">CN105504827A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2016-04-20">2016-04-20</time>
+            
+            
+          </td>
+          <td itemprop="title">一种硅凝胶填充材料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN118440435A/zh">
+                <span itemprop="publicationNumber">CN118440435A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2024-08-06">2024-08-06</time>
+            
+            
+          </td>
+          <td itemprop="title">聚丙烯半导电屏蔽料及其制备方法和应用 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN107622836A/zh">
+                <span itemprop="publicationNumber">CN107622836A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2018-01-23">2018-01-23</time>
+            
+            
+          </td>
+          <td itemprop="title">高压直流电缆附件绝缘界面电荷抑制材料及抑制方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN102270826A/zh">
+                <span itemprop="publicationNumber">CN102270826A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2011-12-07">2011-12-07</time>
+            
+            
+          </td>
+          <td itemprop="title">500kV及500kV以上电力电缆户外终端 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN115651412A/zh">
+                <span itemprop="publicationNumber">CN115651412A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2023-01-31">2023-01-31</time>
+            
+            
+          </td>
+          <td itemprop="title">一种硅橡胶复合绝缘子 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Legal Events</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Code</th>
+          <th>Title</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2016-01-20">2016-01-20</time></td>
+          <td itemprop="code">C06</td>
+          <td itemprop="title">Publication</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2016-01-20">2016-01-20</time></td>
+          <td itemprop="code">PB01</td>
+          <td itemprop="title">Publication</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2016-02-17">2016-02-17</time></td>
+          <td itemprop="code">C10</td>
+          <td itemprop="title">Entry into substantive examination</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2016-02-17">2016-02-17</time></td>
+          <td itemprop="code">SE01</td>
+          <td itemprop="title">Entry into force of request for substantive examination</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2018-06-19">2018-06-19</time></td>
+          <td itemprop="code">GR01</td>
+          <td itemprop="title">Patent grant</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2018-06-19">2018-06-19</time></td>
+          <td itemprop="code">GR01</td>
+          <td itemprop="title">Patent grant</td>
+          <td>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+</article>
+
+    </search-app>
+    
+    <script></script>
+    <script type="text/javascript" src="//www.gstatic.com/feedback/api.js"></script>
+    <script type="text/javascript" src="//www.gstatic.com/feedback/js/help/prod/service/lazy.min.js"></script>
+    <script type="text/javascript">
+      if (window.help && window.help.service) {
+        helpApi = window.help.service.Lazy.create(0, {apiKey: 'AIzaSyDTEI_0tLX4varJ7bwK8aT-eOI5qr3BmyI', locale: 'en-US'});
+        window.requestedSurveys = new Set();
+        window.requestSurvey = function(triggerId) {
+          if (window.requestedSurveys.has(triggerId)) {
+            return;
+          }
+          window.requestedSurveys.add(triggerId);
+          helpApi.requestSurvey({
+            triggerId: triggerId,
+            enableTestingMode: false,
+            callback: (requestSurveyCallbackParam) => {
+              if (!requestSurveyCallbackParam.surveyData) {
+                return;
+              }
+              helpApi.presentSurvey({
+                productData: {
+                  productVersion: window.version,
+                  customData: {
+                    "experiments": "",
+                  },
+                },
+                surveyData: requestSurveyCallbackParam.surveyData,
+                colorScheme: 1,
+                customZIndex: 10000,
+              });
+            }
+          });
+        };
+
+        window.requestSurvey('YXTwAsvoW0kedxbuTdH0RArc9VhT');
+      }
+    </script>
+    <script src="/sw/null_loader.js"></script>
+  </body>
+</html>

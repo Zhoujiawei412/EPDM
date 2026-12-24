@@ -1,0 +1,9 @@
+{
+  "scene":"采煤机",
+  "grade":"",
+  "questions":["请确认这两个下限是否均用于基础配方试样。"],
+  "rules":[
+    {"metric":"strength","op":">=","value":"9","upper":"","unit":"MPa","temp":"","ml":"","layer":"","condition":"","kind":"必须","quote":"抗张不能低于9兆帕","ageC":"","hours":"","pressure":""},
+    {"metric":"rho","op":">=","value":"1e14","upper":"","unit":"Ω·m","temp":"","ml":"","layer":"","condition":"","kind":"必须","quote":"体积电阻率也得至少达到10^14 Ω·m","ageC":"","hours":"","pressure":""}
+  ]
+}

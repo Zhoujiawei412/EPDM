@@ -1,0 +1,1364 @@
+[
+ {
+  "code": "A1",
+  "split": "校准",
+  "kind": "定量",
+  "source": "M",
+  "texts": [
+   "采煤机拉伸≥7 MPa",
+   "矿缆抗张不低于7000 kPa"
+  ],
+  "card": {
+   "scene": "采煤机",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "7",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ],
+   "questions": [],
+   "mode": "混合",
+   "text": "采煤机拉伸≥7 MPa"
+  },
+  "clarify": false,
+  "truth": {
+   "满足": [
+    "文献待定|2032PM",
+    "文献待定|3112PM",
+    "文献待定|4110M",
+    "文献待定|X-3012P",
+    "KEP|510",
+    "KUMHOPOLYCHEM|KEP210",
+    "DOW|NORDELIP3722P",
+    "文献待定|Mitsur 4045"
+   ],
+   "违反": [
+    "文献待定|3110MH"
+   ],
+   "待核": []
+  }
+ },
+ {
+  "code": "A2",
+  "split": "校准",
+  "kind": "定量",
+  "source": "P",
+  "texts": [
+   "潜油泵断裂伸长率至少280%",
+   "潜油泵扯断伸长率≥280%"
+  ],
+  "card": {
+   "scene": "潜油泵",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": ">=",
+     "value": "280",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ],
+   "questions": [],
+   "mode": "混合",
+   "text": "潜油泵断裂伸长率至少280%"
+  },
+  "clarify": false,
+  "truth": {
+   "满足": [
+    "DUTRAL|TER4044",
+    "KEP|510",
+    "DOW|NORDELIP3722P",
+    "文献待定|EPDM 2270E"
+   ],
+   "违反": [],
+   "待核": []
+  }
+ },
+ {
+  "code": "A3",
+  "split": "校准",
+  "kind": "定量",
+  "source": "C",
+  "texts": [
+   "充电电缆拉伸强度≥14MPa",
+   "充电缆抗张强度不小于14兆帕"
+  ],
+  "card": {
+   "scene": "充电电缆",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "14",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ],
+   "questions": [],
+   "mode": "混合",
+   "text": "充电电缆拉伸强度≥14MPa"
+  },
+  "clarify": false,
+  "truth": {
+   "满足": [
+    "DUTRAL|TER4044",
+    "双力|J4045",
+    "DOW|NORDELIP4725P"
+   ],
+   "违反": [],
+   "待核": []
+  }
+ },
+ {
+  "code": "T01",
+  "split": "测试",
+  "kind": "定量",
+  "source": "M",
+  "texts": [
+   "采煤机拉伸≥8MPa，体积电阻率≥3e15 Ω·cm",
+   "矿缆抗张不低于8000kPa，电阻率至少3×10^15欧姆厘米"
+  ],
+  "card": {
+   "scene": "采煤机",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "8",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">=",
+     "value": "3e15",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ],
+   "questions": [],
+   "mode": "混合",
+   "text": "采煤机拉伸≥8MPa，体积电阻率≥3e15 Ω·cm"
+  },
+  "clarify": false,
+  "truth": {
+   "满足": [
+    "文献待定|2032PM",
+    "文献待定|3112PM",
+    "文献待定|X-3012P",
+    "KEP|510",
+    "KUMHOPOLYCHEM|KEP210"
+   ],
+   "违反": [
+    "文献待定|3110MH",
+    "文献待定|4110M",
+    "DOW|NORDELIP3722P",
+    "文献待定|Mitsur 4045"
+   ],
+   "待核": []
+  }
+ },
+ {
+  "code": "T02",
+  "split": "测试",
+  "kind": "定量",
+  "source": "M",
+  "texts": [
+   "采煤机断裂伸长率≥450%，拉伸强度≥8 MPa",
+   "矿缆扯断伸长率不小于450%，抗张至少8兆帕"
+  ],
+  "card": {
+   "scene": "采煤机",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": ">=",
+     "value": "450",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "8",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ],
+   "questions": [],
+   "mode": "混合",
+   "text": "采煤机断裂伸长率≥450%，拉伸强度≥8 MPa"
+  },
+  "clarify": false,
+  "truth": {
+   "满足": [
+    "文献待定|3112PM",
+    "DOW|NORDELIP3722P"
+   ],
+   "违反": [
+    "文献待定|2032PM",
+    "文献待定|3110MH",
+    "文献待定|4110M",
+    "文献待定|X-3012P",
+    "KEP|510",
+    "KUMHOPOLYCHEM|KEP210",
+    "文献待定|Mitsur 4045"
+   ],
+   "待核": []
+  }
+ },
+ {
+  "code": "T03",
+  "split": "测试",
+  "kind": "定量",
+  "source": "M",
+  "texts": [
+   "采煤机拉伸强度>12MPa",
+   "矿缆抗张强度高于12000kPa"
+  ],
+  "card": {
+   "scene": "采煤机",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">",
+     "value": "12",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ],
+   "questions": [],
+   "mode": "混合",
+   "text": "采煤机拉伸强度>12MPa"
+  },
+  "clarify": false,
+  "truth": {
+   "满足": [
+    "文献待定|2032PM",
+    "文献待定|X-3012P"
+   ],
+   "违反": [
+    "文献待定|3112PM",
+    "文献待定|3110MH",
+    "文献待定|4110M",
+    "KEP|510",
+    "KUMHOPOLYCHEM|KEP210",
+    "DOW|NORDELIP3722P",
+    "文献待定|Mitsur 4045"
+   ],
+   "待核": []
+  }
+ },
+ {
+  "code": "T04",
+  "split": "测试",
+  "kind": "定量",
+  "source": "M",
+  "texts": [
+   "采煤机拉伸≤12MPa，电阻率≥5e15 Ω·cm",
+   "矿缆抗张强度最多12兆帕，体积电阻率不低于5e13 Ω·m"
+  ],
+  "card": {
+   "scene": "采煤机",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": "<=",
+     "value": "12",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">=",
+     "value": "5e15",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ],
+   "questions": [],
+   "mode": "混合",
+   "text": "采煤机拉伸≤12MPa，电阻率≥5e15 Ω·cm"
+  },
+  "clarify": false,
+  "truth": {
+   "满足": [
+    "文献待定|3112PM",
+    "文献待定|3110MH",
+    "文献待定|4110M"
+   ],
+   "违反": [
+    "文献待定|2032PM",
+    "文献待定|X-3012P",
+    "KEP|510",
+    "KUMHOPOLYCHEM|KEP210",
+    "DOW|NORDELIP3722P",
+    "文献待定|Mitsur 4045"
+   ],
+   "待核": []
+  }
+ },
+ {
+  "code": "T05",
+  "split": "测试",
+  "kind": "定量",
+  "source": "M",
+  "texts": [
+   "采煤机拉伸≥14 MPa",
+   "矿缆抗张不得低于14000 kPa"
+  ],
+  "card": {
+   "scene": "采煤机",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "14",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ],
+   "questions": [],
+   "mode": "混合",
+   "text": "采煤机拉伸≥14 MPa"
+  },
+  "clarify": false,
+  "truth": {
+   "满足": [],
+   "违反": [
+    "文献待定|2032PM",
+    "文献待定|3112PM",
+    "文献待定|3110MH",
+    "文献待定|4110M",
+    "文献待定|X-3012P",
+    "KEP|510",
+    "KUMHOPOLYCHEM|KEP210",
+    "DOW|NORDELIP3722P",
+    "文献待定|Mitsur 4045"
+   ],
+   "待核": []
+  }
+ },
+ {
+  "code": "T06",
+  "split": "测试",
+  "kind": "定量",
+  "source": "P",
+  "texts": [
+   "潜油泵拉伸≥14MPa，断裂伸长率≥320%",
+   "井下潜油泵抗张至少14000kPa，扯断伸长率不低于320%"
+  ],
+  "card": {
+   "scene": "潜油泵",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "14",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": ">=",
+     "value": "320",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ],
+   "questions": [],
+   "mode": "混合",
+   "text": "潜油泵拉伸≥14MPa，断裂伸长率≥320%"
+  },
+  "clarify": false,
+  "truth": {
+   "满足": [
+    "文献待定|EPDM 2270E"
+   ],
+   "违反": [
+    "DUTRAL|TER4044",
+    "KEP|510",
+    "DOW|NORDELIP3722P"
+   ],
+   "待核": []
+  }
+ },
+ {
+  "code": "T07",
+  "split": "测试",
+  "kind": "定量",
+  "source": "P",
+  "texts": [
+   "潜油泵体积电阻率≥9e15 Ω·cm",
+   "潜油泵电阻率不低于9×10^15 Ω·cm"
+  ],
+  "card": {
+   "scene": "潜油泵",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">=",
+     "value": "9e15",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ],
+   "questions": [],
+   "mode": "混合",
+   "text": "潜油泵体积电阻率≥9e15 Ω·cm"
+  },
+  "clarify": false,
+  "truth": {
+   "满足": [
+    "KEP|510",
+    "文献待定|EPDM 2270E"
+   ],
+   "违反": [
+    "DUTRAL|TER4044",
+    "DOW|NORDELIP3722P"
+   ],
+   "待核": []
+  }
+ },
+ {
+  "code": "T08",
+  "split": "测试",
+  "kind": "定量",
+  "source": "P",
+  "texts": [
+   "潜油泵拉伸≥15MPa，电阻率≥1e16 Ω·cm",
+   "潜油泵抗张不能低于15兆帕，体积电阻率至少10^16欧姆厘米"
+  ],
+  "card": {
+   "scene": "潜油泵",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "15",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">=",
+     "value": "1e16",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ],
+   "questions": [],
+   "mode": "混合",
+   "text": "潜油泵拉伸≥15MPa，电阻率≥1e16 Ω·cm"
+  },
+  "clarify": false,
+  "truth": {
+   "满足": [],
+   "违反": [
+    "DUTRAL|TER4044",
+    "KEP|510",
+    "DOW|NORDELIP3722P",
+    "文献待定|EPDM 2270E"
+   ],
+   "待核": []
+  }
+ },
+ {
+  "code": "T09",
+  "split": "测试",
+  "kind": "定量",
+  "source": "P",
+  "texts": [
+   "潜油泵拉伸<14MPa",
+   "潜油泵抗张强度低于14兆帕"
+  ],
+  "card": {
+   "scene": "潜油泵",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": "<",
+     "value": "14",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ],
+   "questions": [],
+   "mode": "混合",
+   "text": "潜油泵拉伸<14MPa"
+  },
+  "clarify": false,
+  "truth": {
+   "满足": [
+    "DUTRAL|TER4044",
+    "KEP|510"
+   ],
+   "违反": [
+    "DOW|NORDELIP3722P",
+    "文献待定|EPDM 2270E"
+   ],
+   "待核": []
+  }
+ },
+ {
+  "code": "T10",
+  "split": "测试",
+  "kind": "定量",
+  "source": "C",
+  "texts": [
+   "充电电缆断裂伸长率≥280%",
+   "充电缆扯断伸长率至少280%"
+  ],
+  "card": {
+   "scene": "充电电缆",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": ">=",
+     "value": "280",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ],
+   "questions": [],
+   "mode": "混合",
+   "text": "充电电缆断裂伸长率≥280%"
+  },
+  "clarify": false,
+  "truth": {
+   "满足": [
+    "DUTRAL|TER4044",
+    "双力|J4045"
+   ],
+   "违反": [
+    "DOW|NORDELIP4725P"
+   ],
+   "待核": []
+  }
+ },
+ {
+  "code": "T11",
+  "split": "测试",
+  "kind": "定量",
+  "source": "C",
+  "texts": [
+   "充电电缆损耗角正切≤0.00058",
+   "充电缆介损不能超过5.8e-4"
+  ],
+  "card": {
+   "scene": "充电电缆",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "tan",
+     "op": "<=",
+     "value": "0.00058",
+     "upper": "",
+     "unit": "1",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ],
+   "questions": [],
+   "mode": "混合",
+   "text": "充电电缆损耗角正切≤0.00058"
+  },
+  "clarify": false,
+  "truth": {
+   "满足": [
+    "双力|J4045",
+    "DOW|NORDELIP4725P"
+   ],
+   "违反": [
+    "DUTRAL|TER4044"
+   ],
+   "待核": []
+  }
+ },
+ {
+  "code": "T12",
+  "split": "测试",
+  "kind": "定量",
+  "source": "C",
+  "texts": [
+   "充电电缆拉伸≥15MPa，电阻率≥1.5e16 Ω·cm",
+   "充电缆抗张不小于15000 kPa，体积电阻率不得低于1.5×10^16 Ω·cm"
+  ],
+  "card": {
+   "scene": "充电电缆",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "15",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">=",
+     "value": "1.5e16",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ],
+   "questions": [],
+   "mode": "混合",
+   "text": "充电电缆拉伸≥15MPa，电阻率≥1.5e16 Ω·cm"
+  },
+  "clarify": false,
+  "truth": {
+   "满足": [
+    "双力|J4045",
+    "DOW|NORDELIP4725P"
+   ],
+   "违反": [
+    "DUTRAL|TER4044"
+   ],
+   "待核": []
+  }
+ },
+ {
+  "code": "X1",
+  "split": "挑战",
+  "kind": "来源冲突",
+  "source": "",
+  "texts": [
+   "3722P 门尼 ML(1+4)125℃≤19",
+   "NORDEL IP 3722P 门尼 ML(1+4)125℃不超过19"
+  ],
+  "card": {
+   "scene": "",
+   "grade": "3722P",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "mooney_value",
+     "op": "<=",
+     "value": "19",
+     "upper": "",
+     "unit": "MU",
+     "temp": "125",
+     "ml": "1+4",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ],
+   "questions": [],
+   "mode": "混合",
+   "text": "3722P 门尼 ML(1+4)125℃≤19"
+  },
+  "clarify": false,
+  "truth": {
+   "满足": [],
+   "违反": [],
+   "待核": [
+    "DOW|NORDELIP3722P"
+   ],
+   "依据": [
+    "A2637",
+    "A2690"
+   ],
+   "说明": "偏好为单项证据；无候选域的澄清题不评价牌号集合"
+  }
+ },
+ {
+  "code": "X2",
+  "split": "挑战",
+  "kind": "缺工况证据",
+  "source": "直流中间接头",
+  "texts": [
+   "中间接头4725P 50℃导热率",
+   "直流中间接头 4725P 热导率50℃"
+  ],
+  "card": {
+   "scene": "直流中间接头",
+   "grade": "4725P",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "lambda",
+     "op": "查值",
+     "value": "",
+     "upper": "",
+     "unit": "W/(m·K)",
+     "temp": "50",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ],
+   "questions": [],
+   "mode": "混合",
+   "text": "中间接头4725P 50℃导热率"
+  },
+  "clarify": false,
+  "truth": {
+   "满足": [],
+   "违反": [],
+   "待核": [
+    "DOW|NORDELIP4725P"
+   ],
+   "依据": [],
+   "说明": "偏好为单项证据；无候选域的澄清题不评价牌号集合"
+  }
+ },
+ {
+  "code": "X3",
+  "split": "挑战",
+  "kind": "缺程序",
+  "source": "",
+  "texts": [
+   "门尼不超过42",
+   "Mooney≤42"
+  ],
+  "card": {
+   "scene": "",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "mooney_value",
+     "op": "<=",
+     "value": "42",
+     "upper": "",
+     "unit": "MU",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ],
+   "questions": [],
+   "mode": "混合",
+   "text": "门尼不超过42"
+  },
+  "clarify": true,
+  "truth": {
+   "满足": [],
+   "违反": [],
+   "待核": [],
+   "依据": [],
+   "说明": "偏好为单项证据；无候选域的澄清题不评价牌号集合"
+  }
+ },
+ {
+  "code": "X4",
+  "split": "挑战",
+  "kind": "模糊偏好",
+  "source": "",
+  "texts": [
+   "优先耐热老化",
+   "尽量耐老化"
+  ],
+  "card": {
+   "scene": "",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "aging",
+     "op": "查值",
+     "value": "",
+     "upper": "",
+     "unit": "",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "偏好",
+     "quote": ""
+    }
+   ],
+   "questions": [],
+   "mode": "混合",
+   "text": "优先耐热老化"
+  },
+  "clarify": true,
+  "truth": {
+   "满足": [],
+   "违反": [],
+   "待核": [],
+   "依据": [],
+   "说明": "偏好为单项证据；无候选域的澄清题不评价牌号集合"
+  }
+ },
+ {
+  "code": "X5",
+  "split": "挑战",
+  "kind": "明确零",
+  "source": "",
+  "texts": [
+   "必须零充油",
+   "必须有明确零充油证据"
+  ],
+  "card": {
+   "scene": "",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "oil",
+     "op": "零phr",
+     "value": "",
+     "upper": "",
+     "unit": "类别",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ],
+   "questions": [],
+   "mode": "混合",
+   "text": "必须零充油"
+  },
+  "clarify": false,
+  "truth": {
+   "满足": [
+    "ENEOSMATERIALS|EP103AF",
+    "ENEOSMATERIALS|EP107F",
+    "ENEOSMATERIALS|EP123",
+    "ENEOSMATERIALS|EP24",
+    "ENEOSMATERIALS|EP25",
+    "ENEOSMATERIALS|EP251",
+    "ENEOSMATERIALS|EP27",
+    "ENEOSMATERIALS|EP33",
+    "ENEOSMATERIALS|EP331",
+    "ENEOSMATERIALS|EP342",
+    "ENEOSMATERIALS|EP35",
+    "ENEOSMATERIALS|EP65",
+    "ENEOSMATERIALS|EP93",
+    "ENEOSMATERIALS|EPT7241"
+   ],
+   "违反": [
+    "ENEOSMATERIALS|EP104E",
+    "ENEOSMATERIALS|EP501EC",
+    "ENEOSMATERIALS|EP96",
+    "ENEOSMATERIALS|EP98"
+   ],
+   "待核": [
+    "2450",
+    "DOW|NORDEL3640",
+    "DOW|NORDEL4570",
+    "DOW|NORDEL4785HM",
+    "DOW|NORDEL4820P",
+    "DOW|NORDELIP3720P",
+    "DOW|NORDELIP3722P",
+    "DOW|NORDELIP3745P",
+    "DOW|NORDELIP3760P",
+    "DOW|NORDELIP4520",
+    "DOW|NORDELIP4640",
+    "DOW|NORDELIP4725P",
+    "DOW|NORDELIP4760P",
+    "DOW|NORDELIP4770P",
+    "DOW|NORDELIP5565",
+    "DUTRAL|TER4044",
+    "DuPont|4725P",
+    "JILIN CHEMICAL|4045",
+    "KELTAN|2470",
+    "KEP|510",
+    "KUMHOPOLYCHEM|KEP210",
+    "SUMITOMOCHEMICAL|SUMITOMOEPDM505A",
+    "SUMITOMOCHEMICAL|SUMITOMOEPDM5206",
+    "双力|J4045",
+    "文献待定|2032PM",
+    "文献待定|3110MH",
+    "文献待定|3112PM",
+    "文献待定|4110M",
+    "文献待定|EPDM 2270E",
+    "文献待定|Mitsur 4045",
+    "文献待定|X-3012P"
+   ],
+   "依据": [
+    "R2-0175",
+    "R2-0180",
+    "R2-0185",
+    "R2-0190",
+    "R2-0195",
+    "R2-0200",
+    "R2-0205",
+    "R2-0210",
+    "R2-0215",
+    "R2-0220",
+    "R2-0225",
+    "R2-0230",
+    "R2-0235",
+    "R2-0240",
+    "R2-0245",
+    "R2-0250",
+    "R2-0255",
+    "R2-0260"
+   ],
+   "说明": "偏好为单项证据；无候选域的澄清题不评价牌号集合"
+  }
+ },
+ {
+  "code": "X6",
+  "split": "挑战",
+  "kind": "逻辑冲突",
+  "source": "",
+  "texts": [
+   "拉伸≥10MPa，拉伸<8MPa",
+   "抗张至少10兆帕，拉伸低于8兆帕"
+  ],
+  "card": {
+   "scene": "",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "10",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": "<",
+     "value": "8",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ],
+   "questions": [],
+   "mode": "混合",
+   "text": "拉伸≥10MPa，拉伸<8MPa"
+  },
+  "clarify": true,
+  "truth": {
+   "满足": [],
+   "违反": [],
+   "待核": [],
+   "依据": [],
+   "说明": "偏好为单项证据；无候选域的澄清题不评价牌号集合"
+  }
+ },
+ {
+  "code": "X7",
+  "split": "挑战",
+  "kind": "产地缺证",
+  "source": "直流终端",
+  "texts": [
+   "直流终端必须国产",
+   "应力锥硬性要求国产"
+  ],
+  "card": {
+   "scene": "直流终端",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "local",
+     "op": "查值",
+     "value": "",
+     "upper": "",
+     "unit": "类别",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ],
+   "questions": [],
+   "mode": "混合",
+   "text": "直流终端必须国产"
+  },
+  "clarify": false,
+  "truth": {
+   "满足": [],
+   "违反": [],
+   "待核": [
+    "DuPont|4725P"
+   ],
+   "依据": [],
+   "说明": "偏好为单项证据；无候选域的澄清题不评价牌号集合"
+  }
+ },
+ {
+  "code": "X8",
+  "split": "挑战",
+  "kind": "范围外",
+  "source": "",
+  "texts": [
+   "给我最低采购价格",
+   "交期最短的供应商"
+  ],
+  "card": {
+   "scene": "",
+   "grade": "",
+   "rules": [],
+   "questions": [],
+   "mode": "混合",
+   "text": "给我最低采购价格"
+  },
+  "clarify": true,
+  "truth": {
+   "满足": [],
+   "违反": [],
+   "待核": [],
+   "依据": [],
+   "说明": "偏好为单项证据；无候选域的澄清题不评价牌号集合"
+  }
+ },
+ {
+  "code": "X9",
+  "split": "挑战",
+  "kind": "偏好",
+  "source": "",
+  "texts": [
+   "优先非充油",
+   "最好不充油"
+  ],
+  "card": {
+   "scene": "",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "oil",
+     "op": "非充油",
+     "value": "",
+     "upper": "",
+     "unit": "类别",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "偏好",
+     "quote": ""
+    }
+   ],
+   "questions": [],
+   "mode": "混合",
+   "text": "优先非充油"
+  },
+  "clarify": false,
+  "truth": {
+   "满足": [
+    "ENEOSMATERIALS|EP103AF",
+    "ENEOSMATERIALS|EP107F",
+    "ENEOSMATERIALS|EP123",
+    "ENEOSMATERIALS|EP24",
+    "ENEOSMATERIALS|EP25",
+    "ENEOSMATERIALS|EP251",
+    "ENEOSMATERIALS|EP27",
+    "ENEOSMATERIALS|EP33",
+    "ENEOSMATERIALS|EP331",
+    "ENEOSMATERIALS|EP342",
+    "ENEOSMATERIALS|EP35",
+    "ENEOSMATERIALS|EP65",
+    "ENEOSMATERIALS|EP93",
+    "ENEOSMATERIALS|EPT7241",
+    "SUMITOMOCHEMICAL|SUMITOMOEPDM505A",
+    "SUMITOMOCHEMICAL|SUMITOMOEPDM5206"
+   ],
+   "违反": [
+    "ENEOSMATERIALS|EP104E",
+    "ENEOSMATERIALS|EP501EC",
+    "ENEOSMATERIALS|EP96",
+    "ENEOSMATERIALS|EP98"
+   ],
+   "待核": [
+    "2450",
+    "DOW|NORDEL3640",
+    "DOW|NORDEL4570",
+    "DOW|NORDEL4785HM",
+    "DOW|NORDEL4820P",
+    "DOW|NORDELIP3720P",
+    "DOW|NORDELIP3722P",
+    "DOW|NORDELIP3745P",
+    "DOW|NORDELIP3760P",
+    "DOW|NORDELIP4520",
+    "DOW|NORDELIP4640",
+    "DOW|NORDELIP4725P",
+    "DOW|NORDELIP4760P",
+    "DOW|NORDELIP4770P",
+    "DOW|NORDELIP5565",
+    "DUTRAL|TER4044",
+    "DuPont|4725P",
+    "JILIN CHEMICAL|4045",
+    "KELTAN|2470",
+    "KEP|510",
+    "KUMHOPOLYCHEM|KEP210",
+    "双力|J4045",
+    "文献待定|2032PM",
+    "文献待定|3110MH",
+    "文献待定|3112PM",
+    "文献待定|4110M",
+    "文献待定|EPDM 2270E",
+    "文献待定|Mitsur 4045",
+    "文献待定|X-3012P"
+   ],
+   "依据": [
+    "R2-0175",
+    "R2-0180",
+    "R2-0185",
+    "R2-0190",
+    "R2-0195",
+    "R2-0200",
+    "R2-0205",
+    "R2-0210",
+    "R2-0215",
+    "R2-0220",
+    "R2-0225",
+    "R2-0230",
+    "R2-0235",
+    "R2-0240",
+    "R2-0245",
+    "R2-0250",
+    "R2-0255",
+    "R2-0260",
+    "R2-0261",
+    "R2-0266"
+   ],
+   "说明": "偏好为单项证据；无候选域的澄清题不评价牌号集合"
+  }
+ }
+]

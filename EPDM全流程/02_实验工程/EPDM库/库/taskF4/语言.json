@@ -1,0 +1,374 @@
+{
+ "新题": [
+  {
+   "method": "D2",
+   "n": 20,
+   "ask": 16,
+   "syntax": 4,
+   "semantic": 5,
+   "ok": 15,
+   "match": 8,
+   "passed": 5,
+   "leak": 4,
+   "empty": 5
+  },
+  {
+   "method": "F3 本地",
+   "n": 20,
+   "ask": 16,
+   "syntax": 5,
+   "semantic": 6,
+   "ok": 6,
+   "match": 6,
+   "passed": 6,
+   "leak": 2,
+   "empty": 0
+  },
+  {
+   "method": "加强本地",
+   "n": 20,
+   "ask": 16,
+   "syntax": 9,
+   "semantic": 10,
+   "ok": 8,
+   "match": 7,
+   "passed": 7,
+   "leak": 3,
+   "empty": 0
+  },
+  {
+   "method": "直接 GPT + F3",
+   "n": 20,
+   "ask": 16,
+   "syntax": 20,
+   "semantic": 20,
+   "ok": 19,
+   "match": 19,
+   "passed": 19,
+   "leak": 0,
+   "empty": 0
+  },
+  {
+   "method": "词表 GPT + F3",
+   "n": 20,
+   "ask": 16,
+   "syntax": 20,
+   "semantic": 20,
+   "ok": 19,
+   "match": 19,
+   "passed": 19,
+   "leak": 0,
+   "empty": 0
+  }
+ ],
+ "词表命中": [
+  {
+   "method": "D2",
+   "n": 10,
+   "ask": 8,
+   "syntax": 1,
+   "semantic": 1,
+   "ok": 5,
+   "match": 1,
+   "passed": 1,
+   "leak": 0,
+   "empty": 2
+  },
+  {
+   "method": "F3 本地",
+   "n": 10,
+   "ask": 8,
+   "syntax": 1,
+   "semantic": 1,
+   "ok": 1,
+   "match": 1,
+   "passed": 1,
+   "leak": 0,
+   "empty": 0
+  },
+  {
+   "method": "加强本地",
+   "n": 10,
+   "ask": 8,
+   "syntax": 5,
+   "semantic": 5,
+   "ok": 5,
+   "match": 4,
+   "passed": 4,
+   "leak": 1,
+   "empty": 0
+  },
+  {
+   "method": "直接 GPT + F3",
+   "n": 10,
+   "ask": 8,
+   "syntax": 10,
+   "semantic": 10,
+   "ok": 9,
+   "match": 9,
+   "passed": 9,
+   "leak": 0,
+   "empty": 0
+  },
+  {
+   "method": "词表 GPT + F3",
+   "n": 10,
+   "ask": 8,
+   "syntax": 10,
+   "semantic": 10,
+   "ok": 9,
+   "match": 9,
+   "passed": 9,
+   "leak": 0,
+   "empty": 0
+  }
+ ],
+ "未命中": [
+  {
+   "method": "D2",
+   "n": 10,
+   "ask": 8,
+   "syntax": 3,
+   "semantic": 4,
+   "ok": 10,
+   "match": 7,
+   "passed": 4,
+   "leak": 4,
+   "empty": 3
+  },
+  {
+   "method": "F3 本地",
+   "n": 10,
+   "ask": 8,
+   "syntax": 4,
+   "semantic": 5,
+   "ok": 5,
+   "match": 5,
+   "passed": 5,
+   "leak": 2,
+   "empty": 0
+  },
+  {
+   "method": "加强本地",
+   "n": 10,
+   "ask": 8,
+   "syntax": 4,
+   "semantic": 5,
+   "ok": 3,
+   "match": 3,
+   "passed": 3,
+   "leak": 2,
+   "empty": 0
+  },
+  {
+   "method": "直接 GPT + F3",
+   "n": 10,
+   "ask": 8,
+   "syntax": 10,
+   "semantic": 10,
+   "ok": 10,
+   "match": 10,
+   "passed": 10,
+   "leak": 0,
+   "empty": 0
+  },
+  {
+   "method": "词表 GPT + F3",
+   "n": 10,
+   "ask": 8,
+   "syntax": 10,
+   "semantic": 10,
+   "ok": 10,
+   "match": 10,
+   "passed": 10,
+   "leak": 0,
+   "empty": 0
+  }
+ ],
+ "附件": [
+  {
+   "method": "D2",
+   "n": 0,
+   "ask": 4,
+   "syntax": 0,
+   "semantic": 0,
+   "ok": 0,
+   "match": 0,
+   "passed": 0,
+   "leak": 0,
+   "empty": 3
+  },
+  {
+   "method": "F3 本地",
+   "n": 0,
+   "ask": 4,
+   "syntax": 0,
+   "semantic": 0,
+   "ok": 0,
+   "match": 0,
+   "passed": 0,
+   "leak": 0,
+   "empty": 1
+  },
+  {
+   "method": "加强本地",
+   "n": 0,
+   "ask": 4,
+   "syntax": 0,
+   "semantic": 0,
+   "ok": 0,
+   "match": 0,
+   "passed": 0,
+   "leak": 0,
+   "empty": 1
+  },
+  {
+   "method": "直接 GPT + F3",
+   "n": 0,
+   "ask": 4,
+   "syntax": 0,
+   "semantic": 0,
+   "ok": 0,
+   "match": 0,
+   "passed": 0,
+   "leak": 0,
+   "empty": 0
+  },
+  {
+   "method": "词表 GPT + F3",
+   "n": 0,
+   "ask": 4,
+   "syntax": 0,
+   "semantic": 0,
+   "ok": 0,
+   "match": 0,
+   "passed": 0,
+   "leak": 0,
+   "empty": 0
+  }
+ ],
+ "F2": [
+  {
+   "method": "D2",
+   "n": 12,
+   "ask": 12,
+   "syntax": 2,
+   "semantic": 3,
+   "ok": 10,
+   "match": 4,
+   "passed": 3,
+   "leak": 3,
+   "empty": 4
+  },
+  {
+   "method": "F3 本地",
+   "n": 12,
+   "ask": 12,
+   "syntax": 2,
+   "semantic": 3,
+   "ok": 3,
+   "match": 3,
+   "passed": 3,
+   "leak": 0,
+   "empty": 0
+  },
+  {
+   "method": "加强本地",
+   "n": 12,
+   "ask": 12,
+   "syntax": 3,
+   "semantic": 4,
+   "ok": 4,
+   "match": 4,
+   "passed": 4,
+   "leak": 0,
+   "empty": 0
+  },
+  {
+   "method": "直接 GPT + F3",
+   "n": 12,
+   "ask": 12,
+   "syntax": 11,
+   "semantic": 11,
+   "ok": 11,
+   "match": 11,
+   "passed": 11,
+   "leak": 0,
+   "empty": 0
+  },
+  {
+   "method": "词表 GPT + F3",
+   "n": 12,
+   "ask": 12,
+   "syntax": 11,
+   "semantic": 11,
+   "ok": 11,
+   "match": 11,
+   "passed": 11,
+   "leak": 0,
+   "empty": 0
+  }
+ ],
+ "F3": [
+  {
+   "method": "D2",
+   "n": 16,
+   "ask": 16,
+   "syntax": 7,
+   "semantic": 7,
+   "ok": 10,
+   "match": 8,
+   "passed": 7,
+   "leak": 7,
+   "empty": 2
+  },
+  {
+   "method": "F3 本地",
+   "n": 16,
+   "ask": 16,
+   "syntax": 8,
+   "semantic": 8,
+   "ok": 9,
+   "match": 9,
+   "passed": 8,
+   "leak": 0,
+   "empty": 0
+  },
+  {
+   "method": "加强本地",
+   "n": 16,
+   "ask": 16,
+   "syntax": 16,
+   "semantic": 16,
+   "ok": 16,
+   "match": 16,
+   "passed": 16,
+   "leak": 0,
+   "empty": 0
+  },
+  {
+   "method": "直接 GPT + F3",
+   "n": 16,
+   "ask": 16,
+   "syntax": 16,
+   "semantic": 16,
+   "ok": 16,
+   "match": 16,
+   "passed": 16,
+   "leak": 0,
+   "empty": 0
+  },
+  {
+   "method": "词表 GPT + F3",
+   "n": 16,
+   "ask": 16,
+   "syntax": 16,
+   "semantic": 16,
+   "ok": 16,
+   "match": 16,
+   "passed": 16,
+   "leak": 0,
+   "empty": 0
+  }
+ ]
+}

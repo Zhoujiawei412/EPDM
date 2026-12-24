@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>电缆用 EPDM 基料 · 需求匹配研究</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f4f4ef;color:#202f32;font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}main,header>div,nav>div{max-width:1120px;margin:auto;padding:0 24px}
+header{background:#163e42;color:white;padding:38px 0 28px}h1{font-size:clamp(26px,4vw,42px);margin:0}header p{color:#daebe7;margin:6px 0}nav{background:white;border-bottom:1px solid #cad4d0}nav>div{display:flex;gap:20px;flex-wrap:wrap;padding-block:12px}a{color:#12605c}button,input,select{font:inherit}button{cursor:pointer}section{margin:28px 0;background:white;padding:24px;border:1px solid #d4dfd8;border-radius:8px}h2{margin:0;color:#194c4b;font-size:24px}h3{margin:18px 0 4px;font-size:18px}p{margin:8px 0 14px}.fields{display:flex;align-items:end;gap:16px;flex-wrap:wrap}label{display:grid;gap:3px}input,select,button{border:1px solid #7f9b93;border-radius:4px;background:white;padding:6px 10px}input{width:9em}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0}th,td{text-align:left;padding:7px 9px;border-bottom:1px solid #dde3df;vertical-align:top}th{background:#ecf3ed;color:#284e48}caption{text-align:left;font-weight:bold}#finding{font-weight:600}small{color:#435c58}footer{padding:14px 0 36px}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #c28326}
+@media print{body{background:white;font-size:11pt}nav,.controls,button{display:none}section{border:none;padding:0;margin:16px 0}.scroll{overflow:visible}tr{break-inside:avoid}h2,h3{break-after:avoid}header{background:white;color:#123;padding:0}header p{color:#333}th,td{padding:3px}details{display:block}}
+@page{size:A4;margin:16mm}
+@media print{body{font-size:10pt;line-height:1.48}main,header>div{padding:0}header h1{font-size:22pt}table{font-size:9pt}th,td{padding:4px 5px}section{margin:12px 0}h2{font-size:17pt}h3{font-size:12pt}nav{display:none}#validate,#terminal,#method{break-before:page}footer{display:none}#sources{margin-top:20px}a{color:#214a4a}}
+</style>
+<header><div><h1>电缆用 EPDM 基料需求匹配</h1><p>从商品生胶指标，到指定配方的试片性能，再到工程需求</p></div></header>
+<nav><div><a href="#match">实测与预测</a><a href="#validate">回测结果</a><a href="#terminal">直流终端算例</a><a href="#method">指标与研究方法</a><a href="#sources">资料出处</a><button onclick="window.print()">打印报告</button></div></nav>
+<main><section id="match"><h2>在给定性能要求下选哪些牌号？</h2>
+<p>默认场景取采煤机电缆论文表 8 的两项客户要求，在表 2 的基础配方上复核。试片的拉伸强度衡量承受拉应力的能力，体积电阻率衡量规定测试条件下对体内漏电的抑制能力。两项同时过线，才进入实测达标清单。终端耐压、界面失效和寿命需要各自的证据。</p>
+<div class="fields controls"><label>拉伸强度下限 / MPa<input id="s" type="number" min="0.001" step="any" value="9"></label><label>体积电阻率下限 / Ω·cm<input id="r" type="number" min="1" step="any" value="1e16"></label><button id="reset">恢复论文门槛</button></div>
+<p id="status" role="status"></p><h3>表 2 已测牌号</h3><div class="scroll" id="measured"></div>
+<h3>库内待验证牌号</h3><p>采用采煤机基础配方，按两项预测中心值中较小的对数达标裕量排序。正值表示两项预测中心值都过线。拉伸的中心值是 MPa 尺度的后验预测均值；电阻率的中心值是对 log₁₀ρ 的后验预测均值取 10 的幂。区间为各指标单独的 90% 后验预测区间，两项同时达标的联合概率尚未校准。只保留两项原胶数值都能回查公开来源、双指标处于矿缆配方训练点凸包内的牌号。供货形态或充油量未披露时仍可列入，需向供应商核实。</p>
+<label class="controls">显示范围<select id="count"><option value="3">前 3 个</option><option value="10">前 10 个</option><option value="99999">全部候选</option></select></label><div class="scroll" id="pred"></div></section>
+<section id="validate"><h2>这套方法能否找回实测牌号？</h2><p>固定前 3 名，将每个矿缆牌号连同它在其他来源的记录一起留出，用剩余样本拟合后打分，最后合并各折分数排序。盲排仅指该折训练时隐藏了目标牌号的性能，本研究属于回顾性回测。此节始终使用原文门槛。</p><div class="scroll" id="cv"></div><p id="finding"></p><div class="scroll" id="err"></div>
+<h3>换一种配方后，同一牌号的性能如何变化？</h3><p>以 Nordel 3722P 为例，Dow 参考配方、采煤机基础配方和潜油泵配方报告的拉伸强度分别为 8.1、9.9 和 15.6 MPa。工程门槛约束的是特定配方的试片或制品。同一个生胶牌号不能对应一个通用的拉伸强度。</p><h3>整项研究留出</h3><p>每次移除整个待验证来源，也移除训练集中与测试牌号重合的记录。潜油泵四个实测牌号中，KEP-510 和 Nordel IP 3722P 可按同牌号公开指标配对。另两项保留在下表。新来源的随机截距按先验积分，电阻率只有采煤机一个训练来源，其区间无法估计跨配方偏移。仅剩一组训练来源时，拉伸的跨来源区间宽度主要由先验决定；部分区间下限低于 0 MPa，反映正态模型的适用边界。</p><div class="scroll" id="transfer"></div><div class="scroll" id="pump"></div>
+<p>潜油泵表 4 的成品要求另含老化、浸油及 20 ℃ 绝缘电阻（MΩ·km）。最后一项含几何因素，与表 2 的体积电阻率单位不同。表 4 的优化配方结果仅归属于所用的 3722P。</p></section>
+<section id="terminal"><h2>固定几何的直流终端算例</h2><p>Li 等在 4725P 生胶上改变交联助剂，报告四种增强绝缘的电导率和终端场强。本算例只改变增强层电导率，求解 ∇·(σ∇V)=0。研究量为增强绝缘内轴向 40–100 mm 区间的最大场强。它回答在给定几何下更换材料电导率会怎样改变场分布。</p><div class="scroll" id="fem"></div>
+<p>采用轴对称线性三角形单元。内半径 21 mm，XLPE 外半径 37 mm。外接地边界在轴向 40–140 mm 由半径 45 mm 平滑展开至 105 mm，总长 200 mm。内边界 200 kV，外边界接地，两端零法向电流。XLPE 电导率取 3.3×10⁻¹⁴ S/m。两层电导率均为原文图 3b 在 50 ℃、10 kV/mm 附近的近似读数。各层径向网格由 10 加密至 20、40，轴向分段为其四倍。原文采用温度梯度和非线性电导率，绝对场强应分开报告。</p>
+<p>附件场景还需记录电压极性、温度梯度、XLPE/EPDM 界面压力、接触介质和几何。只有取得同条件的 σ(E,T) 或相应界面试验结果，才能把库内具体牌号带入该算例。当前四组材料共享同一原胶，排序只适用于助交联配方。</p></section>
+<section id="sources"><h2>可回查的资料</h2><ol>
+<li>张洪强等，《采煤机电缆用三元乙丙橡胶绝缘材料的研究》，《电线电缆》，2023 年第 6 期。表 2 为同配方换牌号，表 8 为客户需求与优化配方试验。<a href="https://doi.org/10.16105/j.dxdl.1672-6901.202306004">期刊原文</a></li>
+<li>陈乾坤、贺超武、黄田，《电动潜油泵电缆用三元乙丙橡胶绝缘橡皮的研制》，《电线电缆》，2023 年第 6 期，21–25 页。表 2 的体积电阻率倍率为 10¹⁵，表 4 为优化配方。<a href="https://doi.org/10.16105/j.dxdl.1672-6901.202306005">期刊原文</a></li>
+<li>Dow, NORDEL™ EPDM Product Selection Guide，表 2。公开指南的参考配方拉伸只用于联合训练和跨研究检验。<a href="https://www.dow.com/documents/265/265-11001-01-nordel-epdm-product-selection-guide.pdf">厂家指南</a></li>
+<li>Li et al., Significantly Improved Electrical Properties of Photo-Initiated Auxiliary Crosslinking EPDM Used for Cable Termination, Polymers 11 (2019), 2083。图 3b 及终端场强结果。<a href="https://doi.org/10.3390/polym11122083">开放全文</a></li>
+<li>EP1192624B1，表 6。以实用电缆的老化月数作为条件，三种绝缘体系初始介电强度的次序与老化 8 个月后的次序不同。该数据适合论证工况的重要性。<a href="https://patents.google.com/patent/EP1192624B1/en">公开专利</a></li><li>Stan Development Team, Stan User’s Guide, Hierarchical regression。用于解释组间变异和部分汇聚。<a href="https://mc-stan.org/docs/stan-users-guide/regression.html#hierarchical-regression">方法说明</a></li><li>Snoek, Larochelle &amp; Adams, Practical Bayesian Optimization of Machine Learning Algorithms, NeurIPS 2012。用于说明按已有观测顺序选择下一次昂贵评价的思路。<a href="https://proceedings.neurips.cc/paper/2012/hash/05311655a15b75fab86956663e1819cd-Abstract.html">方法原文</a></li></ol></section><section id="method"><h2>毕设研究路线</h2>
+<ol><li><b>把工程需求 R 写成可检验的判据。</b>记录应用、试样层级、指标、单位、方向、阈值及出处。采煤机表 8 还列出伸长率、撕裂、硬度及老化等要求；本次双指标命中仅覆盖其中两项。HVDC 终端单列工况与场强目标。</li>
+<li><b>把原胶 X 与配方条件 C 分开记录。</b>门尼 ML(1+4)125 ℃ 是规定剪切条件下的黏度指标，可表征加工流动阻力；ENB 质量分数反映可参与交联的不饱和位点多少。本轮这两个 X 有较好的配对覆盖。乙烯含量关系到结晶倾向，充油会影响流动与稀释，分子量分布、长链支化关系到流变，现阶段用于材料说明，缺少可比配对时不强行估计其系数。</li>
+<li><b>用同配方换牌号所得 Y 建模。</b>采煤机配方以原胶 100 份、改性煅烧陶土 70 份、石蜡油 5 份、DCP 3 份为主，165 ℃ 硫化 15 min。Dow 指南含炭黑 N650 115 份、石蜡油 70 份等，175 ℃ 压硫。因不同论文同时改变了配方与试验条件，研究截距吸收两者的合并差异。相同牌号从不同来源报告的门尼值按原始出处保留。</li>
+<li><b>比较三种方法。</b>距离规则找训练折中达标样本的 X 中心，按标准化欧氏距离推荐；该折无达标样本时用训练折矿缆牌号的中心。岭回归从两项 X 预测 Y，对斜率施加固定强度 1 的惩罚。分层模型形式为 Y*=α+β₁X₁*+β₂X₂*+u研究+ε，研究截距共享一个总体分布。电阻率先取 log₁₀，仅一个训练来源，使用单层贝叶斯回归。区间包括残差和系数不确定性。两来源共用斜率是本轮的一个重要假设。门尼与拉伸强度的组内 Pearson 相关系数在矿缆九牌号为 −0.75，在 Dow 七牌号为 +0.83。两个来源的样本相关方向相反，仅调整来源截距无法反映这种差异。</li>
+<li><b>把预测映射回 R。</b>两项正向指标的裕量写作 min{log₁₀(拉伸强度/下限), log₁₀(体积电阻率/下限)}。最薄弱的一项决定名次。工程师可修改上方两个阈值，查看实测与待验证清单如何变化。论文宜同时报告候选名次、误差、区间命中数和样本分母。</li>
+<li><b>安排最少量的补测。</b>优先比较靠近门槛且区间跨线的牌号，另选已有文献数据的参照牌号。在相同配方、混炼及硫化条件下制片，记录重复数、温度和测量方法。以后取得同一牌号跨条件的数据，可增加配方协变量；有连续实验预算和可调整的配方变量时，再用贝叶斯优化选择下一组实验。</li></ol>
+<p>答辩可依次展示工程要求表、原胶与试片的配对来源、留一牌号评估、整研究留出误差、固定几何终端对照。现有数据可支持方法演示及后续复验设计；来源数、配方混杂和稀少的达标样本限制了泛化判断。</p><h3>按六周安排的初步计划</h3><p>第 1 周由导师确认附件类型、目标工况及验收依据，交付需求和单位对照表。第 2 周逐行核对来源、牌号别名、门尼程序和配方，交付带页码的观测表。第 3 周冻结指标与留出规则，复算三种方法。第 4 周分析预测误差，完成跨配方及终端网格对照。第 5 周在试验条件允许时只复测关键候选与参照，或用新增独立文献做盲验。第 6 周提交论文、可复算数据和离线演示，并将证据不足的结论列为后续验证问题。</p></section>
+<footer>本报告可独立保存及离线使用。外部文献链接需联网。</footer></main>
+<script type="application/json" id="data">__RESEARCH_DATA__</script><script>
+const D=JSON.parse(document.querySelector('#data').textContent), el=id=>document.getElementById(id), f=(n,p=2)=>Number(n).toFixed(p), sci=x=>Math.pow(10,x).toExponential(2);
+function table(id,headers,rows){const t=document.createElement('table');const h=t.createTHead().insertRow();for(const x of headers){const th=document.createElement('th');th.scope='col';th.textContent=x;h.append(th)}const b=t.createTBody();for(const row of rows){const tr=b.insertRow();for(const x of row){const td=tr.insertCell();if(x instanceof Node)td.append(x);else td.textContent=x}}el(id).replaceChildren(t)}
+const mine=D.obs.filter(x=>x.study==='采煤机绝缘'), pump=D.obs.filter(x=>x.study==='潜油泵绝缘');
+const score=(x,s,l)=>Math.min(Math.log10(Math.max(x.strength,1e-12)/s),x.logrho-l);
+function refs(urls){const group=document.createElement('span');urls.split(',https://').map((u,i)=>i?'https://'+u:u).forEach((u,i)=>{if(!u.startsWith('https://'))return;const a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener noreferrer';a.textContent='来源 '+(i+1);group.append(a,' ')});return group}
+function redraw(){const s=Number(el('s').value),rho=Number(el('r').value);if(!(s>0&&rho>0&&Number.isFinite(s)&&Number.isFinite(rho))){el('status').textContent='请输入两个有限的正数。';el('measured').replaceChildren();el('pred').replaceChildren();return}const l=Math.log10(rho);
+const sorted=mine.slice().sort((a,b)=>score(b,s,l)-score(a,s,l));const hits=sorted.filter(x=>score(x,s,l)>=0);
+el('status').textContent='当前下限为 '+s+' MPa 和 '+rho.toExponential(2)+' Ω·cm。两项实测均过线的牌号有 '+hits.length+' / '+mine.length+' 个'+(hits.length?'，包括 '+hits.map(x=>x.grade).join('、'):'')+'。库中 '+D.total+' 条主记录经原胶条件、来源冲突、已测身份及特征范围筛选，留下 '+D.candidates.length+' 条待验证候选，其中 '+D.candidates.filter(x=>score(x,s,l)>=0).length+' 条的预测中心值同时过线。';
+table('measured',['牌号','门尼','ENB / wt%','拉伸 / MPa','体积电阻率 / Ω·cm','双指标','帕累托前沿¹'],sorted.map(x=>[x.grade,x.mooney,x.enb,x.strength,sci(x.logrho),score(x,s,l)>=0?'达到':'未达到',mine.some(y=>y.strength>=x.strength&&y.logrho>=x.logrho&&(y.strength>x.strength||y.logrho>x.logrho))?'':'是']));el('measured').append('¹ 前沿牌号没有被另一个已测牌号在这两项上同时赶上且至少一项超过。');
+const c=D.candidates.slice().sort((a,b)=>score(b,s,l)-score(a,s,l)||a.grade.localeCompare(b.grade,'en'));
+table('pred',['候选牌号 / 供应商','门尼 / ENB wt%','拉伸 / MPa（90% 区间）','体积电阻率 / Ω·cm（90% 区间）','裕量','原胶出处'],c.slice(0,Number(el('count').value)).map(x=>[x.grade+' / '+x.supplier,x.mooney+' / '+x.enb,f(x.strength)+' ['+f(x.s_lo)+', '+f(x.s_hi)+']',sci(x.logrho)+' ['+sci(x.rho_lo)+', '+sci(x.rho_hi)+']',f(score(x,s,l),3),refs(x.sources)]))}
+['s','r','count'].forEach(id=>el(id).addEventListener('input',redraw));el('reset').onclick=()=>{el('s').value=9;el('r').value='1e16';redraw()};redraw();
+const names={rule:'原胶距离规则',ridge:'岭回归',bayes:'贝叶斯回归组合'};const cv=Object.entries(names).map(([k,name])=>{const a=D.folds.slice().sort((x,y)=>y[k]-x[k]||x.grade.localeCompare(y.grade,'en'));return [name,a.slice(0,3).map(x=>x.grade).join('、'),a.slice(0,3).filter(x=>x.passed).length+' / 3',a.map((x,i)=>x.passed?i+1:null).filter(Boolean).join('、')]});
+table('cv',['方法','回测前 3 名','命中个数 / 推荐数','实际达标牌号的名次'],cv);
+const ordered=D.folds.slice().sort((a,b)=>b.search_ui-a.search_ui||a.grade.localeCompare(b.grade,'en'));
+const ranks=D.folds.filter(x=>x.passed).map(x=>(1+D.folds.filter(y=>y.search_ui>x.search_ui).length)+'–'+D.folds.filter(y=>y.search_ui>=x.search_ui).length);
+const note=document.createElement('p');note.textContent='附加对照：将相同的训练折目标和两项原胶输入交给原检索器的条件选型函数（其余维度不给信息），前 3 名为 '+ordered.slice(0,3).map(x=>x.grade).join('、')+'。达标牌号在并列组的位置范围为 '+ranks.join('、')+'。主表的距离基线单独采用折内标准化欧氏距离。';el('cv').append(note);
+const positives=D.folds.filter(x=>x.passed).length;
+el('finding').textContent='实测达标 '+positives+' / '+D.folds.length+' 个。'+(positives===1?'三种方法对该牌号给出的名次依次为 '+cv.map(x=>x[3]).join('、')+'；随机九选三命中它的概率为 1/3。':'')+'现有证据支持优先采用实测清单，并把模型用于提出待复验候选。';
+const avg=a=>a.reduce((s,x)=>s+x,0)/a.length;
+table('err',['回测指标','岭回归平均绝对误差','贝叶斯平均绝对误差','贝叶斯 90% 区间覆盖'],[['s','拉伸 / MPa','s'],['logrho','log₁₀(ρ / Ω·cm)','rho']].map(([k,label,ik])=>[label,...['ridge','bayes'].map(m=>f(avg(D.folds.map(x=>Math.abs(x[m+'_'+k]-x['actual_'+k]))))),D.folds.filter(x=>x[ik+'_lo']<=x['actual_'+k]&&x['actual_'+k]<=x[ik+'_hi']).length+' / '+D.folds.length]));
+const groups=Object.groupBy?Object.groupBy(D.external,x=>x.study+'|'+x.target):D.external.reduce((o,x)=>{(o[x.study+'|'+x.target]??=[]).push(x);return o},{});
+table('transfer',['留出来源','指标','可验证数','岭回归平均绝对误差','贝叶斯平均绝对误差','90% 区间覆盖数'],Object.values(groups).map(g=>[g[0].study,g[0].target==='strength'?'拉伸 / MPa':'log₁₀(ρ / Ω·cm)',g.length,f(avg(g.map(x=>Math.abs(x.ridge-x.actual)))),f(avg(g.map(x=>Math.abs(x.mean-x.actual)))),g.filter(x=>x.lo<=x.actual&&x.actual<=x.hi).length]));
+table('pump',['潜油泵论文表 2','拉伸 / MPa','伸长率 / %','体积电阻率 / Ω·cm','原胶数据出处或缺口'],pump.map(x=>[x.grade,x.strength,x.elongation,sci(x.logrho),x.x_source]));
+table('fem',['增强绝缘','电导率 / S·m⁻¹','网格 10 / 20 / 40 的峰值 / kV·mm⁻¹','末两级相对变化','原文峰值 / kV·mm⁻¹'],D.fem.map(x=>[x.material,x.conductivity.toExponential(1),x.mesh.map(v=>f(v)).join(' / '),f(100*x.relative_change)+'%',x.published]));
+</script></html>

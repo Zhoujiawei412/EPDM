@@ -1,0 +1,57 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EPDM · 需求查证</title>
+<style>
+*{box-sizing:border-box}body{max-width:1280px;margin:32px auto;background:#eff4f4;color:#173945;font:15px/1.6 "Microsoft YaHei",sans-serif;padding:0 4%}header,section{padding:22px 26px;background:white;margin:16px 0;border-radius:14px}header{background:#103b49;color:white}header a{color:#9ee9d9;float:right}h1,h2,p{margin:5px 0 12px}h2{font-size:19px}button,input,textarea,select{background:white;color:inherit;border:1px solid #afc6c8;border-radius:6px;font:inherit;padding:7px;max-width:100%}button{cursor:pointer;margin:3px}button:hover{border-color:#02857a}.primary{background:#006d61;color:white}textarea{width:100%}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:end}label{font-size:13px;color:#426371}label>*:not(input[type=checkbox]){display:block;font-size:14px;width:116px}article{margin:12px 0;background:#f1f6f6;border-radius:9px;padding:12px}article small{display:block;word-break:break-all}a,b{color:#086c65}#notice,#warn{white-space:pre-line;color:#93460a}table{width:100%;border-collapse:collapse;min-width:670px}td,th{text-align:left;padding:9px;border-bottom:1px solid #ddd}th{background:#e7f4ef;position:sticky;top:0}.wrap{overflow:auto;max-height:420px}summary{cursor:pointer}small{color:#54717b}#names{overflow-wrap:anywhere}button:disabled{opacity:.5}</style>
+<header><a href="/b3" target="_blank">B3 审阅与交接 ↗</a><a href="/report" target="_blank">B2 基线与公式 ↗　</a>EPDM　/　B · 需求识别与证据检索<h1>从工程需求查到原文</h1>材料库 A2　·　结果用于组内查证。样品数据不能证明整机合格。</header>
+<section><h2>01　输入需求</h2><textarea id="text" rows="2">采煤机拉伸强度≥9 MPa，体积电阻率≥1e16 Ω·cm</textarea>
+<div id="examples"></div><label><input type="checkbox" id="online"> 使用在线模型，解析时发送需求，摘录时仅发送命中的公开摘要</label>
+<button class="primary" id="parse">生成需求卡</button><p id="status"></p><details><summary>用当前 ChatGPT 生成需求卡（无需 API 密钥）</summary>
+<p>先检查原文并去掉敏感信息。生成提示后复制到当前对话，将返回的 JSON 粘贴到下方。导入后仍需逐项确认。</p>
+<button id="prompt">生成并复制提示</button><textarea id="promptText" readonly rows="2" placeholder="提示将显示在这里"></textarea>
+<textarea id="draft" rows="4" placeholder="粘贴 GPT 回复的 JSON"></textarea><button id="import">校验并导入</button></details></section>
+<section><h2>02　逐项确认</h2><div id="top" class="row"></div><p id="notice"></p><div id="rules"></div>
+<button id="add">＋ 添加条件</button><button id="go" class="primary">确认并查证</button><button id="save" disabled>下载复算 JSON</button><p id="warn"></p>
+<small>区间包含两端。单位栏可填 kPa、Pa 或 Ω·m。温度仅指测试温度，空气老化和压力请用专栏，其他工况可填关键词。未识别的条件须手动添加。目标和偏好仅展示证据。</small></section>
+<section><h2>03　联合检索与逐项原文</h2><div id="out">确认需求后显示结果。</div></section>
+<script>
+const $=id=>document.getElementById(id),el=(tag,t='',p)=>{let n=document.createElement(tag);n.textContent=t;if(p)p.append(n);return n};
+let cfg,c,res,epoch=0;
+async function call(path,data){let r=await fetch(path,data?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}:{});let y=await r.json();if(y.error)throw Error(y.error);return y}
+function invalidate(){epoch++;res=null;$('out').replaceChildren();$('warn').textContent='';$('save').disabled=true}
+function button(p,t,fn){let b=el('button',t,p);b.onclick=fn;return b}
+function control(p,o,k,name,opts,change){let l=el('label',name,p),n=el(opts?'select':'input','',l);if(opts)for(let v of opts)n.add(new Option(k==='metric'?cfg.metrics[v][0]:v||'不限',v));n.value=o[k];n.oninput=()=>{invalidate();o[k]=n.value;if(change)change()};n.dataset.field=k;return n}
+function render(){
+ $('top').replaceChildren();$('rules').replaceChildren();$('notice').textContent=c.questions.join('　');
+ control($('top'),c,'scene','场景',['',...cfg.scenes]).style.width='170px';control($('top'),c,'grade','牌号关键词');control($('top'),c,'mode','摘要检索',['扩展混合','混合','关键词','语义']);
+ c.rules.forEach((r,i)=>{let a=el('article','',$('rules'));el('small',(i+1)+'　'+(r.quote||'手动条件'),a);let p=el('div','',a);p.className='row';
+ control(p,r,'kind','强度',['必须','偏好']);control(p,r,'metric','指标',Object.keys(cfg.metrics),()=>{Object.assign(r,{unit:cfg.metrics[r.metric][1],op:r.metric==='oil'?'非充油':'查值',ml:'',ageC:'',hours:'',pressure:'',value:'',upper:''});render()}).style.width='174px';
+ control(p,r,'op','关系',r.metric==='oil'?cfg.ops.slice(-3):cfg.ops.slice(0,-3),()=>{if(r.op==='目标')r.kind='偏好';if(r.op!=='区间')r.upper='';render()});
+ if(r.op!=='查值'&&r.metric!=='oil'){control(p,r,'value','数值 / 下限');if(r.op==='区间')control(p,r,'upper','上限')}
+ control(p,r,'unit','单位');control(p,r,'layer','试样',['','原胶','配方试样','交联试片','界面']);control(p,r,'temp','测试温度 ℃');if(r.metric==='mooney_value')control(p,r,'ml','ML 程序',['','1+4','1+8']);if(r.metric.startsWith('aged')){control(p,r,'ageC','空气老化 ℃');control(p,r,'hours','老化时长 h')}
+ if(['breakdown','delta_v'].includes(r.metric))control(p,r,'pressure','压力 MPa');
+ control(p,r,'condition','工况关键词');button(p,'删除',()=>{invalidate();c.rules.splice(i,1);render()})})
+}
+async function parse(){invalidate();$('promptText').value='';$('draft').value='';c={text:$('text').value,scene:'',grade:'',rules:[],questions:[],mode:'混合'};render();let e=epoch;$('status').textContent='正在解析…';try{let x=await call('/parse',{text:$('text').value,online:$('online').checked});if(e!==epoch)return;c=x.card;$('status').textContent=x.status;render()}catch(err){$('status').textContent=err.message}}
+function link(p,t,url){let a=el('a',t,p);a.href=url;a.target='_blank';a.rel='noopener'}
+function table(p,rows){let w=el('div','',p);w.className='wrap';let t=el('table','',w);let head=t.insertRow();for(let s of ['牌号与层级','数值','工况与配方','定位'])el('th',s,head);
+for(let o of rows){let tr=t.insertRow();tr.insertCell().textContent=o.牌号键+' · '+o.层级;tr.insertCell().textContent=o.名称+' '+(o.原值.includes('±')?o.原值:o.标准值)+' '+o.单位;tr.insertCell().textContent=[o.方法,o.测试温度,o.场强,o.配方,o.处理历史].filter(Boolean).join(' · ')||'条件待核';link(tr.insertCell(),o.编号+' '+o.定位,o.网址)}}
+async function search(){
+ invalidate();let e=epoch;try{let y=await call('/search',c);if(e!==epoch)return;res=y;$('save').disabled=false;$('warn').textContent=y.notes.join('\n');let p=$('out');el('h2','共同证据涉及 '+y.matches.length+' 个牌号键',p);
+ for(let m of y.matches){let a=el('article','',p);el('b',m.grade,a);el('p','必需项 '+m.ids.join('、'),a);if(m.preferences.length)el('small','同样品偏好证据 '+m.preferences.map(x=>x.join('、')||'未知').join(' / '),a)}
+ let d=el('details','',p);el('summary','任务 C · 单项证据矩阵（全库牌号范围，联合判断另计）',d);
+ let w=el('div','',d);w.className='wrap';let t=el('table','',w),h=t.insertRow();for(let s of ['牌号键',...c.rules.map(r=>cfg.metrics[r.metric][0]),'联合命中'])el('th',s,h);
+ for(let [g,arr] of Object.entries(y.handoff.matrix)){let tr=t.insertRow();tr.insertCell().textContent=g;for(let v of arr)tr.insertCell().textContent=v.state+' '+v.hit.length+'/'+(v.hit.length+v.miss.length);tr.insertCell().textContent=y.handoff.joint.includes(g)?'是':'—'}
+ el('small','分子为命中条数，分母为可比条数。查值和目标仅表示有数据。单项满足不保证同一试样同时满足。',d);
+ for(let v of y.handoff.reviews){let a=el('details','',p);el('summary',v.grade+' · '+v.status+' · 条件 '+(v.rule+1),a);table(a,v.records)}
+ y.groups.forEach((g,i)=>{let d=el('details','',p);d.open=g.length<12;el('summary',cfg.metrics[c.rules[i].metric][0]+' · '+g.length+' 条单项证据',d);table(d,g)});
+ el('h2','相关文献摘要',p);el('small','基于原句检索，匹配分不代表工程可靠性。以下为人工核读摘要，未用于修改数值判断。',p);
+ if(!y.docs.length)el('p','未知，当前摘要库没有命中',p);
+ for(let d of y.docs){let a=el('article',d.summary,p);el('br','',a);link(a,'['+d.id+'] '+d.source+' '+d.position+' · '+d.score,d.url)}
+ if($('online').checked&&!y.unknown)button(p,'请求在线摘录',async()=>{try{let r=await call('/summary',y.card);if(epoch===e)el('p',r.summary,p)}catch(err){$('warn').textContent=err.message}})
+ }catch(err){$('warn').textContent=err.message}}
+$('save').onclick=()=>{if(!res)return;let a=el('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(res,null,2)]));a.download='B3-query.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)};
+$('prompt').onclick=async()=>{try{let e=epoch,x=await call('/prompt',{text:$('text').value});if(e!==epoch)return;$('promptText').value=x.prompt;try{await navigator.clipboard.writeText(x.prompt)}catch{$('promptText').select()}}catch(err){$('status').textContent=err.message}};
+$('import').onclick=async()=>{try{let e=epoch,x=await call('/import',{text:$('text').value,draft:JSON.parse($('draft').value)});if(e!==epoch)return;invalidate();c=x.card;render();$('status').textContent=x.status}catch(err){$('status').textContent=err.message}};
+$('parse').onclick=parse;$('go').onclick=search;$('add').onclick=()=>{invalidate();c.rules.push({...cfg.fields});render()};
+$('text').oninput=()=>{invalidate();$('promptText').value='';$('draft').value='';c={text:$('text').value,scene:'',grade:'',rules:[],questions:[],mode:'混合'};render();$('status').textContent='请重新解析或手动添加'};
+(async()=>{cfg=await call('/config');for(let q of ['采煤机拉伸强度≥9 MPa，体积电阻率≥1e16 Ω·cm','必须非充油，门尼 ML(1+4)125℃≤45，优先耐热老化','3722P 门尼 ML(1+4)125℃≤19','中间接头 4725P 30℃ 导热率','润湿性与防老剂'])button($('examples'),q,()=>{$('text').value=q;parse()});await parse()})()
+</script></html>

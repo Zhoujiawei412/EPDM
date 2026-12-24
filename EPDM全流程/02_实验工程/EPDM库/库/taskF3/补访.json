@@ -1,0 +1,35 @@
+[
+ {
+  "doc": "M2",
+  "url": "https://jwc.cwc.net.cn/cn/article/pdf/preview/10.16105/j.dxdl.1672-6901.202306004.pdf",
+  "status": 200,
+  "final": "https://jwc.cwc.net.cn/captcha/page?lang=cn",
+  "bytes": 5098,
+  "sha": "ffb4a6d6c277a5ef160fd1e244312b2f47023261c4f5393f44bba19313180a10",
+  "pdf": false,
+  "error": "非 PDF，需另核全文",
+  "seconds": 0.586
+ },
+ {
+  "doc": "P2",
+  "url": "https://jwc.cwc.net.cn/cn/article/pdf/preview/10.16105/j.dxdl.1672-6901.202306005.pdf",
+  "status": 200,
+  "final": "https://jwc.cwc.net.cn/cn/article/pdf/preview/10.16105/j.dxdl.1672-6901.202306005.pdf",
+  "bytes": 821959,
+  "sha": "e9ed59dee80c5a16aa0f3dd1c43a423034aa4b6988875440184d824526687481",
+  "pdf": true,
+  "pages": 5,
+  "seconds": 1.3673
+ },
+ {
+  "doc": "S3",
+  "url": "https://sumitomo-chem.com.sg/files/512E-20220701.pdf",
+  "status": 200,
+  "final": "https://sumitomo-chem.com.sg/files/512E-20220701.pdf",
+  "bytes": 146135,
+  "sha": "c23c92ab50f78ed70ee3705cfda89644aa39786765dbe4110d56ee36c4c8c6ba",
+  "pdf": true,
+  "pages": 2,
+  "seconds": 8.2602
+ }
+]

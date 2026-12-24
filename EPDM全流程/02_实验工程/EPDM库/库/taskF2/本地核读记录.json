@@ -1,0 +1,124 @@
+[
+ {
+  "doc": "L",
+  "url": "https://www.mdpi.com/2073-4360/14/21/4625",
+  "path": "EPDM文献\\Li 等 - 2022 - Direct current electrical performances of cable accessory insulation EPDM modified by grafting polar.pdf",
+  "sha256": "33b0ce7964f01c46c1f009315c9cfbd3a7a12bb018ae55dec4eea43b792ce9f7",
+  "pages": [
+   3,
+   7,
+   8
+  ],
+  "totalPages": 13,
+  "chars": [
+   7223,
+   3384,
+   2825
+  ],
+  "read_ms": 35.05050000967458
+ },
+ {
+  "doc": "Z",
+  "url": "https://doi.org/10.1049/hve2.12502",
+  "path": "EPDM文献\\Zhang 等 - 2025 - Non-linear electrical conductivity of compositionally gradient structured zinc oxideethylene propyl.pdf",
+  "sha256": "f4f5f2f9d065f48b1e9363d8d1c0a45596ffae2e6aed6a6131773dcc5faf4d80",
+  "pages": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "totalPages": 14,
+  "chars": [
+   3227,
+   1496,
+   4281,
+   1103
+  ],
+  "read_ms": 13.351200002944097
+ },
+ {
+  "doc": "M",
+  "url": "https://doi.org/10.16105/j.dxdl.1672-6901.202306004",
+  "path": "EPDM文献\\电缆用EPDM生胶调研补充资料\\张洪强等 2023 - 采煤机电缆用三元乙丙橡胶绝缘材料的研究.pdf",
+  "sha256": "93e955bb935302a19fa2a491a714d69dd165121afa4f80f765950dc336406716",
+  "pages": [
+   2
+  ],
+  "totalPages": 5,
+  "chars": [
+   2088
+  ],
+  "read_ms": 15.493300001253374
+ },
+ {
+  "doc": "E",
+  "url": "https://www.eneos-materials.com/english/products/s_rubber/pdf/epm_epdm_en.pdf",
+  "path": "EPDM库\\库\\evidenceA\\batch2\\cache\\0ac607c909c3ca26\\body",
+  "sha256": "13e85972ab98220309545b23b80037de37074167caac828b6e6df0a8df3fb04c",
+  "pages": [
+   1
+  ],
+  "totalPages": 1,
+  "chars": [
+   2477
+  ],
+  "read_ms": 6.287100011832081
+ },
+ {
+  "doc": "S1",
+  "url": "https://sumitomo-chem.com.sg/files/505A-20220701.pdf",
+  "path": "EPDM库\\库\\evidenceA\\batch2\\cache\\b1c5ce241eb558b8\\body",
+  "sha256": "86c1f077d947f91e2c2d8dee858bc7642805d46fbc559707352ab1759617d5fa",
+  "pages": [
+   1
+  ],
+  "totalPages": 2,
+  "chars": [
+   965
+  ],
+  "read_ms": 2.8168999997433275
+ },
+ {
+  "doc": "S2",
+  "url": "https://sumitomo-chem.com.sg/files/5206-20220701.pdf",
+  "path": "EPDM库\\库\\evidenceA\\batch2\\cache\\df6f5bb4241e1596\\body",
+  "sha256": "46bb45cfe7c46e89c87d62fae92f70befe3dfd81ccd795ec677f15d737b1d324",
+  "pages": [
+   1
+  ],
+  "totalPages": 2,
+  "chars": [
+   799
+  ],
+  "read_ms": 2.809400000842288
+ },
+ {
+  "doc": "P",
+  "url": "https://doi.org/10.16105/j.dxdl.1672-6901.202306005",
+  "path": "EPDM文献\\电缆用EPDM生胶调研补充资料\\2023 - 潜油泵电缆绝缘配方对比.pdf",
+  "sha256": "e9ed59dee80c5a16aa0f3dd1c43a423034aa4b6988875440184d824526687481",
+  "pages": [
+   3
+  ],
+  "totalPages": 5,
+  "chars": [
+   2188
+  ],
+  "read_ms": 13.608199995360337
+ },
+ {
+  "doc": "C",
+  "url": "https://jwc.cwc.net.cn/cn/article/pdf/preview/10.16105/j.dxdl.1672-6901.202202005.pdf",
+  "path": "EPDM库\\库\\evidenceA\\batch2\\cache\\3afbaee19f64d8a5\\body",
+  "sha256": "1b5209c86d9412d8b3134df0c6a35e00955496c43952347b29f360a45d764d41",
+  "pages": [
+   3
+  ],
+  "totalPages": 4,
+  "chars": [
+   2040
+  ],
+  "read_ms": 13.022500002989545
+ }
+]

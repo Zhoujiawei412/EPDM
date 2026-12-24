@@ -1,0 +1,2011 @@
+             energies
+Article
+Effect of Nano-MgO Doping in XLPE on Charge Transport and
+Electric Field Distribution in Composite Insulation of HVDC
+Cable Joint
+Yani Wang 1 , Shuai Zhang 1 , Yuanyuan Sun 2 , Xingwu Yang 1, * and Chun Liu 1
+
+                                          1   College of Electrical Engineering, Shanghai University of Electric Power, Shanghai 200090, China
+                                          2   State Grid Fuyang City Suburban Power Supply Company, Fuyang 236000, China
+                                          *   Correspondence: yangxingwu@shiep.edu.cn
+
+
+                                          Abstract: The space charge characteristics of cross-linked polyethylene (XLPE) can be improved to
+                                          some extent by doping the appropriate amount of nano-MgO. In this study, in order to explore the
+                                          influence of nano-MgO on the space charge and electric field distributions of the composite insulation
+                                          of high voltage direct current (HVDC) cable joints, the effect of nano-MgO concentration on the
+                                          depth and density of the deep traps in MgO/XLPE was first analyzed. On this basis, the charge
+                                          transport simulation model of a 320 kV HVDC cable joint was established with MgO/XLPE as the
+                                          cable insulation, and the space charge and electric field distributions of the cable joint under different
+                                          temperature conditions were simulated. It was found that the radial charge distribution in the joint
+                                          shows different trends with the change of nano-MgO concentration. There is a significant difference
+                                          in the charge density on both sides of the (MgO/XLPE)/EPDM interface, and the difference first
+                                          decreased and then increased with the increase of concentration. When the nano-MgO concentration
+                                          was 0.5 wt%, the number of charges in the radial direction is the fewest, and the maximum value is
+                                          only 0.42 C/m−3 . The radial electric field changed abruptly at the (MgO/XLPE)/EPDM interface,
+Citation: Wang, Y.; Zhang, S.; Sun, Y.;   and it was homogenized to a certain extent with time. It was found that the highest electric field of
+Yang, X.; Liu, C. Effect of Nano-MgO      the interface is at the root of the stress cone, which is the weakest point of the joint insulation. When
+Doping in XLPE on Charge Transport        the nano-MgO concentration was 0.5 wt%, the electric field at the root of the stress cone was found
+and Electric Field Distribution in        to be the lowest, with a value of 13.38 kV/mm. A comprehensive comparison shows that the joint
+Composite Insulation of HVDC              can maintain better insulation when the concentration is 0.5 wt% compared to other concentrations.
+Cable Joint. Energies 2022, 15, 6948.
+                                          The results can provide a basis for further improving the insulation properties of HVDC cable joints
+https://doi.org/10.3390/en15196948
+                                          through nano doping technology.
+Academic Editor: Dimitrios
+Katsaprakakis                             Keywords: HVDC cable joint; nano-MgO; trap depth; trap density; charge transport; electric field
+                                          distribution
+Received: 22 August 2022
+Accepted: 16 September 2022
+Published: 22 September 2022
+
+Publisher’s Note: MDPI stays neutral      1. Introduction
+with regard to jurisdictional claims in
+                                               High voltage direct current (HVDC) cross-linked polyethylene (XLPE) cables are
+published maps and institutional affil-
+                                          widely used in long-distance and large-capacity power transmission due to their excellent
+iations.
+                                          electrical, thermal, and mechanical properties [1,2]. Cable joints are the key connection
+                                          components in cable systems. However, at the joint installation part, due to the mismatch
+                                          between the dielectric parameters of the cable insulation XLPE and the joint insulation
+Copyright: © 2022 by the authors.
+                                          Ethylene-propylene-diene monomer (EPDM), space charges are easily accumulated at
+Licensee MDPI, Basel, Switzerland.        the interface of XLPE/EPDM, which leads to electrical field distortion, accelerates the
+This article is an open access article    insulation aging, and even causes breakdown [3–7]. Therefore, the cable joint has become
+distributed under the terms and           the weakest link of the HVDC cable system, the reliability of which directly affects the
+conditions of the Creative Commons        stability of the entire cable line [8–10].
+Attribution (CC BY) license (https://          With the development of nanotechnology, it has been found that the uniform disper-
+creativecommons.org/licenses/by/          sion of a low number of nanoparticles in polymers can significantly improve the electrical
+4.0/).                                    properties of the material [11,12], which is believed to be related to the interfacial region
+
+
+
+Energies 2022, 15, 6948. https://doi.org/10.3390/en15196948                                                   https://www.mdpi.com/journal/energies
+Energies 2022, 15, x FOR PEER REVIEW                                                                                                         2 of 17
+
+
+
+
+Energies 2022, 15, 6948                With the development of nanotechnology, it has been found that the uniform disper-                      2 of 17
+                                 sion of a low number of nanoparticles in polymers can significantly improve the electrical
+                                 properties of the material [11,12], which is believed to be related to the interfacial region
+                                 formed between the nanoparticles and the polymer matrix [13,14]. The interfacial region
+                                 changes the distribution, relaxation, and free volume of the polymer molecular chains,
+                                 which have significant effects on the charge injection barrier, charge trap depth, and trap
+                                 density [15,16], and in turn changes the space charge                 characteristics of
+                                                                                              charge characteristics          the material.
+                                                                                                                         of the   material. Some
+                                 scholars have proposed different models to describe                     the properties
+                                                                                              describe the    properties of      nanocomposites
+                                                                                                                             of nanocomposites
+                                 based on experiments and theoretical analysis and one of the most representative is the
+                                 multi-core model
+                                 multi-core             proposedbyby
+                                                modelproposed         T. T.
+                                                                          Tanaka
+                                                                             Tanaka         As shown
+                                                                                     [16].[16].   As shownin Figure  1, according
+                                                                                                               in Figure              to the to
+                                                                                                                             1, according     multi-
+                                                                                                                                                  the
+                                 core           the interfacial
+                                       model,model,
+                                 multi-core                       region between
+                                                        the interfacial                 nanoparticles
+                                                                            region between                  and the and
+                                                                                                    nanoparticles    polymer      matrix consists
+                                                                                                                            the polymer      matrix
+                                 of         of threethe
+                                    three layers:
+                                 consists                 innermost
+                                                      layers:           layer is layer
+                                                               the innermost        the bonded       layer, the
+                                                                                             is the bonded        middle
+                                                                                                               layer,        layer is layer
+                                                                                                                                        the bound
+                                                                                                                      the middle               is the
+                                 boundand
+                                 layer,            outermost
+                                              the and
+                                          layer,               layer is the
+                                                       the outermost      layerloose   layer.
+                                                                                   is the       Thelayer.
+                                                                                            loose    ability  of each
+                                                                                                            The        layer
+                                                                                                                 ability        to trap
+                                                                                                                           of each       charges
+                                                                                                                                     layer   to trapis
+                                 charges isand
+                                 different,        the depth
+                                               different,  andof       charge
+                                                                  thedepth
+                                                                the           of trap   gradually
+                                                                                  the charge      trapdecreases
+                                                                                                        graduallyfrom     the inner
+                                                                                                                    decreases      fromlayer
+                                                                                                                                          the to  the
+                                                                                                                                               inner
+                                 outer  layer.
+                                 layer to  the Studies         shown that
+                                                         haveStudies
+                                                outer layer.                     shownan
+                                                                         haveadding            appropriate
+                                                                                            that  adding anamount       of nano-MgO
+                                                                                                               appropriate      amount of  to nano-
+                                                                                                                                               XLPE
+                                 can  improve     the space   charge    characteristics        of the material    to a
+                                 MgO to XLPE can improve the space charge characteristics of the material to a certain  certain    extent   [14–18];
+                                 however,    its effects
+                                 extent [14–18];         on theitspace
+                                                    however,              charge
+                                                                    effects  on the  characteristics—especially          the interfacial charge
+                                                                                        space charge characteristics—especially              the in-
+                                 terfacial chargeof
+                                 characteristics       the composite
+                                                     characteristics   of insulation
+                                                                           the composite   composed      of XLPE
+                                                                                                insulation          and EPDM
+                                                                                                             composed       of XLPE      the EPDM
+                                                                                                                                     atand    actual
+                                 HVDC            joint—are
+                                          cable HVDC
+                                 at the actual                     clear.
+                                                             notjoint—are
+                                                          cable                 not clear.
+
+
+
+
+                                                                                      Molecular chain
+
+
+
+
+                                                     Nanoparticle                      Bonded layer
+
+                                                                                       Bound layer
+
+                                                                                        Loose layer
+
+
+
+
+                                        1. Schematic
+                                 Figure 1.
+                                 Figure              diagram of
+                                           Schematic diagram    multi-core model.
+                                                             of multi-core model.
+
+                                       In this work, in order to     clarify the
+                                                                  to clarify        influence of
+                                                                               the influence          nano-MgO doping for XLPE cable
+                                                                                                  of nano-MgO
+                                        insulation on the space charge characteristics
+                                 body insulation                              characteristics of        composite insulation
+                                                                                                 of the composite    insulation at the cable
+                                             depths and
+                                 joint, the depths         densities of
+                                                      and densities   of the
+                                                                          the deep
+                                                                               deep traps
+                                                                                       trapsin    MgO/XLPE with different nano-MgO
+                                                                                              inMgO/XLPE
+                                 concentrations were calculated based on              theoretical analysis.
+                                                                                  on theoretical     analysis. Then, combined with the
+                                 operating characteristics
+                                 operating    characteristicsandandthethe
+                                                                       structure    of 320
+                                                                             structure    ofkV320 HVDC     cable joint,
+                                                                                                     kV HVDC       cablethejoint,
+                                                                                                                            chargethetransport
+                                                                                                                                         charge
+                                 simulation    model   of the HVDC     cable    joint  was  established     using  multi-physics
+                                 transport simulation model of the HVDC cable joint was established using multi-physics              coupling
+                                 finite     finitesoftware.
+                                        element
+                                 coupling                     Finally, based
+                                                    element software.     Finally,onbased
+                                                                                     the simulation       model and
+                                                                                             on the simulation          the trap
+                                                                                                                    model         parameters
+                                                                                                                             and the   trap pa-
+                                 obtained   from  theoretical  analysis,   the  effects  of nano-MgO       concentration
+                                 rameters obtained from theoretical analysis, the effects of nano-MgO concentration and     and  temperature
+                                 temperatureof
+                                 distribution      the cable joint
+                                                 distribution       on cable
+                                                               of the           jointcharge
+                                                                        the space                space charge (especially
+                                                                                       on theaccumulation         accumulation the (especially
+                                                                                                                                    interfacial
+                                 charge   accumulation)    and electrical   field  distribution    in the composite    insulation
+                                 the interfacial charge accumulation) and electrical field distribution in the composite            composed  in-
+                                 of MgO/XLPE         and  EPDM     are discussed       here  in   detail.  This
+                                 sulation composed of MgO/XLPE and EPDM are discussed here in detail. This study study   provides    a certain
+                                                                                                                                            pro-
+                                 support   for revealing
+                                 vides a certain    supportthefor
+                                                               charge    transport
+                                                                   revealing           mechanism
+                                                                                 the charge            of the
+                                                                                                transport     composite of
+                                                                                                            mechanism       insulation    at the
+                                                                                                                               the composite
+                                 cable  joint after the cable  body   insulation    (XLPE)     is modified   by  adding
+                                 insulation at the cable joint after the cable body insulation (XLPE) is modified by addingnano-MgO.
+                                 nano-MgO.
+                                 2. Trap Parameters Evaluation of MgO/XLPE
+                                 2.1. Trap Depth Evaluation
+                                      The trap depths of MgO/XLPE with different nano-MgO concentrations are calculated
+                                 by theoretical analysis on the basis of the space charge measurement results of MgO/LDPE
+                                 plate samples previously conducted by the current authors. The ultra-clean LDPE pellets
+                                 and nano-MgO particles with a diameter of 20 nm were used to prepare the MgO/LDPE
+                                 plate samples and the nano-MgO concentrations were 0 (pure XLPE), 0.1, 0.5, 1.0, and
+                                 2.0 wt%, respectively. The space charge measurements were carried out at room temper-
+Energies 2022, 15, 6948                                                                                             3 of 17
+
+
+
+
+                          ature and the specific measurement procedure as well as the results can be found in [14].
+                          Based on the apparent trap-controlled mobilities of MgO/LDPE with different nano-MgO
+                          concentrations during the depolarization obtained in [19], here we further calculate the
+                          trap depth. The apparent trap-controlled mobility decay curves are segmented and each
+                          segment can be fitted according to the following equation [20]:
+                                                                                 
+                                                                              kT
+                                                          ∆Ui = −kT ln µa                                       (1)
+                                                                             veR2
+
+                          where ∆Ui is the calculated trap depth, µa is the apparent trap-controlled mobility, v is the
+                          escape frequency, k is the Boltzmann constant, T is the temperature, and R is the distance
+                          between local states. In this work, the apparent trap-controlled mobility curve segment
+                          from 100 s to 200 s was selected to calculate the trap depths of pure XLPE and MgO/XLPE,
+                          and the calculated results are shown in Table 1, which are used in the charge transport
+                          simulation of HVDC cable joints.
+
+                          Table 1. Trap depths of the MgO/XLPE with different nano-MgO concentrations.
+
+                             Nano-MgO Concentration/wt%              0                0.1    0.5      1.0         2.0
+                                        UtrX /eV                   0.946          0.941     0.939    0.963       0.966
+
+
+                          2.2. Trap Density Evaluation
+                              Assuming that the spherical nanoparticles are uniformly distributed in the polymer
+                          matrix, the volume fraction of nanoparticles can be expressed as [21,22]:
+                                                                                      3
+                                                                         π    ln
+                                                                fv =       (        )                                    (2)
+                                                                         6 ln + lip
+
+                          where ln is the diameter of the nanoparticle, and lip is the spacing between two nanoparticles.
+                          The volume fraction of nanoparticles can also be described as [16]:
+
+                                                           1     1 ρn               ρn
+                                                              =        [1 − f m (1 − )]                                  (3)
+                                                           fv   f m ρp              ρp
+
+                          where ρn and ρp are the densities of nanoparticles and polymer matrix, respectively; f m
+                          is the mass fraction of nanoparticles, which can be calculated as f m = mn /(mn + mp );
+                          and mn and mp are the masses of nanoparticles and polymer matrix, respectively. From
+                          Equations (2) and (3), the relationship between the spacing, the volume fraction, and the
+                          diameter of nanoparticles can be obtained [21]:
+                                                                                  1
+                                                                          π 1 3
+                                                              lip = ln [(      ) − 1]                                    (4)
+                                                                          6 fv
+
+                                According to the multi-core model, deep traps may be formed around each nanopar-
+                          ticle, so the density of deep traps is proportional to (ln + lip )1/3 ; then, with the doping of
+                          nanoparticles, the additional deep trap density introduced into the composite due to the
+                          increase in the interfacial region can be expressed as [11]:
+
+                                                               NTn = ζ/(ln + lip )3                                      (5)
+
+                          where ζ is the parameter characterizing the formation of deep traps in the interfacial region
+                          around the nanoparticle and its value is 10,000 [16]. After adding nanoparticles, the deep
+                          trap density in the nanocomposite can be expressed as:
+
+                                                                NT = NTp + NTn                                           (6)
+                           where         is the parameter characterizing the formation of deep traps in the interfacial
+                           region    ζ is thetheparameter
+                           where around              nanoparticle               theisformation
+                                                                    and its value
+                                                               characterizing           10,000 [16].    After traps
+                                                                                                    of deep    addingin nanoparticles,
+                                                                                                                         the interfacial
+                           the         trap density
+                               deeparound
+                           region                      in the nanocomposite
+                                                 the nanoparticle   and its valuecanisbe10,000
+                                                                                          expressed     as: adding nanoparticles,
+                                                                                                  [16]. After
+                           the deep trap density in the nanocomposite can be expressed as:
+                                                                          NT = NTp + NTn                                               (6)
+Energies 2022, 15, 6948                                                    NT = NTp + NTn                                                17
+                                                                                                                                    4 of(6)
+                           where NTp is the original deep trap density in the polymer matrix without nanoparticles
+                           (N       XLPE
+                              Tp of N
+                           where       Tp is and   EPDM are
+                                              the original     settrap
+                                                             deep  to bedensity
+                                                                         100 C/m      in this
+                                                                                 in3 the       simulation,
+                                                                                          polymer     matrixthat  is, 6.24
+                                                                                                               without      × 1020 m−3).
+                                                                                                                          nanoparticles
+                           where
+                                 It can
+                           (NTp ofNXLPE   be  seen
+                                              and EPDM are set to be 100 C/m in this simulation, that is, 6.24 × 10concen-
+                                                    from Equations    (4)–(6) that with
+                                                                                    3      the  increase  of the  nano-MgO       20 m−3).
+                                       Tp is the original deep trap density in the polymer matrix without nanoparticles
+                           tration,  the be
+                                 It can    spacing   between
+                                               seen from        nanoparticles
+                                                           Equations           decreases
+                                                                      (4)–(6) that  with the significantly,   leading
+                                                                                                 increase of the        to the increase
+                                                                                                                  nano-MgO       concen-
+                           (NTp of XLPE and EPDM are set to be 100 C/m3 in this simulation, that is, 6.24 × 1020 m−3 ).
+                           of the deep
+                           tration,   the trap
+                                           spacingdensity,      the specific calculation
+                                                           and nanoparticles
+                                                      between                   decreasesresults      are shown
+                                                                                              significantly,       in Figure
+                                                                                                               leading  to the2.increase
+                                 It can be seen from Equations (4)–(6) that with the increase of the nano-MgO concen-
+                           of the deep
+                           tration,         trap density,
+                                     the spacing     betweenandnanoparticles
+                                                                 the specific calculation    results are shown
+                                                                              decreases significantly,     leadingintoFigure   2.
+                                                                                                                         the increase    of
+                           the deep trap density, and the specific calculation results are shown in Figure 2.
+
+                                                            8×10 −7
+                                                            8×10 −7
+                                                      ）m）
+
+                                                            6×10 −7                                                   1024
+
+
+
+
+                                                                                                                                           ） ）
+                                                                                                           Ntn
+                                                  （ m（
+
+
+                                                            6×10 −7
+
+
+
+
+                                                                                                                                             -3
+                                                                                                                      1024
+                                              spacing
+
+
+
+                                                                                                           Ntn
+
+
+
+
+                                                                                                                                         -3m
+                                                            4×10 −7
+
+
+
+
+                                                                                                                                     （m（
+                                          spacing
+
+
+
+
+                                                                                              interpartical spacing
+
+
+
+
+                                                                                                                                 density
+                                                            4×10 −7
+                                Interparticle
+
+
+
+
+                                                                                              Trap  density spacing
+                                                                                               interpartical
+
+
+
+
+                                                                                                                             density
+                                                                                                                      1023
+                            Interparticle
+
+
+
+
+                                                                                               Trap density
+
+
+
+
+                                                                                                                        TrapTrap
+                                                            2×10 −7                                                   1023
+                                                                              lip
+                                                            2×10 −7            lip
+
+                                                 2       4        6   0  8      10
+                                              Nano-MgO
+                                                 2       concentration（wt%）
+                                                          4       6   0  8      10
+                                               Nano-MgO concentration（wt%）
+                           Figure 2. The relation between the nano-MgO concentration and the interparticle spacing and deep
+                           Figure 2. The relation between the nano-MgO concentration and the interparticle spacing and deep
+                           trap density.
+                            Figure 2. The relation between the nano-MgO concentration and the interparticle spacing and deep
+                           trap density.
+                            trap density.
+                                 The increase
+                                 The            ofthe
+                                      increase of  thedeep
+                                                        deeptrap
+                                                              trapdensity
+                                                                    densityleads       anan
+                                                                                   to to
+                                                                               leads       increase  in the
+                                                                                              increase       charge
+                                                                                                         in the      trapping
+                                                                                                                 charge        co-
+                                                                                                                         trapping
+                           efficient,
+                                 The  which  further
+                                      increase of the causes
+                                                       deep   more
+                                                            trap     free
+                                                                  density  charges
+                                                                             leads totoanbe   converted
+                                                                                            increase  in   into
+                                                                                                         the    trapped
+                                                                                                              charge
+                           coefficient, which further causes more free charges to be converted into trapped charges.      charges.
+                                                                                                                      trapping  co-
+                           The
+                           The  above   process
+                                abovewhich
+                           efficient,              the
+                                             further
+                                        process in     material
+                                                in thecauses
+                                                       material  after
+                                                               more
+                                                                 afterfree
+                                                                        the  addition
+                                                                        the charges     of
+                                                                            additiontofbe   nano-MgO     is shown
+                                                                                              convertedis into
+                                                                                           nano-MgO                 in
+                                                                                                                trapped
+                                                                                                            shown      Figure
+                                                                                                                   in Figure  3.
+                                                                                                                          charges.
+                                                                                                                              3.
+                           The above process in the material after the addition of nano-MgO is shown in Figure 3.
+
+                                                                 Molecular                                                                             Molecular
+                                                                  chain
+                                                                 Molecular                                                                              chain
+                                                                                                                                                       Molecular
+                                                                  chain                                                                                 chain
+
+                                                                                                                                                           Trap
+                                                                                                                                                           Charge
+                                                                                                                                                           Trap
+                                                                           Trap
+                                                                                                                                                           Charge trap
+                                                                                                                                                           Deeper
+                                                                           Trap
+                                                                          Charge
+                                                                                                                                                           Deeper
+                                                                                                                                                           Nano-MgOtrap
+                                                                          Charge
+                                                                                                                                                           Nano-MgO
+                          (a)                                                               (b)
+                           Figure 3. The trap and charge distribution in the material before (b)
+                          (a)                                                                 and after nano-MgO addition: (a)
+                           Figure 3. The trap and charge distribution in the material before and after nano-MgO addition:
+                           pure XLPE;
+                           Figure           MgO/XLPE.
+                                        (b)trap
+                           (a)        The
+                               pure3.XLPE;      and charge distribution in the material before and after nano-MgO addition: (a)
+                                            (b) MgO/XLPE.
+                           pure XLPE; (b) MgO/XLPE.
+                              Table 22 shows
+                              Table          the calculated
+                                       shows the               deep trap
+                                                  calculated deep    trap densities
+                                                                           densities for
+                                                                                     for 0,
+                                                                                          0, 0.1, 0.5, 1.0,
+                                                                                             0.1, 0.5,      and 2.0
+                                                                                                       1.0, and   2.0 wt%
+                                                                                                                      wt%
+                              Table 2which
+                           MgO/XLPE,
+                           MgO/XLPE,   showsare
+                                       which  theused
+                                             are   calculated
+                                                 used   inthe
+                                                       in  thecharge
+                                                                deep transport
+                                                               charge trap       simulation
+                                                                           densities
+                                                                       transport      for 0, of
+                                                                                  simulation  of HVDC
+                                                                                             0.1,        cable
+                                                                                                  0.5, 1.0,
+                                                                                                 HVDC       and
+                                                                                                         cable joints.
+                                                                                                                  2.0 wt%
+                                                                                                                joints.
+                           MgO/XLPE, which are used in the charge transport simulation of HVDC cable joints.
+                           Table 2. Deep trap densities of MgO/XLPE with different nano-MgO concentrations.
+
+                                                 Nanocomposites/wt%                       0                0.1                0.5                      1                  2
+                                                                NT /m−3              6.24 × 1020       2.40 × 1022    1.20 × 1023                 2.39 × 1023     4.78 × 1023
+
+
+                           3. Charge Transport Simulation of HVDC Cable Joint
+                           3.1. Bipolar Charge Transport Model
+                                In this study, the charge transport of the HVDC cable joint was simulated based on
+                           the bipolar charge transport model, which is shown in Figure 4 [4]. The charge transport
+                           in the material mainly includes injection, migration, trapping, detrapping, recombination,
+                           and extraction of electrons and holes. Under the applied electric field, electrons and holes
+                                  3. Charge Transport Simulation of HVDC Cable Joint
+                                  3.1. Bipolar Charge Transport Model
+                                       In this study, the charge transport of the HVDC cable joint was simulated based on
+Energies 2022, 15, 6948           the bipolar charge transport model, which is shown in Figure 4 [4]. The charge transport     5 of 17
+                                  in the material mainly includes injection, migration, trapping, detrapping, recombination,
+                                  and extraction of electrons and holes. Under the applied electric field, electrons and holes
+                                  gain enough energy to overcome the injection barrier and are injected from the cathode
+                                   gain enough energy to overcome the injection barrier and are injected from the cathode and
+                                  and  anode
+                                   anode  intointo  the material.
+                                                the material.      The injected
+                                                              The injected       electrons
+                                                                           electrons        and gradually
+                                                                                      and holes  holes gradually
+                                                                                                            migratemigrate   to the
+                                                                                                                     to the opposite
+                                  opposite  electrode; during  this process, part of them  are trapped   and  detrapped  under
+                                   electrode; during this process, part of them are trapped and detrapped under the influence   the
+                                  influence  of traps. When   the charges  with  opposite  polarity  meet  in the material,
+                                   of traps. When the charges with opposite polarity meet in the material, recombination    recom-
+                                   occurs, occurs,
+                                  bination  leadingleading   to the charge
+                                                     to the charge         annihilation.
+                                                                     annihilation.  WhenWhen      electrons
+                                                                                           electrons            reachreach
+                                                                                                            or holes
+                                                                                                       or holes             the op-
+                                                                                                                       the opposite
+                                   electrode, part of them are extracted, resulting in a decrease in the number of charges in of
+                                  posite electrode,  part of  them   are extracted,  resulting  in  a decrease  in the  number    the
+                                  charges  in the
+                                   material [23]. material [23].
+
+
+                                                                  Electron injection                      Conduction
+                                      Free       - - - - - - - - - - - - - - - - - - -                      band
+                                    electron
+
+                                    Trapped     -            -     -         -          -       -
+                                    electron
+                                                                                                          Energy
+                                                    Recombination                                          gap
+                                    Trapped
+                                      hole         +     +              +        +          +       +
+                                               Trap Detrap
+                                      Free
+                                      hole                                                                Valence
+                                                +
+                                                +
+                                                +
+                                                +
+                                                +
+                                                +
+                                                +
+                                                +
+                                                +
+                                                +
+                                                +
+                                                +
+                                                +
+                                                +
+                                                +
+                                                +
+                                                +
+                                                +
+                                                                    Hole injection                         band
+
+                                  Figure 4. Schematic diagram of the charge transport process in the bipolar charge transport model.
+                                   Figure 4. Schematic diagram of the charge transport process in the bipolar charge transport model.
+
+                                         Thecharge
+                                        The              injectionatatthe
+                                               chargeinjection             electrodecan
+                                                                       theelectrode    canbe
+                                                                                           bedescribed
+                                                                                              describedby    Schottky’sequation
+                                                                                                         bySchottky’s     equationwhen
+                                                                                                                                    when
+                                  the  electric  field is below  100   kV/mm    [24]. The charge  transport inside  the
+                                    the electric field is below 100 kV/mm [24]. The charge transport inside the materialmaterial      be
+                                                                                                                                  can can
+                                  described    by the
+                                    be described     by continuity,    Poisson,
+                                                          the continuity,              conduction
+                                                                                 and and
+                                                                            Poisson,                equations
+                                                                                            conduction         [23]. [23].
+                                                                                                        equations     The trapping,  de-
+                                                                                                                           The trapping,
+                                  trapping,
+                                    detrapping,andand recombination
+                                                          recombination of charges
+                                                                            of chargescause       density
+                                                                                             thethe
+                                                                                         cause            ofofthe
+                                                                                                    density          chargetransport
+                                                                                                                thecharge    transporttoto
+                                    changeand
+                                  change           thisprocess
+                                             andthis             canbe
+                                                        processcan        describedby
+                                                                       bedescribed    bythe
+                                                                                         thecharge   sourceterm
+                                                                                             chargesource         [25].Due
+                                                                                                            term[25].           thespace
+                                                                                                                        Duetotothe  space
+                                  limitation,   the  specific equations    are not presented
+                                    limitation, the specific equations are not presented here. here.
+
+                                        GeometricModel
+                                   3.2.Geometric
+                                  3.2.                       Buildingand
+                                                    ModelBuilding          ParameterSetting
+                                                                      andParameter      Setting
+                                          Thesimulation
+                                        The   simulation was carried       outusing
+                                                                  carriedout     usinga HVDC
+                                                                                         a HVDC  cable
+                                                                                                     cable     model
+                                                                                                        jointjoint     scaled
+                                                                                                                    model      downdown
+                                                                                                                            scaled    to 1:1000.
+                                                                                                                                             to
+                                   Figure   5 shows     the  schematic   diagram     of a  1/2  cable  joint   scaled  down
+                                  1:1000. Figure 5 shows the schematic diagram of a 1/2 cable joint scaled down to 1:1000      to 1:1000   with
+                                   reference
+                                  with         to thetoactual
+                                         reference                     HVDC
+                                                               320 kV320
+                                                         the actual             cable and
+                                                                          kV HVDC           joint.
+                                                                                        cable   andThe   lineThe
+                                                                                                     joint.   a (marked    in blue) represents
+                                                                                                                   line a (marked    in blue)
+                                                cross-section
+                                   the radial the
+                                  represents                     of XLPE/EPDM,
+                                                    radial cross-section              and line band
+                                                                            of XLPE/EPDM,             line b in
+                                                                                                   (marked        red) represents
+                                                                                                               (marked              the actual
+                                                                                                                          in red) represents
+                                       actual between
+                                   interface
+                                  the         interface XLPE          EPDM.
+                                                                 andXLPE
+                                                           between          and Points
+                                                                                  EPDM. A and    B are
+                                                                                            Points     andendpoints
+                                                                                                    A the                on both sides
+                                                                                                              B are the endpoints         of e
+                                                                                                                                     on both
+                                   radial
+                                  sides  ofcross-section,
+                                            the  radial     point C represents
+                                                          cross-section, point   Cthe  root of the
+                                                                                    represents      stress
+                                                                                                  the root  cone,
+                                                                                                             of theand  point
+                                                                                                                     stress    D isand
+                                                                                                                            cone,   the root
+                                                                                                                                         pointof
+  Energies 2022, 15, x FOR PEER REVIEW                                                                                                     6 of 17
+                                   the  high  voltage    shield  tube. The   lines and    points  mentioned      above
+                                  D is the root of the high voltage shield tube. The lines and points mentioned above areare  key parts  of the
+                                   model
+                                  key  partsand  are discussed
+                                              of the  model andinare detail in the next
+                                                                       discussed           section.
+                                                                                     in detail in the next section.
+
+
+
+
+                                     Figure
+                                   Figure 5. 5. Schematic
+                                             Schematic     diagram
+                                                         diagram ofof the
+                                                                    the   cable
+                                                                        cable   joint:
+                                                                              joint:   1—stress
+                                                                                     1—stress   cone;
+                                                                                              cone;   2—EPDM
+                                                                                                    2—EPDM       (joint
+                                                                                                               (joint   insulation);
+                                                                                                                      insulation);   3—high
+                                                                                                                                   3—high
+                                     voltage  shield tube; 4—XLPE  (cable  insulation); 5—conductor   shield; 6—cable
+                                   voltage shield tube; 4—XLPE (cable insulation); 5—conductor shield; 6—cable core.    core.
+
+                                          Themain
+                                        The    mainparameters
+                                                      parametersused           thesimulation
+                                                                     usedininthe    simulationofofthe      chargetransport
+                                                                                                                    transportare
+                                                                                                     thecharge                      showninin
+                                                                                                                               areshown
+                                    Table
+                                   Table 3 [23,24]. UtrE
+                                           3 [23,24]. UtrEisisthe
+                                                               thedeep   trapdepth
+                                                                   deeptrap             EPDM;ww
+                                                                              depthofofEPDM;     ie  is
+                                                                                                    ie is the
+                                                                                                        the   injection
+                                                                                                             injection   barrier
+                                                                                                                       barrier ofof  electrons
+                                                                                                                                   electrons
+                                    on the EPDM side; Be and Bh are the trapping cross-sectional coefficients for electrons and
+                                    holes, respectively; Net and Nht are the deep trap densities for electrons and holes, respec-
+                                    tively; µe and µh are the mobilities of electrons and holes, respectively; S0, S1, S2, and S3 are
+                                    the recombination coefficients between trapped electrons and trapped holes, trapped elec-
+                                    trons and free holes, free electrons and trapped holes, and free electrons and free holes,
+Energies 2022, 15, 6948                                                                                                    6 of 17
+
+
+
+
+                          on the EPDM side; Be and Bh are the trapping cross-sectional coefficients for electrons
+                          and holes, respectively; Net and Nht are the deep trap densities for electrons and holes,
+                          respectively; µe and µh are the mobilities of electrons and holes, respectively; S0 , S1 , S2 , and
+                          S3 are the recombination coefficients between trapped electrons and trapped holes, trapped
+                          electrons and free holes, free electrons and trapped holes, and free electrons and free holes,
+                          respectively; and De is the charge detrapping coefficient. According to the authors of [25],
+                          it is known that the higher the nano doping concentration, the higher the charge injection
+                          barrier. Therefore, it is assumed that the hole injection barriers of 0, 0.1, 0.5, 1.0, and 2.0 wt%
+                          MgO/XLPE are 1.27 eV, 1.28 eV, 1.285 eV, 1.29 eV, and 1.295 eV, respectively.
+
+                          Table 3. Parameters for the charge transport simulation of the cable joint.
+
+                                     Parameters                           MgO/XLPE                            EPDM
+                                         UtrE /eV                             /                                 0.948
+                                          wie /eV                             /                                 1.26
+                                             De                     vATE exp(−Utrx /(kB T))            vATE exp(−Utr /(kB T))
+                                          Be /s−1                       eNT µe /(ε 0 ε r )                 eNT µe /(ε 0 ε m )
+                                          Bh /s−1                       eNT µh /(ε 0 ε r )                 eNT µh /(ε 0 ε m )
+                                      Net /C·m−3                          100 + NTn                              100
+                                      Nht /C·m−3                          100 + NTn                              100
+                                    µe /m2 ·V−1 ·s−1              2.6 × 10−6 exp(−0.54/kT)            2 × 10−5 exp(−0.54/kT)
+                                    µh /m2 ·V−1 ·s−1               1 × 10−6 exp(−0.6/kT)              2 × 10−5 exp(−0.6/kT)
+                               S1 , S2 , S3 /m3 ·V−1 ·s−1                    0.05                                0.05
+                                    S0 /m3 ·V−1 ·s−1                           0                                   0
+
+
+                               In this paper, the charge trapping cross-section coefficient is expressed as [26]:
+
+                                                               B(e,h) = eNT(e,h) µ(e,h) /(ε 0 ε r )                             (7)
+
+                          where e is the elementary charge, µ(e,h) is the mobility of the free charge, ε 0 and ε r are the
+                          vacuum permittivity and the relative permittivity, respectively. The detrapping coefficient
+                          of the trapped charge is [27]:
+
+                                                            D(e,h) = v ATE exp(−Utr(e,h) /(k B T ))                             (8)
+
+                          where vATE is the escape frequency, Utr is the trap depth, and T is the temperature. From
+                          Equations (7) and (8), it can be seen that the charge trapping cross-sectional coefficients B(e,h)
+                          and the detrapping coefficients D(e,h) of MgO/XLPE vary with the nano-MgO concentration
+                          since NT(e,h) and Utr (e,h) are different with different nano-MgO concentrations.
+
+                          4. Simulation Results and Analysis
+                                The current authors previously conducted a simulation on the steady-state temperature
+                          distribution of a 320 kV cable joint and found that, at a rated current of 1400 A, the
+                          temperature at the inner shield of the cable was 334.5 K and that at the outer layer of the
+                          joint was 325.7 K. The overall temperature was distributed in a gradient, with a temperature
+                          difference of 8.8 K between the inside and outside [4]. In this study, the space charge and
+                          electric field distributions of the cable joint were simulated at this temperature condition. A
+                          voltage of 320 V with positive polarity is applied to the cable (the geometric model was
+                          scaled down by 1:1000 so the applied voltage was also scaled down 1000 times).
+
+                          4.1. Charge and Electric Field Distributions in the Radial Direction of the Cable Joint
+                               Figure 6 shows the space charge density distribution in the radial direction of the
+                          cable joint at different times of polarization with different nano-MgO concentrations (the
+                          horizontal axis represents line a in Figure 5, and 0 µm and 91 µm represent the endpoints A
+                          and B on both sides of line a, respectively). It can be seen that the space charges accumulated
+                          in the composite insulation of the cable joint increased gradually with the operation time,
+              4.1. Charge and Electric Field Distributions in the Radial Direction of the Cable Joint
+                        Figure 6 shows the space charge density distribution in the radial direction of the
+                 cable joint at different times of polarization with different nano-MgO concentrations (the
+                 horizontal axis represents line a in Figure 5, and 0 μm and 91 μm represent the endpoints
+      Energies 2022, 15, 6948                                                                                               7 of 17
+                 A and B on both sides of line a, respectively). It can be seen that the space charges accu-
+                 mulated in the composite insulation of the cable joint increased gradually with the oper-
+                                      maximum
+                 ation time, and the and           charge
+                                          the maximum       density
+                                                         charge     always
+                                                                density alwaysappeared  inthe
+                                                                               appeared in     cable
+                                                                                           thecable   insulation
+                                                                                                    insulation (i.e.,(i.e.,
+                                                                                                                      MgO/XLPE)
+                 MgO/XLPE) near the      inner   shield side.
+                                      near the inner shield side.
+
+                                          1.5                                                                                       1.5
+                                                    Increase                                            100 s                                    Increase                      100 s
+
+
+
+
+                                                                                                                   Charge density（C/m−3）
+                      Charge density（C/m−3）
+
+
+
+
+                                                                                                        1000 s                                                                 1000 s
+                                                  MgO/XLPE                 EPDM
+                                          1.0                                                           2000 s                      1.0 MgO/XLPE                     EPDM      2000 s
+                                                               (MgO/XLPE)/EPDM interface                                                                     (MgO/XLPE)/EPDM interface
+
+                                          0.5                                                                                       0.5
+
+
+                                          0.0                                                                                       0.0
+
+                                                0     15       30     45  60                            75       90                        0      15         30     45  60    75        90
+                                                               Position（μm）                                                                                  Position（μm）
+                                                                 (a)                                                                                                (b)
+                                      1.5                                                                                            1.5
+                                                    Increase                                            100 s                                    Increase                     100 s
+                                                                                                                  Charge density（C/m−3）
+                  Charge density（C/m−3）
+
+
+
+
+                                                                                                        1000 s                                 MgO/XLPE                       1000 s
+                                                MgO/XLPE               EPDM                                                                                      EPDM
+                                      1.0                                                               2000 s                       1.0                                      2000 s
+                                                               (MgO/XLPE)/EPDM interface                                                                     (MgO/XLPE)/EPDM interface
+
+                                      0.5                                                                                            0.5
+
+
+                                      0.0                                                                                            0.0
+
+
+FOR PEER REVIEW
+                                              0       15       30     45  60                            75       90                        0       15        30     45  60     75       90
+                                                                                                                                                                                    8 of 17
+                                                               Position（μm）                                                                                  Position（μm）
+                                                                 (c)                                                                                                (d)
+                                                                                       1.5
+                                                                                                 Increase                                            100 s
+                                                                   Charge density（C/m−3）
+
+
+
+
+                                                                                             MgO/XLPE            EPDM                                1000 s
+                                                                                       1.0                                                           2000 s
+                                                                                                             (MgO/XLPE)/EPDM interface
+
+                                                                                       0.5
+
+
+                                                                                       0.0
+
+                                                                                             0     15        30     45  60                              75     90
+                                                                                                             Position（μm）
+                                                                                                                 (e)
+                                    Figurecharge
+              Figure 6. The radial space            density
+                                          6. The radial       distributions
+                                                           space                 the cable joint
+                                                                             indistributions
+                                                                 charge density                   with
+                                                                                              in he     different
+                                                                                                           joint withnano-MgO
+                                                                                                    cable             different nano-MgO
+              concentrations: (a) 0 wt%  nano-MgO;
+                                    concentrations:  (a) 0(b) 0.1nano-MgO;
+                                                            wt%   wt% nano-MgO;       (c)nano-MgO;
+                                                                            (b) 0.1 wt%   0.5 wt% nano-MgO;        (d) 1.0 wt%
+                                                                                                     (c) 0.5 wt% nano-MgO;     (d) 1.0 wt%
+              nano-MgO; (e) 2.0 wt%    nano-MgO.
+                                    nano-MgO;   (e) 2.0 wt% nano-MgO.
+
+                                      The mean values and variances of the charge density at 2000 s in the cable insulation
+                    The mean values and   variances of the charge density at 2000 s in the cable insulation
+                                   MgO/XLPE, in the joint insulation EPDM, and in the overall joint were further calculated,
+              MgO/XLPE, in the joint insulation EPDM, and in the overall joint were further calculated,
+              and the results are shown in Table 4. According to the mean values of the charge density,
+              it can be seen that when the nano-MgO concentrations were relatively low (0 and 0.1 wt%)
+              and the numbers of charges accumulated in MgO/XLPE and EPDM do not obviously
+              change with the increase of nano-MgO concentration. When the nano-MgO concentra-
+Energies 2022, 15, 6948                                                                                                     8 of 17
+
+
+
+
+                               and the results are shown in Table 4. According to the mean values of the charge density, it
+                               can be seen that when the nano-MgO concentrations were relatively low (0 and 0.1 wt%)
+                               and the numbers of charges accumulated in MgO/XLPE and EPDM do not obviously
+                               change with the increase of nano-MgO concentration. When the nano-MgO concentrations
+                               were higher (0.5, 1.0 and 2.0 wt%), the number of charges accumulated in EPDM decreased
+                               rapidly with the increase of concentration, while the number of charges in XLPE first de-
+                               creased and then increased. Furthermore, when the nano-MgO concentration was 0.5 wt%,
+                               the number of charges accumulated in the (MgO/XLPE)/EPDM composite insulation was
+                               the minimum. According to the variances of the charge density, it is clear that when the
+                               nano-MgO concentrations were 0, 0.1 and 0.5 wt%, the charges accumulated in MgO/XLPE
+                               were more uniformly distributed compared to those in EPDM. When the concentrations
+                               were 1.0 and 2.0 wt%, the results are reversed. In addition, when the nano-MgO concentra-
+                               tion was 1.0 wt%, the space charge distribution within the (MgO/XLPE)/EPDM composite
+                               insulation was the most uniform.
+
+                               Table 4. The mean values and variances of the space charge density in different parts of the cable
+                               joint at 2000 s.
+
+                   Nanocomposites/wt%                       0             0.1            0.5             1              2
+                                    mean values           0.6735         0.6750         0.5269         0.7339         0.7802
+      MgO/XLPE/(C/m−3 )
+                                        variances         0.0058         0.0043         0.0072         0.0250         0.0718
+                                    mean values           0.5474         0.5585         0.2272         0.1247         0.0578
+         EPDM/(C/m−3 )
+                                        variances         0.0399         0.2070         0.0190         0.0095         0.0077
+
+      (MgO/XLPE)/EPDM/              mean values           0.6024         0.6111         0.4113         0.3997         0.1933
+       MAXIAOYU(C/m−3 )                 variances         0.0288         0.0166         0.0351         0.1088         0.0756
+
+
+                                     When the nano-MgO concentrations were low (0 and 0.1 wt%), the deep trap depth
+                               of pure XLPE was higher than that of 0.1 wt% MgO/XLPE but, as shown in Figure 2,
+                               the deep trap density of 0.1 wt% MgO/XLPE was higher than that of pure XLPE, result-
+                               ing in no obvious change in the number of charges accumulated in the joint insulation
+                               when the concentration increased from 0 to 0.1 wt%. When the nano-MgO concentrations
+                               were higher (0.5, 1 and 2 wt%), it can be seen in Table 1 and Figure 2 that the deep trap
+                               depth and deep trap density of MgO/XLPE both gradually increased with the increase
+                               of concentration. Additionally, according to Equations (7) and (8), it can be seen that the
+                               charge trapping cross-section coefficient gradually increased and the detrapping coefficient
+                               gradually decreased. All of these factors together cause more charges to be trapped and
+                               to be difficult to get out of the traps. As a result, the holes injected from the inner shield
+                               massively accumulate in MgO/XLPE while those that can migrate into EPDM reduce.
+                               Therefore, when the nano-MgO concentrations are relatively high, with the increase of
+                               concentration, the number of charges accumulated in EPDM gradually decreases, while
+                               that in MgO/XLPE gradually increases.
+                                     In addition, it can be seen in Figure 6 that with the increase of nano-MgO concentration,
+                               the charge density difference between both sides of the (MgO/XLPE)/EPDM interface first
+                               decreased and then increased. When the concentrations were low (0 and 0.1 wt%), the
+                               charge density on the MgO/XLPE side of the (MgO/XLPE)/EPDM interface was higher
+                               than that on the EPDM side. When the concentrations were high (0.5, 1.0, 2.0 wt%), the
+                               results are reversed.
+                                     As can be seen in Table 1, when the nano-MgO concentrations were 0 and 0.1 wt%,
+                               the deep trap depth of MgO/XLPE gradually decreased with the increase of nano-MgO
+                               concentration and was always lower than that of EPDM, so the holes can cross the
+                               (MgO/XLPE)/EPDM interface and can migrate deeper into EPDM, resulting in a higher
+                               charge density on the MgO/XLPE side than on the EPDM side of the interface, and the
+                               charge density difference can gradually decrease. When the nano-MgO concentrations
+                          gradually decreased. All of these factors together cause more charges to be trapped and
+                          to be difficult to get out of the traps. As a result, the holes injected from the inner shield
+                          massively accumulate in MgO/XLPE while those that can migrate into EPDM reduce.
+Energies 2022, 15, 6948                                                                                                                                9 of 17
+                          Therefore, when the nano-MgO concentrations are relatively high, with the increase of
+                          concentration, the number of charges accumulated in EPDM gradually decreases, while
+                          that in MgO/XLPE gradually increases.
+                                 In addition,
+                                were   1.0 andit2.0      be seen
+                                                    canwt%,    the in
+                                                                   deepFigure        that with
+                                                                            trap6depth              the increase gradually
+                                                                                                                     of nano-MgO
+                                                                                              of MgO/XLPE                               concentra-
+                                                                                                                                   increased      with the
+                          tion, the charge density difference between both sides of the (MgO/XLPE)/EPDM interface2, the
+                                increase   of concentration      and   was   higher      than    that  of EPDM.      As  can  be  seen   in  Figure
+                                 decreased
+                          first deep          and then
+                                       trap density           graduallyWhen
+                                                        alsoincreased.      increased       concentrations
+                                                                                      the under                  were low
+                                                                                                      this condition,           (0 and
+                                                                                                                          so a high       0.1 wt%),
+                                                                                                                                       number      of holes
+                                accumulated       in  MgO/XLPE,         causing       the   charge     density
+                          the charge density on the MgO/XLPE side of the (MgO/XLPE)/EPDM interface was higher     on   the  MgO/XLPE           side   of the
+                                (MgO/XLPE)/EPDM              interface    to be   higher     than
+                          than that on the EPDM side. When the concentrations were high (0.5, 1.0, 2.0 wt%), thetime,
+                                                                                                     that  on  the  EPDM      side.   At  the  same
+                                    migration
+                                theare
+                          results        reversed. range of holes in EPDM reduced, leading to a gradual increase in the charge
+                                 As can difference
+                                density                  Table 1, the
+                                           be seen inbetween        when twothesides     of the interface.
+                                                                                   nano-MgO                    For the case
+                                                                                                      concentrations       werewhere
+                                                                                                                                  0 andthe 0.1nano-MgO
+                                                                                                                                                 wt%,
+                                concentration      was   0.5  wt%,   the   deep    trap    depth     was
+                          the deep trap depth of MgO/XLPE gradually decreased with the increase of nano-MgOlower    than   when     the  concentrations
+                                were 0 andand
+                          concentration        0.1 wt%;     however,
+                                                     was always          the deep
+                                                                      lower     thantrap  thatdensity
+                                                                                                  of EPDM,      so thehigher
+                                                                                                                           holes in
+                                                                                                          was much                  canthecross
+                                                                                                                                            former.theAs a
+                                result, the charge density on the MgO/XLPE side of the (MgO/XLPE)/EPDM interface is
+                          (MgO/XLPE)/EPDM interface and can migrate deeper into EPDM, resulting in a higher
+                                slightly higher than that on the EPDM side when the concentration is 0.5 wt%.
+                          charge density on the MgO/XLPE side than on the EPDM side of the interface, and the
+                                      Figure 7 shows the electric field distributions in the radial direction in the cable joint
+                          charge density difference can gradually decrease. When the nano-MgO concentrations
+                                at different polarization times with different nano-MgO concentrations (the horizontal axis
+                          were 1.0 and 2.0 wt%, the deep trap depth of MgO/XLPE gradually increased with the
+                                in the figure represents line a in Figure 5, and 0 µm and 91 µm represent the endpoints A
+                          increase of concentration and was higher than that of EPDM. As can be seen in Figure 2,
+                                and B on both sides of line a, respectively). In the figure, it can be seen that the electric field
+                          the deep trap density also gradually increased under this condition, so a high number of
+                                distribution in the cable joint shows an overall downward trend. The electric field in the
+                          holes accumulated in MgO/XLPE, causing the charge density on the MgO/XLPE side of
+                                cable insulation MgO/XLPE is higher, while that in the joint insulation EPDM is lower, and
+                          the (MgO/XLPE)/EPDM interface to be higher than that on the EPDM side. At the same
+                                the electric field variation in EPDM is smoother than that in MgO/XLPE. Due to the space
+                          time, the migration range of holes in EPDM reduced, leading to a gradual increase in the
+                                charge accumulation, the electric field changed abruptly at the intermediate interface.
+                          charge density difference between the two sides of the interface. For the case where the
+                                      With the extension of time, the electric field in MgO/XLPE gradually decreased while
+                                that in concentration
+                          nano-MgO        EPDM gradually          0.5 wt%, the
+                                                             wasincreased.        It deep     trap depth
+                                                                                      is obvious              wasdecrease
+                                                                                                       that the     lower than      when
+                                                                                                                               of the        the con-
+                                                                                                                                        electric   field in
+                          centrations     were   0  and   0.1 wt%;    however,        the   deep    trap   density
+                                MgO/XLPE is more significant than the increase in EPDM; however, the electric field inwas   much      higher    in the
+                          former.   As a result,
+                                MgO/XLPE             the charge
+                                                 is always         density
+                                                               higher   thanon  thattheinMgO/XLPE
+                                                                                            EPDM. Under     side the
+                                                                                                                  of the   (MgO/XLPE)/EPDM
+                                                                                                                       simulation      conditions used
+                                in this study, there is no electric field inversion in the cable joint. Due toisthe
+                          interface  is  slightly   higher   than  that   on  the   EPDM        side   when   the  concentration               wt%.
+                                                                                                                                          0.5decrease      of
+                                 Figure   7 shows     the  electric field   distributions         in the  radial
+                                the electric field in MgO/XLPE and the increase of the electric field in EPDM, the direction    in  the  cable   joint
+                                                                                                                                                    overall
+                          at different    polarization
+                                distribution    of electrictimes    in thedifferent
+                                                              field with      cable joint   nano-MgO         concentrations
+                                                                                               was homogenized                    (the horizontal
+                                                                                                                          to a certain    extent.
+                          axis in theInfigure   represents     line a  in  Figure     5, and    0 μm
+                                          addition, compared to other concentrations, when the nano-MgO and  91 μm    represent      the endpoints
+                                                                                                                                          concentration
+                          A and wasB on   wt%,sides
+                                     0.1 both           of line a, respectively).
+                                                  the maximum        electric field in     InMgO/XLPE           can be
+                                                                                               the figure, it(that     is, seen  that the
+                                                                                                                           the electric       electric
+                                                                                                                                           field  near the
+                                 distribution
+                          fieldinner             in  the  cable  joint  shows      an   overall     downward       trend.
+                                        shield) was lower, with a value of 6.62 kV/mm, while the minimum electric field      The  electric    field  in in
+                          the cable   insulation     MgO/XLPE       is  higher,    while     that   in  the joint insulation
+                                EPDM (that is, the electric field near the outside of the joint insulation) was higher, with a   EPDM       is lower,
+                                the electric
+                          and value     of 2.42field
+                                                kV/mm. variation   in EPDM between
+                                                             The difference       is smoother         thanisthat
+                                                                                                              the in
+                                                                                                the two                MgO/XLPE.
+                                                                                                                               which Due
+                                                                                                                   smallest,             is 2.40tokV/mm.
+                                                                                                                                                   the
+                          space   charge    accumulation,       the  electric    field    changed       abruptly    at  the
+                                Therefore, when the concentration of nano-MgO is 0.1 wt%, the electric field distribution in intermediate       inter-
+                          face.the cable joint is the most uniform.
+
+                                              10                                                                          10
+                                                            MgO/XLPE                       100 s                                         MgO/XLPE
+                                                                                                            Electric field （kV/mm）
+
+
+
+
+                                                                             EPDM                                                                         EPDM          100 s
+                                Electric field（kV/mm）
+
+
+
+
+                                                        8                                  1000 s                                    8                                  1000 s
+                                                                                           2000 s                                                                       2000 s
+                                                        6                                                                            6
+                                                                       (MgO/XLPE)/EPDM interface                                                    (MgO/XLPE)/EPDM interface
+                                                        4                                   Increase                                 4                                  Increase
+
+                                                        2       Decrease                                                             2       Decrease
+
+                                                        0                                                                            0
+                                                            0     15       30     45  60      75       90                                0     15       30     45  60      75      90
+                                                                           Position（µm）                                                                 Position（µm）
+                                                                            (a)                                                                              (b)
+                                Figure 7. Cont.
+Energies       15, x FOR
+         2022, 2022,
+     Energies             PEER REVIEW
+                     15, 6948                                                                                                                                                                                        10 of 17
+                                                                                                                                                                                                                           10 of 17
+
+
+
+
+                                                      10                                                                                                 10
+                                                                        MgO/XLPE       EPDM                                 100 s                                            MgO/XLPE         EPDM       100 s
+
+
+
+
+                                                                                                                                             Electric field（kV/mm）
+                                        Electric field（kV/mm）
+                                                                8                                                           1000 s                                   8                                   1000 s
+                                                                                                                            2000 s                                                                       2000 s
+                                                                6                                                                                                    6
+                                                                                    (MgO/XLPE)/EPDM interface                                                                            (MgO/XLPE)/EPDM interface
+                                                                4                                                                                                    4
+                                                                                                                             Increase                                                                     Increase
+                                                                2        Decrease                                                                                    2        Decrease
+
+                                                                0                                                                                                    0
+                                                                    0      15       30     45  60                               75      90                               0      15       30     45  60      75       90
+                                                                                    Position（µm）                                                                                         Position（µm）
+                                                                                      (c)                                                                                                        (d)
+                                                                                                            10
+                                                                                                                                                                                     100 s
+                                                                                        Electric field （kV/mm）
+
+                                                                                                                     MgO/XLPE         EPDM
+                                                                                                                 8                                                                   1000 s
+                                                                                                                                                                                     2000 s
+                                                                                                                 6
+                                                                                                                                     (MgO/XLPE)/EPDM interface
+                                                                                                                 4
+                                                                                                                                                                                     Increase
+                                                                                                                 2       Decrease
+
+                                                                                                                 0
+                                                                                                                     0     15        30     45  60                                     75       90
+                                                                                                                                     Position（µm）
+                                                                                                                                         (e)
+                                  Figure   7. The
+                                        Figure    7. radial electric
+                                                     The radial      fieldfield
+                                                                 electric  distributions  in the
+                                                                                distributions    cable
+                                                                                              in the   jointjoint
+                                                                                                     cable    with different
+                                                                                                                  with        nano-MgO
+                                                                                                                       different nano-MgOconcen-
+                                                                                                                                            concentra-
+                                  trations:   (a) 0  wt%  nano-MgO;      (b) 0.1 wt%   nano-MgO;   (c) 0.5 wt%    nano-MgO;    (d) 1.0
+                                        tions: (a) 0 wt% nano-MgO; (b) 0.1 wt% nano-MgO; (c) 0.5 wt% nano-MgO; (d) 1.0 wt% nano-MgO;   wt% nano-
+                                  MgO;(e)      2.0wt%
+                                          (e)2.0         nano-MgO.
+                                                   wt%nano-MgO.
+
+                                        With
+                                       4.2.    the extension
+                                             Charge                   Field the
+                                                                  of time,
+                                                       and Electric              electric field
+                                                                             Distributions          in MgO/XLPE
+                                                                                               at the  Interface of thegradually    decreased while
+                                                                                                                           Cable Joint
+                                  that in EPDM        gradually     increased.    It is  obvious     that  the   decrease
+                                             Figure 8 shows the space charge density distribution at the (MgO/XLPE)/EPDM      of the electric field in
+                                       interfaceisofmore
+                                  MgO/XLPE                   significant
+                                                        the cable   joint athan    the increase
+                                                                              different              in EPDM;
+                                                                                           polarization      timeshowever,       the electric
+                                                                                                                     with different    nano-MgOfieldconcen-
+                                                                                                                                                      in
+                                       trations is
+                                  MgO/XLPE           always
+                                                   (the        higheraxis
+                                                         horizontal         in that
+                                                                         than         in EPDM.
+                                                                               the figure            Underline
+                                                                                             represents              in Figure 5,conditions
+                                                                                                              the bsimulation      and 0 µm used
+                                                                                                                                               and 211in µm
+                                  this study,
+                                       representthere       no electricCfield
+                                                     theisendpoints        and inversion
+                                                                                 D on bothin            cable
+                                                                                                   the of
+                                                                                                sides      linejoint.   Due to the decrease of the
+                                                                                                                  b, respectively).
+                                  electric field
+                                             As can      be seen, theand
+                                                   in MgO/XLPE              the increase
+                                                                         charge   density at  of the
+                                                                                                  the (MgO/XLPE)/EPDM                the overall
+                                                                                                       electric field in EPDM,interface            dis-cable
+                                                                                                                                               in the
+                                       joint of
+                                  tribution              an field
+                                                  electric
+                                              shows                in the trend
+                                                            increasing             with was
+                                                                           cable joint           homogenized
+                                                                                           the extension                   certainthe
+                                                                                                                     to a When
+                                                                                                               of time.            extent.
+                                                                                                                                       concentrations are
+                                            addition,
+                                       0Inand   0.1 wt%,  compared
+                                                            a low numberto other    concentrations,
+                                                                                of negative     chargeswhen         theaccumulate
+                                                                                                            initially    nano-MgO near concentration
+                                                                                                                                             point C at the
+                                  was 0.1 wt%, the maximum electric field in MgO/XLPE (that is, the electric field near thewith
+                                       root  of  the   stress cone,   the  charges     turn  positive,    and   the  number     increases  gradually
+                                         shield)
+                                  innertime.        wasvicinity
+                                               In the     lower, ofwith   a value
+                                                                      point                   kV/mm,
+                                                                                     of 6.62charges
+                                                                             D, positive                   whileaccumulate
+                                                                                                        always      the minimum   andelectric  fieldincrease
+                                                                                                                                        gradually     in
+                                  EPDM with(that
+                                              time.     Theelectric
+                                                   is, the   number   field              outside of thenear
+                                                                             near theaccumulated
+                                                                         of charges                                  insulation)
+                                                                                                              jointpoint           was higher,more
+                                                                                                                           C is significantly     withthan
+                                       thatof
+                                  a value    near2.42        D. AtThe
+                                                        kV/mm.
+                                                     point                difference between
+                                                                     concentrations       of 0.5, 1.0,theandtwo 2.0iswt%,
+                                                                                                                      the smallest,
+                                                                                                                            the number which    is 2.40 near
+                                                                                                                                           of charges
+                                  kV/mm. Therefore, when the concentration of nano-MgO is 0.1 wt%, the electric field
+                                       point   C  increases    first and   then  decreases,      and   the  polarity    is always   negative.   Thedis-
+                                                                                                                                                      charge
+                                  tribution in the cable joint is the most uniform.
+                                       accumulation        near  point    D is similar    to that   at the  concentration      of 0 and   0.1 wt%,   but the
+                                       positive charges accumulated near point D are significantly more than the negative charges
+                                  4.2. Charge          C at thisField
+                                                and Electric
+                                       near point                 time.Distributions at the Interface of the Cable Joint
+                                             Since the stress cone is grounded, a low number of negative charges are initially
+                                        Figure 8 shows the space charge density distribution at the (MgO/XLPE)/EPDM in-
+                                       accumulated near point C at the root of the stress cone. With the extension of time, the
+                                  terface of the cable joint at different polarization times with different nano-MgO concen-
+                                       number of holes injected from the inner shield gradually increased. When the nano-MgO
+                                  trations (the horizontal axis in the figure represents line b in Figure 5, and 0 μm and 211
+                                       concentrations were 0 and 0.1 wt%, the depth and density of deep traps in MgO/XLPE were
+                                  μm represent the endpoints C and D on both sides of line b, respectively).
+                                       relatively low, so the injected holes were more likely to migrate to the (MgO/XLPE)/EPDM
+                                       interface, resulting in the charges accumulated near point C changing from negative to
+                                       positive, and the amount gradually increased with time. When the nano-MgO concentration
+                                       increased to 0.5 wt%, the trap depth of MgO/XLPE was still low, but the trap density and
+                                       the charge injection barrier increased, which leads to a decrease in the number of holes
+  Energies 2022, 15, 6948                                                                                                                                                                              11 of 17
+
+
+
+
+                                     injected from the inner shield, and an increase in the time required for holes to migrate to the
+                                     (MgO/XLPE)/EPDM interface, causing a slight increase and then decrease in the number
+                                     of negative charges near point C. When the concentrations were 1.0 and 2.0 wt%, the depth
+                                     and density of the deep traps in MgO/XLPE were higher, leading to a high number of
+                                     holes accumulated near the inner shield, and the time required for holes to migrate to the
+Energies 2022, 15, x FOR PEER REVIEW (MgO/XLPE)/EPDM interface was further prolonged, resulting in a significant11increase   of 17
+                                     and then decrease in the number of negative charges at the interface near point C.
+
+
+                                                                                                                      100 s                             3
+
+
+
+
+                                                                                                                                Charge density（C/m−3）
+                                                           3                                                                                                                                  100 s
+                                   Charge density（C/m−3）
+
+
+
+
+                                                                    Interfacial charge                                1000 s                                    Interfacial charge
+                                                                                                                                                                                              1000 s
+                                                                     accumulation                                     2000 s                                     accumulation
+                                                           2                                                                                            2                                     2000 s
+
+                                                                         Positive charge accumulation                                                                  Positive charge accumulation
+                                                           1                                                                                            1
+
+                                                           0                                                                                            0
+                                                                         Negative charge accumulation                                                                  Negative charge accumulation
+                                                 −1                                             −1
+                                                               0   30     60 90 120 150 180 210   0                                                            30     60 90 120 150 180 210
+                                                                            Position（µm）                                                                                Position（µm）
+                                                                               (a)                                                                                              (b)
+                                                           1.5                                                                                          1.5
+                                                                    100 s                                                                                        100 s
+                                                                                                         Interfacial charge
+                                   Charge density（C/m−3）
+
+
+
+
+                                                                                                                               Charge density（C/m−3）
+
+                                                                    1000 s                                                                                       1000 s          Interfacial charge
+                                                           1.0                                            accumulation                                  1.0
+                                                                    2000 s                                                                                       2000 s           accumulation
+                                                                          Positive charge accumulation                                                               Positive charge accumulation
+                                                           0.5                                                                                          0.5
+
+                                                           0.0                                                                                          0.0
+
+                                                     −0.5                 Negative charge accumulation                                            −0.5               Negative charge accumulation
+
+                                                    −1.0                                                                                         −1.0
+                                                        0           30     60 90 120 150 180 210                                                     0          30     60      90 120 150 180 210
+                                                                             Position（µm）                                                                                    Position（µm）
+                                                                               (c)                                                                                              (d)
+                                                                                                         1.5
+                                                                                                                   100 s
+                                                                                 Charge density（C/m−3）
+
+
+
+
+                                                                                                                   1000 s                               Interfacial charge
+                                                                                                         1.0                                             accumulation
+                                                                                                                   2000 s
+                                                                                                         0.5          Positive charge accumulation
+
+
+                                                                                                         0.0
+                                                                                                                      Negative charge accumulation
+                                                                                                    −0.5
+
+                                                                                                   −1.0
+                                                                                                       0         30     60 90 120 150 180 210
+                                                                                                                          Position（µm）
+                                                                                                                               (e)
+                                Figure
+                                   Figure8. 8.
+                                            Space charge
+                                               Space      density
+                                                     charge  densitydistributions at atthe
+                                                                                         the(MgO/XLPE)/EPDM
+                                                                      distributions           (MgO/XLPE)/EPDM   interface  with
+                                                                                                                    interface   different
+                                                                                                                              with different
+                                nano-MgO     concentrations: (a) 0 wt%  nano-MgO;    (b)  0.1  wt% nano-MgO; (c) 0.5 wt%  nano-MgO;
+                                   nano-MgO concentrations: (a) 0 wt% nano-MgO; (b) 0.1 wt% nano-MgO; (c) 0.5 wt% nano-MgO;           (d)
+                                1.0 wt% nano-MgO; (e) 2.0 wt% nano-MgO.
+                                   (d) 1.0 wt% nano-MgO; (e) 2.0 wt% nano-MgO.
+
+                                           can be9 seen,
+                                      AsFigure             thecharge
+                                                    showsthe   electricdensity   at the (MgO/XLPE)/EPDM
+                                                                        field distributions                                  the cable
+                                                                                                               interface ininterface
+                                                                                             at the (MgO/XLPE)/EPDM                   (the
+                                joint shows    an  increasing  trend  with   the extension   of time. When  the concentrations
+                                   horizontal axis in the figure represents line b in Figure 5, and 0 µm and 211 µm represent    are 0
+                                andthe0.1 wt%, a low
+                                        endpoints       number
+                                                     C and   D onof   negative
+                                                                   both             line b,initially
+                                                                                 charges
+                                                                          sides of                   accumulate
+                                                                                            respectively). As canear   point the
+                                                                                                                   be seen,   C atelectric
+                                                                                                                                    the
+                                root  of the
+                                   field      stress
+                                          at the     cone, the
+                                                 interface      charges
+                                                            is high            positive,
+                                                                          turnends
+                                                                    at both               and the
+                                                                                     and low       number
+                                                                                               in the      increases
+                                                                                                      middle,         gradually
+                                                                                                                          highestwith
+                                                                                                              and is the            at the
+                                time. In the vicinity of point D, positive charges always accumulate and gradually increase
+                                with time. The number of charges accumulated near point C is significantly more than
+                                that near point D. At concentrations of 0.5, 1.0, and 2.0 wt%, the number of charges near
+                                point C increases first and then decreases, and the polarity is always negative. The charge
+                                accumulation near point D is similar to that at the concentration of 0 and 0.1 wt%, but the
+            the interface near point C.
+                    Figure 9 shows the electric field distributions at the (MgO/XLPE)/EPDM interface
+            (the horizontal axis in the figure represents line b in Figure 5, and 0 μm and 211 μm rep-
+            resent the endpoints C and D on both sides of line b, respectively). As can be seen, the
+         Energies 2022, 15, 6948                                                                                          12 of 17
+            electric field at the interface is high at both ends and low in the middle, and is the highest
+            at the root of the stress cone, indicating that the root of the stress cone is the insulation
+                                     root ofield
+            weak point, so the electric          at this
+                                            the stress    position
+                                                       cone,         is mainly
+                                                             indicating           analyzed
+                                                                        that the root          here.cone is the insulation weak
+                                                                                      of the stress
+                                         point, so the electric field at this position is mainly analyzed here.
+
+
+
+
+2022, 15, x FOR PEER REVIEW                                                                                         13 of 18
+
+
+
+
+                                           Figure 9. Electric field distributions at the (MgO/XLPE)/EPDM interface with different nano-MgO
+                        Figure 9. Electric concentrations:       0 wt%
+                                                             (a) at
+                                           field distributions            nano-MgO; (b) 0.1 wt%
+                                                                     the (MgO/XLPE)/EPDM         nano-MgO;
+                                                                                            interface        (c) 0.5 wt%
+                                                                                                      with different     nano-MgO; (d) 1.0 wt%
+                                                                                                                     nano-MgO
+                        concentrations: (a)nano-MgO;    (e) 2.0 wt%
+                                             0 wt% nano-MgO;        (b)nano-MgO.
+                                                                        0.1 wt% nano-MgO; (c) 0.5 wt% nano-MgO; (d) 1.0 wt%
+                        nano-MgO; (e) 2.0 wt% nano-MgO.
+
+                             With the extension of time, the electric field near point C gradually increased when
+                        the concentrations of nano-MgO were 0, 0.1, and 1.0 wt%; decreased when the concentra-
+                        tion was 0.5 wt%; and first decreased then increased when the concentration was 2.0 wt%.
+Energies 2022, 15, 6948                                                                                             13 of 17
+
+
+
+
+                                With the extension of time, the electric field near point C gradually increased when the
+                          concentrations of nano-MgO were 0, 0.1, and 1.0 wt%; decreased when the concentration
+                          was 0.5 wt%; and first decreased then increased when the concentration was 2.0 wt%.
+                          The change of electric field near point C at different nano-MgO concentrations is related
+                          to the variation of the charges accumulated there. At the last moment of polarization
+                          (2000 s), the electric field at the root of the stress cone was relatively low when the nano-
+                          MgO concentrations were 0, 0.5, and 1.0 wt%, and the lowest electric field was found at a
+                          concentration of 0.5 wt%, with a value of 13.38 kV/mm. When the concentrations were
+                          0.1 and 2.0 wt%, the electric fields at the root of the stress cone were higher, with values
+                          exceeding 15 kV/mm. Therefore, under the simulation conditions taken in this work, the
+                          electric field at the root of the stress cone is the lowest when the concentration of nano-MgO
+                          is 0.5 wt%, which may be related to the fact that, at that time, the charges accumulated near
+                          the stress cone are fewer and the polarity is negative (consistent with the polarity of the
+                          stress cone).
+                                According to the above discussion, when the nano-MgO concentration is 0.5 wt%, the
+                          interfacial electric field near the point C at the stress cone root is low at the final moment of
+                          polarization. At the same time, as can be seen in Figure 6, the number of charges accumu-
+                          lated within the double-layer composite insulation is also low at that time. Therefore, it can
+                          be considered that when the concentration of nano-MgO is 0.5 wt%, the joint can maintain
+                          better electrical insulation and operational state compared to other concentrations.
+
+                          4.3. Effect of Temperature Difference on Charge and Electric Field Distributions
+                               In order to more comprehensively reflect the space charge and electric field distribution
+                          characteristics inside the cable joint when the nano-MgO concentration is 0.5 wt%, a
+                          simulation of the space charge and electric field distribution under different temperature
+                          differences between the inner and outer sides of the joint was carried out. The temperature
+                          differences were set at 10, 15, 20, 25, and 30 K. The high voltage shield tube side is the
+                          high-temperature side with a constant temperature of 334.5 K and the outer side of EPDM
+                          is the low-temperature side with temperatures of 324.5, 319.5, 314.5, 309.5, and 304.5 K,
+                          respectively.
+                               Figure 10 shows the distributions of the charge density and electric field of the
+                          (MgO/XLPE)/EPDM interface at 2500 s under different temperature differences with
+                          a nano-MgO concentration of 0.5 wt% (the horizontal axis in the figure represents line b in
+                          Figure 5, 0 µm and 211 µm represent endpoints C and D on both sides of line b, respectively).
+                          As shown in the figure, the charges accumulated at the (MgO/XLPE)/EPDM interface
+                          are all positive; the greater the temperature difference, the closer to the root of the stress
+                          cone, and more positive charges are accumulated. With the increase of the temperature
+                          difference, the increase of the interfacial charges gradually slows down, the number of
+                          charges tends to be saturated, and the electric field distribution also has a similar trend.
+                               In this simulation, the inner shield side is the high-temperature side with a constant
+                          temperature, while the outer side of the joint insulation is the low-temperature side and
+                          the temperature varies with the temperature difference. The high temperature on the inner
+                          shield side could promote the hole injection and diffusion as well as the migration within
+                          the MgO/XLPE; thus, a high number of holes could migrate to the (MgO/XLPE)/EPDM
+                          interface. As the temperature difference increases, the outer temperature of the joint
+                          insulation EPDM gradually decreases, leading to the decrease of the number of electrons
+                          injected into EPDM, the decrease of electron mobility, and a greater difficulty for trapped
+                          electrons to get detrapped. As a result, the number of electrons that actually migrate
+                          to the interface and recombine with the holes decreases, so the polarity of the charges
+                          accumulated at the interface is positive and the number gradually increases with the
+                          increase of temperature difference.
+                               Furthermore, in the current authors’ previous work, it was found that the closer
+                          to the root of the stress cone, the higher the temperature at the interface [4]. Similarly,
+                          the higher the temperature, the greater the charge mobility. Moreover, combined with
+Energies 2022, 15, 6948                                                                                                                                14 of 17
+
+
+Energies 2022, 15, x FOR PEER REVIEW                                                                                                                  14 of 17
+                                 Equations (7) and (8), it can be seen that the charge trapping cross-section coefficient and
+                                 the detrapping coefficient both increase with the increase of temperature. As shown in
+                                 Figure 10, the closer to the root of the stress cone, the higher the number of charges
+                                  temperature difference, the increase of the interfacial charges gradually slows down, the
+                                 accumulated, which indicates that the promotion of charge trapping at the root of the stress
+                                  number of charges tends to be saturated, and the electric field distribution also has a sim-
+                                 cone is greater than that of charge detrapping at a high temperature.
+                                  ilar trend.
+                                 Charge density（C/m3）
+                                                          10
+                                                                                            10K temperature difference
+                                                              8       Positive charge       15K temperature difference
+                                                                      accumulation          20K temperature difference
+                                                              6
+                                                                                            25K temperature difference
+                                                                                            30K temperature difference
+                                                              4
+
+                                                              2
+
+                                                              0
+                                      Electric field（kV/mm）
+
+
+
+
+                                                                                            10K temperature difference
+                                                          16           Increase             15K temperature difference
+                                                                                            20K temperature difference
+                                                          12                                25Ktemperature difference
+                                                                                            30Ktemperature difference
+                                                              8
+
+                                                              4
+
+                                                                  0   30      60     90     120 150         180      210
+                                                                                   Position（µm）
+                                 Figure10.
+                                 Figure  10.The   chargedensity
+                                             Thecharge           andelectric
+                                                         densityand   electricfield   distributionsatatthe
+                                                                                                         the
+                                                                                fielddistributions                            interface
+                                                                                                             (MgO/XLPE)/EPDM interface
+                                                                                                           (MgO/XLPE)/EPDM
+                                 underdifferent
+                                 under            temperaturedifferences
+                                        differenttemperature   differenceswith
+                                                                           withnano-MgO
+                                                                                  nano-MgOconcentration          0.5wt%.
+                                                                                               concentrationofof0.5  wt%.
+
+                                          In this 11
+                                         Figure        shows thethe
+                                                    simulation,            innerdensity
+                                                                      charge        shield side     is the high-temperature
+                                                                                             and electric      field distributionside       with
+                                                                                                                                       in the      a constant
+                                                                                                                                                radial   direc-
+                                  temperature,
+                                 tion   of the cable      jointhe
+                                                      while          outersside
+                                                                 at 2500        under of different
+                                                                                         the joint insulation
+                                                                                                      temperature    is the   low-temperature
+                                                                                                                         differences                 side and
+                                                                                                                                       with a nano-MgO
+                                 concentration
+                                  the temperature      of varies
+                                                           0.5 wt%      (thethe
+                                                                     with       horizontal
+                                                                                   temperature        in the figure
+                                                                                               axisdifference.       Therepresents     line a in on
+                                                                                                                           high temperature         Figure    5,
+                                                                                                                                                        the in-
+                                 0ner     and 91side
+                                    µmshield              represent
+                                                     µm could                    the hole A
+                                                                         the ndpoints
+                                                                   promote                       and B on
+                                                                                              injection     andboth   sides ofas
+                                                                                                                   diffusion    line  a, respectively).
+                                                                                                                                   well   as the migration   As
+                                  within inthe
+                                 shown          the figure,
+                                                      MgO/XLPE; with the     increasehigh
+                                                                           thus,          of the number
+                                                                                                   temperature   of difference,
+                                                                                                                      holes could    the positive
+                                                                                                                                          migrate charges
+                                                                                                                                                       to the
+                                 accumulated
+                                  (MgO/XLPE)/EPDM    in the cable      insulation
+                                                                 interface.     As the MgO/XLPE
+                                                                                          temperature     gradually
+                                                                                                             difference  increases.
+                                                                                                                            increases,The
+                                                                                                                                        theposition    where
+                                                                                                                                             outer temper-
+                                 the
+                                  aturemaximum
+                                            of the jointelectric   field appears
+                                                             insulation                  gradually changes
+                                                                             EPDM gradually             decreases,  from    the inner
+                                                                                                                        leading   to theshield   side to
+                                                                                                                                           decrease      of the
+                                                                                                                                                             the
+                                  numberofofMgO/XLPE.
+                                 middle                            The electric
+                                                   electrons injected                field in MgO/XLPE
+                                                                              into EPDM,       the decreasegradually
+                                                                                                                   of electron decreases,
+                                                                                                                                 mobility,and and the
+                                                                                                                                                    a farther
+                                                                                                                                                       greater
+                                 the   distance
+                                  difficulty     forfrom          electrons the
+                                                            the interface,
+                                                      trapped                         smaller
+                                                                                 to get          the temperature
+                                                                                          detrapped.       As a result,difference,
+                                                                                                                           the number   andof the  faster that
+                                                                                                                                              electrons     the
+                                 electric    field  decreases.
+                                  actually migrate to the interface and recombine with the holes decreases, so the polarity
+                                  of the    is also noted
+                                         It charges            that withatthe
+                                                       accumulated             theincrease
+                                                                                    interface ofisthe  temperature
+                                                                                                    positive     and thedifference,    the chargeincreases
+                                                                                                                                                      density
+                                                                                                                            number gradually
+                                 curves     in  EPDM      crossed    over.
+                                  with the increase of temperature difference. The   charge    density     near   the  (MgO/XLPE)/EPDM              interface
+                                 monotonically
+                                          Furthermore,        in thewith
+                                                        increased       current     authors’ of
+                                                                               the increase        the temperature
+                                                                                                previous       work, it wasdifference,   whilethe
+                                                                                                                                found that        thecloser
+                                                                                                                                                       charge to
+                                 density      near   the   outside     of   the   joint  insulation      first  increased
+                                  the root of the stress cone, the higher the temperature at the interface [4]. Similarly, theand  then   decreased.       The
+                                 electric
+                                  higher the fieldtemperature,
+                                                    distribution the        greaterhas
+                                                                      in EPDM                similarmobility.
+                                                                                       theacharge       trend. Moreover, combined with Equa-
+                                         This   is due   to  the  fact   that,   with   the
+                                  tions (7) and (8), it can be seen that the charge trappingincrease     in the temperature
+                                                                                                                     cross-section difference,        overall
+                                                                                                                                                 the and
+                                                                                                                                       coefficient           the
+                                 temperature        inside    the  joint  decreases,      which    inhibits    the  charge
+                                  detrapping coefficient both increase with the increase of temperature. As shown in Figure   migration    and   detrapping
+                                  10,a the
+                                 to     certain
+                                             closerextent.
+                                                      to theForroot  of the stressthe
+                                                                   MgO/XLPE,               migration
+                                                                                        cone,   the higher andthedetrapping
+                                                                                                                     number of  of charges
+                                                                                                                                    the injected    holes are
+                                                                                                                                              accumulated,
+                                 inhibited      and    the  accumulation           of holes   near    the   inner   shield
+                                  which indicates that the promotion of charge trapping at the root of the stress cone        weakens    the   electric   fieldis
+                                 there
+                                  greater to some     extent,
+                                              than that         so that detrapping
+                                                           of charge      further holeat    injection     is inhibited, leading to a gradual increase
+                                                                                               a high temperature.
+                                 in the positive charges accumulated in MgO/XLPE as the temperature difference increases.
+                                          Figure 11 shows the charge density and electric field distributions in the radial direc-
+                                  tion of the cable joint at 2500 s under different temperature differences with a nano-MgO
+                                  concentration of 0.5 wt% (the horizontal axis in the figure represents line a in Figure 5, 0 μm
+                                  and 91 μm represent the endpoints A and B on both sides of line a, respectively). As shown
+                                  in the figure, with the increase of the temperature difference, the positive charges
+Energies 2022, 15, 6948                                                                                                                             15 of 17
+
+Energies 2022, 15, x FOR PEER REVIEW                                                                                                             15 of 17
+
+
+                                  Additionally, the location where the charge density maximum appears gradually changes
+                                  from the inner shield side to the middle of MgO/XLPE.
+                                 accumulated in the cable insulation MgO/XLPE gradually increases. The position where
+                                       For EPDM, the increase in the temperature difference was not beneficial to the migra-
+                                 the maximum electric field appears gradually changes from the inner shield side to the
+                                  tion of holes to the outside of the joint insulation, and made the injection and migration of
+                                 middle of MgO/XLPE. The electric field in MgO/XLPE gradually decreases, and the far-
+                                  electrons from the outside of the joint insulation more difficult. Moreover, since the number
+                                 ther the distance from the interface, the smaller the temperature difference, and the faster
+                                  of holes injected was much higher than the number of electrons injected, the temperature
+                                 the electric field decreases.
+                                  difference had a more obvious effect on holes, which made the charge curves intersect.
+
+
+
+
+                                  Figure 11.
+                                 Figure       Thecharge
+                                         11. The         densityand
+                                                  chargedensity  andelectric
+                                                                     electricfield
+                                                                              fielddistributions
+                                                                                    distributionsin   theradial
+                                                                                                  inthe         directionof
+                                                                                                          radialdirection    cable joint
+                                                                                                                          ofcable   joint
+                                 under
+                                  underdifferent
+                                        differenttemperatures
+                                                  temperatures with nano-MgO concentration
+                                                               with nano-MgO     concentration of 0.5 wt
+                                                                                               of 0.5    %
+                                                                                                       wt%.
+
+                                  5. Conclusions
+                                      It is also noted that with the increase of the temperature difference, the charge density
+                                 curves  Inin  EPDM
+                                            order         crossed
+                                                     to clarify   theover.  The charge
+                                                                       influence              density doping
+                                                                                     of nano-MgO          near thefor  (MgO/XLPE)/EPDM
+                                                                                                                         XLPE cable insulation    interface
+                                                                                                                                                      on the
+                                                       increased withofthe
+                                  space charge characteristics
+                                 monotonically                                     composite
+                                                                              theincrease          insulation
+                                                                                              of the   temperature          cable joint,
+                                                                                                                   at thedifference,     the depths
+                                                                                                                                       while   the chargeand
+                                  densities
+                                 density       of the
+                                             near   thedeep     trapsofinthe
+                                                          outside          MgO/XLPE                     different
+                                                                                              under first
+                                                                               joint insulation                      nano-MgO
+                                                                                                              increased            concentrations
+                                                                                                                                        decreased. were
+                                                                                                                             and then                   The
+                                            fieldbased
+                                  calculated,
+                                 electric                  on which
+                                                   distribution          a charge
+                                                                     in EPDM      has transport
+                                                                                           similarsimulation
+                                                                                                      trend.         model of a 320 kV HVDC cable
+                                         withisnano-MgO/XLPE
+                                  jointThis      due to the fact that,    as with
+                                                                             the cable     insulation
+                                                                                    the increase      in was                     Then, the space
+                                                                                                                established. difference,
+                                                                                                          the temperature                            charge
+                                                                                                                                               the overall
+                                  and electric field
+                                 temperature       inside  distributions     in the cable
+                                                              the joint decreases,        which       were simulated
+                                                                                               jointinhibits    the charge   and  are discussed
+                                                                                                                                migration            here in
+                                                                                                                                             and detrap-
+                                        to aThe
+                                  detail.
+                                 ping                     conclusions
+                                                  mainextent.
+                                              certain                      are as follows:
+                                                                  For MgO/XLPE,           the migration and detrapping of the injected holes
+                                  (1) inhibited
+                                 are               andcharge
+                                          The radial      the accumulation
+                                                                  distribution of  of holes    nearjoint
+                                                                                       the cable           innernot
+                                                                                                      the does      shield   weakens change
+                                                                                                                        significantly  the electric
+                                                                                                                                                  when field
+                                                                                                                                                          the
+                                          to some extent,
+                                 there nano-MgO                  so that further
+                                                          concentrations               hole0.1
+                                                                               are 0 and      injection
+                                                                                                  wt%. With is inhibited,     increaseto
+                                                                                                                 a further leading            gradual
+                                                                                                                                        in athe           in-
+                                                                                                                                                 concentra-
+                                           in the
+                                 creasetion,    thepositive
+                                                      accumulatedcharges    accumulated
+                                                                        charges    in MgO/XLPE   in MgO/XLPE
+                                                                                                         first increased  theand
+                                                                                                                               temperature      difference
+                                                                                                                                  then decreased,      while
+                                 increases.    Additionally,
+                                          the charges     in EPDM        location where
+                                                                    themonotonically            the charge
+                                                                                             decreased.        density
+                                                                                                             There         maximumin
+                                                                                                                      is a difference   appears
+                                                                                                                                          charge gradu-
+                                                                                                                                                     density
+                                 ally changes
+                                          between     the the
+                                                   from           sidesshield
+                                                            twoinner      of the side    to the middle of MgO/XLPE.
+                                                                                  (MgO/XLPE)/EPDM                  interface, and the difference first
+                                       For    EPDM, and
+                                          decreased            then increased
+                                                         the increase               with the increase
+                                                                           in the temperature                  of nano-MgO
+                                                                                                        difference      was not concentration.
+                                                                                                                                  beneficial to the   When
+                                                                                                                                                         mi-
+                                 gration    ofconcentration
+                                          the  holes to the outsidewas 0.5 of wt%,           radial charges
+                                                                                       theinsulation,
+                                                                               the joint                          in thethe
+                                                                                                           and made        joint were the
+                                                                                                                               injection and fewest.    This
+                                                                                                                                                migration
+                                                  fromprovides
+                                          conclusion
+                                 of electrons              the outside  support
+                                                                            of thefor     revealing
+                                                                                      joint   insulation      chargedifficult.
+                                                                                                         the more        transport   mechanism
+                                                                                                                                   Moreover,     sinceof the
+                                                                                                                                                          the
+                                 number   cable  joint after
+                                             of holes                cablemuch
+                                                                the was
+                                                         injected                   higher(XLPE)
+                                                                             insulation       than the  is number
+                                                                                                           modifiedofby      adding injected,
+                                                                                                                                      nano-MgO.
+                                                                                                                           electrons               the tem-
+                                  (2) Duedifference
+                                 perature      to the difference
+                                                              had a in    charge
+                                                                       more         density
+                                                                                obvious         between
+                                                                                             effect         both sides
+                                                                                                     on holes,      which  of made
+                                                                                                                              the (MgO/XLPE)/EPDM
+                                                                                                                                     the charge curves
+                                          interface,
+                                 intersect.             the  radial   electric  field   in  the  joint  with   different     nano-MgO     concentrations
+                                          abruptly change at the interface. With the extension of time, the electric field decreased
+Energies 2022, 15, 6948                                                                                                           16 of 17
+
+
+
+
+                                        in MgO/XLPE while it increased in EPDM, and the radial electric field of the joint
+                                        was homogenized to some extent. This conclusion provides support for clarifying the
+                                        electric field distribution of the cable joint after the cable insulation (XLPE) is modified
+                                        by adding nano-MgO.
+                                  (3)   When the nano-MgO concentration is 0.5 wt%, the number of charges accumulated
+                                        in the radial direction of the joint was the fewest, and the electric field at the root
+                                        of the stress cone was the lowest. Therefore, it can be considered that the joint can
+                                        maintain better performance when the concentration is 0.5 wt% compared with other
+                                        concentrations. This conclusion provides a reference for improving the insulation
+                                        performance of the cable joint by nano-MgO addition.
+                                  (4)   When the nano-MgO concentration was 0.5 wt%, with the increase of the tem-
+                                        perature difference of the cable joint, the number of charges accumulated at the
+                                        (MgO/XLPE)/EPDM interface gradually increased and had a tendency to be sat-
+                                        urated. The charges in MgO/XLPE gradually increased, and the position of the
+                                        maximum value gradually appeared from the inner shield side to the middle of
+                                        MgO/XLPE, while the charge density curves in EPDM intersected.
+
+                                  Author Contributions: Conceptualization, Y.W. and X.Y.; investigation, Y.W., S.Z. and C.L.; simula-
+                                  tion, Y.W. and Y.S.; writing—original draft preparation, S.Z. and Y.S.; writing—review and editing,
+                                  X.Y. All authors have read and agreed to the published version of the manuscript.
+                                  Funding: This work was supported the National Natural Science Foundation of China, grant number
+                                  52207025, and the Shanghai Sailing Program, grant number 20YF1414700.
+                                  Data Availability Statement: Not applicable.
+                                  Conflicts of Interest: The authors declare no conflict of interest.
+
+References
+1.    Chen, X.; Dai, C.; Yu, L.; Jiang, C.; Zhou, H.; Tanaka, Y. Effect of thermal ageing on charge dynamics and material properties of
+      320 kV HVDC XLPE. IEEE Trans. Dielectr. Electr. Insul. 2019, 26, 1797–1804. [CrossRef]
+2.    Du, B.; Zhao, G.; Li, Z.; Han, C. Effects of Harmonic Component on Electrical Tree in EPDM for HVDC Cable Accessories
+      Insulation. IEEE Trans. Dielectr. Electr. Insul. 2021, 28, 578–585. [CrossRef]
+3.    Morshuis, P.; Cavallini, A.; Fabiani, D.; Montanari, G.C.; Azcarraga, C. Stress conditions in HVDC equipment and routes to in
+      service failure. IEEE Trans. Dielectr. Electr. Insul. 2015, 22, 81–91. [CrossRef]
+4.    Wang, Y.; Sun, Y.; Zhang, S.; Ren, P.; Yang, X.; Wang, Y.; Yin, Y. Study on interface region space charge distribution of HVDC cable
+      joints based on molecular chain dynamics. Proc. CSEE 2022, 42, 3854–3864. (In Chinese)
+5.    Chen, J.; Gao, Y.; Zhu, M.; Li, J.; Yu, Q. Space charge dynamics in double-layered insulation cable under polarity reversal voltage.
+      IEEE Trans. Dielectr. Electr. Insul. 2020, 27, 622–630. [CrossRef]
+6.    Meng, F.; Wang, X.; He, D.; Li, Q. Study on the Relation between Space Charge Accumulation at Cable Stress Cone and
+      Semiconducting Materials. In Proceedings of the 2019 2nd International Conference on Electrical Materials and Power Equipment
+      (ICEMPE), Guangzhou, China, 7–10 April 2019; pp. 65–68.
+7.    Yu, J.; Chen, X.; Zhou, H. Electric field calculation and optimization for stress cone of DC cable joint based on the coaxial
+      double-layer insulation model. IEEE Trans. Dielectr. Electr. Insul. 2020, 27, 33–41. [CrossRef]
+8.    Ye, H.; Fechner, T.; Lei, X.; Luo, Y.; Zhou, M.; Han, Z.; Wang, H.; Zhuang, Q.; Xu, R.; Li, D. Review on HVDC cable terminations.
+      High Volt. 2018, 3, 79–89. [CrossRef]
+9.    Suh, K.S.; Nam, J.H.; Kim, J.H.; Ko, K.C.; Han, S.O. Interfacial Properties of XLPE/EPDM Laminates. IEEE Trans. Dielectr. Electr.
+      Insul. 2000, 7, 216–221. [CrossRef]
+10.   Vu, T.T.N.; Teyssedre, G.; Le, R.S. Electric Field Distribution in HVDC Cable Joint in Non-Stationary Conditions. Energies 2021, 14,
+      5401. [CrossRef]
+11.   Du, B.; Li, J.; Sekii, Y. Effects of ZnO particles on space charge of EVA copolymer for HVDC cable accessory insulation. IEEE
+      Trans. Dielectr. Electr. Insul. 2017, 24, 1503–1510. [CrossRef]
+12.   Li, Z.; Fan, M.; Zhou, S.; Du, B. BNNS Encapsulated TiO2 Nanofillers Endow Polypropylene Cable Insulation with Enhanced
+      Dielectric Performance. IEEE Trans. Dielectr. Electr. Insul. 2021, 28, 1238–1246. [CrossRef]
+13.   Roy, M.; Nelson, J.K.; MacCrone, R.K.; Schadler, L.S.; Reed, C.W.; Keefe, R. Polymer nanocomposite dielectrics-the role of the
+      interface. IEEE Trans. Dielectr. Electr. Insul. 2005, 12, 629–643. [CrossRef]
+14.   Cao, W.; Li, Z.; Sheng, G.; Jiang, X. Insulating property of polypropylene nanocomposites filled with nano-MgO of different
+      concentration. IEEE Trans. Dielectr. Electr. Insul. 2017, 24, 1430–1437. [CrossRef]
+Energies 2022, 15, 6948                                                                                                               17 of 17
+
+
+
+
+15.   Li, S.; Yin, G.; Chen, G.; Li, J.; Bai, S.; Zhong, L.; Zhang, Y.; Lei, Q. Short-term breakdown and long-term failure in nanodielectrics:
+      A review. IEEE Trans. Dielectr. Electr. Insul. 2010, 17, 1523–1535. [CrossRef]
+16.   Li, S.; Min, D.; Wang, W.; Chen, G. Modelling of dielectric breakdown through charge dynamics for polymer nanocomposites.
+      IEEE Trans. Dielectr. Electr. Insul. 2016, 23, 3476–3485. [CrossRef]
+17.   Zhu, X.; Wu, J.; Wang, Y.; Yin, Y. Characteristics of partial discharge and AC electrical tree in XLPE and MgO/XLPE nanocompos-
+      ites. IEEE Trans. Dielectr. Electr. Insul. 2020, 27, 450–458. [CrossRef]
+18.   Peng, S.; He, J.; Hu, J.; Huang, X.; Jiang, P. Influence of functionalized MgO nanoparticles on electrical properties of polyethylene
+      nanocomposites. IEEE Trans. Dielectr. Electr. Insul. 2015, 22, 1512–1519. [CrossRef]
+19.   Wang, Y.; Wu, J.; Yin, Y. Nanostructures and Space Charge Characteristics of MgO/LDPE Nanocomposites. IEEE Trans. Dielectr.
+      Electr. Insul. 2017, 24, 2390–2399. [CrossRef]
+20.   Wu, J. Experimental Study and Numerical Simulation of Charge Transport in Low-Density Polyethylene Nanocomposite Media.
+      Ph.D. Thesis, Shanghai Jiaotong University, Shanghai, China, 2012.
+21.   Tanaka, T.; Kozako, M.; Fuse, N.; Ohki, Y. Proposal of a mulit-core model for polymer nanocomposite dielectric. IEEE Trans.
+      Dielectr. Electr. Insul. 2005, 12, 669–681. [CrossRef]
+22.   Henk, P.O.; Kortesn, T.W.; Kvarts, T. Increasing the electrical discharge endurance of acid anhydride cured DGEBA epoxy resin
+      by dispersion of nanoparticle silica. High Perform Polym. 1999, 11, 281–296. [CrossRef]
+23.   Lan, L. The Effect of Temperature on Space Charge Behavior in Polymer Insulation. Ph.D. Thesis, Shanghai Jiaotong University,
+      Shanghai, China, 2015.
+24.   Wang, Y. Characteristics of Periodic Geounded DC Tree in High Voltage Direct Current Cable Insulation. Ph.D. Thesis, Shanghai
+      Jiaotong University, Shanghai, China, 2018.
+25.   Pourrahimi, A.M.; Olsson, R.T.; Hedenqvist, M.S. The role of interfaces in polyethylene/metal-oxide nanocomposites for
+      ultrahigh-voltage insulating materials. Adv Mater. 2018, 30, 1703624. [CrossRef] [PubMed]
+26.   Min, D.; Li, S.; Ohki, Y. Numerical simulation on molecular displacement and DC breakdown of LDPE. IEEE Trans. Dielectr. Electr.
+      Insul. 2016, 23, 507–516. [CrossRef]
+27.   Bhutta, M.S.; Yang, L.; Ma, Z.; Nazir, M.T.; Akram, S.; Mehmood, M.A.; Faiz, N. Simulation of thickness controlled DC breakdown
+      of XLPE regulated by space charge & molecular chain movement. IEEE Trans. Dielectr. Electr. Insul. 2020, 27, 1143–1151.
+

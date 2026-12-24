@@ -1,0 +1,2416 @@
+[
+ {
+  "id": "J01",
+  "original": "直流接头的导热率必须超过 0.18 W/(m·K)，体电阻率也得满足附件要求。",
+  "local": {
+   "text": "直流接头的导热率必须超过 0.18 W/(m·K)，体积电阻率也得满足附件要求。",
+   "scene": "",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "lambda",
+     "op": "查值",
+     "value": "",
+     "upper": "",
+     "unit": "W/(m·K)",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "直流接头的导热率必须超过 0.18 W/(m·K)"
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": "查值",
+     "value": "",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "体积电阻率也得满足附件要求"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": null,
+  "issues": [
+   [
+    "请指定用途",
+    "确认比较方向和数值",
+    "请确认单位",
+    "存在未映射数值，请确认各边界"
+   ],
+   [
+    "ASK"
+   ]
+  ],
+  "state": "补充条件"
+ },
+ {
+  "id": "J02",
+  "original": "潜油泵电缆拉伸强度高于 13.9 MPa，长期耐油也必须合格。",
+  "local": {
+   "text": "潜油泵电缆拉伸强度高于 13.9 MPa，长期耐油也必须合格。",
+   "scene": "潜油泵",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">",
+     "value": "13.9",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "潜油泵电缆拉伸强度高于 13.9 MPa"
+    }
+   ],
+   "questions": [
+    "未识别的要求，请补充或拆分：长期耐油也必须合格"
+   ],
+   "mode": "混合"
+  },
+  "model": null,
+  "issues": [
+   [
+    "未识别的要求，请补充或拆分：长期耐油也必须合格"
+   ],
+   [
+    "ASK"
+   ]
+  ],
+  "state": "补充条件"
+ },
+ {
+  "id": "J03",
+  "original": "煤矿采掘机用的电缆，体电阻率卡在这数上不算过，要超过 5.5×10¹³ Ω·m。",
+  "local": {
+   "text": "采煤机，体积电阻率大于 5.5e13 Ω·m。",
+   "scene": "采煤机",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">",
+     "value": "5.5e13",
+     "upper": "",
+     "unit": "Ω·m",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "体积电阻率大于 5.5e13 Ω·m"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": {
+   "text": "煤矿采掘机用的电缆，体电阻率卡在这数上不算过，要超过 5.5e13 Ω·m。",
+   "scene": "采煤机",
+   "grade": "",
+   "mode": "混合",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">",
+     "value": "5.5e15",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "issues": [
+   [],
+   []
+  ],
+  "state": "待确认"
+ },
+ {
+  "id": "J04",
+  "original": "潜油泵电缆，拉伸强度须大于13 MPa且小于15 MPa，端点均不收。",
+  "local": {
+   "text": "潜油泵电缆，拉伸强度须大于13 MPa且小于15 MPa，端点均不收。",
+   "scene": "潜油泵",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">",
+     "value": "13",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "拉伸强度须大于13 MPa且小于15 MPa"
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": "<",
+     "value": "15",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "拉伸强度须大于13 MPa且小于15 MPa"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": {
+   "text": "潜油泵电缆，拉伸强度须大于13 MPa且小于15 MPa，端点均不收。",
+   "scene": "潜油泵",
+   "grade": "",
+   "mode": "混合",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">",
+     "value": "13",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": "<",
+     "value": "15",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "issues": [
+   [],
+   []
+  ],
+  "state": "待确认"
+ },
+ {
+  "id": "J05",
+  "original": "充电电缆 tanδ 顶多能到 5.8×10⁻⁴，体电阻率下限是 9.8e15 Ω·cm。",
+  "local": {
+   "text": "充电电缆 损耗角正切 不超过 5.8e-4，体积电阻率至少 9.8e15 Ω·cm。",
+   "scene": "充电电缆",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "tan",
+     "op": "<=",
+     "value": "5.8e-4",
+     "upper": "",
+     "unit": "1",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "充电电缆 损耗角正切 不超过 5.8e-4"
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">=",
+     "value": "9.8e15",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "体积电阻率至少 9.8e15 Ω·cm"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": {
+   "text": "充电电缆 tanδ 顶多能到 5.8e-4，体电阻率下限是 9.8e15 Ω·cm。",
+   "scene": "充电电缆",
+   "grade": "",
+   "mode": "混合",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "tan",
+     "op": "<=",
+     "value": "5.8e-4",
+     "upper": "",
+     "unit": "1",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">=",
+     "value": "9.8e15",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "issues": [
+   [],
+   []
+  ],
+  "state": "待确认"
+ },
+ {
+  "id": "J06",
+  "original": "采煤机电缆，体积电阻率不低于 4.8e13 Ω·m，断裂伸长率要超过 410%。",
+  "local": {
+   "text": "采煤机电缆，体积电阻率不低于 4.8e13 Ω·m，断裂伸长率要超过 410%。",
+   "scene": "采煤机",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">=",
+     "value": "4.8e13",
+     "upper": "",
+     "unit": "Ω·m",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "体积电阻率不低于 4.8e13 Ω·m"
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": "查值",
+     "value": "",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "断裂伸长率要超过 410%"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": {
+   "text": "采煤机电缆，体积电阻率不低于 4.8e13 Ω·m，断裂伸长率要超过 410%。",
+   "scene": "采煤机",
+   "grade": "",
+   "mode": "混合",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">=",
+     "value": "4.8e15",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": ">",
+     "value": "410",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "issues": [
+   [
+    "确认比较方向和数值",
+    "存在未映射数值，请确认各边界"
+   ],
+   []
+  ],
+  "state": "核对分歧"
+ },
+ {
+  "id": "J07",
+  "original": "给油井里的潜油泵选胶，抗张那项要求 14.1 MPa 或以上，拉断时的伸长率必须超过 300%。",
+  "local": {
+   "text": "潜油泵，拉伸强度要求至少14.1 MPa，断裂伸长率必须超过 300%。",
+   "scene": "潜油泵",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "14.1",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "拉伸强度要求至少14.1 MPa"
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": "查值",
+     "value": "",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "断裂伸长率必须超过 300%"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": {
+   "text": "给油井里的潜油泵选胶，抗张那项要求 14.1 MPa及以上，拉断时的伸长率必须超过 300%。",
+   "scene": "潜油泵",
+   "grade": "",
+   "mode": "混合",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "14.1",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": ">",
+     "value": "300",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "issues": [
+   [
+    "确认比较方向和数值",
+    "存在未映射数值，请确认各边界"
+   ],
+   []
+  ],
+  "state": "核对分歧"
+ },
+ {
+  "id": "J08",
+  "original": "充电电缆要求拉伸强度至少 15200 kPa，体积电阻率超过 1.2×10¹⁴ Ω·m。",
+  "local": {
+   "text": "充电电缆要求拉伸强度至少 15200 kPa，体积电阻率超过 1.2e14 Ω·m。",
+   "scene": "充电电缆",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "15200",
+     "upper": "",
+     "unit": "kPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "充电电缆要求拉伸强度至少 15200 kPa"
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": "查值",
+     "value": "",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "体积电阻率超过 1.2e14 Ω·m"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": {
+   "text": "充电电缆要求拉伸强度至少 15200 kPa，体积电阻率超过 1.2e14 Ω·m。",
+   "scene": "充电电缆",
+   "grade": "",
+   "mode": "混合",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "15.2",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">",
+     "value": "1.2e16",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "issues": [
+   [
+    "确认比较方向和数值",
+    "存在未映射数值，请确认各边界"
+   ],
+   []
+  ],
+  "state": "核对分歧"
+ },
+ {
+  "id": "J09",
+  "original": "潜油泵电缆拉伸强度大于14 MPa，同时还要小于或等于14000 kPa。",
+  "local": {
+   "text": "潜油泵电缆拉伸强度大于14 MPa，同时还要小于或等于14000 kPa。",
+   "scene": "潜油泵",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">",
+     "value": "14",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "潜油泵电缆拉伸强度大于14 MPa"
+    }
+   ],
+   "questions": [
+    "请拆开或选条件后分别查询"
+   ],
+   "mode": "混合"
+  },
+  "model": null,
+  "issues": [
+   [
+    "请拆开或选条件后分别查询",
+    "需确认含义或逻辑",
+    "存在未映射数值，请确认各边界"
+   ],
+   [
+    "ASK"
+   ]
+  ],
+  "state": "补充条件"
+ },
+ {
+  "id": "J10",
+  "original": "采煤机电缆断裂伸长率不小于 420%，但 A 类例外，样品类别未知。",
+  "local": {
+   "text": "采煤机电缆断裂伸长率不小于 420%，但 A 类例外，样品类别未知。",
+   "scene": "采煤机",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": ">=",
+     "value": "420",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "采煤机电缆断裂伸长率不小于 420%"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": null,
+  "issues": [
+   [],
+   [
+    "ASK"
+   ]
+  ],
+  "state": "核对分歧"
+ },
+ {
+  "id": "J11",
+  "original": "潜油泵电缆的拉断时的伸长率大于 305% 且不得高于 360%。",
+  "local": {
+   "text": "潜油泵电缆的断裂伸长率大于 305% 且不得高于 360%。",
+   "scene": "潜油泵",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": ">",
+     "value": "305",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "潜油泵电缆的断裂伸长率大于 305% 且不得高于 360%"
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": ">",
+     "value": "360",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "潜油泵电缆的断裂伸长率大于 305% 且不得高于 360%"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": {
+   "text": "潜油泵电缆的拉断时的伸长率大于 305% 且不得高于 360%。",
+   "scene": "潜油泵",
+   "grade": "",
+   "mode": "混合",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": ">",
+     "value": "305",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": "<=",
+     "value": "360",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "issues": [
+   [],
+   []
+  ],
+  "state": "核对分歧"
+ },
+ {
+  "id": "J12",
+  "original": "充电电缆体电阻率介于 1.1e16 和 1.8e16 Ω·cm，含两端。",
+  "local": {
+   "text": "充电电缆体积电阻率介于 1.1e16 和 1.8e16 Ω·cm，含两端。",
+   "scene": "充电电缆",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": "查值",
+     "value": "",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "充电电缆体积电阻率介于 1.1e16 和 1.8e16 Ω·cm"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": {
+   "text": "充电电缆体电阻率介于 1.1e16 和 1.8e16 Ω·cm，含两端。",
+   "scene": "充电电缆",
+   "grade": "",
+   "mode": "混合",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": "区间",
+     "value": "1.1e16",
+     "upper": "1.8e16",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "issues": [
+   [
+    "确认比较方向和数值",
+    "存在未映射数值，请确认各边界"
+   ],
+   []
+  ],
+  "state": "核对分歧"
+ },
+ {
+  "id": "J13",
+  "original": "充电电缆拉伸强度低于 17 MPa（不含 17），不考核伸长率。",
+  "local": {
+   "text": "充电电缆拉伸强度低于 17 MPa（不含 17），不考核伸长率。",
+   "scene": "充电电缆",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": "<",
+     "value": "17",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "充电电缆拉伸强度低于 17 MPa(不含 17)"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": {
+   "text": "充电电缆拉伸强度低于 17 MPa（不含 17），不考核伸长率。",
+   "scene": "充电电缆",
+   "grade": "",
+   "mode": "混合",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": "<",
+     "value": "17",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "issues": [
+   [
+    "存在未映射数值，请确认各边界"
+   ],
+   []
+  ],
+  "state": "核对分歧"
+ },
+ {
+  "id": "J14",
+  "original": "给油井里的潜油泵选胶，体电阻率不得低于 8.4e15 Ω·cm，旧门槛 7e15 Ω·cm 作废。",
+  "local": {
+   "text": "潜油泵，体积电阻率不得低于 8.4e15 Ω·cm，旧门槛 7e15 Ω·cm 作废。",
+   "scene": "潜油泵",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">=",
+     "value": "8.4e15",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "体积电阻率不低于 8.4e15 Ω·cm"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": {
+   "text": "给油井里的潜油泵选胶，体电阻率不得低于 8.4e15 Ω·cm，旧门槛 7e15 Ω·cm 作废。",
+   "scene": "潜油泵",
+   "grade": "",
+   "mode": "混合",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">=",
+     "value": "8.4e15",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "issues": [
+   [
+    "存在未映射数值，请确认各边界"
+   ],
+   []
+  ],
+  "state": "核对分歧"
+ },
+ {
+  "id": "J15",
+  "original": "终端与中间接头共用材料，拉伸强度下限是 10 MPa。",
+  "local": {
+   "text": "终端与中间接头共用材料，拉伸强度至少 10 MPa。",
+   "scene": "直流中间接头",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "10",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "拉伸强度至少 10 MPa"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": null,
+  "issues": [
+   [],
+   [
+    "ASK"
+   ]
+  ],
+  "state": "核对分歧"
+ },
+ {
+  "id": "J16",
+  "original": "采煤机电缆，抗张那项下限是 0.009 GPa。",
+  "local": {
+   "text": "采煤机电缆，拉伸强度至少 0.009 GPa。",
+   "scene": "采煤机",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "0.009",
+     "upper": "",
+     "unit": "GPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "拉伸强度至少 0.009 GPa"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": {
+   "text": "采煤机电缆，抗张那项下限是 0.009 GPa。",
+   "scene": "采煤机",
+   "grade": "",
+   "mode": "混合",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "9",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "issues": [
+   [
+    "请确认单位"
+   ],
+   [
+    "请确认单位"
+   ]
+  ],
+  "state": "补充条件"
+ },
+ {
+  "id": "J17",
+  "original": "给油井里的潜油泵选胶，体电阻率不低于 8e15 Ω·cm 或者抗张那项高于 14 MPa。",
+  "local": {
+   "text": "潜油泵，体积电阻率不低于 8e15 Ω·cm 或者拉伸强度高于 14 MPa。",
+   "scene": "潜油泵",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">=",
+     "value": "8e15",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "体积电阻率不低于 8e15 Ω·cm 或者"
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">",
+     "value": "14",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "拉伸强度高于 14 MPa"
+    }
+   ],
+   "questions": [
+    "请拆开或选条件后分别查询"
+   ],
+   "mode": "混合"
+  },
+  "model": null,
+  "issues": [
+   [
+    "请拆开或选条件后分别查询",
+    "需确认含义或逻辑"
+   ],
+   [
+    "ASK"
+   ]
+  ],
+  "state": "补充条件"
+ },
+ {
+  "id": "J18",
+  "original": "采煤机电缆拉伸强度至少 9 MPa，体积电阻率至少 6×10¹⁵，后一个按原表单位。",
+  "local": {
+   "text": "采煤机电缆拉伸强度至少 9 MPa，体积电阻率至少 6e15，后一个按原表单位。",
+   "scene": "采煤机",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "9",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "采煤机电缆拉伸强度至少 9 MPa"
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">=",
+     "value": "6e15",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "体积电阻率至少 6e15"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": null,
+  "issues": [
+   [
+    "请确认单位"
+   ],
+   [
+    "ASK"
+   ]
+  ],
+  "state": "补充条件"
+ },
+ {
+  "id": "J19",
+  "original": "充电电缆损耗角正切小于 0.65×10⁻³，另要求断裂伸长率至少 285%。",
+  "local": {
+   "text": "充电电缆损耗角正切小于 0.65e-3，另要求断裂伸长率至少 285%。",
+   "scene": "充电电缆",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "tan",
+     "op": "<",
+     "value": "0.65e-3",
+     "upper": "",
+     "unit": "1",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "充电电缆损耗角正切小于 0.65e-3"
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": ">=",
+     "value": "285",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "另要求断裂伸长率至少 285%"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": {
+   "text": "充电电缆损耗角正切小于 0.65e-3，另要求断裂伸长率至少 285%。",
+   "scene": "充电电缆",
+   "grade": "",
+   "mode": "混合",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "tan",
+     "op": "<",
+     "value": "6.5e-4",
+     "upper": "",
+     "unit": "1",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": ">=",
+     "value": "285",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "issues": [
+   [],
+   []
+  ],
+  "state": "待确认"
+ },
+ {
+  "id": "J20",
+  "original": "采煤机用线，断裂伸长率 390% 至 460%（包含边界）。",
+  "local": {
+   "text": "采煤机用线，断裂伸长率 390% 至 460%（包含边界）。",
+   "scene": "采煤机",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": "查值",
+     "value": "",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "断裂伸长率 390% 至 460%(包含边界)"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": {
+   "text": "采煤机用线，断裂伸长率 390% 至 460%（包含边界）。",
+   "scene": "采煤机",
+   "grade": "",
+   "mode": "混合",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": "区间",
+     "value": "390",
+     "upper": "460",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "issues": [
+   [
+    "确认比较方向和数值",
+    "存在未映射数值，请确认各边界"
+   ],
+   []
+  ],
+  "state": "核对分歧"
+ },
+ {
+  "id": "J21",
+  "original": "给充电枪电缆选料，拉断时的伸长率下限是 300 MPa。",
+  "local": {
+   "text": "充电电缆，断裂伸长率至少 300 MPa。",
+   "scene": "充电电缆",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": ">=",
+     "value": "300",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "断裂伸长率至少 300 MPa"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": null,
+  "issues": [
+   [
+    "请确认单位"
+   ],
+   [
+    "ASK"
+   ]
+  ],
+  "state": "补充条件"
+ },
+ {
+  "id": "J22",
+  "original": "潜油泵电缆断裂伸长率不少于 315%，拉伸强度大于 13500 kPa。",
+  "local": {
+   "text": "潜油泵电缆断裂伸长率不少于 315%，拉伸强度大于 13500 kPa。",
+   "scene": "潜油泵",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": "查值",
+     "value": "",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "潜油泵电缆断裂伸长率不少于 315%"
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">",
+     "value": "13500",
+     "upper": "",
+     "unit": "kPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "拉伸强度大于 13500 kPa"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": {
+   "text": "潜油泵电缆断裂伸长率不少于 315%，拉伸强度大于 13500 kPa。",
+   "scene": "潜油泵",
+   "grade": "",
+   "mode": "混合",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": ">=",
+     "value": "315",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">",
+     "value": "13.5",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "issues": [
+   [
+    "确认比较方向和数值",
+    "存在未映射数值，请确认各边界"
+   ],
+   []
+  ],
+  "state": "核对分歧"
+ },
+ {
+  "id": "J23",
+  "original": "潜油泵的抗张那项大于 13 MPa，必须兼顾原胶门尼不高于 50。",
+  "local": {
+   "text": "潜油泵的拉伸强度大于 13 MPa，必须兼顾原胶门尼不高于 50。",
+   "scene": "潜油泵",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">",
+     "value": "13",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "潜油泵的拉伸强度大于 13 MPa"
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "mooney_value",
+     "op": "<=",
+     "value": "50",
+     "upper": "",
+     "unit": "MU",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "必须兼顾原胶门尼不高于 50"
+    }
+   ],
+   "questions": [
+    "请补齐门尼程序和测试温度"
+   ],
+   "mode": "混合"
+  },
+  "model": null,
+  "issues": [
+   [
+    "请补齐门尼程序和测试温度"
+   ],
+   [
+    "ASK"
+   ]
+  ],
+  "state": "补充条件"
+ },
+ {
+  "id": "J24",
+  "original": "充电电缆拉伸强度不低于15 MPa，按附件二的老化指标也必须通过。",
+  "local": {
+   "text": "充电电缆拉伸强度不低于15 MPa，按附件二的老化指标也必须通过。",
+   "scene": "充电电缆",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "15",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "充电电缆拉伸强度不低于15 MPa"
+    }
+   ],
+   "questions": [
+    "未识别的要求，请补充或拆分：按附件二的老化指标也必须通过"
+   ],
+   "mode": "混合"
+  },
+  "model": null,
+  "issues": [
+   [
+    "未识别的要求，请补充或拆分：按附件二的老化指标也必须通过"
+   ],
+   [
+    "ASK"
+   ]
+  ],
+  "state": "补充条件"
+ },
+ {
+  "id": "J25",
+  "original": "潜油泵电缆试片体积电阻率最低 0.86×10¹⁶ Ω·cm。",
+  "local": {
+   "text": "潜油泵电缆试片体积电阻率最低 0.86e16 Ω·cm。",
+   "scene": "潜油泵",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": "查值",
+     "value": "",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "潜油泵电缆试片体积电阻率最低 0.86e16 Ω·cm"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": {
+   "text": "潜油泵电缆试片体积电阻率最低 0.86e16 Ω·cm。",
+   "scene": "潜油泵",
+   "grade": "",
+   "mode": "混合",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">=",
+     "value": "8.6e15",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "issues": [
+   [
+    "确认比较方向和数值",
+    "存在未映射数值，请确认各边界"
+   ],
+   []
+  ],
+  "state": "核对分歧"
+ },
+ {
+  "id": "J26",
+  "original": "给充电枪电缆选料，tanδ 必须小于 0.0006 并且不得低于 6×10⁻⁴。",
+  "local": {
+   "text": "充电电缆，损耗角正切 必须小于 0.0006 并且不得低于 6e-4。",
+   "scene": "充电电缆",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "tan",
+     "op": "<",
+     "value": "0.0006",
+     "upper": "",
+     "unit": "1",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "损耗角正切 必须小于 0.0006 并且不低于 6e-4"
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "tan",
+     "op": ">=",
+     "value": "6e-4",
+     "upper": "",
+     "unit": "1",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "损耗角正切 必须小于 0.0006 并且不低于 6e-4"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": null,
+  "issues": [
+   [
+    "上下限或充油条件冲突"
+   ],
+   [
+    "ASK"
+   ]
+  ],
+  "state": "补充条件"
+ },
+ {
+  "id": "J27",
+  "original": "采煤机电缆的体电阻率超过 5e15 Ω·cm，供应商必须是上次那一家。",
+  "local": {
+   "text": "采煤机电缆的体积电阻率超过 5e15 Ω·cm，供应商必须是上次那一家。",
+   "scene": "采煤机",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": "查值",
+     "value": "",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "采煤机电缆的体积电阻率超过 5e15 Ω·cm"
+    }
+   ],
+   "questions": [
+    "未识别的要求，请补充或拆分：供应商必须是上次那一家"
+   ],
+   "mode": "混合"
+  },
+  "model": null,
+  "issues": [
+   [
+    "未识别的要求，请补充或拆分：供应商必须是上次那一家",
+    "确认比较方向和数值",
+    "存在未映射数值，请确认各边界"
+   ],
+   [
+    "ASK"
+   ]
+  ],
+  "state": "补充条件"
+ },
+ {
+  "id": "J28",
+  "original": "充电电缆 tanδ 要低于 0.0006，但允许超出一点，容差另定。",
+  "local": {
+   "text": "充电电缆 损耗角正切 要低于 0.0006，但允许超出一点，容差另定。",
+   "scene": "充电电缆",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "tan",
+     "op": "<",
+     "value": "0.0006",
+     "upper": "",
+     "unit": "1",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "充电电缆 损耗角正切 要低于 0.0006"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": null,
+  "issues": [
+   [],
+   [
+    "ASK"
+   ]
+  ],
+  "state": "核对分歧"
+ },
+ {
+  "id": "J29",
+  "original": "煤矿采掘机用的电缆，抗张那项顶多能到 10.2 MPa，伸长率不考核。",
+  "local": {
+   "text": "采煤机，拉伸强度不超过 10.2 MPa，伸长率不考核。",
+   "scene": "采煤机",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": "<=",
+     "value": "10.2",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "拉伸强度不超过 10.2 MPa"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": {
+   "text": "煤矿采掘机用的电缆，抗张那项顶多能到 10.2 MPa，伸长率不考核。",
+   "scene": "采煤机",
+   "grade": "",
+   "mode": "混合",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": "<=",
+     "value": "10.2",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "issues": [
+   [],
+   []
+  ],
+  "state": "待确认"
+ },
+ {
+  "id": "J30",
+  "original": "潜油泵电缆体积电阻率高于 8e15 Ω·cm，拉伸强度 13 MPa，后者没标是上限还是下限。",
+  "local": {
+   "text": "潜油泵电缆体积电阻率高于 8e15 Ω·cm，拉伸强度 13 MPa，后者没标是上限还是下限。",
+   "scene": "潜油泵",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">",
+     "value": "8e15",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "潜油泵电缆体积电阻率高于 8e15 Ω·cm"
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": "查值",
+     "value": "",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "拉伸强度 13 MPa"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": null,
+  "issues": [
+   [
+    "确认比较方向和数值",
+    "存在未映射数值，请确认各边界"
+   ],
+   [
+    "ASK"
+   ]
+  ],
+  "state": "补充条件"
+ },
+ {
+  "id": "J31",
+  "original": "采煤机电缆试片的拉伸强度下限8.4 MPa，上限10.6 MPa，含两端。",
+  "local": {
+   "text": "采煤机电缆试片的拉伸强度下限8.4 MPa，上限10.6 MPa，含两端。",
+   "scene": "采煤机",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "8.4",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "采煤机电缆试片的拉伸强度下限8.4 MPa 上限10.6 MPa"
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": "<=",
+     "value": "10.6",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "采煤机电缆试片的拉伸强度下限8.4 MPa 上限10.6 MPa"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": {
+   "text": "采煤机电缆试片的拉伸强度下限8.4 MPa，上限10.6 MPa，含两端。",
+   "scene": "采煤机",
+   "grade": "",
+   "mode": "混合",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": "区间",
+     "value": "8.4",
+     "upper": "10.6",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "issues": [
+   [],
+   []
+  ],
+  "state": "待确认"
+ },
+ {
+  "id": "J32",
+  "original": "给充电枪电缆选料，tanδ 保持在 0.00052 到 0.00068 之间，两头都行。",
+  "local": {
+   "text": "充电电缆，损耗角正切 保持在 0.00052 到 0.00068 之间，两头都行。",
+   "scene": "充电电缆",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "tan",
+     "op": "区间",
+     "value": "0.00052",
+     "upper": "0.00068",
+     "unit": "1",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "损耗角正切 保持在 0.00052 到 0.00068 之间"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": {
+   "text": "给充电枪电缆选料，tanδ 保持在 0.00052 到 0.00068 之间，两头都行。",
+   "scene": "充电电缆",
+   "grade": "",
+   "mode": "混合",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "tan",
+     "op": "区间",
+     "value": "0.00052",
+     "upper": "0.00068",
+     "unit": "1",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "issues": [
+   [],
+   []
+  ],
+  "state": "待确认"
+ },
+ {
+  "id": "J33",
+  "original": "直流中间接头用料在 50 ℃ 的击穿场强要高于 100 kV/mm。",
+  "local": {
+   "text": "直流中间接头用料在 50 ℃ 的击穿场强要高于 100 kV/mm。",
+   "scene": "直流中间接头",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "breakdown",
+     "op": ">",
+     "value": "100",
+     "upper": "",
+     "unit": "kV/mm",
+     "temp": "50",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "直流中间接头用料在 50 °C 的击穿场强要高于 100 kV/mm"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": null,
+  "issues": [
+   [
+    "存在未映射数值，请确认各边界"
+   ],
+   [
+    "ASK"
+   ]
+  ],
+  "state": "补充条件"
+ },
+ {
+  "id": "J34",
+  "original": "高压直流终端的乙丙绝缘料，拉伸强度要超过 9 MPa。",
+  "local": {
+   "text": "高压直流终端的乙丙绝缘料，拉伸强度要超过 9 MPa。",
+   "scene": "直流终端",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": "查值",
+     "value": "",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "拉伸强度要超过 9 MPa"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": null,
+  "issues": [
+   [
+    "确认比较方向和数值",
+    "存在未映射数值，请确认各边界"
+   ],
+   [
+    "ASK"
+   ]
+  ],
+  "state": "补充条件"
+ },
+ {
+  "id": "J35",
+  "original": "抗张那项下限是 12 MPa，电缆类型见上次订单。",
+  "local": {
+   "text": "拉伸强度至少 12 MPa，电缆类型见上次订单。",
+   "scene": "",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "12",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "拉伸强度至少 12 MPa"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": null,
+  "issues": [
+   [
+    "请指定用途"
+   ],
+   [
+    "ASK"
+   ]
+  ],
+  "state": "补充条件"
+ },
+ {
+  "id": "J36",
+  "original": "给充电枪电缆选料，拉伸强度须超过 15.1 MPa，断裂伸长率顶多能到 350%。",
+  "local": {
+   "text": "充电电缆，拉伸强度须超过 15.1 MPa，断裂伸长率不超过 350%。",
+   "scene": "充电电缆",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": "查值",
+     "value": "",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "拉伸强度须超过 15.1 MPa"
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": "<=",
+     "value": "350",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "断裂伸长率不超过 350%"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": {
+   "text": "给充电枪电缆选料，拉伸强度须超过 15.1 MPa，断裂伸长率顶多能到 350%。",
+   "scene": "充电电缆",
+   "grade": "",
+   "mode": "混合",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">",
+     "value": "15.1",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": "<=",
+     "value": "350",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "issues": [
+   [
+    "确认比较方向和数值",
+    "存在未映射数值，请确认各边界"
+   ],
+   []
+  ],
+  "state": "核对分歧"
+ },
+ {
+  "id": "J37",
+  "original": "采煤机电缆和充电电缆要共用一个料，拉伸强度至少 12 MPa。",
+  "local": {
+   "text": "采煤机电缆和充电电缆要共用一个料，拉伸强度至少 12 MPa。",
+   "scene": "充电电缆",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "12",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "拉伸强度至少 12 MPa"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": null,
+  "issues": [
+   [],
+   [
+    "ASK"
+   ]
+  ],
+  "state": "核对分歧"
+ },
+ {
+  "id": "J38",
+  "original": "充电电缆损耗角正切不高于 0.0006，试验频率必须 10 kHz。",
+  "local": {
+   "text": "充电电缆损耗角正切不高于 0.0006，试验频率必须 10 kHz。",
+   "scene": "充电电缆",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "tan",
+     "op": "<=",
+     "value": "0.0006",
+     "upper": "",
+     "unit": "1",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "充电电缆损耗角正切不高于 0.0006"
+    }
+   ],
+   "questions": [
+    "未识别的要求，请补充或拆分：试验频率必须 10 kHz"
+   ],
+   "mode": "混合"
+  },
+  "model": null,
+  "issues": [
+   [
+    "未识别的要求，请补充或拆分：试验频率必须 10 kHz",
+    "存在未映射数值，请确认各边界"
+   ],
+   [
+    "ASK"
+   ]
+  ],
+  "state": "补充条件"
+ },
+ {
+  "id": "J39",
+  "original": "试片编号是 17 号，只查采煤机电缆，拉伸强度不得低于 8.8 MPa。",
+  "local": {
+   "text": "试片编号是 17 号，只查采煤机电缆，拉伸强度不得低于 8.8 MPa。",
+   "scene": "采煤机",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "8.8",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "拉伸强度不低于 8.8 MPa"
+    }
+   ],
+   "questions": [],
+   "mode": "混合"
+  },
+  "model": {
+   "text": "试片编号是 17 号，只查采煤机电缆，拉伸强度不得低于 8.8 MPa。",
+   "scene": "采煤机",
+   "grade": "",
+   "mode": "混合",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "8.8",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "issues": [
+   [
+    "存在未映射数值，请确认各边界"
+   ],
+   []
+  ],
+  "state": "核对分歧"
+ },
+ {
+  "id": "J40",
+  "original": "煤矿采掘机用的电缆，抗张那项不得低于 9 MPa，硫化时间也必须是 15 min。",
+  "local": {
+   "text": "采煤机，拉伸强度不得低于 9 MPa，硫化时间也必须是 15 min。",
+   "scene": "采煤机",
+   "grade": "",
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "9",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": "拉伸强度不低于 9 MPa"
+    }
+   ],
+   "questions": [
+    "未识别的要求，请补充或拆分：硫化时间也必须是 15 min"
+   ],
+   "mode": "混合"
+  },
+  "model": null,
+  "issues": [
+   [
+    "未识别的要求，请补充或拆分：硫化时间也必须是 15 min",
+    "存在未映射数值，请确认各边界"
+   ],
+   [
+    "ASK"
+   ]
+  ],
+  "state": "补充条件"
+ }
+]
