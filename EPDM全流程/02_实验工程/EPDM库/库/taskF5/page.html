@@ -1,0 +1,135 @@
+<!DOCTYPE html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>EPDM ｜ 绝缘基料选型</title>
+<style>*{box-sizing:border-box}body{margin:auto;padding:22px;max-width:1150px;background:#eff3f4;color:#14324a;font:15px/1.65 'Microsoft YaHei',sans-serif;font-variant-numeric:tabular-nums}header,nav,.row{display:flex;flex-wrap:wrap;align-items:center;gap:9px}header{justify-content:space-between}h1,h2,h3,p{margin:0}h1{font-size:25px}h2{font-size:18px}h3{font-size:16px}header b,a{color:#08695f}nav{margin:14px 0}section{background:white;padding:18px 22px;margin:12px 0;border-radius:12px}p,small{color:#546b79;font-size:14px}button,select,input,textarea{font:inherit;color:inherit;background:white;border:1px solid #b4c6cf;border-radius:6px;padding:5px 9px;max-width:100%}button,select{cursor:pointer}button.active,button:enabled:hover{background:#006b61;color:white}button:disabled{color:#7f949d;cursor:default}textarea{width:100%;resize:vertical}input:not([type=checkbox]){width:112px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0}.grid>div,aside{padding:12px 14px;background:#f1f6f8;border-radius:8px;overflow-wrap:anywhere}aside{background:#e8f6f1;color:#18534a;margin:8px 0;white-space:pre-line}aside.warn{background:#fff3e3;color:#8e3c11}.entry{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:7px 0}table{width:100%;text-align:right;border-collapse:collapse}td,th{padding:6px 4px;border-bottom:1px solid #e2ebef;overflow-wrap:anywhere}td:first-child,th:first-child{text-align:left}th{font-size:13px;color:#4a6575}.evidence{background:#f3f7f9;padding:9px;margin:6px 0;border-left:3px solid #147869}.block{display:block;margin:9px 0}footer{font-size:13px;color:#52687a}#out{overflow-wrap:anywhere}main[hidden]{display:none}@media(max-width:750px){body{padding:9px;font-size:13px}section{padding:12px}.grid{display:block}.grid>div{margin:8px 0}input:not([type=checkbox]){width:87px}h1{font-size:21px}td,th{font-size:12px;padding:4px 2px}}
+</style>
+<header><div><b>EPDM　 /　F5　　材料研究版</b><h1>电缆附件绝缘基料智能选型</h1></div><small id=mode></small></header>
+<nav><button onclick="tab(0)">中间接头</button><button onclick="tab(1)">直流终端</button><button onclick="tab(2)">电缆试片 · 条件确认</button></nav>
+<main><section><p id=jSource></p><h2>同配方、同温度双指标筛选</h2><p>仅对比同一研究的 7 种配方。油浴直流 Weibull 特征击穿场强与 LFA447 导热率逐项核对。</p>
+<div class=row><label>温度 ℃ <input id=temp type=number value=50 step=any></label><label>击穿场强 ≥ <input id=field type=number value=100 min=0 step=any> kV/mm</label><label>导热率 ≥ <input id=lam type=number value=0.17 min=0 step=any> W/(m·K)</label></div>
+<label class=block><input id=more type=checkbox> 还有其他必须满足的工况或性能，尚无同条件证据</label>
+<aside id=jointMsg></aside><table><thead><tr><th>配方方案</th><th>场强 kV/mm</th><th>导热率 W/(m·K)</th><th>判断</th></tr></thead><tbody id=joint></tbody></table>
+<p>默认阈值仅供演示。缺少同温证据时不插值。终端参考模型的导热率不会参与此处计算。<a href="https://doi.org/10.1049/hve2.12502">核对原文图 8–10</a></p></section></main>
+<main hidden><section><p id=tSource></p><h2>终端局部场强核对</h2><p>等温轴对称模型，内电极 200 kV，外屏接地，指定区域 r &gt; 37 mm、40 ≤ z ≤ 100 mm。网格参数 n = 20。输入来自论文图读近似值。</p>
+<div class=row><label>温度 ℃ <input type=number id=tt value=50 step=any></label><label>参考场强 kV/mm <input type=number id=te value=10 step=any></label><label>σ 扰动 <select id=ratio><option value=0>−10%</option><option selected value=1>原值</option><option value=2>+10%</option></select></label><label>局部上限 kV/mm <input type=number id=limit step=any placeholder=选填></label></div>
+<label class=block><input id=geom type=checkbox checked> 采用上述几何、边界及峰值取样区</label>
+<aside id=termMsg></aside><table><thead><tr><th>方案</th><th>σ 输入 S/m</th><th>峰值 kV/mm</th><th>上限核对</th></tr></thead><tbody id=term></tbody></table><p>原文 HVA2 / HAV2 混用，沿用项目键。假设电导率在区域内恒定，±10% 仅用于敏感性检查。该模型不能证明实际附件合格。<a href="https://www.mdpi.com/2073-4360/11/12/2083">核对原文图 3b</a></p></section></main>
+<main hidden><section><div class=row><h2>01　核对原句与两份草稿</h2><select id=pick></select></div>
+<textarea id=text rows=2 maxlength=2000></textarea><div class=row><button id=parse>本地解析</button><button id=online>请求在线解析</button><button id=transfer>转入附件工况</button><button id=clear>手工新建</button></div><p id=info></p><aside id=route></aside>
+<div class=grid><div><h3>本地规则</h3><div id=left></div></div><div><h3>模型草稿</h3><div id=right></div></div></div>
+<p>可整份采用或逐条添加。新建或改写原句后，旧草稿与旧结果自动清空。只支持下列三种电缆试片和四项性能。</p></section>
+<section><h2>02　编辑硬条件</h2><div class=row>用途 <select id=scene><option value="">请选择</option><option>采煤机</option><option>潜油泵</option><option>充电电缆</option></select><button id=add>添加条件</button></div><div id=entries></div>
+<p>1 GPa = 1000 MPa，1000 kPa = 1 MPa，1 Ω·m = 100 Ω·cm。区间含两个端点。不同开闭边界请分两条录入。</p>
+<label class=block><input type=checkbox id=checked> 已逐项核对原句、场景、比较方向、数值与单位，确认没有未处理的硬条件</label>
+<button id=run class=active>确认并筛选</button> <button id=save disabled>导出本次记录</button><div id=out></div></section></main>
+<footer>研究用途　·　原胶门尼和充油条件请使用 D2 原胶卡。候选仅在所列条件与来源内有据，实际选材还需工程复核。</footer>
+<script>
+ENGINE
+const compile=COMPILE
+const [S,A,Q]=BUNDLE
+const $=id=>document.getElementById(id),val=id=>$(id).value,served=location.protocol==='http:'&&location.hostname==='127.0.0.1'
+const metrics=['strength','rho','elongation','tan'],units=[['MPa','kPa','GPa'],['Ω·cm','Ω·m'],['%'],['1']],ops=['>=','>','<=','<','=','区间']
+let state=[],lock='',result=null,version=0,confirmed=false
+function node(parent,tag,text){let e=document.createElement(tag);e.textContent=text??'';parent.append(e);return e}
+function row(id,values){let tr=node($(id),'tr');values.forEach(x=>node(tr,'td',x))}
+function alertBox(id,t,w=false){$(id).textContent=t;$(id).className=w?'warn':''}
+function tab(i){document.querySelectorAll('main').forEach((e,j)=>e.hidden=j!=i);document.querySelectorAll('nav button').forEach((e,j)=>e.className=j==i?'active':'');invalidate()}
+function invalid(ids){return ids.some(id=>!val(id)||!Number.isFinite(+val(id)))}
+function joint(){let t=+val('temp'),f=+val('field'),l=+val('lam'),n=0
+$('joint').replaceChildren()
+if(invalid(['temp','field','lam'])||f<0||l<0)return alertBox('jointMsg','请补齐温度与两个非负门槛',true)
+let a=A.joint.filter(v=>v.temp===t)
+if(!a.length)return alertBox('jointMsg','暂缓 · 缺少该温度的同配方数据。已核对温度为 30、50、70 ℃。',true)
+for(let x of a){let reason=[x.field<f?'场强偏低':'',x.conductivity<l?'导热率偏低':''].filter(Boolean).join('、');let ok=!reason&&!$('more').checked;n+=ok;row('joint',[x.name,x.field,x.conductivity.toFixed(3),reason||(ok?'两项有据':'暂缓')])}
+alertBox('jointMsg',t+' ℃　满足当前全部条件 '+n+' / 7。'+($('more').checked?'附加要求未核实，双指标通过者暂缓。':!n?'仅表示表内未找到组合。':''),!n)}
+function terminal(){let i=+val('ratio'),b=val('limit')
+$('term').replaceChildren()
+if(invalid(['tt','te'])||+val('tt')!=50||+val('te')!=10||!$('geom').checked||$('limit').validity.badInput||b&&+b<0)return alertBox('termMsg','暂缓 · 只支持 50 ℃、参考场强 10 kV/mm 及给定几何。上限须非负。',true)
+for(let v of A.terminal)row('term',[v.name,(v.sigma*[.9,1,1.1][i]).toExponential(3),v.peaks[i].toFixed(4),!b?'仅展示':v.peaks[i]<=+b?'模型内通过':'超过'])
+alertBox('termMsg','基于预先复算的 12 组模型结果。判断使用未舍入值，未检查击穿或寿命。')}
+function invalidate(){result=null;confirmed=false;$('out').replaceChildren();$('checked').checked=false;$('save').disabled=true}
+function clean(t){return t.replace(/([\d%a-zA-Z])\s*或(以上|以下)(?=[，。；,;\s]|$)/g,'$1及$2').replace(/不得高于/g,'不超过').replace(/不得低于/g,'不低于')}
+function guard(t){
+if(/终端|接头|直流附件/.test(t))return '请转入直流附件专项页，核实温度、方法及结构'
+if(/原胶|门尼|充油/.test(t))return '请转入 D2 原胶卡，不能合并原胶与试片要求'
+if([/采煤机|煤矿采掘机/,/潜油泵/,/充电/].filter(r=>r.test(t)).length>1)return '包含多个场景，请拆分需求'
+if(/例外|容差另定|允许超出|或者|任选|二选一|没标|未知|单位没写|没定|附件二|待定|未定|未决定|上次|原表单位|必须合格|供货|硫化时间|老化|频率|耐油|未明确|不清楚|忘了|不确定/.test(clean(t)))return '存在待确认的边界、工况或额外要求，请先澄清并改写原句'
+return ''}
+function render(){invalidate();let root=$('entries');root.replaceChildren()
+state.forEach((r,i)=>{let box=node(root,'div');box.className='entry';node(box,'b',i+1)
+function choice(k,list,names){let e=node(box,'select');e.dataset.k=k;list.forEach((v,j)=>e.add(new Option(names?names[j]:v,v)));e.value=r[k];e.onchange=()=>{r[k]=e.value;if(k=='metric')r.unit=units[metrics.indexOf(r.metric)][0];if(k=='op'&&r.op!='区间')r.upper='';render()}}
+function num(k){let e=node(box,'input');e.dataset.k=k;e.placeholder=k=='value'?'数值':'上限';e.value=r[k];e.oninput=()=>{invalidate();r[k]=e.value.trim()}}
+choice('metric',metrics,metrics.map(x=>S.metrics[x][0]));choice('op',ops);num('value');if(r.op=='区间')num('upper');choice('unit',units[metrics.indexOf(r.metric)])
+node(box,'button','删除').onclick=()=>{state.splice(i,1);render()}
+if(r.quote)node(root,'small','原句片段　'+r.quote)
+})}
+function simplify(r){return {...S.fields,metric:r.metric,op:r.op,value:r.value,upper:r.upper||'',unit:r.unit,quote:r.quote||''}}
+function panel(id,c,issues=[]){
+let region=$(id);region.replaceChildren();if(!c){node(region,'p',issues.join(' / ')||'尚无草稿');return}
+node(region,'b',c.scene||'场景待定')
+let valid=c.rules.filter(r=>metrics.includes(r.metric)&&ops.includes(r.op)&&units[metrics.indexOf(r.metric)].includes(r.unit))
+let adopt=node(region,'button','采用整份');adopt.disabled=!valid.length||valid.length!==c.rules.length
+adopt.onclick=()=>{$('scene').value=c.scene;state=valid.map(simplify);render()}
+for(let r of c.rules){let line=node(region,'div');node(line,'span',(S.metrics[r.metric]?.[0]||r.metric)+' '+r.op+' '+r.value+(r.upper?' 至 '+r.upper:'')+' '+r.unit+' ')
+if(valid.includes(r))node(line,'button','添加此项').onclick=()=>{if(!val('scene'))$('scene').value=c.scene;state.push(simplify(r));render()}}
+node(region,'p',issues.join(' / '))}
+function setlock(extra=''){lock=guard(val('text'))||extra;alertBox('route',lock||'请对照原句逐项确认。任何修改会清空旧结果。',!!lock);$('run').disabled=!!lock}
+function reset(){version++;$('scene').value='';state=[];render();panel('left');panel('right');$('info').textContent=served?'默认本地解析。点击在线解析会将需求提交给已配置的模型服务。':'离线模式可手工录入或回放。自由文本自动解析请从本机管理页进入。';setlock()}
+function loadCase(){let x=Q.find(v=>v.id==val('pick'));$('text').value=x?.text||'';reset();if(!x)return
+panel('left',x.local,x.a);panel('right',x.model,x.b);$('info').textContent='历史回放 '+x.id+'　草稿来自存档，无实时模型调用。';setlock(!x.model?'历史模型要求追问，请先澄清后新建需求':'')
+if(x.same)$('left').querySelector('button')?.click()}
+async function parse(online){let t=val('text').trim();if(!served||!t||guard(t))return
+reset();let stamp=version;$('info').textContent='正在解析…';setlock('等待解析完成')
+try{let send=async flag=>{let resp=await fetch('/api/selection/parse',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:clean(t),online:flag})});let v=await resp.json();if(!v.card)throw Error(v.error||'无法解析');return v}
+let x=await send(false),y=online?await send(true):null;if(stamp!=version)return
+let cards=[x.card,...(y?[y.card]:[])];let unsupported=cards.some(c=>c.rules.some(r=>!metrics.includes(r.metric)||r.kind!='必须'||['temp','pressure','ageC','hours','condition','ml','layer'].some(k=>r[k])))
+panel('left',x.card,x.card.questions);if(y?.status=='在线草稿')panel('right',y.card,y.card.questions)
+$('info').textContent=y?.status||x.status;setlock(unsupported?'存在超出本页范围的工况或指标，请转入 D2 专项条件卡':cards.some(c=>c.questions.length)?'解析有未解决的要求，请澄清后重试':'')
+}catch(e){if(stamp==version)setlock('解析失败，'+e.message)}}
+function execute(){
+let ok=$('checked').checked;invalidate()
+try{
+if(lock||!ok||!val('text').trim()||!val('scene')||!state.length)throw Error('请先填写原句、用途和条件，并完成核对')
+let card={text:clean(val('text')),scene:val('scene'),mode:'混合',grade:'',questions:[],rules:structuredClone(state)}
+for(let r of card.rules){if(!ops.includes(r.op)||!r.value||+r.value<0||r.upper&&+r.upper<0)throw Error('请填写有效非负边界')
+if(r.unit=='GPa'){for(let k of ['value','upper'])if(r[k]){if(!/^\d+(\.\d+)?([Ee][+-]?\d+)?$/.test(r[k]))throw Error('GPa 数值无效');let [m,e=0]=r[k].toLowerCase().split('e');r[k]=m+'e'+(+e+3)}r.unit='MPa'}}
+let c=compile(S,card),res=C2.evaluate({...S,cases:[c]},0,{}).rows
+let valid=res.filter(v=>v.group=='逐项有据'),grades=[...new Set(valid.map(v=>v.grade))].sort()
+result={version:'F5',source:val('pick'),original:val('text'),input:state,card:c.card,grades,rows:res,snapshot:S.hash};confirmed=true
+node($('out'),'h3','逐项有据 '+grades.length+' 项　科研待核 '+res.filter(x=>x.group=='科研待核').length+' 项　排除 '+res.filter(x=>x.group=='排除').length+' 项')
+node($('out'),'p','已确认　'+c.card.rules.map(r=>S.metrics[r.metric][0]+r.op+r.value+(r.upper?' 至 '+r.upper:'')+' '+r.unit).join('　'))
+for(let x of valid){let div=node($('out'),'div');div.className='evidence';node(div,'b',x.grade);let ids=[...new Set(JSON.stringify(x).match(/A\d{4,}|R2-\d{4,}/g)||[])];for(let k of ids){let o=S.evidence[k];if(o)node(div,'p',k+'　'+o.名称+' '+o.标准值+' '+o.单位+'　'+o.来源+' '+o.定位)}}
+if(!grades.length)node($('out'),'p','当前条件下没有逐项有据的候选。请检查缺证与排除原因。')
+$('save').disabled=false
+}catch(e){node($('out'),'aside',e.message).className='warn'}}
+$('save').onclick=()=>{if(!result)return;let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(result,null,2)],{type:'application/json'}));a.download='F5选型记录.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+$('mode').textContent=served?'本机服务 · 可请求解析':'离线版 · 手工与回放'
+$('pick').add(new Option('手工新建',''));Q.forEach(v=>$('pick').add(new Option(v.id+'　'+v.text.slice(0,20),v.id)))
+$('pick').onchange=loadCase;$('text').oninput=()=>{$('pick').value='';reset()};$('scene').onchange=invalidate;$('clear').onclick=()=>{$('pick').value='';loadCase()}
+$('parse').disabled=$('online').disabled=!served;$('parse').onclick=()=>parse(false);$('online').onclick=()=>parse(true)
+$('add').onclick=()=>{state.push({...S.fields,metric:'strength',op:'>=',unit:'MPa'});render()};$('run').onclick=execute
+for(let id of ['field','lam','temp','more'])$(id).oninput=joint
+for(let id of ['tt','te','ratio','limit','geom'])$(id).oninput=terminal
+$('pick').value='J31';loadCase();joint();terminal();tab(0)
+function transfer(){
+ let s=val('text'),jointCase=/接头/.test(s),termCase=/终端/.test(s)
+ if(jointCase===termCase){alertBox('route','请先明确单一附件类型，终端与接头应分别核对。',true);return}
+ const number=re=>s.match(re)?.[1]??''
+ const temp=number(/(\d+(?:\.\d+)?)\s*(?:℃|°C)/)
+ if(jointCase){
+    $('temp').value=temp
+    $('field').value=number(/(?:击穿场强|击穿强度)\s*(?:≥|>=|至少|不低于)\s*(\d+(?:\.\d+)?)\s*kV\/mm/i)
+    $('lam').value=number(/导热率\s*(?:≥|>=|至少|不低于)\s*(\d+(?:\.\d+)?)\s*W\s*\/\s*\(m·K\)/i)
+    $('more').checked=true
+    $('jSource').textContent='原句　'+s+'　仅提取含等号的下限。核实其他要求和边界后，才能取消附加要求。'
+    tab(0);joint()
+ }else{
+    $('tt').value=temp
+    $('te').value=number(/参考场强\s*(\d+(?:\.\d+)?)\s*kV\/mm/i)
+    $('geom').checked=false;$('limit').value='';$('ratio').value=1
+    $('tSource').textContent='原句　'+s+'　请核实几何与工况。本页仅评估场强，拉伸等其他指标需另核。'
+    tab(1);terminal()
+ }
+}
+$('transfer').onclick=transfer
+
+</script></html>
+

@@ -1,0 +1,21 @@
+﻿图号,源文件,图题,作图输入,上游资料
+1,figures\A01.pdf,第二批材料观测按应用场景的分布,plotdata/数据/第二批材料观测记录的场景分布.csv,evidenceA/batch2/第二批观测.csv
+2,figures\ui.png,B版牌号检索器的参数表视图，默认直流附件绝缘预设,capture.cjs,系统运行截图
+3,figures\detail.png,NORDEL IP 3722P 的实际查询结果与来源冲突提示,capture.cjs,系统运行截图
+4,figures\query.png,生成需求卡后核对比较符、数值、单位与共同证据,capture.cjs,系统运行截图
+5,figures\joint.png,中间接头页面在50 ℃下的双指标查询结果,capture.cjs,系统运行截图
+6,figures\采煤机电缆九种试片的双指标筛选.pdf,采煤机电缆九种基础配方的拉伸强度与体积电阻率,grade_holdout.csv,实测列
+7,figures\B01.pdf,四种检索方式的摘要首位命中与库外返回次数,plotdata/数据/不同检索方式的摘要首条命中与库外返回情况.csv,taskB/B3实验记录.json
+8,figures\C01.pdf,采煤机电缆试片在权重扰动下进入前三名的频率,plotdata/数据/权重扰动下采煤机电缆候选材料的前三名入选频率.csv,taskC/C1实验与复算.json
+9,figures\E01.pdf,各方法在每题至多返回三项时的命中与违例数,plotdata/数据/硬约束筛选对候选命中与违例数量的影响.csv,taskE/评价汇总.json
+10,figures\E02.pdf,返回上限与可行召回率的关系,plotdata/数据/候选返回数量上限与可行召回率的关系.csv,taskE/评价汇总.json
+11,figures\F01.pdf,标准、口语和迁移表达的条件解析结果,plotdata/数据/三类中文问法的需求条件解析结果.csv,taskF/语言汇总.json
+12,figures\F07.pdf,加强规则与语言模型在第三轮复杂需求上的同题对照,plotdata/数据/F4加强规则与大语言模型的同题对照结果.csv,taskF4/语言.json
+13,figures\F04.pdf,遮蔽一半观测、最多复核两份资料时的召回率,plotdata/数据/文献复核策略的整体召回率与来源等权召回率对比.csv,taskF2/文献实验.json + taskF2/验收.json
+14,figures\F11.pdf,不同复核策略在各页数预算下的可行召回率,plotdata/数据/不同复核策略的可行召回率随页数预算的变化.csv,taskF3/策略.json
+15,figures\F08.pdf,七页上限下使用设定成功率的模拟,plotdata/数据/七页预算下各文献复核策略的模拟结果.csv,taskF4/动态策略.json
+16,figures\F09.pdf,七页上限下使用单次网络复访状态的回放,plotdata/数据/七页预算下各文献复核策略的实际复访回放结果.csv,taskF4/动态策略.json
+17,figures\T02.pdf,同轴圆柱网格加密时电势与场强误差的变化,plotdata/数据/同轴圆柱有限元解与解析解的误差.csv,taskF5/解析解校验.csv
+18,figures\T04.pdf,四种交联方案在同一局部区域的电场分布，$n=20$,plotdata/数据/不同EPDM交联方案的直流终端局部电场分布.csv,research/terminal.py + taskF5/附件.json
+19,figures\J01.pdf,不同温度下接头配方的击穿场强与导热率联合筛选,plotdata/数据/不同温度下中间接头EPDM配方的电热性能联合筛选.csv,taskF2/接头证据增补.csv
+20,figures\V01.pdf,相同历史问句在两条确认路径中的联合通过数,plotdata/数据/不同条件确认路径的浏览器回放结果.csv,taskF5/浏览器回归.json + taskF4/逐题.json
