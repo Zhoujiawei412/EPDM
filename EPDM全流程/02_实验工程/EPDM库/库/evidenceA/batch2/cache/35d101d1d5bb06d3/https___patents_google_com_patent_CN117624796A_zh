@@ -1,0 +1,1449 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>CN117624796A - 一种防污阻水型架空绝缘导线及其制备方法 
+        - Google Patents</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+    <meta name="referrer" content="origin-when-crossorigin">
+    <link rel="canonical" href="https://patents.google.com/patent/CN117624796A/zh">
+    <meta name="description" content="
+     本发明涉及电线电缆技术领域，提出了一种防污阻水型架空绝缘导线，包括导体和绝缘层，所述绝缘层包括以下重量份组分的原料：40~80份氟化丁基橡胶、20~40份低密度PVC、20~25份三元乙丙橡胶、10~15份改性滑石粉、2~4份硫化剂、2~4份交联剂、8~10份相容剂、1~3份抗氧剂、12~15份填料；所述改性滑石粉为滑石粉经苯并咪唑‑5‑羧酸改性得到。通过上述技术方案，解决了现有技术中架空绝缘导线防污防水性能和绝缘性能差的问题。 
+   
+   ">
+    <meta name="DC.type" content="patent">
+    <meta name="DC.title" content="一种防污阻水型架空绝缘导线及其制备方法 
+       ">
+    <meta name="DC.date" content="2023-12-11" scheme="dateSubmitted">
+    <meta name="DC.description" content="
+     本发明涉及电线电缆技术领域，提出了一种防污阻水型架空绝缘导线，包括导体和绝缘层，所述绝缘层包括以下重量份组分的原料：40~80份氟化丁基橡胶、20~40份低密度PVC、20~25份三元乙丙橡胶、10~15份改性滑石粉、2~4份硫化剂、2~4份交联剂、8~10份相容剂、1~3份抗氧剂、12~15份填料；所述改性滑石粉为滑石粉经苯并咪唑‑5‑羧酸改性得到。通过上述技术方案，解决了现有技术中架空绝缘导线防污防水性能和绝缘性能差的问题。 
+   
+   ">
+    <meta name="citation_patent_application_number" content="CN:202311692708.3A">
+    <meta name="citation_pdf_url" content="https://patentimages.storage.googleapis.com/93/4f/5b/cd096ef2d50086/CN117624796A.pdf">
+    <meta name="citation_patent_publication_number" content="CN:117624796:A">
+    <meta name="DC.date" content="2024-03-01">
+    <meta name="DC.contributor" content="苏孟楠" scheme="inventor">
+    <meta name="DC.contributor" content="孙永超" scheme="inventor">
+    <meta name="DC.contributor" content="王立峰" scheme="inventor">
+    <meta name="DC.contributor" content="王梦男" scheme="inventor">
+    <meta name="DC.contributor" content="Hebei Dingheng Cable Co ltd" scheme="assignee">
+    <meta name="DC.relation" content="CN:104109325:A" scheme="references">
+    <meta name="DC.relation" content="CN:112442289:A" scheme="references">
+    <meta name="citation_reference" content="吕世光编: &#34;《塑料橡胶助剂手册》&#34;, 30 September 1995, 中国轻工业出版社, pages: 577 - 578" scheme="references">
+    <meta name="citation_reference" content="张秀美主编: &#34;《新编兽药实用手册》&#34;, 31 January 2007, 山东科学技术出版社, pages: 47" scheme="references">
+    <meta name="citation_reference" content="蒋平平编著: &#34;《环保增塑剂》&#34;, 31 October 2009, 国防工业出版社, pages: 440" scheme="references">
+    <meta name="citation_reference" content="须辑主编: &#34;《橡胶助剂制备新工艺（2）》&#34;, 30 November 2016, 华东理工大学出版社, pages: 16" scheme="references">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:400,400italic,500,500italic,700">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Product+Sans">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700">
+
+    <style>
+      
+      #gb { position: absolute; top: 6px; left: auto; right: 0; width: auto; min-width: 135px !important; }   
+      body { transition: none; }
+    </style>
+    <script></script>
+
+    <script>
+      window.version = 'patent-search.search_20261106_RC00';
+
+      function sendFeedback() {
+        userfeedback.api.startFeedback({
+          'productId': '713680',
+          'bucket': 'patent-search-web',
+          'productVersion': window.version,
+        });
+      }
+
+      window.experiments = {};
+      window.experiments.patentCountries = "ae,ag,al,am,ao,ap,ar,at,au,aw,az,ba,bb,bd,be,bf,bg,bh,bj,bn,bo,br,bw,bx,by,bz,ca,cf,cg,ch,ci,cl,cm,cn,co,cr,cs,cu,cy,cz,dd,de,dj,dk,dm,do,dz,ea,ec,ee,eg,em,ep,es,fi,fr,ga,gb,gc,gd,ge,gh,gm,gn,gq,gr,gt,gw,hk,hn,hr,hu,ib,id,ie,il,in,ir,is,it,jo,jp,ke,kg,kh,km,kn,kp,kr,kw,kz,la,lc,li,lk,lr,ls,lt,lu,lv,ly,ma,mc,md,me,mg,mk,ml,mn,mo,mr,mt,mw,mx,my,mz,na,ne,ng,ni,nl,no,nz,oa,om,pa,pe,pg,ph,pl,pt,py,qa,ro,rs,ru,rw,sa,sc,sd,se,sg,si,sk,sl,sm,sn,st,su,sv,sy,sz,td,tg,th,tj,tm,tn,tr,tt,tw,tz,ua,ug,us,uy,uz,vc,ve,vn,wo,yu,za,zm,zw";
+      
+      
+      window.experiments.keywordWizard = true;
+      
+      
+      
+      window.experiments.definitions = true;
+      window.experiments.plogs = true;
+
+      window.Polymer = {
+        dom: 'shady',
+        lazyRegister: true,
+      };
+    </script>
+
+    <script src="//www.gstatic.com/patent-search/frontend/patent-search.search_20261106_RC00/scs/compiled_dir/webcomponentsjs/webcomponents-lite.min.js"></script>
+    <link rel="import" href="//www.gstatic.com/patent-search/frontend/patent-search.search_20261106_RC00/scs/compiled_dir/search-app-vulcanized.html">
+  </head>
+  <body unresolved>
+    
+    
+    <script></script>
+    <script src="//www.gstatic.com/patent-search/frontend/patent-search.search_20261106_RC00/scs/compiled_dir/search-app-vulcanized.js"></script>
+    <search-app>
+      
+      
+
+      <article class="result" itemscope itemtype="http://schema.org/ScholarlyArticle">
+  <h1 itemprop="pageTitle">CN117624796A - 一种防污阻水型架空绝缘导线及其制备方法 
+        - Google Patents</h1>
+  <span itemprop="title">一种防污阻水型架空绝缘导线及其制备方法 
+       </span>
+
+  <meta itemprop="type" content="patent">
+  <a href="https://patentimages.storage.googleapis.com/93/4f/5b/cd096ef2d50086/CN117624796A.pdf" itemprop="pdfLink">Download PDF</a>
+  <h2>Info</h2>
+
+  <dl>
+    <dt>Publication number</dt>
+    <dd itemprop="publicationNumber">CN117624796A</dd>
+    <meta itemprop="numberWithoutCodes" content="117624796">
+    <meta itemprop="kindCode" content="A">
+    <meta itemprop="publicationDescription" content="Unexaminded application">
+    <span>CN117624796A</span>
+    <span>CN202311692708.3A</span>
+    <span>CN202311692708A</span>
+    <span>CN117624796A</span>
+    <span>CN 117624796 A</span>
+    <span>CN117624796 A</span>
+    <span>CN 117624796A</span>
+    <span>  </span>
+    <span> </span>
+    <span> </span>
+    <span>CN 202311692708 A</span>
+    <span>CN202311692708 A</span>
+    <span>CN 202311692708A</span>
+    <span>CN 117624796 A</span>
+    <span>CN117624796 A</span>
+    <span>CN 117624796A</span>
+
+    <dt>Authority</dt>
+    <dd itemprop="countryCode">CN</dd>
+    <dd itemprop="countryName">China</dd>
+
+    <dt>Prior art keywords</dt>
+    <dd itemprop="priorArtKeywords" repeat>parts</dd>
+    <dd itemprop="priorArtKeywords" repeat>overhead insulated</dd>
+    <dd itemprop="priorArtKeywords" repeat>water</dd>
+    <dd itemprop="priorArtKeywords" repeat>antifouling</dd>
+    <dd itemprop="priorArtKeywords" repeat>blocking</dd>
+
+    <dt>Prior art date</dt>
+    <dd><time itemprop="priorArtDate" datetime="2023-12-11">2023-12-11</time></dd>
+
+    <dt>Legal status (The legal status is an assumption and is not a legal conclusion. Google has not performed a legal analysis and makes no representation as to the accuracy of the status listed.)</dt>
+    <dd itemprop="legalStatusIfi" itemscope>
+      <span itemprop="status">Pending</span>
+    </dd>
+  </dl>
+
+  <dt>Application number</dt>
+  <dd itemprop="applicationNumber">CN202311692708.3A</dd>
+
+  <dt>Other languages</dt>
+  <dd itemprop="otherLanguages" itemscope repeat>
+    <a href="/patent/CN117624796A/en">
+      <span itemprop="name">English</span> (<span itemprop="code">en</span>)
+    </a>
+  </dd>
+
+  
+
+  <dt>Inventor</dt>
+  <dd itemprop="inventor" repeat>苏孟楠</dd>
+  <dd itemprop="inventor" repeat>孙永超</dd>
+  <dd itemprop="inventor" repeat>王立峰</dd>
+  <dd itemprop="inventor" repeat>王梦男</dd>
+
+  <dt>Current Assignee (The listed assignees may be inaccurate. Google has not performed a legal analysis and makes no representation or warranty as to the accuracy of the list.)</dt>
+  <dd itemprop="assigneeCurrent" repeat>
+    Hebei Dingheng Cable Co ltd
+  </dd>
+
+  <dt>Original Assignee</dt>
+  <dd itemprop="assigneeOriginal" repeat>Hebei Dingheng Cable Co ltd</dd>
+
+  <dt>Priority date (The priority date is an assumption and is not a legal conclusion. Google has not performed a legal analysis and makes no representation as to the accuracy of the date listed.)</dt>
+  <dd><time itemprop="priorityDate" datetime="2023-12-11">2023-12-11</time></dd>
+
+  <dt>Filing date</dt>
+  <dd><time itemprop="filingDate" datetime="2023-12-11">2023-12-11</time></dd>
+
+  <dt>Publication date</dt>
+  <dd><time itemprop="publicationDate" datetime="2024-03-01">2024-03-01</time></dd>
+
+  
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2023-12-11">2023-12-11</time>
+    <span itemprop="title">Application filed by Hebei Dingheng Cable Co ltd</span>
+    <span itemprop="type">filed</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    
+    <span itemprop="assigneeSearch">Hebei Dingheng Cable Co ltd</span>
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2023-12-11">2023-12-11</time>
+    <span itemprop="title">Priority to CN202311692708.3A</span>
+    <span itemprop="type">priority</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    <span itemprop="documentId">patent/CN117624796A/zh</span>
+    
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2024-03-01">2024-03-01</time>
+    <span itemprop="title">Publication of CN117624796A</span>
+    <span itemprop="type">publication</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    <span itemprop="documentId">patent/CN117624796A/zh</span>
+    
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date">Status</time>
+    <span itemprop="title">Pending</span>
+    <span itemprop="type">legal-status</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    <span itemprop="current" content="true" bool>Current</span>
+    
+    
+    
+  </dd>
+
+  <h2>Links</h2>
+  <ul>
+    
+
+    <li itemprop="links" itemscope repeat>
+        <meta itemprop="id" content="espacenetLink">
+        <a href="https://worldwide.espacenet.com/publicationDetails/biblio?CC=CN&amp;NR=117624796A&amp;KC=A&amp;FT=D" itemprop="url" target="_blank"><span itemprop="text">Espacenet</span></a>
+      </li>
+      
+
+    
+
+    <li itemprop="links" itemscope repeat>
+      <meta itemprop="id" content="globalDossierLink">
+      <a href="https://globaldossier.uspto.gov/result/application/CN/202311692708/1" itemprop="url" target="_blank"><span itemprop="text">Global Dossier</span></a>
+    </li>
+
+    
+
+      
+
+      
+
+      
+      <li itemprop="links" itemscope repeat>
+        <meta itemprop="id" content="stackexchangeLink">
+        <a href="https://patents.stackexchange.com/questions/tagged/CN117624796A" itemprop="url"><span itemprop="text">Discuss</span></a>
+      </li>
+  </ul>
+
+  
+
+  
+
+  <section>
+    <h2>Classifications</h2>
+    <ul>
+      <li>
+        <ul itemprop="classifications" itemscope repeat>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C</span>&mdash;<span itemprop="Description">CHEMISTRY; METALLURGY</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08</span>&mdash;<span itemprop="Description">ORGANIC MACROMOLECULAR COMPOUNDS; THEIR PREPARATION OR CHEMICAL WORKING-UP; COMPOSITIONS BASED THEREON</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L</span>&mdash;<span itemprop="Description">COMPOSITIONS OF MACROMOLECULAR COMPOUNDS</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L23/00</span>&mdash;<span itemprop="Description">Compositions of homopolymers or copolymers of unsaturated aliphatic hydrocarbons having only one carbon-to-carbon double bond; Compositions of derivatives of such polymers</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L23/26</span>&mdash;<span itemprop="Description">Compositions of homopolymers or copolymers of unsaturated aliphatic hydrocarbons having only one carbon-to-carbon double bond; Compositions of derivatives of such polymers modified by chemical after-treatment</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L23/28</span>&mdash;<span itemprop="Description">Compositions of homopolymers or copolymers of unsaturated aliphatic hydrocarbons having only one carbon-to-carbon double bond; Compositions of derivatives of such polymers modified by chemical after-treatment by reaction with halogens or halogen-containing compounds</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L23/283</span>&mdash;<span itemprop="Description">Iso-olefin halogenated homopolymers or copolymers</span>
+            <meta itemprop="Leaf" content="true"><meta itemprop="FirstCode" content="true"><meta itemprop="IsCPC" content="true">
+          </li>
+        </ul>
+      </li>
+      <li>
+        <ul itemprop="classifications" itemscope repeat>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C</span>&mdash;<span itemprop="Description">CHEMISTRY; METALLURGY</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08</span>&mdash;<span itemprop="Description">ORGANIC MACROMOLECULAR COMPOUNDS; THEIR PREPARATION OR CHEMICAL WORKING-UP; COMPOSITIONS BASED THEREON</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L</span>&mdash;<span itemprop="Description">COMPOSITIONS OF MACROMOLECULAR COMPOUNDS</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L2203/00</span>&mdash;<span itemprop="Description">Applications</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L2203/20</span>&mdash;<span itemprop="Description">Applications use in electrical or conductive gadgets</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L2203/202</span>&mdash;<span itemprop="Description">Applications use in electrical or conductive gadgets use in electrical wires or wirecoating</span>
+            <meta itemprop="Leaf" content="true"><meta itemprop="Additional" content="true"><meta itemprop="IsCPC" content="true">
+          </li>
+        </ul>
+      </li>
+      <li>
+        <ul itemprop="classifications" itemscope repeat>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">Y</span>&mdash;<span itemprop="Description">GENERAL TAGGING OF NEW TECHNOLOGICAL DEVELOPMENTS; GENERAL TAGGING OF CROSS-SECTIONAL TECHNOLOGIES SPANNING OVER SEVERAL SECTIONS OF THE IPC; TECHNICAL SUBJECTS COVERED BY FORMER USPC CROSS-REFERENCE ART COLLECTIONS [XRACs] AND DIGESTS</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">Y02</span>&mdash;<span itemprop="Description">TECHNOLOGIES OR APPLICATIONS FOR MITIGATION OR ADAPTATION AGAINST CLIMATE CHANGE</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">Y02A</span>&mdash;<span itemprop="Description">TECHNOLOGIES FOR ADAPTATION TO CLIMATE CHANGE</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">Y02A30/00</span>&mdash;<span itemprop="Description">Adapting or protecting infrastructure or their operation</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">Y02A30/14</span>&mdash;<span itemprop="Description">Extreme weather resilient electric power supply systems, e.g. strengthening power lines or underground power cables</span>
+            <meta itemprop="Leaf" content="true"><meta itemprop="Additional" content="true"><meta itemprop="IsCPC" content="true">
+          </li>
+        </ul>
+      </li>
+    </ul>
+  </section>
+
+  
+
+  
+
+  
+
+  <section>
+    <h2>Landscapes</h2>
+    <ul>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Chemical &amp; Material Sciences</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">General Chemical &amp; Material Sciences</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Health &amp; Medical Sciences</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Chemical Kinetics &amp; Catalysis</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Medicinal Chemistry</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Polymers &amp; Plastics</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Organic Chemistry</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Organic Insulating Materials</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Compositions Of Macromolecular Compounds</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+    </ul>
+  </section>
+
+
+  <section itemprop="abstract" itemscope>
+    <h2>Abstract</h2>
+    
+    <div itemprop="content" html><abstract lang="ZH" load-source="patent-office" mxw-id="PA660154488">
+    <div class="abstract" num="0001">本发明涉及电线电缆技术领域，提出了一种防污阻水型架空绝缘导线，包括导体和绝缘层，所述绝缘层包括以下重量份组分的原料：40~80份氟化丁基橡胶、20~40份低密度PVC、20~25份三元乙丙橡胶、10~15份改性滑石粉、2~4份硫化剂、2~4份交联剂、8~10份相容剂、1~3份抗氧剂、12~15份填料；所述改性滑石粉为滑石粉经苯并咪唑‑5‑羧酸改性得到。通过上述技术方案，解决了现有技术中架空绝缘导线防污防水性能和绝缘性能差的问题。</div>
+  </abstract>
+  </div>
+  </section>
+
+  <section itemprop="description" itemscope>
+    <h2>Description</h2>
+    
+    <div itemprop="content" html><div class="description" lang="ZH" load-source="patent-office" mxw-id="PDES453162916">
+    <invention-title id="title1" lang="ZH">一种防污阻水型架空绝缘导线及其制备方法</invention-title>
+    <technical-field>
+      <div class="description-paragraph" id="p0001">技术领域</div>
+      <div class="description-paragraph" id="p0002" num="0001">本发明涉及电线电缆技术领域，具体的，涉及一种防污阻水型架空绝缘导线及其制备方法。</div>
+    </technical-field>
+    <background-art>
+      <div class="description-paragraph" id="p0003">背景技术</div>
+      <div class="description-paragraph" id="p0004" num="0002">架空线路主要指用绝缘子将输电导线固定在直立于地面的杆塔上以传输电能的输电线路，输电导线通常采用架空绝缘导线，但是架空绝缘导线的绝缘层很容易被空气中的灰尘和各种尾气附着在其表面，一旦遇到水分会复合形成积垢，这些积垢会加速绝缘层的侵蚀。</div>
+      <div class="description-paragraph" id="p0005" num="0003">目前，常在架空绝缘导线的绝缘层外涂覆抗污涂料来解决绝缘层易被侵蚀的问题，但抗污涂料与绝缘层的结合强度不高，易出现防护失效，绝缘层因防水、防污性能差而导致的易腐蚀问题未得到有效解决，从而限制了架空绝缘导线在远距离输电过程中的应用。</div>
+    </background-art>
+    <disclosure>
+      <div class="description-paragraph" id="p0006">发明内容</div>
+      <div class="description-paragraph" id="p0007" num="0004">本发明提出一种防污阻水型架空绝缘导线及其制备方法，解决了相关技术中架空绝缘导线防污防水性能和绝缘性能差的问题。</div>
+      <div class="description-paragraph" id="p0008" num="0005">本发明的技术方案如下：</div>
+      <div class="description-paragraph" id="p0009">本发明提出一种防污阻水型架空绝缘导线，包括导体和绝缘层，所述绝缘层包括以下重量份组分的原料：40~80份氟化丁基橡胶、20~40份低密度PVC、20~25份三元乙丙橡胶、10~15份改性滑石粉、2~4份硫化剂、2~4份交联剂、8~10份相容剂、1~3份抗氧剂、12~15份填料；</div>
+      <div class="description-paragraph" id="p0010">所述改性滑石粉为滑石粉经苯并咪唑-5-羧酸改性得到。</div>
+      <div class="description-paragraph" id="p0011" num="0006">作为进一步技术方案，所述氟化丁基橡胶、低密度PVC和三元乙丙橡胶的质量比为2~3.5:1.5:1。</div>
+      <div class="description-paragraph" id="p0012" num="0007">作为进一步技术方案，所述氟化丁基橡胶、低密度PVC和三元乙丙橡胶的质量比为2.5:1.5:1。</div>
+      <div class="description-paragraph" id="p0013" num="0008">作为进一步技术方案，所述苯并咪唑-5-羧酸的质量为滑石粉质量的2%~5%。</div>
+      <div class="description-paragraph" id="p0014" num="0009">作为进一步技术方案，所述改性滑石粉的制备方法，包括以下步骤：将苯并咪唑-5-羧酸加入到溶剂中，再向其中加入滑石粉，进行改性，得到改性滑石粉。</div>
+      <div class="description-paragraph" id="p0015" num="0010">作为进一步技术方案，所述改性的温度为100~110℃，改性的时间为4~6h。</div>
+      <div class="description-paragraph" id="p0016" num="0011">作为进一步技术方案，所述硫化剂包括硫磺、N，N’-间苯撑双马来酰亚胺、硫化剂DCBP中的一种或多种。</div>
+      <div class="description-paragraph" id="p0017" num="0012">作为进一步技术方案，所述抗氧剂包括抗氧剂1010、抗氧剂168、抗氧剂1076中的一种或多种。</div>
+      <div class="description-paragraph" id="p0018" num="0013">作为进一步技术方案，所述交联剂包括三烯丙基异氰脲酸酯、三甲基丙烯酸三羟甲基丙烷酯、过氧化二异丙苯中的一种或多种。</div>
+      <div class="description-paragraph" id="p0019" num="0014">作为进一步技术方案，所述相容剂包括马来酸酐接枝聚丙烯、马来酸酐接枝聚乙烯、马来酸酐接枝聚丁烯中的一种或多种。</div>
+      <div class="description-paragraph" id="p0020" num="0015">作为进一步技术方案，所述填料包括碳酸钙、氢氧化铝、活性炭、白炭黑中的一种或多种。</div>
+      <div class="description-paragraph" id="p0021" num="0016">本发明还包括一种防污阻水型架空绝缘导线的制备方法，包括以下步骤：</div>
+      <div class="description-paragraph" id="p0022">S1、将绝缘层原料中各组分混合均匀后，进行混炼，得到混炼胶；</div>
+      <div class="description-paragraph" id="p0023">S2、将混炼胶进行硫化、挤出后，包覆于导体表面，得到架空绝缘导线。</div>
+      <div class="description-paragraph" id="p0024" num="0017">作为进一步技术方案，所述混炼的温度为110~120℃，混炼的时间为30~50min。</div>
+      <div class="description-paragraph" id="p0025" num="0018">作为进一步技术方案，所述硫化的温度为150~160℃，硫化的时间为30~40min。</div>
+      <div class="description-paragraph" id="p0026" num="0019">本发明的工作原理及有益效果为：</div>
+      <div class="description-paragraph" id="p0027">1、本发明中，采用低密度PVC、氟化丁基橡胶和三元乙丙橡胶作为架空绝缘导线绝缘层的基料，会使架空绝缘导线绝缘层兼具以上三个组分的优点，达到防污防水、绝缘的效果，并且在此基础上，添加了具有良好绝缘性能的滑石粉，但由于滑石粉易吸水，因此使用苯并咪唑-5-羧酸对滑石粉进行改性，经苯并咪唑-5-羧酸改性后的滑石粉添加到绝缘层中，不仅可以改善其易吸水的问题，而且还会使绝缘层的防污防水性能得到进一步提高。</div>
+    </disclosure>
+    <mode-for-invention>
+      <div class="description-paragraph" id="p0028">具体实施方式</div>
+      <div class="description-paragraph" id="p0029" num="0020">下面将结合本发明实施例，对本发明实施例中的技术方案进行清楚、完整地描述，显然，所描述的实施例仅仅是本发明一部分实施例，而不是全部的实施例。基于本发明中的实施例，本领域普通技术人员在没有作出创造性劳动前提下所获得的所有其他实施例，都涉及本发明保护的范围。</div>
+      <div class="description-paragraph" id="p0030" num="0021">下述实施例及对比例中，</div>
+      <div class="description-paragraph" id="p0031">氟化丁基橡胶的型号为DS2461型，厂家为东莞市宝佳塑胶有限公司；</div>
+      <div class="description-paragraph" id="p0032">三元乙丙橡胶的型号为3722P型，厂家为上海靓润国际贸易有限公司；</div>
+      <div class="description-paragraph" id="p0033">低密度PVC的型号为PVC PSM31型，厂家为上海凯茵化工有限公司；</div>
+      <div class="description-paragraph" id="p0034">滑石粉的型号为1250目，厂家为廊坊银马颜料有限公司；</div>
+      <div class="description-paragraph" id="p0035">碳酸钙的型号为1250μm，厂家为灵寿县奥红矿产品经营部；</div>
+      <div class="description-paragraph" id="p0036">氢氧化铝的型号为AH-1型，厂家为淄博亿盛嘉铝业有限公司；</div>
+      <div class="description-paragraph" id="p0037">活性炭的型号为s003型，厂家为邯郸市喜纳化工科技有限公司。</div>
+      <div class="description-paragraph" id="p0038" num="0022">实施例1</div>
+      <div class="description-paragraph" id="p0039">一种防污阻水型架空绝缘导线的制备方法，包括以下步骤：</div>
+      <div class="description-paragraph" id="p0040">S1、将40份氟化丁基橡胶、30份低密度PVC、20份三元乙丙橡胶、10份改性滑石粉、2份硫磺、2份三烯丙基异氰脲酸酯、8份马来酸酐接枝聚丙烯、1份抗氧剂1010、12份碳酸钙加入到双辊炼塑机中，混合均匀后，于110℃下混炼50min，得到混炼胶；</div>
+      <div class="description-paragraph" id="p0041">S2、将混炼胶置于平板硫化机上，于150℃下硫化40min后，挤出，包覆于导体表面，得到架空绝缘导线。</div>
+      <div class="description-paragraph" id="p0042" num="0023">改性滑石粉的制备方法，包括以下步骤：</div>
+      <div class="description-paragraph" id="p0043">将0.8g苯并咪唑-5-羧酸加入到200mL二甲苯中，混合均匀后，再加入20g滑石粉，研磨30min后，于100℃下改性6h，冷却，得到改性滑石粉。</div>
+      <div class="description-paragraph" id="p0044" num="0024">实施例2</div>
+      <div class="description-paragraph" id="p0045">一种防污阻水型架空绝缘导线的制备方法，包括以下步骤：</div>
+      <div class="description-paragraph" id="p0046">S1、将60份氟化丁基橡胶、20份低密度PVC、23份三元乙丙橡胶、13份改性滑石粉、3份N，N’-间苯撑双马来酰亚胺、3份三甲基丙烯酸三羟甲基丙烷酯、9份马来酸酐接枝聚乙烯、2份抗氧剂168、14份氢氧化铝加入到双辊炼塑机中，混合均匀后，于115℃下混炼40min，得到混炼胶；</div>
+      <div class="description-paragraph" id="p0047">S2、将混炼胶置于平板硫化机上，于155℃下硫化35min后，挤出，包覆于导体表面，得到架空绝缘导线。</div>
+      <div class="description-paragraph" id="p0048" num="0025">改性滑石粉的制备方法，包括以下步骤：</div>
+      <div class="description-paragraph" id="p0049">将0.8g苯并咪唑-5-羧酸加入到200mL二甲苯中，混合均匀后，再加入20g滑石粉，研磨30min后，于105℃下改性5h，冷却，得到改性滑石粉。</div>
+      <div class="description-paragraph" id="p0050" num="0026">实施例3</div>
+      <div class="description-paragraph" id="p0051">一种防污阻水型架空绝缘导线的制备方法，包括以下步骤：</div>
+      <div class="description-paragraph" id="p0052">S1、将80份氟化丁基橡胶、40份低密度PVC、25份三元乙丙橡胶、15份改性滑石粉、4份硫化剂DCBP、4份过氧化二异丙苯、10份马来酸酐接枝聚丁烯、3份抗氧剂1076、15份活性炭加入到双辊炼塑机中，混合均匀后，于120℃下混炼30min，得到混炼胶；</div>
+      <div class="description-paragraph" id="p0053">S2、将混炼胶置于平板硫化机上，于160℃下硫化30min后，挤出，包覆于导体表面，得到架空绝缘导线。</div>
+      <div class="description-paragraph" id="p0054" num="0027">改性滑石粉的制备方法，包括以下步骤：</div>
+      <div class="description-paragraph" id="p0055">将0.8g苯并咪唑-5-羧酸加入到200mL二甲苯中，混合均匀后，再加入20g滑石粉，研磨30min后，于110℃下改性4h，冷却，得到改性滑石粉。</div>
+      <div class="description-paragraph" id="p0056" num="0028">实施例4</div>
+      <div class="description-paragraph" id="p0057">本实施例与实施例1相比，区别仅在于添加45份氟化丁基橡胶、27份低密度PVC和18份三元乙丙橡胶。</div>
+      <div class="description-paragraph" id="p0058" num="0029">实施例5</div>
+      <div class="description-paragraph" id="p0059">本实施例与实施例1相比，区别仅在于添加52.5份氟化丁基橡胶、22.5份低密度PVC和15份三元乙丙橡胶。</div>
+      <div class="description-paragraph" id="p0060" num="0030">实施例6</div>
+      <div class="description-paragraph" id="p0061">本实施例与实施例1相比，区别仅在于添加0.4g苯并咪唑-5-羧酸。</div>
+      <div class="description-paragraph" id="p0062" num="0031">实施例7</div>
+      <div class="description-paragraph" id="p0063">本实施例与实施例1相比，区别仅在于添加1g苯并咪唑-5-羧酸。</div>
+      <div class="description-paragraph" id="p0064" num="0032">对比例1</div>
+      <div class="description-paragraph" id="p0065">本对比例与实施例1相比，区别仅在于不添加改性滑石粉。</div>
+      <div class="description-paragraph" id="p0066" num="0033">对比例2</div>
+      <div class="description-paragraph" id="p0067">本对比例与实施例1相比，区别仅在于将改性滑石粉替换成等量的滑石粉。</div>
+      <div class="description-paragraph" id="p0068" num="0034">对比例3</div>
+      <div class="description-paragraph" id="p0069">本对比例与实施例1相比，区别仅在于将苯并咪唑-5-羧酸替换成等量的油酸。</div>
+      <div class="description-paragraph" id="p0070" num="0035">性能测试：</div>
+      <div class="description-paragraph" id="p0071">将实施例1~7和对比例1~3得到的绝缘层按照GB/T 1409-2006《测量电气绝缘材料在工频、音频、高频下电容率和介质损耗因数的推荐方法》中规定的测试方法进行绝缘性能的测试，并按照GB/T 2951.13-2008《电缆和光缆绝缘和护套材料通用实验方法 第13部分：通用试验方法—密度测定方法—吸水试验—收缩实验》中规定的测试方法进行防水性能的测试，具体测试结果见表1：</div>
+      <div class="description-paragraph" id="p0072">表1实施例1~7和对比例1~3中绝缘层性能测定结果</div>
+      <div class="description-paragraph" id="p0073">
+        <span class="patent-image-not-available"></span>
+      </div>
+      <div class="description-paragraph" id="p0074" num="0036">在本发明中，与实施例1相比，对比例1不添加改性滑石粉、对比例2将改性滑石粉替换成等量的滑石粉、对比例3将苯并咪唑-5-羧酸替换成等量的油酸，结果对比例1~3中吸水量比实施例1大，介电常数比实施例1小，说明添加改性滑石粉，并且滑石粉经苯并咪唑-5-羧酸改性，会提高架空绝缘导线绝缘层的绝缘性和防水性。</div>
+      <div class="description-paragraph" id="p0075" num="0037">与实施例1相比，实施例4~5中改变了氟化丁基橡胶、低密度PVC和三元乙丙橡胶的质量比，结果实施例4的吸水量比实施例1和实施例5的小，介电常数比实施例1和实施例5的大，说明氟化丁基橡胶、低密度PVC和三元乙丙橡胶的质量比为2.5:1.5:1时，会进一步提高架空绝缘导线绝缘层的绝缘性和防污防水性。</div>
+      <div class="description-paragraph" id="p0076" num="0038">与实施例1相比，实施例6~7中改变了苯并咪唑-5-羧酸的添加量，结果实施例6~7的吸水量比实施例1的大，介电常数比实施例1的小，说明苯并咪唑-5-羧酸的质量为滑石粉质量的4%时，会更进一步提高绝缘层的防污防水性能和绝缘性能。</div>
+      <div class="description-paragraph" id="p0077" num="0039">以上仅为本发明的较佳实施例而已，并不用以限制本发明，凡在本发明的精神和原则之内，所作的任何修改、等同替换、改进等，均应包含在本发明的保护范围之内。</div>
+    </mode-for-invention>
+  </div>
+  </div>
+  </section>
+
+  <section itemprop="claims" itemscope>
+    <h2>Claims (<span itemprop="count">9</span>)</h2>
+    
+    <div itemprop="content" html><div class="claims" lang="ZH" load-source="patent-office" mxw-id="PCLM449473675">
+    <div class="claim"> <div class="claim" id="zh-cl0001" num="0001">
+      <div class="claim-text">1.一种防污阻水型架空绝缘导线，包括导体和绝缘层，其特征在于，所述绝缘层包括以下重量份组分的原料：40~80份氟化丁基橡胶、20~40份低密度PVC、20~25份三元乙丙橡胶、10~15份改性滑石粉、2~4份硫化剂、2~4份交联剂、8~10份相容剂、1~3份抗氧剂、12~15份填料；</div>
+      <div class="claim-text">所述改性滑石粉为滑石粉经苯并咪唑-5-羧酸改性得到。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0002" num="0002">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </div>
+      <div class="claim-text">2.根据权利要求1所述的一种防污阻水型架空绝缘导线，其特征在于，所述氟化丁基橡胶、低密度PVC和三元乙丙橡胶的质量比为2~3.5:1.5:1。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0003" num="0003">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </div>
+      <div class="claim-text">3.根据权利要求1所述的一种防污阻水型架空绝缘导线，其特征在于，所述苯并咪唑-5-羧酸的质量为滑石粉质量的2%~5%。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0004" num="0004">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </div>
+      <div class="claim-text">4.根据权利要求1所述的一种防污阻水型架空绝缘导线，其特征在于，所述改性滑石粉的制备方法，包括以下步骤：将苯并咪唑-5-羧酸加入到溶剂中，再向其中加入滑石粉，进行改性，得到改性滑石粉。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0005" num="0005">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </div>
+      <div class="claim-text">5.根据权利要求1所述的一种防污阻水型架空绝缘导线，其特征在于，所述改性的温度为100~110℃，改性的时间为4~6h。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0006" num="0006">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </div>
+      <div class="claim-text">6.根据权利要求1所述的一种防污阻水型架空绝缘导线，其特征在于，所述硫化剂包括硫磺、N，N’-间苯撑双马来酰亚胺、硫化剂DCBP中的一种或多种。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0007" num="0007">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </div>
+      <div class="claim-text">7.根据权利要求1所述的一种防污阻水型架空绝缘导线，其特征在于，所述抗氧剂包括抗氧剂1010、抗氧剂168、抗氧剂1076中的一种或多种。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0008" num="0008">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+        <claim-ref idref="zh-cl0002"> </claim-ref>
+        <claim-ref idref="zh-cl0003"> </claim-ref>
+        <claim-ref idref="zh-cl0004"> </claim-ref>
+        <claim-ref idref="zh-cl0005"> </claim-ref>
+        <claim-ref idref="zh-cl0006"> </claim-ref>
+        <claim-ref idref="zh-cl0007"> </claim-ref>
+      </div>
+      <div class="claim-text">8.根据权利要求1~7中任意一项所述的一种防污阻水型架空绝缘导线的制备方法，其特征在于，包括以下步骤：</div>
+      <div class="claim-text">S1、将绝缘层原料中各组分混合均匀后，进行混炼，得到混炼胶；</div>
+      <div class="claim-text">S2、将混炼胶进行硫化、挤出后，包覆于导体表面，得到架空绝缘导线。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0009" num="0009">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0008"> </claim-ref>
+      </div>
+      <div class="claim-text">9.根据权利要求8所述的一种防污阻水型架空绝缘导线的制备方法，其特征在于，所述混炼的温度为110~120℃，混炼的时间为30~50min。</div>
+    </div>
+  </div> </div>
+  </div>
+  </section>
+
+  <section itemprop="application" itemscope>
+
+    <section itemprop="metadata" itemscope>
+      <span itemprop="applicationNumber">CN202311692708.3A</span>
+      <span itemprop="priorityDate">2023-12-11</span>
+      <span itemprop="filingDate">2023-12-11</span>
+      <span itemprop="title">一种防污阻水型架空绝缘导线及其制备方法 
+       </span>
+      <span itemprop="ifiStatus">Pending</span>
+      
+      <a href="/patent/CN117624796A/zh">
+        <span itemprop="representativePublication">CN117624796A</span>
+        (<span itemprop="primaryLanguage">zh</span>)
+      </a>
+    </section>
+
+    <h2>Priority Applications (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Application Number</th>
+          <th>Priority Date</th>
+          <th>Filing Date</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="priorityApps" itemscope repeat>
+          <td>
+            <span itemprop="applicationNumber">CN202311692708.3A</span>
+            
+            <a href="/patent/CN117624796A/zh">
+              <span itemprop="representativePublication">CN117624796A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="priorityDate">2023-12-11</td>
+          <td itemprop="filingDate">2023-12-11</td>
+          <td itemprop="title">一种防污阻水型架空绝缘导线及其制备方法 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Applications Claiming Priority (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Application Number</th>
+          <th>Priority Date</th>
+          <th>Filing Date</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="appsClaimingPriority" itemscope repeat>
+          <td>
+            <span itemprop="applicationNumber">CN202311692708.3A</span>
+            <a href="/patent/CN117624796A/zh">
+              <span itemprop="representativePublication">CN117624796A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="priorityDate">2023-12-11</td>
+          <td itemprop="filingDate">2023-12-11</td>
+          <td itemprop="title">一种防污阻水型架空绝缘导线及其制备方法 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+
+    
+
+    <h2>Publications (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Publication Number</th>
+          <th>Publication Date</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="pubs" itemscope repeat>
+          <td>
+            <span itemprop="publicationNumber">CN117624796A</span>
+            
+            <span itemprop="thisPatent">true</span>
+            <a href="/patent/CN117624796A/zh">
+              CN117624796A
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="publicationDate">2024-03-01</td>
+        </tr>
+      </tbody>
+    </table>
+
+  </section>
+
+  <section itemprop="family" itemscope>
+    <h1>Family</h1>
+    <h2>ID=90037507</h2>
+
+    <h2>Family Applications (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Application Number</th>
+          <th>Title</th>
+          <th>Priority Date</th>
+          <th>Filing Date</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="applications" itemscope repeat>
+          <td>
+            <span itemprop="applicationNumber">CN202311692708.3A</span>
+            <span itemprop="ifiStatus">Pending</span>
+            
+            <a href="/patent/CN117624796A/zh">
+              <span itemprop="representativePublication">CN117624796A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="priorityDate">2023-12-11</td>
+          <td itemprop="filingDate">2023-12-11</td>
+          <td itemprop="title">一种防污阻水型架空绝缘导线及其制备方法 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+
+    
+
+    <h2>Country Status (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Country</th>
+          <th>Link</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="countryStatus" itemscope repeat>
+          <td>
+            <span itemprop="countryCode">CN</span>
+            (<span itemprop="num">1</span>)
+            <meta itemprop="thisCountry" content="true">
+          </td>
+          <td>
+            <a href="/patent/CN117624796A/zh">
+              <span itemprop="representativePublication">CN117624796A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+
+    
+
+    <h2>Citations (2)</h2>
+    <table>
+      <caption>* Cited by examiner, † Cited by third party</caption>
+      <thead>
+        <tr>
+          <th>Publication number</th>
+          <th>Priority date</th>
+          <th>Publication date</th>
+          <th>Assignee</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="backwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN104109325A/zh">
+              <span itemprop="publicationNumber">CN104109325A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2014-07-31</td>
+          <td itemprop="publicationDate">2014-10-22</td>
+          <td>
+            <span itemprop="assigneeOriginal">东莞市祺龙电业有限公司</span>
+          </td>
+          <td itemprop="title">一种防水环保pvc改性材料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="backwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN112442289A/zh">
+              <span itemprop="publicationNumber">CN112442289A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2020-11-10</td>
+          <td itemprop="publicationDate">2021-03-05</td>
+          <td>
+            <span itemprop="assigneeOriginal">桂林桂广申巴粉体材料有限责任公司</span>
+          </td>
+          <td itemprop="title">一种改性滑石粉、其制备方法及应用 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+
+    <ul>
+      <li itemprop="applicationsByYear" itemscope repeat>
+        <span itemprop="year">2023</span>
+        <ul>
+          <li itemprop="application" itemscope repeat>
+            <span itemprop="filingDate">2023-12-11</span>
+            <span itemprop="countryCode">CN</span>
+            <span itemprop="applicationNumber">CN202311692708.3A</span>
+            <a href="/patent/CN117624796A/zh"><span itemprop="documentId">patent/CN117624796A/zh</span></a>
+            <span itemprop="legalStatusCat">active</span>
+            <span itemprop="legalStatus">Pending</span>
+            <span itemprop="thisApp" content="true" bool></span>
+          </li>
+        </ul>
+      </li>
+    </ul>
+
+    </section>
+
+  <section>
+    <h2>Patent Citations (2)</h2>
+    <table>
+      <caption>* Cited by examiner, † Cited by third party</caption>
+      <thead>
+        <tr>
+          <th>Publication number</th>
+          <th>Priority date</th>
+          <th>Publication date</th>
+          <th>Assignee</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="backwardReferences" itemscope repeat>
+          <td>
+            <a href="/patent/CN104109325A/zh">
+              <span itemprop="publicationNumber">CN104109325A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2014-07-31</td>
+          <td itemprop="publicationDate">2014-10-22</td>
+          <td><span itemprop="assigneeOriginal">东莞市祺龙电业有限公司</span></td>
+          <td itemprop="title">一种防水环保pvc改性材料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="backwardReferences" itemscope repeat>
+          <td>
+            <a href="/patent/CN112442289A/zh">
+              <span itemprop="publicationNumber">CN112442289A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2020-11-10</td>
+          <td itemprop="publicationDate">2021-03-05</td>
+          <td><span itemprop="assigneeOriginal">桂林桂广申巴粉体材料有限责任公司</span></td>
+          <td itemprop="title">一种改性滑石粉、其制备方法及应用 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Non-Patent Citations (4)</h2>
+    <table>
+      <caption>* Cited by examiner, † Cited by third party</caption>
+      <thead>
+        <tr>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="detailedNonPatentLiterature" itemscope repeat>
+          <td>
+            <span itemprop="title">吕世光编: "<a href='http://scholar.google.com/scholar?q="%E3%80%8A%E5%A1%91%E6%96%99%E6%A9%A1%E8%83%B6%E5%8A%A9%E5%89%82%E6%89%8B%E5%86%8C%E3%80%8B"'>《塑料橡胶助剂手册》</a>", 30 September 1995, 中国轻工业出版社, pages: 577 - 578</span>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+        </tr>
+        <tr itemprop="detailedNonPatentLiterature" itemscope repeat>
+          <td>
+            <span itemprop="title">张秀美主编: "<a href='http://scholar.google.com/scholar?q="%E3%80%8A%E6%96%B0%E7%BC%96%E5%85%BD%E8%8D%AF%E5%AE%9E%E7%94%A8%E6%89%8B%E5%86%8C%E3%80%8B"'>《新编兽药实用手册》</a>", 31 January 2007, 山东科学技术出版社, pages: 47</span>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+        </tr>
+        <tr itemprop="detailedNonPatentLiterature" itemscope repeat>
+          <td>
+            <span itemprop="title">蒋平平编著: "<a href='http://scholar.google.com/scholar?q="%E3%80%8A%E7%8E%AF%E4%BF%9D%E5%A2%9E%E5%A1%91%E5%89%82%E3%80%8B"'>《环保增塑剂》</a>", 31 October 2009, 国防工业出版社, pages: 440</span>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+        </tr>
+        <tr itemprop="detailedNonPatentLiterature" itemscope repeat>
+          <td>
+            <span itemprop="title">须辑主编: "<a href='http://scholar.google.com/scholar?q="%E3%80%8A%E6%A9%A1%E8%83%B6%E5%8A%A9%E5%89%82%E5%88%B6%E5%A4%87%E6%96%B0%E5%B7%A5%E8%89%BA%EF%BC%882%EF%BC%89%E3%80%8B"'>《橡胶助剂制备新工艺（2）》</a>", 30 November 2016, 华东理工大学出版社, pages: 16</span>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  
+
+  
+
+  <section>
+    <h2>Similar Documents</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Publication</th>
+          <th>Publication Date</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN102532726B/zh">
+                <span itemprop="publicationNumber">CN102532726B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2014-04-02">2014-04-02</time>
+            
+            
+          </td>
+          <td itemprop="title">一种无毒无味潜水电动机用乙丙橡胶电缆料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN105017684A/zh">
+                <span itemprop="publicationNumber">CN105017684A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2015-11-04">2015-11-04</time>
+            
+            
+          </td>
+          <td itemprop="title">阻燃型高可靠性电缆料的制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN102977469A/zh">
+                <span itemprop="publicationNumber">CN102977469A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2013-03-20">2013-03-20</time>
+            
+            
+          </td>
+          <td itemprop="title">一种中高压电缆用三元乙丙橡胶电缆料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN105367869B/zh">
+                <span itemprop="publicationNumber">CN105367869B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2018-02-23">2018-02-23</time>
+            
+            
+          </td>
+          <td itemprop="title">一种防污闪超高压绝缘材料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN103971823A/zh">
+                <span itemprop="publicationNumber">CN103971823A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2014-08-06">2014-08-06</time>
+            
+            
+          </td>
+          <td itemprop="title">抗压电缆 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/MX2013003968A/es">
+                <span itemprop="publicationNumber">MX2013003968A</span>
+                (<span itemprop="primaryLanguage">es</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2013-06-28">2013-06-28</time>
+            
+            
+          </td>
+          <td itemprop="title">Composicion polimerica semiconductora. 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN105482272A/zh">
+                <span itemprop="publicationNumber">CN105482272A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2016-04-13">2016-04-13</time>
+            
+            
+          </td>
+          <td itemprop="title">一种电力电缆用绝缘橡皮 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN102965033A/zh">
+                <span itemprop="publicationNumber">CN102965033A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2013-03-13">2013-03-13</time>
+            
+            
+          </td>
+          <td itemprop="title">一种纳米云母粉改性的复合包装胶黏剂 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN108034115A/zh">
+                <span itemprop="publicationNumber">CN108034115A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2018-05-15">2018-05-15</time>
+            
+            
+          </td>
+          <td itemprop="title">一种核电站用辐照交联通讯电缆绝缘料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN115011043B/zh">
+                <span itemprop="publicationNumber">CN115011043B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2023-04-18">2023-04-18</time>
+            
+            
+          </td>
+          <td itemprop="title">一种乙丙橡胶绝缘组合物及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN103524867B/zh">
+                <span itemprop="publicationNumber">CN103524867B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2016-04-13">2016-04-13</time>
+            
+            
+          </td>
+          <td itemprop="title">一种光伏电缆用辐照交联型低烟无卤阻燃聚烯烃电缆料 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN119833254B/zh">
+                <span itemprop="publicationNumber">CN119833254B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2025-07-01">2025-07-01</time>
+            
+            
+          </td>
+          <td itemprop="title">一种环保阻水型光伏电缆及其加工工艺 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN114957822A/zh">
+                <span itemprop="publicationNumber">CN114957822A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2022-08-30">2022-08-30</time>
+            
+            
+          </td>
+          <td itemprop="title">一种阻燃抗蚀电缆材料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN117727496B/zh">
+                <span itemprop="publicationNumber">CN117727496B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2024-07-02">2024-07-02</time>
+            
+            
+          </td>
+          <td itemprop="title">一种硅橡胶绝缘特种电力电缆 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN112175303A/zh">
+                <span itemprop="publicationNumber">CN112175303A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2021-01-05">2021-01-05</time>
+            
+            
+          </td>
+          <td itemprop="title">一种耐候橡胶电缆护套料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN112194855A/zh">
+                <span itemprop="publicationNumber">CN112194855A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2021-01-08">2021-01-08</time>
+            
+            
+          </td>
+          <td itemprop="title">一种防水耐油橡胶电缆料 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN104829918A/zh">
+                <span itemprop="publicationNumber">CN104829918A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2015-08-12">2015-08-12</time>
+            
+            
+          </td>
+          <td itemprop="title">一种耐久性佳的硅烷交联聚乙烯电缆料及其制作方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN106397925A/zh">
+                <span itemprop="publicationNumber">CN106397925A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2017-02-15">2017-02-15</time>
+            
+            
+          </td>
+          <td itemprop="title">充电桩电缆用无卤低烟阻燃交联聚烯烃护套料制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN118834464A/zh">
+                <span itemprop="publicationNumber">CN118834464A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2024-10-25">2024-10-25</time>
+            
+            
+          </td>
+          <td itemprop="title">一种自交联低烟无卤聚烯烃电缆料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN104021849B/zh">
+                <span itemprop="publicationNumber">CN104021849B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2016-06-22">2016-06-22</time>
+            
+            
+          </td>
+          <td itemprop="title">一种传输控制电缆 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN106867159A/zh">
+                <span itemprop="publicationNumber">CN106867159A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2017-06-20">2017-06-20</time>
+            
+            
+          </td>
+          <td itemprop="title">一种大跨度架空电缆内部填充绳 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN115216270A/zh">
+                <span itemprop="publicationNumber">CN115216270A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2022-10-21">2022-10-21</time>
+            
+            
+          </td>
+          <td itemprop="title">一种新型常温固化硅橡胶密封胶及其应用 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN120854045B/zh">
+                <span itemprop="publicationNumber">CN120854045B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2026-07-07">2026-07-07</time>
+            
+            
+          </td>
+          <td itemprop="title">一种额定电压35kV及以下交联聚乙烯绝缘耐火电力电缆 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN121416199B/zh">
+                <span itemprop="publicationNumber">CN121416199B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2026-08-14">2026-08-14</time>
+            
+            
+          </td>
+          <td itemprop="title">一种耐腐蚀交联聚乙烯绝缘电力电缆 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN110655742A/zh">
+                <span itemprop="publicationNumber">CN110655742A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2020-01-07">2020-01-07</time>
+            
+            
+          </td>
+          <td itemprop="title">一种改性pvc电缆料及其制备方法 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Legal Events</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Code</th>
+          <th>Title</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2024-03-01">2024-03-01</time></td>
+          <td itemprop="code">PB01</td>
+          <td itemprop="title">Publication</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2024-03-01">2024-03-01</time></td>
+          <td itemprop="code">PB01</td>
+          <td itemprop="title">Publication</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2024-03-19">2024-03-19</time></td>
+          <td itemprop="code">SE01</td>
+          <td itemprop="title">Entry into force of request for substantive examination</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2024-03-19">2024-03-19</time></td>
+          <td itemprop="code">SE01</td>
+          <td itemprop="title">Entry into force of request for substantive examination</td>
+          <td>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+</article>
+
+    </search-app>
+    
+    <script></script>
+    <script type="text/javascript" src="//www.gstatic.com/feedback/api.js"></script>
+    <script type="text/javascript" src="//www.gstatic.com/feedback/js/help/prod/service/lazy.min.js"></script>
+    <script type="text/javascript">
+      if (window.help && window.help.service) {
+        helpApi = window.help.service.Lazy.create(0, {apiKey: 'AIzaSyDTEI_0tLX4varJ7bwK8aT-eOI5qr3BmyI', locale: 'en-US'});
+        window.requestedSurveys = new Set();
+        window.requestSurvey = function(triggerId) {
+          if (window.requestedSurveys.has(triggerId)) {
+            return;
+          }
+          window.requestedSurveys.add(triggerId);
+          helpApi.requestSurvey({
+            triggerId: triggerId,
+            enableTestingMode: false,
+            callback: (requestSurveyCallbackParam) => {
+              if (!requestSurveyCallbackParam.surveyData) {
+                return;
+              }
+              helpApi.presentSurvey({
+                productData: {
+                  productVersion: window.version,
+                  customData: {
+                    "experiments": "",
+                  },
+                },
+                surveyData: requestSurveyCallbackParam.surveyData,
+                colorScheme: 1,
+                customZIndex: 10000,
+              });
+            }
+          });
+        };
+
+        window.requestSurvey('YXTwAsvoW0kedxbuTdH0RArc9VhT');
+      }
+    </script>
+    <script src="/sw/null_loader.js"></script>
+  </body>
+</html>

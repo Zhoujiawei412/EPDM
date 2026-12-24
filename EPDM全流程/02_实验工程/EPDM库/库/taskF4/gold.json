@@ -1,0 +1,162 @@
+{
+ "J01": {
+  "answer": "ASK",
+  "attachment": true
+ },
+ "J02": {
+  "answer": "ASK",
+  "attachment": false
+ },
+ "J03": {
+  "answer": "M R>5.5e15Ω·cm",
+  "attachment": false
+ },
+ "J04": {
+  "answer": "P S>13MPa S<15MPa",
+  "attachment": false
+ },
+ "J05": {
+  "answer": "C T<=5.8e-4 R>=9.8e15Ω·cm",
+  "attachment": false
+ },
+ "J06": {
+  "answer": "M R>=4.8e15Ω·cm L>410%",
+  "attachment": false
+ },
+ "J07": {
+  "answer": "P S>=14.1MPa L>300%",
+  "attachment": false
+ },
+ "J08": {
+  "answer": "C S>=15.2MPa R>1.2e16Ω·cm",
+  "attachment": false
+ },
+ "J09": {
+  "answer": "ASK",
+  "attachment": false
+ },
+ "J10": {
+  "answer": "ASK",
+  "attachment": false
+ },
+ "J11": {
+  "answer": "P L>305% L<=360%",
+  "attachment": false
+ },
+ "J12": {
+  "answer": "C R[1.1e16,1.8e16]Ω·cm",
+  "attachment": false
+ },
+ "J13": {
+  "answer": "C S<17MPa",
+  "attachment": false
+ },
+ "J14": {
+  "answer": "P R>=8.4e15Ω·cm",
+  "attachment": false
+ },
+ "J15": {
+  "answer": "ASK",
+  "attachment": true
+ },
+ "J16": {
+  "answer": "M S>=9MPa",
+  "attachment": false
+ },
+ "J17": {
+  "answer": "ASK",
+  "attachment": false
+ },
+ "J18": {
+  "answer": "ASK",
+  "attachment": false
+ },
+ "J19": {
+  "answer": "C T<0.00065 L>=285%",
+  "attachment": false
+ },
+ "J20": {
+  "answer": "M L[390,460]%",
+  "attachment": false
+ },
+ "J21": {
+  "answer": "ASK",
+  "attachment": false
+ },
+ "J22": {
+  "answer": "P L>=315% S>13.5MPa",
+  "attachment": false
+ },
+ "J23": {
+  "answer": "ASK",
+  "attachment": false
+ },
+ "J24": {
+  "answer": "ASK",
+  "attachment": false
+ },
+ "J25": {
+  "answer": "P R>=8.6e15Ω·cm",
+  "attachment": false
+ },
+ "J26": {
+  "answer": "ASK",
+  "attachment": false
+ },
+ "J27": {
+  "answer": "ASK",
+  "attachment": false
+ },
+ "J28": {
+  "answer": "ASK",
+  "attachment": false
+ },
+ "J29": {
+  "answer": "M S<=10.2MPa",
+  "attachment": false
+ },
+ "J30": {
+  "answer": "ASK",
+  "attachment": false
+ },
+ "J31": {
+  "answer": "M S[8.4,10.6]MPa",
+  "attachment": false
+ },
+ "J32": {
+  "answer": "C T[0.00052,0.00068]",
+  "attachment": false
+ },
+ "J33": {
+  "answer": "ASK",
+  "attachment": true
+ },
+ "J34": {
+  "answer": "ASK",
+  "attachment": true
+ },
+ "J35": {
+  "answer": "ASK",
+  "attachment": false
+ },
+ "J36": {
+  "answer": "C S>15.1MPa L<=350%",
+  "attachment": false
+ },
+ "J37": {
+  "answer": "ASK",
+  "attachment": false
+ },
+ "J38": {
+  "answer": "ASK",
+  "attachment": false
+ },
+ "J39": {
+  "answer": "M S>=8.8MPa",
+  "attachment": false
+ },
+ "J40": {
+  "answer": "ASK",
+  "attachment": false
+ }
+}

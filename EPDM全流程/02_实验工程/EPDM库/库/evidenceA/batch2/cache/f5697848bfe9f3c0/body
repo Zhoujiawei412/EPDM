@@ -1,0 +1,1922 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>CN115132420A - 一种适用于弯曲敷设的阻燃耐火通信电缆及其制备方法 
+        - Google Patents</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+    <meta name="referrer" content="origin-when-crossorigin">
+    <link rel="canonical" href="https://patents.google.com/patent/CN115132420A/zh">
+    <meta name="description" content="
+     本发明属于电线电缆领域，具体涉及一种适用于弯曲敷设的船用及海洋工程用阻燃耐火通信电缆。所述通信电缆由内到外依次设有由多根屏蔽双绞线绞合的缆心、绕包层A、内衬层和外护套；所述屏蔽双绞线由内到外依次设有由2根导线对绞后的线芯、拖包层和聚酯带绕包层；所述导线由内到外依次设有由多根热镀锡铜丝束绞后的导体、煅烧白云母双层和阻燃绝缘层；所述绕包层A由内到外包含有聚酯带绕包层1、泄露线、铜塑带绕包层和聚酯带绕包层2；所述拖包层由内到外包含有聚酯带拖包层、泄露线和铜塑带拖包层。本发明提高了通信电缆在弯曲敷设状态下的耐火性能，且制备的绝缘材料的机械性能和绝缘性能佳，为船用电缆提供了优异的绝缘材料。 
+   
+   ">
+    <meta name="DC.type" content="patent">
+    <meta name="DC.title" content="一种适用于弯曲敷设的阻燃耐火通信电缆及其制备方法 
+       ">
+    <meta name="DC.date" content="2022-06-13" scheme="dateSubmitted">
+    <meta name="DC.description" content="
+     本发明属于电线电缆领域，具体涉及一种适用于弯曲敷设的船用及海洋工程用阻燃耐火通信电缆。所述通信电缆由内到外依次设有由多根屏蔽双绞线绞合的缆心、绕包层A、内衬层和外护套；所述屏蔽双绞线由内到外依次设有由2根导线对绞后的线芯、拖包层和聚酯带绕包层；所述导线由内到外依次设有由多根热镀锡铜丝束绞后的导体、煅烧白云母双层和阻燃绝缘层；所述绕包层A由内到外包含有聚酯带绕包层1、泄露线、铜塑带绕包层和聚酯带绕包层2；所述拖包层由内到外包含有聚酯带拖包层、泄露线和铜塑带拖包层。本发明提高了通信电缆在弯曲敷设状态下的耐火性能，且制备的绝缘材料的机械性能和绝缘性能佳，为船用电缆提供了优异的绝缘材料。 
+   
+   ">
+    <meta name="citation_patent_application_number" content="CN:202210670952.9A">
+    <meta name="citation_pdf_url" content="https://patentimages.storage.googleapis.com/2a/09/c8/97cbd814a6134e/CN115132420A.pdf">
+    <meta name="citation_patent_publication_number" content="CN:115132420:A">
+    <meta name="DC.date" content="2022-09-30">
+    <meta name="DC.contributor" content="刘焱鑫" scheme="inventor">
+    <meta name="DC.contributor" content="隋明辉" scheme="inventor">
+    <meta name="DC.contributor" content="任帅" scheme="inventor">
+    <meta name="DC.contributor" content="沙菁" scheme="inventor">
+    <meta name="DC.contributor" content="周怡君" scheme="inventor">
+    <meta name="DC.contributor" content="Changzhou Marine Cable Co ltd" scheme="assignee">
+    <meta name="DC.contributor" content="Southeast University" scheme="assignee">
+    <meta name="DC.relation" content="CN:102347103:A" scheme="references">
+    <meta name="DC.relation" content="CN:202905221:U" scheme="references">
+    <meta name="DC.relation" content="CN:106977825:A" scheme="references">
+    <meta name="DC.relation" content="CN:208873541:U" scheme="references">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:400,400italic,500,500italic,700">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Product+Sans">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700">
+
+    <style>
+      
+      #gb { position: absolute; top: 6px; left: auto; right: 0; width: auto; min-width: 135px !important; }   
+      body { transition: none; }
+    </style>
+    <script></script>
+
+    <script>
+      window.version = 'patent-search.search_20261106_RC00';
+
+      function sendFeedback() {
+        userfeedback.api.startFeedback({
+          'productId': '713680',
+          'bucket': 'patent-search-web',
+          'productVersion': window.version,
+        });
+      }
+
+      window.experiments = {};
+      window.experiments.patentCountries = "ae,ag,al,am,ao,ap,ar,at,au,aw,az,ba,bb,bd,be,bf,bg,bh,bj,bn,bo,br,bw,bx,by,bz,ca,cf,cg,ch,ci,cl,cm,cn,co,cr,cs,cu,cy,cz,dd,de,dj,dk,dm,do,dz,ea,ec,ee,eg,em,ep,es,fi,fr,ga,gb,gc,gd,ge,gh,gm,gn,gq,gr,gt,gw,hk,hn,hr,hu,ib,id,ie,il,in,ir,is,it,jo,jp,ke,kg,kh,km,kn,kp,kr,kw,kz,la,lc,li,lk,lr,ls,lt,lu,lv,ly,ma,mc,md,me,mg,mk,ml,mn,mo,mr,mt,mw,mx,my,mz,na,ne,ng,ni,nl,no,nz,oa,om,pa,pe,pg,ph,pl,pt,py,qa,ro,rs,ru,rw,sa,sc,sd,se,sg,si,sk,sl,sm,sn,st,su,sv,sy,sz,td,tg,th,tj,tm,tn,tr,tt,tw,tz,ua,ug,us,uy,uz,vc,ve,vn,wo,yu,za,zm,zw";
+      
+      
+      window.experiments.keywordWizard = true;
+      
+      
+      
+      window.experiments.definitions = true;
+      window.experiments.plogs = true;
+
+      window.Polymer = {
+        dom: 'shady',
+        lazyRegister: true,
+      };
+    </script>
+
+    <script src="//www.gstatic.com/patent-search/frontend/patent-search.search_20261106_RC00/scs/compiled_dir/webcomponentsjs/webcomponents-lite.min.js"></script>
+    <link rel="import" href="//www.gstatic.com/patent-search/frontend/patent-search.search_20261106_RC00/scs/compiled_dir/search-app-vulcanized.html">
+  </head>
+  <body unresolved>
+    
+    
+    <script></script>
+    <script src="//www.gstatic.com/patent-search/frontend/patent-search.search_20261106_RC00/scs/compiled_dir/search-app-vulcanized.js"></script>
+    <search-app>
+      
+      
+
+      <article class="result" itemscope itemtype="http://schema.org/ScholarlyArticle">
+  <h1 itemprop="pageTitle">CN115132420A - 一种适用于弯曲敷设的阻燃耐火通信电缆及其制备方法 
+        - Google Patents</h1>
+  <span itemprop="title">一种适用于弯曲敷设的阻燃耐火通信电缆及其制备方法 
+       </span>
+
+  <meta itemprop="type" content="patent">
+  <a href="https://patentimages.storage.googleapis.com/2a/09/c8/97cbd814a6134e/CN115132420A.pdf" itemprop="pdfLink">Download PDF</a>
+  <h2>Info</h2>
+
+  <dl>
+    <dt>Publication number</dt>
+    <dd itemprop="publicationNumber">CN115132420A</dd>
+    <meta itemprop="numberWithoutCodes" content="115132420">
+    <meta itemprop="kindCode" content="A">
+    <meta itemprop="publicationDescription" content="Unexaminded application">
+    <span>CN115132420A</span>
+    <span>CN202210670952.9A</span>
+    <span>CN202210670952A</span>
+    <span>CN115132420A</span>
+    <span>CN 115132420 A</span>
+    <span>CN115132420 A</span>
+    <span>CN 115132420A</span>
+    <span>  </span>
+    <span> </span>
+    <span> </span>
+    <span>CN 202210670952 A</span>
+    <span>CN202210670952 A</span>
+    <span>CN 202210670952A</span>
+    <span>CN 115132420 A</span>
+    <span>CN115132420 A</span>
+    <span>CN 115132420A</span>
+
+    <dt>Authority</dt>
+    <dd itemprop="countryCode">CN</dd>
+    <dd itemprop="countryName">China</dd>
+
+    <dt>Prior art keywords</dt>
+    <dd itemprop="priorArtKeywords" repeat>layer</dd>
+    <dd itemprop="priorArtKeywords" repeat>wrapping</dd>
+    <dd itemprop="priorArtKeywords" repeat>communication cable</dd>
+    <dd itemprop="priorArtKeywords" repeat>copper</dd>
+    <dd itemprop="priorArtKeywords" repeat>drag</dd>
+
+    <dt>Prior art date</dt>
+    <dd><time itemprop="priorArtDate" datetime="2022-06-13">2022-06-13</time></dd>
+
+    <dt>Legal status (The legal status is an assumption and is not a legal conclusion. Google has not performed a legal analysis and makes no representation as to the accuracy of the status listed.)</dt>
+    <dd itemprop="legalStatusIfi" itemscope>
+      <span itemprop="status">Pending</span>
+    </dd>
+  </dl>
+
+  <dt>Application number</dt>
+  <dd itemprop="applicationNumber">CN202210670952.9A</dd>
+
+  <dt>Other languages</dt>
+  <dd itemprop="otherLanguages" itemscope repeat>
+    <a href="/patent/CN115132420A/en">
+      <span itemprop="name">English</span> (<span itemprop="code">en</span>)
+    </a>
+  </dd>
+
+  <dt>Other versions</dt>
+  <dd itemprop="directAssociations" itemscope repeat>
+    <a href="/patent/CN115132420A8/zh">
+      <span itemprop="publicationNumber">CN115132420A8</span>
+      (<span itemprop="primaryLanguage">zh</span>
+    </a>
+  </dd>
+
+  <dt>Inventor</dt>
+  <dd itemprop="inventor" repeat>刘焱鑫</dd>
+  <dd itemprop="inventor" repeat>隋明辉</dd>
+  <dd itemprop="inventor" repeat>任帅</dd>
+  <dd itemprop="inventor" repeat>沙菁</dd>
+  <dd itemprop="inventor" repeat>周怡君</dd>
+
+  <dt>Current Assignee (The listed assignees may be inaccurate. Google has not performed a legal analysis and makes no representation or warranty as to the accuracy of the list.)</dt>
+  <dd itemprop="assigneeCurrent" repeat>
+    Changzhou Marine Cable Co ltd
+  </dd>
+  <dd itemprop="assigneeCurrent" repeat>
+    Southeast University
+  </dd>
+
+  <dt>Original Assignee</dt>
+  <dd itemprop="assigneeOriginal" repeat>Changzhou Marine Cable Co ltd</dd>
+  <dd itemprop="assigneeOriginal" repeat>Southeast University</dd>
+
+  <dt>Priority date (The priority date is an assumption and is not a legal conclusion. Google has not performed a legal analysis and makes no representation as to the accuracy of the date listed.)</dt>
+  <dd><time itemprop="priorityDate" datetime="2022-06-13">2022-06-13</time></dd>
+
+  <dt>Filing date</dt>
+  <dd><time itemprop="filingDate" datetime="2022-06-13">2022-06-13</time></dd>
+
+  <dt>Publication date</dt>
+  <dd><time itemprop="publicationDate" datetime="2022-09-30">2022-09-30</time></dd>
+
+  
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2022-06-13">2022-06-13</time>
+    <span itemprop="title">Application filed by Changzhou Marine Cable Co ltd, Southeast University</span>
+    <span itemprop="type">filed</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    
+    <span itemprop="assigneeSearch">Changzhou Marine Cable Co ltd</span>
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2022-06-13">2022-06-13</time>
+    <span itemprop="title">Priority to CN202210670952.9A</span>
+    <span itemprop="type">priority</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    <span itemprop="documentId">patent/CN115132420A/zh</span>
+    
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2022-09-30">2022-09-30</time>
+    <span itemprop="title">Publication of CN115132420A</span>
+    <span itemprop="type">publication</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    <span itemprop="documentId">patent/CN115132420A/zh</span>
+    
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2023-11-10">2023-11-10</time>
+    <span itemprop="title">Publication of CN115132420A8</span>
+    <span itemprop="type">publication</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    <span itemprop="documentId">patent/CN115132420A8/zh</span>
+    
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date">Status</time>
+    <span itemprop="title">Pending</span>
+    <span itemprop="type">legal-status</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    <span itemprop="current" content="true" bool>Current</span>
+    
+    
+    
+  </dd>
+
+  <h2>Links</h2>
+  <ul>
+    
+
+    <li itemprop="links" itemscope repeat>
+        <meta itemprop="id" content="espacenetLink">
+        <a href="https://worldwide.espacenet.com/publicationDetails/biblio?CC=CN&amp;NR=115132420A&amp;KC=A&amp;FT=D" itemprop="url" target="_blank"><span itemprop="text">Espacenet</span></a>
+      </li>
+      
+
+    
+
+    <li itemprop="links" itemscope repeat>
+      <meta itemprop="id" content="globalDossierLink">
+      <a href="https://globaldossier.uspto.gov/result/application/CN/202210670952/1" itemprop="url" target="_blank"><span itemprop="text">Global Dossier</span></a>
+    </li>
+
+    
+
+      
+
+      
+
+      
+      <li itemprop="links" itemscope repeat>
+        <meta itemprop="id" content="stackexchangeLink">
+        <a href="https://patents.stackexchange.com/questions/tagged/CN115132420A" itemprop="url"><span itemprop="text">Discuss</span></a>
+      </li>
+  </ul>
+
+  
+
+  
+
+  <section>
+    <h2>Classifications</h2>
+    <ul>
+      <li>
+        <ul itemprop="classifications" itemscope repeat>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H</span>&mdash;<span itemprop="Description">ELECTRICITY</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01</span>&mdash;<span itemprop="Description">ELECTRIC ELEMENTS</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B</span>&mdash;<span itemprop="Description">CABLES; CONDUCTORS; INSULATORS; SELECTION OF MATERIALS FOR THEIR CONDUCTIVE, INSULATING OR DIELECTRIC PROPERTIES</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B11/00</span>&mdash;<span itemprop="Description">Communication cables or conductors</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B11/02</span>&mdash;<span itemprop="Description">Cables with twisted pairs or quads</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B11/06</span>&mdash;<span itemprop="Description">Cables with twisted pairs or quads with means for reducing effects of electromagnetic or electrostatic disturbances, e.g. screens</span>
+            <meta itemprop="Leaf" content="true"><meta itemprop="FirstCode" content="true"><meta itemprop="IsCPC" content="true">
+          </li>
+        </ul>
+      </li>
+      <li>
+        <ul itemprop="classifications" itemscope repeat>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H</span>&mdash;<span itemprop="Description">ELECTRICITY</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01</span>&mdash;<span itemprop="Description">ELECTRIC ELEMENTS</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B</span>&mdash;<span itemprop="Description">CABLES; CONDUCTORS; INSULATORS; SELECTION OF MATERIALS FOR THEIR CONDUCTIVE, INSULATING OR DIELECTRIC PROPERTIES</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B13/00</span>&mdash;<span itemprop="Description">Apparatus or processes specially adapted for manufacturing conductors or cables</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B13/0009</span>&mdash;<span itemprop="Description">Apparatus or processes specially adapted for manufacturing conductors or cables for forming corrugations on conductors or cables</span>
+            <meta itemprop="Leaf" content="true"><meta itemprop="IsCPC" content="true">
+          </li>
+        </ul>
+      </li>
+      <li>
+        <ul itemprop="classifications" itemscope repeat>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H</span>&mdash;<span itemprop="Description">ELECTRICITY</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01</span>&mdash;<span itemprop="Description">ELECTRIC ELEMENTS</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B</span>&mdash;<span itemprop="Description">CABLES; CONDUCTORS; INSULATORS; SELECTION OF MATERIALS FOR THEIR CONDUCTIVE, INSULATING OR DIELECTRIC PROPERTIES</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B13/00</span>&mdash;<span itemprop="Description">Apparatus or processes specially adapted for manufacturing conductors or cables</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B13/02</span>&mdash;<span itemprop="Description">Stranding-up</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B13/0207</span>&mdash;<span itemprop="Description">Details; Auxiliary devices</span>
+            <meta itemprop="Leaf" content="true"><meta itemprop="IsCPC" content="true">
+          </li>
+        </ul>
+      </li>
+      <li>
+        <ul itemprop="classifications" itemscope repeat>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H</span>&mdash;<span itemprop="Description">ELECTRICITY</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01</span>&mdash;<span itemprop="Description">ELECTRIC ELEMENTS</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B</span>&mdash;<span itemprop="Description">CABLES; CONDUCTORS; INSULATORS; SELECTION OF MATERIALS FOR THEIR CONDUCTIVE, INSULATING OR DIELECTRIC PROPERTIES</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B13/00</span>&mdash;<span itemprop="Description">Apparatus or processes specially adapted for manufacturing conductors or cables</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B13/06</span>&mdash;<span itemprop="Description">Insulating conductors or cables</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B13/14</span>&mdash;<span itemprop="Description">Insulating conductors or cables by extrusion</span>
+            <meta itemprop="Leaf" content="true"><meta itemprop="IsCPC" content="true">
+          </li>
+        </ul>
+      </li>
+      <li>
+        <ul itemprop="classifications" itemscope repeat>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H</span>&mdash;<span itemprop="Description">ELECTRICITY</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01</span>&mdash;<span itemprop="Description">ELECTRIC ELEMENTS</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B</span>&mdash;<span itemprop="Description">CABLES; CONDUCTORS; INSULATORS; SELECTION OF MATERIALS FOR THEIR CONDUCTIVE, INSULATING OR DIELECTRIC PROPERTIES</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B13/00</span>&mdash;<span itemprop="Description">Apparatus or processes specially adapted for manufacturing conductors or cables</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B13/22</span>&mdash;<span itemprop="Description">Sheathing; Armouring; Screening; Applying other protective layers</span>
+            <meta itemprop="Leaf" content="true"><meta itemprop="IsCPC" content="true">
+          </li>
+        </ul>
+      </li>
+      <li>
+        <ul itemprop="classifications" itemscope repeat>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H</span>&mdash;<span itemprop="Description">ELECTRICITY</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01</span>&mdash;<span itemprop="Description">ELECTRIC ELEMENTS</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B</span>&mdash;<span itemprop="Description">CABLES; CONDUCTORS; INSULATORS; SELECTION OF MATERIALS FOR THEIR CONDUCTIVE, INSULATING OR DIELECTRIC PROPERTIES</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B13/00</span>&mdash;<span itemprop="Description">Apparatus or processes specially adapted for manufacturing conductors or cables</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B13/22</span>&mdash;<span itemprop="Description">Sheathing; Armouring; Screening; Applying other protective layers</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B13/24</span>&mdash;<span itemprop="Description">Sheathing; Armouring; Screening; Applying other protective layers by extrusion</span>
+            <meta itemprop="Leaf" content="true"><meta itemprop="IsCPC" content="true">
+          </li>
+        </ul>
+      </li>
+      <li>
+        <ul itemprop="classifications" itemscope repeat>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H</span>&mdash;<span itemprop="Description">ELECTRICITY</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01</span>&mdash;<span itemprop="Description">ELECTRIC ELEMENTS</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B</span>&mdash;<span itemprop="Description">CABLES; CONDUCTORS; INSULATORS; SELECTION OF MATERIALS FOR THEIR CONDUCTIVE, INSULATING OR DIELECTRIC PROPERTIES</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B13/00</span>&mdash;<span itemprop="Description">Apparatus or processes specially adapted for manufacturing conductors or cables</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B13/22</span>&mdash;<span itemprop="Description">Sheathing; Armouring; Screening; Applying other protective layers</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B13/26</span>&mdash;<span itemprop="Description">Sheathing; Armouring; Screening; Applying other protective layers by winding, braiding or longitudinal lapping</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B13/2606</span>&mdash;<span itemprop="Description">Sheathing; Armouring; Screening; Applying other protective layers by winding, braiding or longitudinal lapping by braiding</span>
+            <meta itemprop="Leaf" content="true"><meta itemprop="IsCPC" content="true">
+          </li>
+        </ul>
+      </li>
+      <li>
+        <ul itemprop="classifications" itemscope repeat>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H</span>&mdash;<span itemprop="Description">ELECTRICITY</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01</span>&mdash;<span itemprop="Description">ELECTRIC ELEMENTS</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B</span>&mdash;<span itemprop="Description">CABLES; CONDUCTORS; INSULATORS; SELECTION OF MATERIALS FOR THEIR CONDUCTIVE, INSULATING OR DIELECTRIC PROPERTIES</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B3/00</span>&mdash;<span itemprop="Description">Insulators or insulating bodies characterised by the insulating materials; Selection of materials for their insulating or dielectric properties</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B3/02</span>&mdash;<span itemprop="Description">Insulators or insulating bodies characterised by the insulating materials; Selection of materials for their insulating or dielectric properties mainly consisting of inorganic substances</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B3/10</span>&mdash;<span itemprop="Description">Insulators or insulating bodies characterised by the insulating materials; Selection of materials for their insulating or dielectric properties mainly consisting of inorganic substances metallic oxides</span>
+            <meta itemprop="Leaf" content="true"><meta itemprop="IsCPC" content="true">
+          </li>
+        </ul>
+      </li>
+      <li>
+        <ul itemprop="classifications" itemscope repeat>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H</span>&mdash;<span itemprop="Description">ELECTRICITY</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01</span>&mdash;<span itemprop="Description">ELECTRIC ELEMENTS</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B</span>&mdash;<span itemprop="Description">CABLES; CONDUCTORS; INSULATORS; SELECTION OF MATERIALS FOR THEIR CONDUCTIVE, INSULATING OR DIELECTRIC PROPERTIES</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B3/00</span>&mdash;<span itemprop="Description">Insulators or insulating bodies characterised by the insulating materials; Selection of materials for their insulating or dielectric properties</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B3/02</span>&mdash;<span itemprop="Description">Insulators or insulating bodies characterised by the insulating materials; Selection of materials for their insulating or dielectric properties mainly consisting of inorganic substances</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B3/12</span>&mdash;<span itemprop="Description">Insulators or insulating bodies characterised by the insulating materials; Selection of materials for their insulating or dielectric properties mainly consisting of inorganic substances ceramics</span>
+            <meta itemprop="Leaf" content="true"><meta itemprop="IsCPC" content="true">
+          </li>
+        </ul>
+      </li>
+      <li>
+        <ul itemprop="classifications" itemscope repeat>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H</span>&mdash;<span itemprop="Description">ELECTRICITY</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01</span>&mdash;<span itemprop="Description">ELECTRIC ELEMENTS</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B</span>&mdash;<span itemprop="Description">CABLES; CONDUCTORS; INSULATORS; SELECTION OF MATERIALS FOR THEIR CONDUCTIVE, INSULATING OR DIELECTRIC PROPERTIES</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B7/00</span>&mdash;<span itemprop="Description">Insulated conductors or cables characterised by their form</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B7/0009</span>&mdash;<span itemprop="Description">Details relating to the conductive cores</span>
+            <meta itemprop="Leaf" content="true"><meta itemprop="IsCPC" content="true">
+          </li>
+        </ul>
+      </li>
+      <li>
+        <ul itemprop="classifications" itemscope repeat>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H</span>&mdash;<span itemprop="Description">ELECTRICITY</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01</span>&mdash;<span itemprop="Description">ELECTRIC ELEMENTS</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B</span>&mdash;<span itemprop="Description">CABLES; CONDUCTORS; INSULATORS; SELECTION OF MATERIALS FOR THEIR CONDUCTIVE, INSULATING OR DIELECTRIC PROPERTIES</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B7/00</span>&mdash;<span itemprop="Description">Insulated conductors or cables characterised by their form</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B7/02</span>&mdash;<span itemprop="Description">Disposition of insulation</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B7/0275</span>&mdash;<span itemprop="Description">Disposition of insulation comprising one or more extruded layers of insulation</span>
+            <meta itemprop="Leaf" content="true"><meta itemprop="IsCPC" content="true">
+          </li>
+        </ul>
+      </li>
+      <li>
+        <ul itemprop="classifications" itemscope repeat>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H</span>&mdash;<span itemprop="Description">ELECTRICITY</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01</span>&mdash;<span itemprop="Description">ELECTRIC ELEMENTS</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B</span>&mdash;<span itemprop="Description">CABLES; CONDUCTORS; INSULATORS; SELECTION OF MATERIALS FOR THEIR CONDUCTIVE, INSULATING OR DIELECTRIC PROPERTIES</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B7/00</span>&mdash;<span itemprop="Description">Insulated conductors or cables characterised by their form</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B7/17</span>&mdash;<span itemprop="Description">Protection against damage caused by external factors, e.g. sheaths or armouring</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B7/18</span>&mdash;<span itemprop="Description">Protection against damage caused by wear, mechanical force or pressure; Sheaths; Armouring</span>
+            <meta itemprop="Leaf" content="true"><meta itemprop="IsCPC" content="true">
+          </li>
+        </ul>
+      </li>
+      <li>
+        <ul itemprop="classifications" itemscope repeat>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H</span>&mdash;<span itemprop="Description">ELECTRICITY</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01</span>&mdash;<span itemprop="Description">ELECTRIC ELEMENTS</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B</span>&mdash;<span itemprop="Description">CABLES; CONDUCTORS; INSULATORS; SELECTION OF MATERIALS FOR THEIR CONDUCTIVE, INSULATING OR DIELECTRIC PROPERTIES</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B7/00</span>&mdash;<span itemprop="Description">Insulated conductors or cables characterised by their form</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B7/17</span>&mdash;<span itemprop="Description">Protection against damage caused by external factors, e.g. sheaths or armouring</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B7/29</span>&mdash;<span itemprop="Description">Protection against damage caused by extremes of temperature or by flame</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">H01B7/295</span>&mdash;<span itemprop="Description">Protection against damage caused by extremes of temperature or by flame using material resistant to flame</span>
+            <meta itemprop="Leaf" content="true"><meta itemprop="IsCPC" content="true">
+          </li>
+        </ul>
+      </li>
+      <li>
+        <ul itemprop="classifications" itemscope repeat>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">Y</span>&mdash;<span itemprop="Description">GENERAL TAGGING OF NEW TECHNOLOGICAL DEVELOPMENTS; GENERAL TAGGING OF CROSS-SECTIONAL TECHNOLOGIES SPANNING OVER SEVERAL SECTIONS OF THE IPC; TECHNICAL SUBJECTS COVERED BY FORMER USPC CROSS-REFERENCE ART COLLECTIONS [XRACs] AND DIGESTS</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">Y02</span>&mdash;<span itemprop="Description">TECHNOLOGIES OR APPLICATIONS FOR MITIGATION OR ADAPTATION AGAINST CLIMATE CHANGE</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">Y02A</span>&mdash;<span itemprop="Description">TECHNOLOGIES FOR ADAPTATION TO CLIMATE CHANGE</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">Y02A30/00</span>&mdash;<span itemprop="Description">Adapting or protecting infrastructure or their operation</span>
+            <meta itemprop="Leaf" content="true"><meta itemprop="Additional" content="true"><meta itemprop="IsCPC" content="true">
+          </li>
+        </ul>
+      </li>
+    </ul>
+  </section>
+
+  
+
+  
+
+  
+
+  <section>
+    <h2>Landscapes</h2>
+    <ul>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Engineering &amp; Computer Science</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Manufacturing &amp; Machinery</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Chemical &amp; Material Sciences</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Ceramic Engineering</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Inorganic Chemistry</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Physics &amp; Mathematics</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Electromagnetism</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Compositions Of Macromolecular Compounds</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Insulated Conductors</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+    </ul>
+  </section>
+
+
+  <section itemprop="abstract" itemscope>
+    <h2>Abstract</h2>
+    
+    <div itemprop="content" html><abstract lang="ZH" load-source="patent-office" mxw-id="PA518670572">
+    <div class="abstract" num="0001">本发明属于电线电缆领域，具体涉及一种适用于弯曲敷设的船用及海洋工程用阻燃耐火通信电缆。所述通信电缆由内到外依次设有由多根屏蔽双绞线绞合的缆心、绕包层A、内衬层和外护套；所述屏蔽双绞线由内到外依次设有由2根导线对绞后的线芯、拖包层和聚酯带绕包层；所述导线由内到外依次设有由多根热镀锡铜丝束绞后的导体、煅烧白云母双层和阻燃绝缘层；所述绕包层A由内到外包含有聚酯带绕包层1、泄露线、铜塑带绕包层和聚酯带绕包层2；所述拖包层由内到外包含有聚酯带拖包层、泄露线和铜塑带拖包层。本发明提高了通信电缆在弯曲敷设状态下的耐火性能，且制备的绝缘材料的机械性能和绝缘性能佳，为船用电缆提供了优异的绝缘材料。</div>
+  </abstract>
+  </div>
+  </section>
+
+  <section itemprop="description" itemscope>
+    <h2>Description</h2>
+    
+    <div itemprop="content" html><div class="description" lang="ZH" load-source="patent-office" mxw-id="PDES341735752">
+    <invention-title id="title1" lang="ZH">一种适用于弯曲敷设的阻燃耐火通信电缆及其制备方法</invention-title>
+    <technical-field>
+      <div class="description-paragraph" id="p0001">技术领域</div>
+      <div class="description-paragraph" id="p0002" num="n0001">本发明属于电线电缆领域，具体涉及一种适用于弯曲敷设的船用及海洋工程用阻燃耐火通信电缆及其制备方法。</div>
+    </technical-field>
+    <background-art>
+      <div class="description-paragraph" id="p0003">背景技术</div>
+      <div class="description-paragraph" id="p0004" num="n0002">船用电缆是各类船舶、海上石油平台及水上建筑物的电力、照明、控制、通信等系统专用的电线电缆。由于使用环境较严酷，则要求电缆安全可靠、寿命长、体积小、重量轻，并具有优良的耐温、耐火、阻燃、耐油防潮、耐海水，优良的电气和机械性能等要求。由于船舱及平台空间较小，电缆穿线空间更加有限，所以在敷设电缆时会有不可避免的弯曲。</div>
+      <div class="description-paragraph" id="p0005" num="n0003">尽管在不超过电缆弯曲半径要求的情况下不会对电缆产生严重的影响，但是只要是弯曲就一定会对电缆内部产生挤压。由于通信电缆内部有多层屏蔽及泄漏导线，所以通信电缆在弯曲时会产生更严重的影响，例如通信电缆在弯曲时由于弯曲的挤压变形，泄露导线会勒紧电缆主线芯的绝缘层，此时如果敷设场地发生火灾，火焰灼烧电缆，受到外力的绝缘层就会更容易被破坏，造成泄露导体与主线芯导体接触发生短路，因此对电缆的耐火性能和绝缘材料的绝缘性能及抗拉性能提出了更高的要求。</div>
+      <div class="description-paragraph" id="p0006" num="n0004">中国发明专利申请CN103642130A公开了一种阻燃耐火船用电缆绝缘橡胶及其制造方法，原料为三元乙丙橡胶4045M:20份，硫化剂DCP:0.5～0.6份，共硫化剂TAC:0.2～0.3份；防老剂MB:0.1～0.3份；防老剂RD:0.1～0.3份；偶联剂A-172:0.1～0.2份；氢氧化铝15～20份；陶瓷玻璃粉3～6份；增塑剂1000号蒸汽汽缸油1～1.5份；微细滑石粉6～8份；补强剂水合二氧化硅4～7份；补强剂煅烧陶土5～8份；先将三元乙丙橡胶4045M混炼1～1.5分钟，再依次加入防老剂、偶联剂、氢氧化铝、陶瓷玻璃粉、增塑剂、滑石粉和补强剂混炼7～8分钟后卸料踪放24小时以上；再将胶料混炼2～3分钟并在最后20秒加入硫化剂和共硫化剂，将混炼料上开炼机薄通、打三角包和方包后出片。该绝缘橡胶生产工艺简单、成本低、外径小、重量轻、柔软易弯曲、便于施工安装。</div>
+      <div class="description-paragraph" id="p0007" num="n0005">中国发明专利申请CN111647265A公开了一种耐油低烟无卤阻燃柔性聚氨酯电缆料及其制备方法，应用多元醇和多异氰酸酯反应，控制R值为2.05-2.45合成出具有一定分子量且两端带有异氰酸酯基团的聚氨酯预聚体。应用设计合成的端异氰酸酯基聚氨酯预聚体与白炭黑、阻燃剂和矿物填料混合，经物理分散作用，通过机械力化学反应，形成聚氨酯为软壳、填料为硬核的功能性无机粒子。可降低聚氨酯电缆料的硬度，提高其柔性和耐油性能。</div>
+      <div class="description-paragraph" id="p0008" num="n0006">现有技术均对电缆及其绝缘材料的配方做了一定研究和探索，其机械性能有一定的提高，但是其配料复杂，对于船用弯敷设的电缆，其机械性能尤其是抗拉性能和断裂伸长率有待进一步提高.</div>
+    </background-art>
+    <disclosure>
+      <div class="description-paragraph" id="p0009">发明内容</div>
+      <div class="description-paragraph" id="p0010" num="n0007">针对现有技术存在的不足，本发明提供适用于弯曲敷设的船用及海洋工程用阻燃耐火通信电缆的加工方法，提高在弯曲敷设状态下的机械性能和耐火性能。</div>
+      <div class="description-paragraph" id="p0011" num="n0008">为了实现本发明目的，采用的技术方案如下：</div>
+      <div class="description-paragraph" id="p0012" num="n0009">一种适用于弯曲敷设的阻燃耐火通信电缆，所述通信电缆由内到外依次设有由多根屏蔽双绞线绞合的缆心、绕包层A、内衬层和外护套；所述屏蔽双绞线由内带外依次设有由导线对绞后的线芯、拖包层和聚酯带绕包层；所述导线由内到外依次设有由多根热镀锡铜丝束绞后的导体、煅烧白云母层和阻燃绝缘层；所述拖包层由内到外包含有聚酯带拖包层、泄露线和铜塑带拖包层。</div>
+      <div class="description-paragraph" id="p0013" num="n0010">电缆的缆心为多根屏蔽双绞线绞合，具体规格为1对、2对、4对、5对、7对、12对、14对、19对、24对不限。</div>
+      <div class="description-paragraph" id="p0014" num="n0011">优选地，所述绕包层A由内到外包含有聚酯带绕包层1、泄露线、铜塑带绕包层和聚酯带绕包层2；</div>
+      <div class="description-paragraph" id="p0015" num="n0012">优选地，所述煅烧白云母层为在导体外绕包两层煅烧白云母带，所述煅烧白云母带均一面是云母面，一面是聚脂薄膜，绕包时云母面朝内。</div>
+      <div class="description-paragraph" id="p0016" num="n0013">优选地，所述铜塑带中绕包层绕包时铜面向内；所述绕包层A和拖包层中的泄露线通过压型机被压成波浪形，所述压型机为垂直上下两个可转动的齿轮。</div>
+      <div class="description-paragraph" id="p0017" num="n0014">优选地，所述的绞合、对绞或束绞时还可加入添加剂，所述添加剂由质量比为1：1-3：0.2-0.5西黄蓍胶、VA含量为24-26％的EVA树脂和硬脂酸钙组成。</div>
+      <div class="description-paragraph" id="p0018" num="n0015">本发明添加剂采用两种特定胶复配，研究表明，采用VA含量为24-26％的EVA树脂相比更高含量VA的EVA树脂、西黄蓍胶相比松香树脂等其他树脂，其制得的添加剂用于绞合时，其电缆的水密性更好，粘合力更强。</div>
+      <div class="description-paragraph" id="p0019" num="n0016">优选地，所述阻燃绝缘层的绝缘材料包括三元乙丙橡胶90-110份，费托蜡10-15份、补强材料20-50份，阻燃剂10-20份、硫磺1-3份、TTAIC 1.5-3份、DCP 2-3份和化学助剂3-8份。</div>
+      <div class="description-paragraph" id="p0020" num="n0017">优选地，所述补强材料选自纳米陶土、煅烧陶土、石英粉、环糊精改性的二氧化硅颗粒和长石粉中的至少两种，优选为质量比1：5-8的纳米陶土和环糊精改性的二氧化硅颗粒的混合物。</div>
+      <div class="description-paragraph" id="p0021" num="n0018">优选地，所述阻燃剂由质量比为1:3.5-6的季戊四醇和硬脂酸镁混合复配而成。</div>
+      <div class="description-paragraph" id="p0022" num="n0019">优选地，所述化学助剂选自苯基二硫丙烷磺酸钠、二甲基二硫代氨基甲酸钠、1,3-二甲基-2-苯基-2,3-二氢-1H-苯并咪唑中的至少两种，优选为1:1-3:3-5的苯基二硫丙烷磺酸钠、二甲基二硫代氨基甲酸钠和1,3-二甲基-2-苯基-2,3-二氢-1H-苯并咪唑的混合物。</div>
+      <div class="description-paragraph" id="p0023" num="n0020">优选地，所述阻燃绝缘层的混炼工艺包括如下步骤：</div>
+      <div class="description-paragraph" id="p0024" num="n0021">(1)将三元乙丙橡胶，50-75％补强材料混炼，优选混炼1-5min；</div>
+      <div class="description-paragraph" id="p0025" num="n0022">(2)加入费托蜡和化学助剂，混炼，优选混炼0.5-3min；</div>
+      <div class="description-paragraph" id="p0026" num="n0023">(3)加入剩余补强材料和阻燃剂混炼，优选混炼1-5min；</div>
+      <div class="description-paragraph" id="p0027" num="n0024">(4)最后将TAIC、DCP和硫磺加入，混炼，优选混炼1-3min后排胶，开炼机冷却后滤胶，冷却收片后放置8小时以上返炼出片。</div>
+      <div class="description-paragraph" id="p0028" num="n0025">优选地，步骤(1)-(3)所述的混炼的温度为60-75℃，转速为60-65rpm，步骤(4)所述混炼的温度为85-95℃，转速为35-40rpm。</div>
+      <div class="description-paragraph" id="p0029" num="n0026">本发明再一目的是提供一种通信电缆的生产方法，包括如下步骤：</div>
+      <div class="description-paragraph" id="p0030" num="n0027">(1)导线制备：将镀锡铜丝加热熔胶绞合，绕包双层煅烧白云母，方向内右外左，搭盖率不小于30％；将绝缘材料挤包在煅烧白云母外，即为导线，最薄点不小于标称厚度的90％-0.1mm；</div>
+      <div class="description-paragraph" id="p0031" num="n0028">(2)线芯制备：2支导线对绞，对绞后先拖包一层聚酯带、直拖一根泄露线，再拖包一层铜塑带，绕包一层聚酯带；</div>
+      <div class="description-paragraph" id="p0032" num="n0029">(3)缆心制备：将多组线芯绞合，然后绕包一层聚酯带、直拖一根泄漏线，再绕包铜塑带(铜面向内)，最后绕包一层聚酯带，即为缆心；</div>
+      <div class="description-paragraph" id="p0033" num="n0030">(4)挤包内衬层：采用黑色低烟无卤材料挤包缆心再绕包一层聚酯带；</div>
+      <div class="description-paragraph" id="p0034" num="n0031">(5)铠装：采用镀锡圆铜丝编织铠装，编织层外涂粘合胶并左右绕包两层聚酯带；</div>
+      <div class="description-paragraph" id="p0035" num="n0032">(6)外护套：采用橡胶护套料SHF2套装，最薄点不小于标称厚度85％-0.1mm。</div>
+      <div class="description-paragraph" id="p0036" num="n0033">与现有技术相比，本发明的有益效果：</div>
+      <div class="description-paragraph" id="p0037" num="n0034">(1)本电缆加工过程中需要多层包带绕包，线芯对绞和成缆后需要聚酯带+泄露导体+铜塑带或铝塑带+绕包聚酯带，即在一个结构上需要三层包带，若采用常规绕包方式则需要缆芯在同一设备上重复进行两次或三次加工，不仅降低生产效率，还加大了电缆受机械损伤的风险。本发明加工方法将内部两层包带使用拖包的方式进行加工，最外层再进行绕包扎紧，可以在达到产品要求的同时仅加工一次即可完成，提高了生产效率，降低了电缆受机械损伤的风险。</div>
+      <div class="description-paragraph" id="p0038" num="n0035">(2)将泄露导体拖进线芯时要将泄露导体预先压型。让泄露导体通过压型机将泄露导体压成波浪型，使电缆在弯曲时内部的泄露导体有弯曲余量，避免勒紧绝缘层。</div>
+      <div class="description-paragraph" id="p0039" num="n0036">(3)本发明对通信电缆阻燃绝缘层的绝缘材料做进一步研究，意外发现，在三元乙丙橡胶中加入纳米陶土和环糊精改性的二氧化硅颗粒复配的补强材料，制备中分散性好，采用环糊精改性的二氧化硅颗粒，增加了绝缘橡胶的韧性，与纳米级陶土复配可提高绝缘材料的机械强度，大大增强其断裂拉伸率及抗拉强度，且相比炭黑等其他补强材料，其最终制得的绝缘橡胶的绝缘性能也有所提高。本发明还采用特定的化学助剂复配，相比单一的助剂、常规的硅烷偶联剂及活性剂，其阻燃绝缘材料性能要明显改善。</div>
+    </disclosure>
+    <mode-for-invention>
+      <div class="description-paragraph" id="p0040">具体实施方式</div>
+      <div class="description-paragraph" id="p0041" num="n0037">下面结合具体实施方式对本发明做进一步说明。</div>
+      <div class="description-paragraph" id="p0042" num="n0038">实施例1</div>
+      <div class="description-paragraph" id="p0043" num="n0039">本实施例绝缘材料的原料为：三元乙丙橡胶100份，费托蜡12份、补强材料30份，阻燃剂15份、硫磺1份、TAIC 1.5份、DCP 2份和化学助剂5份。</div>
+      <div class="description-paragraph" id="p0044" num="n0040">补强材料为为质量比1：6的纳米陶土和环糊精改性的二氧化硅颗粒的混合物。</div>
+      <div class="description-paragraph" id="p0045" num="n0041">阻燃剂由质量比为1:5的季戊四醇和硬脂酸镁混合复配而成。</div>
+      <div class="description-paragraph" id="p0046" num="n0042">化学助剂质量比为1:2:4的苯基二硫丙烷磺酸钠、二甲基二硫代氨基甲酸钠和1,3-二甲基-2-苯基-2,3-二氢-1H-苯并咪唑的混合物。</div>
+      <div class="description-paragraph" id="p0047" num="n0043">以上材料中三元乙丙橡胶采用美国盛禧奥公司生产额三元乙丙橡胶3722P；费托蜡选用马来西亚壳牌，纳米陶土供应商为佛山市捷柯新材料有限公司，型号为Snobrite75；环糊精改性的二氧化硅颗粒由安齐岳生物科技有限公司提供。</div>
+      <div class="description-paragraph" id="p0048" num="n0044">绝缘材料的制备方法：</div>
+      <div class="description-paragraph" id="p0049" num="n0045">(1)将三元乙丙橡胶，50％补强材料在60℃、60rpm的转速下，混炼3min；</div>
+      <div class="description-paragraph" id="p0050" num="n0046">(2)加入费托蜡和化学助剂，在65℃下混炼1min；</div>
+      <div class="description-paragraph" id="p0051" num="n0047">(3)加入剩余补强材料和阻燃剂继续混炼2min；</div>
+      <div class="description-paragraph" id="p0052" num="n0048">(4)最后加入TAIC、DCP和硫磺，在90℃、35rpm下混炼3min后排胶，开炼机冷却后滤胶，冷却收片后放置10小时返炼出片，即得。</div>
+      <div class="description-paragraph" id="p0053" num="n0049">本实施例通信电缆的生产方法，包括如下步骤：</div>
+      <div class="description-paragraph" id="p0054" num="n0050">(1)导线制备：将镀锡铜丝加热熔胶绞合，绕包双层煅烧白云母，方向内右外左，搭盖率50％；将绝缘材料挤包在煅烧白云母外，即为导线，最薄点不小于标称厚度的90％-0.1mm；</div>
+      <div class="description-paragraph" id="p0055" num="n0051">(2)线芯制备：2支导线对绞，对绞后先拖包一层聚酯带、直拖一根泄露线，再拖包一层铜塑带，绕包一层聚酯带；</div>
+      <div class="description-paragraph" id="p0056" num="n0052">(3)缆心制备：将多组线芯绞合，然后绕包一层聚酯带、直拖一根泄漏线，再绕包铜塑带(铜面向内)，最后绕包一层聚酯带，即为缆心；</div>
+      <div class="description-paragraph" id="p0057" num="n0053">(4)挤包内衬层：采用黑色低烟无卤材料挤包缆心再绕包一层聚酯带；</div>
+      <div class="description-paragraph" id="p0058" num="n0054">(5)铠装：采用镀锡圆铜丝编织铠装，编织层外涂粘合胶并左右绕包两层聚酯带；</div>
+      <div class="description-paragraph" id="p0059" num="n0055">(6)外护套：采用橡胶护套料SHF2套装，最薄点不小于标称厚度85％-0.1mm。</div>
+      <div class="description-paragraph" id="p0060" num="n0056">实施例2</div>
+      <div class="description-paragraph" id="p0061" num="n0057">本实施例绝缘材料的原料为：三元乙丙橡胶90份，费托蜡10份、补强材料20份，阻燃剂10份、硫磺1份、TAIC 1.5份、DCP 2份和化学助剂3份。</div>
+      <div class="description-paragraph" id="p0062" num="n0058">补强材料为为质量比1：5的纳米陶土和环糊精改性的二氧化硅颗粒的混合物。</div>
+      <div class="description-paragraph" id="p0063" num="n0059">阻燃剂由质量比为1:3.5的季戊四醇和硬脂酸镁混合复配而成。</div>
+      <div class="description-paragraph" id="p0064" num="n0060">化学助剂质量比为1:1:3的苯基二硫丙烷磺酸钠、二甲基二硫代氨基甲酸钠和1,3-二甲基-2-苯基-2,3-二氢-1H-苯并咪唑的混合物。</div>
+      <div class="description-paragraph" id="p0065" num="n0061">以上材料中三元乙丙橡胶采用美国盛禧奥公司生产额三元乙丙橡胶3722P；费托蜡选用马来西亚壳牌，纳米陶土供应商为佛山市捷柯新材料有限公司，型号为Snobrite75；环糊精改性的二氧化硅颗粒采用安齐岳生物科技有限公司提供。</div>
+      <div class="description-paragraph" id="p0066" num="n0062">绝缘材料的制备方法：</div>
+      <div class="description-paragraph" id="p0067" num="n0063">(1)将三元乙丙橡胶，50％补强材料在75℃、65rpm的转速下，混炼1min；</div>
+      <div class="description-paragraph" id="p0068" num="n0064">(2)加入费托蜡和化学助剂，在75℃下混炼0.5min；</div>
+      <div class="description-paragraph" id="p0069" num="n0065">(3)加入剩余补强材料和阻燃剂继续混炼1min；</div>
+      <div class="description-paragraph" id="p0070" num="n0066">(4)最后加入TAIC、DCP和硫磺，在85℃、35rpm下混炼1min后排胶，开炼机冷却后滤胶，冷却收片后放置12小时返炼出片，即得。</div>
+      <div class="description-paragraph" id="p0071" num="n0067">本实施例通信电缆的生产方法，包括如下步骤：</div>
+      <div class="description-paragraph" id="p0072" num="n0068">(1)导线制备：将镀锡铜丝加热熔胶绞合，绕包双层煅烧白云母，方向内右外左，搭盖率40％；将绝缘材料挤包在煅烧白云母外，即为导线，最薄点不小于标称厚度的90％-0.1mm；</div>
+      <div class="description-paragraph" id="p0073" num="n0069">(2)线芯制备：2支导线对绞，对绞后先拖包一层聚酯带、直拖一根泄露线，再拖包一层铜塑带，绕包一层聚酯带；</div>
+      <div class="description-paragraph" id="p0074" num="n0070">(3)缆心制备：将多组线芯绞合，然后绕包一层聚酯带、直拖一根泄漏线，再绕包铜塑带(铜面向内)，最后绕包一层聚酯带，即为缆心；</div>
+      <div class="description-paragraph" id="p0075" num="n0071">(4)挤包内衬层：采用黑色低烟无卤材料挤包缆心再绕包一层聚酯带；</div>
+      <div class="description-paragraph" id="p0076" num="n0072">(5)铠装：采用镀锡圆铜丝编织铠装，编织层外涂粘合胶并左右绕包两层聚酯带；</div>
+      <div class="description-paragraph" id="p0077" num="n0073">(6)外护套：采用橡胶护套料SHF2套装，最薄点不小于标称厚度85％-0.1mm。</div>
+      <div class="description-paragraph" id="p0078" num="n0074">实施例3</div>
+      <div class="description-paragraph" id="p0079" num="n0075">本实施例绝缘材料的原料为：三元乙丙橡胶110份，费托蜡15份、补强材料50份，阻燃剂20份、硫磺3份、TAIC3份、DCP3份和化学助剂8份。</div>
+      <div class="description-paragraph" id="p0080" num="n0076">补强材料为为质量比1：8的纳米陶土和环糊精改性的二氧化硅颗粒的混合物。</div>
+      <div class="description-paragraph" id="p0081" num="n0077">阻燃剂由质量比为1:6的季戊四醇和硬脂酸镁混合复配而成。</div>
+      <div class="description-paragraph" id="p0082" num="n0078">化学助剂质量比为1:3:5的苯基二硫丙烷磺酸钠、二甲基二硫代氨基甲酸钠和1,3-二甲基-2-苯基-2,3-二氢-1H-苯并咪唑的混合物。</div>
+      <div class="description-paragraph" id="p0083" num="n0079">以上材料中三元乙丙橡胶采用美国盛禧奥公司生产额三元乙丙橡胶3722P；费托蜡选用马来西亚壳牌，纳米陶土供应商为佛山市捷柯新材料有限公司，型号为Snobrite75；环糊精改性的二氧化硅颗粒采用安齐岳生物科技有限公司提供。</div>
+      <div class="description-paragraph" id="p0084" num="n0080">绝缘材料的制备方法：</div>
+      <div class="description-paragraph" id="p0085" num="n0081">(1)将三元乙丙橡胶，65％补强材料在70℃、65rpm的转速下，混炼5min；</div>
+      <div class="description-paragraph" id="p0086" num="n0082">(2)加入费托蜡和化学助剂，在65℃下混炼3min；</div>
+      <div class="description-paragraph" id="p0087" num="n0083">(3)加入剩余补强材料和阻燃剂继续混炼5min；</div>
+      <div class="description-paragraph" id="p0088" num="n0084">(4)最后加入TAIC、DCP和硫磺，在95℃、40rpm下混炼3min后排胶，开炼机冷却后滤胶，冷却收片后放置15小时返炼出片，即得。</div>
+      <div class="description-paragraph" id="p0089" num="n0085">本实施例通信电缆的生产方法，包括如下步骤：</div>
+      <div class="description-paragraph" id="p0090" num="n0086">(1)导线制备：将镀锡铜丝加热熔胶绞合，绕包双层煅烧白云母，方向内右外左，搭盖率为50％；将绝缘材料挤包在煅烧白云母外，即为导线，最薄点不小于标称厚度的90％-0.1mm；</div>
+      <div class="description-paragraph" id="p0091" num="n0087">(2)线芯制备：2支导线对绞，对绞后先拖包一层聚酯带、直拖一根泄露线，再拖包一层铜塑带，绕包一层聚酯带；</div>
+      <div class="description-paragraph" id="p0092" num="n0088">(3)缆心制备：将多组线芯绞合，然后绕包一层聚酯带、直拖一根泄漏线，再绕包铜塑带(铜面向内)，最后绕包一层聚酯带，即为缆心；</div>
+      <div class="description-paragraph" id="p0093" num="n0089">(4)挤包内衬层：采用黑色低烟无卤材料挤包缆心再绕包一层聚酯带；</div>
+      <div class="description-paragraph" id="p0094" num="n0090">(5)铠装：采用镀锡圆铜丝编织铠装，编织层外涂粘合胶并左右绕包两层聚酯带；</div>
+      <div class="description-paragraph" id="p0095" num="n0091">(6)外护套：采用橡胶护套料SHF2套装，最薄点不小于标称厚度85％-0.1mm。</div>
+      <div class="description-paragraph" id="p0096" num="n0092">实施例4</div>
+      <div class="description-paragraph" id="p0097" num="n0093">本实施例绝缘材料的原料为：三元乙丙橡胶110份，费托蜡15份、补强材料20份，阻燃剂15份、硫磺3份、TAIC 1.5份、DCP 3份和化学助剂3份。</div>
+      <div class="description-paragraph" id="p0098" num="n0094">补强材料为为质量比1：5的纳米陶土和环糊精改性的二氧化硅颗粒的混合物。</div>
+      <div class="description-paragraph" id="p0099" num="n0095">阻燃剂由质量比为1:4的季戊四醇和硬脂酸镁混合复配而成。</div>
+      <div class="description-paragraph" id="p0100" num="n0096">化学助剂质量比为1:1的苯基二硫丙烷磺酸钠和二甲基二硫代氨基甲酸钠。</div>
+      <div class="description-paragraph" id="p0101" num="n0097">以上材料中三元乙丙橡胶采用美国盛禧奥公司生产额三元乙丙橡胶3722P；费托蜡选用马来西亚壳牌，纳米陶土供应商为佛山市捷柯新材料有限公司，型号为Snobrite75；环糊精改性的二氧化硅颗粒由安齐岳生物科技有限公司提供。</div>
+      <div class="description-paragraph" id="p0102" num="n0098">绝缘材料的制备方法：</div>
+      <div class="description-paragraph" id="p0103" num="n0099">(1)将三元乙丙橡胶，50％补强材料在60℃、65rpm的转速下，混炼1min；</div>
+      <div class="description-paragraph" id="p0104" num="n0100">(2)加入费托蜡和化学助剂，在60℃下混炼0.5min；</div>
+      <div class="description-paragraph" id="p0105" num="n0101">(3)加入剩余补强材料和阻燃剂继续混炼1min；</div>
+      <div class="description-paragraph" id="p0106" num="n0102">(4)最后加入TAIC、DCP和硫磺，在85℃、40rpm下混炼3min后排胶，开炼机冷却后滤胶，冷却收片后放置15小时返炼出片，即得。</div>
+      <div class="description-paragraph" id="p0107" num="n0103">本实施例通信电缆的生产方法，包括如下步骤：</div>
+      <div class="description-paragraph" id="p0108" num="n0104">(1)导线制备：将镀锡铜丝加热熔胶绞合，绕包双层煅烧白云母，方向内右外左，搭盖率50％；将绝缘材料挤包在煅烧白云母外，即为导线，最薄点不小于标称厚度的90％-0.1mm；</div>
+      <div class="description-paragraph" id="p0109" num="n0105">(2)线芯制备：2支导线对绞，对绞后先拖包一层聚酯带、直拖一根泄露线，再拖包一层铜塑带，绕包一层聚酯带；</div>
+      <div class="description-paragraph" id="p0110" num="n0106">(3)缆心制备：将多组线芯绞合，然后绕包一层聚酯带、直拖一根泄漏线，再绕包铜塑带(铜面向内)，最后绕包一层聚酯带，即为缆心；</div>
+      <div class="description-paragraph" id="p0111" num="n0107">(4)挤包内衬层：采用黑色低烟无卤材料挤包缆心再绕包一层聚酯带；</div>
+      <div class="description-paragraph" id="p0112" num="n0108">(5)铠装：采用镀锡圆铜丝编织铠装，编织层外涂粘合胶并左右绕包两层聚酯带；</div>
+      <div class="description-paragraph" id="p0113" num="n0109">(6)外护套：采用橡胶护套料SHF2套装，最薄点不小于标称厚度85％-0.1mm。</div>
+      <div class="description-paragraph" id="p0114" num="n0110">对比例1</div>
+      <div class="description-paragraph" id="p0115" num="n0111">本对比例与实施例1的区别在于绝缘材料中补强材料的种类不同，具体采用质量比为1：6的纳米陶土和炭黑复配而成的混合物。其余按照实施例1进行配方和制备。</div>
+      <div class="description-paragraph" id="p0116" num="n0112">对比例2</div>
+      <div class="description-paragraph" id="p0117" num="n0113">本对比例与实施例1的区别在于绝缘材料中化学助剂的种类及组成不同。组成为苯基二硫丙烷磺酸钠：十二烷基苯磺酸钠：2-硫醇基苯并咪唑＝1:2:4。其余按照实施例1进行配方和制备。</div>
+      <div class="description-paragraph" id="p0118" num="n0114">对比例3</div>
+      <div class="description-paragraph" id="p0119" num="n0115">本对比例与实施例1的区别在于绝缘材料中化学助剂的组成不同，具体组成为只采用苯基二硫丙烷磺酸钠。其余配方及制备方法同实施例1。</div>
+      <div class="description-paragraph" id="p0120" num="n0116">对比例4</div>
+      <div class="description-paragraph" id="p0121" num="n0117">本实施例与对比例的区别在于阻燃剂不同，具体组成为1:5的季戊四醇和氢氧化铝混合复配。其余配方及制备方法同实施例1。</div>
+      <div class="description-paragraph" id="p0122" num="n0118">试验1</div>
+      <div class="description-paragraph" id="p0123" num="n0119">对实施例1-4、对比例1-4的绝缘材料进行性能测试，结果见表1。</div>
+      <div class="description-paragraph" id="p0124" num="n0120">表1绝缘材料的性能</div>
+      <div class="description-paragraph" id="p0125" num="n0121">
+        <div class="patent-image"><a href="https://patentimages.storage.googleapis.com/48/11/af/785ff9f34c29d8/BDA0003691274970000081.png"><img alt="Figure BDA0003691274970000081" class="patent-full-image" file="BDA0003691274970000081.GIF" he="529" height="2116" img-content="drawing" img-format="gif" inline="no" orientation="portrait" src="https://patentimages.storage.googleapis.com/48/11/af/785ff9f34c29d8/BDA0003691274970000081.png" wi="1000" width="4000"/></a></div>
+      </div>
+      <div class="description-paragraph" id="p0126" num="n0122">试验2</div>
+      <div class="description-paragraph" id="p0127" num="n0123">通过IEC60331耐火试验(条件：830℃，120min)，实施例1-4与对比例1-4的通信电缆的耐火性能进行测试，结果见表2。</div>
+      <div class="description-paragraph" id="p0128" num="n0124">表2耐火实验测试</div>
+      <div class="description-paragraph" id="p0129" num="n0125">
+        <div class="patent-image"><a href="https://patentimages.storage.googleapis.com/fc/7a/63/439348b06de9b4/BDA0003691274970000082.png"><img alt="Figure BDA0003691274970000082" class="patent-full-image" file="BDA0003691274970000082.GIF" he="678" height="2712" img-content="drawing" img-format="gif" inline="no" orientation="portrait" src="https://patentimages.storage.googleapis.com/fc/7a/63/439348b06de9b4/BDA0003691274970000082.png" wi="786" width="3144"/></a></div>
+      </div>
+      <div class="description-paragraph" id="p0130" num="n0126">
+        <div class="patent-image"><a href="https://patentimages.storage.googleapis.com/37/26/c5/ead32dc2162452/BDA0003691274970000091.png"><img alt="Figure BDA0003691274970000091" class="patent-full-image" file="BDA0003691274970000091.GIF" he="207" height="828" img-content="drawing" img-format="gif" inline="no" orientation="portrait" src="https://patentimages.storage.googleapis.com/37/26/c5/ead32dc2162452/BDA0003691274970000091.png" wi="786" width="3144"/></a></div>
+      </div>
+      <div class="description-paragraph" id="p0131" num="n0127">从实验可以得出，本发明制得的绝缘材料的机械性能和绝缘性能好，同时制备的通信电缆的耐火性也有所提高。实施例1-4制备的聚氯乙烯树脂的抗拉强度、断裂伸长率、绝缘性能等均明显好于其他配方产品，对比例1相比实施例1，将补强材料采用常规的炭黑与纳米陶土配伍，其得到的绝缘材料的机械性能及绝缘性能远不如本发明的最终效果。对比例2－3相比实施例1的区别采用其他化学助剂或单用一种助剂，其制备的绝缘材料的机械性能和绝缘性能产生不同程度的下降，对比例4采用其他阻燃剂，其耐火性能与机械性能有所下降。</div>
+      <div class="description-paragraph" id="p0132" num="n0128">上述详细说明是针对本发明其中之一可行实施例的具体说明，该实施例并非用以限制本发明的专利范围，凡未脱离本发明所为的等效实施或变更，均应包含于本发明技术方案的范围内。</div>
+    </mode-for-invention>
+  </div>
+  </div>
+  </section>
+
+  <section itemprop="claims" itemscope>
+    <h2>Claims (<span itemprop="count">10</span>)</h2>
+    
+    <div itemprop="content" html><div class="claims" lang="ZH" load-source="patent-office" mxw-id="PCLM337245466">
+    <div class="claim"> <div class="claim" id="cl0001" num="0001">
+      <div class="claim-text">1.一种适用于弯曲敷设的阻燃耐火通信电缆，其特征在于，所述通信电缆由内到外依次设有由多根屏蔽双绞线绞合的缆心、绕包层A、内衬层和外护套；</div>
+      <div class="claim-text">所述屏蔽双绞线由内到外依次设有由导线对绞后的线芯、拖包层和聚酯带绕包层；</div>
+      <div class="claim-text">所述导线由内到外依次设有由多根热镀锡铜丝束绞后的导体、煅烧白云母层和阻燃绝缘层；</div>
+      <div class="claim-text">所述拖包层由内到外包含有聚酯带拖包层、泄露线和铜塑带拖包层。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="cl0002" num="0002">
+      <div class="claim-text">2.根据权利要求1所述的通信电缆，其特征在于，所述绕包层A由内到外包含有聚酯带绕包层1、泄露线、铜塑带绕包层和聚酯带绕包层2；所述煅烧白云母层为在导体外绕包两层煅烧白云母带，所述煅烧白云母带均一面是云母面，一面是聚脂薄膜，绕包时云母面朝内。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="cl0003" num="0003">
+      <div class="claim-text">3.根据权利要求2所述的通信电缆，其特征在于，所述铜塑带绕包层在绕包时铜面向内；所述绕包层A和拖包层中的泄露线通过压型机被压成波浪形，所述压型机为垂直上下两个可转动的齿轮。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="cl0004" num="0004">
+      <div class="claim-text">4.根据权利要求1所述的通信电缆，其特征在于，所述阻燃绝缘层的绝缘材料包括三元乙丙橡胶90-110份，费托蜡10-15份、补强材料20-50份，阻燃剂10-20份、硫磺1-3份、TAIC1.5-3份、DCP 2-3份和化学助剂3-8份。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="cl0005" num="0005">
+      <div class="claim-text">5.根据权利要求4所述的通信电缆，其特征在于，所述补强材料选自纳米陶土、煅烧陶土、石英粉、环糊精改性的二氧化硅颗粒和长石粉中的至少两种。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="cl0006" num="0006">
+      <div class="claim-text">6.根据权利要求4所述的通信电缆，其特征在于，所述阻燃剂选自由质量比为1:3.5-6的季戊四醇和硬脂酸镁混合复配而成。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="cl0007" num="0007">
+      <div class="claim-text">7.根据权利要求4所述的通信电缆，其特征在于，所述化学助剂选自苯基二硫丙烷磺酸钠、二甲基二硫代氨基甲酸钠、1,3-二甲基-2-苯基-2,3-二氢-1H-苯并咪唑中的至少两种。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="cl0008" num="0008">
+      <div class="claim-text">8.根据权利要求1-7任意一项所述的通信电缆，其特征在于，所述阻燃绝缘层的混炼工艺包括如下步骤：</div>
+      <div class="claim-text">(1)将三元乙丙橡胶，50-75％补强材料混炼；</div>
+      <div class="claim-text">(2)加入费托蜡和化学助剂，混炼；</div>
+      <div class="claim-text">(3)加入剩余补强材料和阻燃剂混炼；</div>
+      <div class="claim-text">(4)最后将TAIC、DCP和硫磺加入，混炼后排胶，开炼机冷却后滤胶，冷却收片后放置8小时以上返炼出片。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="cl0009" num="0009">
+      <div class="claim-text">9.根据权利要求8所述的通信电缆，其特征在于，步骤(1)-(3)所述的混炼的温度为60-75℃，混炼的转速为60-65rpm，步骤(4)所述混炼的温度为85-95℃，混炼的转速为35-40rpm。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="cl0010" num="0010">
+      <div class="claim-text">10.一种权利要求1-9任意一项所述的通信电缆的生产方法，其特征在于，包括如下步骤：</div>
+      <div class="claim-text">(1)导线制备：将镀锡铜丝加热熔胶绞合，绕包双层煅烧白云母；将绝缘材料挤包在煅烧白云母外；</div>
+      <div class="claim-text">(2)线芯制备：将两支导线对绞，对绞后先拖包一层聚酯带、直拖一根泄露线，再拖包一层铜塑带，绕包一层聚酯带；</div>
+      <div class="claim-text">(3)缆心制备：将多组线芯绞合，然后绕包一层聚酯带、直拖一根泄漏线，再绕包铜塑带，铜塑带的铜面向内，最后绕包一层聚酯带；</div>
+      <div class="claim-text">(4)挤包内衬层：采用黑色低烟无卤材料挤包缆心再绕包一层聚酯带；</div>
+      <div class="claim-text">(5)铠装：采用镀锡圆铜丝编织铠装，编织层外涂粘合胶并左右绕包两层聚酯带；</div>
+      <div class="claim-text">(6)外护套：采用橡胶护套料SHF2套装。</div>
+    </div>
+  </div> </div>
+  </div>
+  </section>
+
+  <section itemprop="application" itemscope>
+
+    <section itemprop="metadata" itemscope>
+      <span itemprop="applicationNumber">CN202210670952.9A</span>
+      <span itemprop="priorityDate">2022-06-13</span>
+      <span itemprop="filingDate">2022-06-13</span>
+      <span itemprop="title">一种适用于弯曲敷设的阻燃耐火通信电缆及其制备方法 
+       </span>
+      <span itemprop="ifiStatus">Pending</span>
+      
+      <a href="/patent/CN115132420A/zh">
+        <span itemprop="representativePublication">CN115132420A</span>
+        (<span itemprop="primaryLanguage">zh</span>)
+      </a>
+    </section>
+
+    <h2>Priority Applications (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Application Number</th>
+          <th>Priority Date</th>
+          <th>Filing Date</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="priorityApps" itemscope repeat>
+          <td>
+            <span itemprop="applicationNumber">CN202210670952.9A</span>
+            
+            <a href="/patent/CN115132420A/zh">
+              <span itemprop="representativePublication">CN115132420A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="priorityDate">2022-06-13</td>
+          <td itemprop="filingDate">2022-06-13</td>
+          <td itemprop="title">一种适用于弯曲敷设的阻燃耐火通信电缆及其制备方法 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Applications Claiming Priority (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Application Number</th>
+          <th>Priority Date</th>
+          <th>Filing Date</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="appsClaimingPriority" itemscope repeat>
+          <td>
+            <span itemprop="applicationNumber">CN202210670952.9A</span>
+            <a href="/patent/CN115132420A/zh">
+              <span itemprop="representativePublication">CN115132420A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="priorityDate">2022-06-13</td>
+          <td itemprop="filingDate">2022-06-13</td>
+          <td itemprop="title">一种适用于弯曲敷设的阻燃耐火通信电缆及其制备方法 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+
+    
+
+    <h2>Publications (2)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Publication Number</th>
+          <th>Publication Date</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="pubs" itemscope repeat>
+          <td>
+            <span itemprop="publicationNumber">CN115132420A</span>
+            
+            <span itemprop="thisPatent">true</span>
+            <a href="/patent/CN115132420A/zh">
+              CN115132420A
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="publicationDate">2022-09-30</td>
+        </tr>
+        <tr itemprop="pubs" itemscope repeat>
+          <td>
+            <span itemprop="publicationNumber">CN115132420A8</span>
+            
+            <a href="/patent/CN115132420A8/zh">
+              CN115132420A8
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="publicationDate">2023-11-10</td>
+        </tr>
+      </tbody>
+    </table>
+
+  </section>
+
+  <section itemprop="family" itemscope>
+    <h1>Family</h1>
+    <h2>ID=83377080</h2>
+
+    <h2>Family Applications (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Application Number</th>
+          <th>Title</th>
+          <th>Priority Date</th>
+          <th>Filing Date</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="applications" itemscope repeat>
+          <td>
+            <span itemprop="applicationNumber">CN202210670952.9A</span>
+            <span itemprop="ifiStatus">Pending</span>
+            
+            <a href="/patent/CN115132420A/zh">
+              <span itemprop="representativePublication">CN115132420A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="priorityDate">2022-06-13</td>
+          <td itemprop="filingDate">2022-06-13</td>
+          <td itemprop="title">一种适用于弯曲敷设的阻燃耐火通信电缆及其制备方法 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+
+    
+
+    <h2>Country Status (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Country</th>
+          <th>Link</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="countryStatus" itemscope repeat>
+          <td>
+            <span itemprop="countryCode">CN</span>
+            (<span itemprop="num">1</span>)
+            <meta itemprop="thisCountry" content="true">
+          </td>
+          <td>
+            <a href="/patent/CN115132420A/zh">
+              <span itemprop="representativePublication">CN115132420A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+
+    
+
+    <h2>Citations (4)</h2>
+    <table>
+      <caption>* Cited by examiner, † Cited by third party</caption>
+      <thead>
+        <tr>
+          <th>Publication number</th>
+          <th>Priority date</th>
+          <th>Publication date</th>
+          <th>Assignee</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="backwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN102347103A/zh">
+              <span itemprop="publicationNumber">CN102347103A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2011-06-28</td>
+          <td itemprop="publicationDate">2012-02-08</td>
+          <td>
+            <span itemprop="assigneeOriginal">江苏远洋东泽电缆股份有限公司</span>
+          </td>
+          <td itemprop="title">船舶及海洋用硬质乙丙橡胶绝缘仪表电缆及其制造方法 
+       </td>
+        </tr>
+        <tr itemprop="backwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN202905221U/zh">
+              <span itemprop="publicationNumber">CN202905221U</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2012-11-29</td>
+          <td itemprop="publicationDate">2013-04-24</td>
+          <td>
+            <span itemprop="assigneeOriginal">安徽新亚特电缆集团有限公司</span>
+          </td>
+          <td itemprop="title">海上平台用无卤耐泥浆抗干扰仪表电缆 
+       </td>
+        </tr>
+        <tr itemprop="backwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN106977825A/zh">
+              <span itemprop="publicationNumber">CN106977825A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2017-04-28</td>
+          <td itemprop="publicationDate">2017-07-25</td>
+          <td>
+            <span itemprop="assigneeOriginal">国网河南唐河县供电公司</span>
+          </td>
+          <td itemprop="title">一种耐寒电缆料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="backwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN208873541U/zh">
+              <span itemprop="publicationNumber">CN208873541U</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2018-10-19</td>
+          <td itemprop="publicationDate">2019-05-17</td>
+          <td>
+            <span itemprop="assigneeOriginal">常州船用电缆有限责任公司</span>
+          </td>
+          <td itemprop="title">一种耐火船用仪表通信电缆 
+     </td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+
+    <ul>
+      <li itemprop="applicationsByYear" itemscope repeat>
+        <span itemprop="year">2022</span>
+        <ul>
+          <li itemprop="application" itemscope repeat>
+            <span itemprop="filingDate">2022-06-13</span>
+            <span itemprop="countryCode">CN</span>
+            <span itemprop="applicationNumber">CN202210670952.9A</span>
+            <a href="/patent/CN115132420A/zh"><span itemprop="documentId">patent/CN115132420A/zh</span></a>
+            <span itemprop="legalStatusCat">active</span>
+            <span itemprop="legalStatus">Pending</span>
+            <span itemprop="thisApp" content="true" bool></span>
+          </li>
+        </ul>
+      </li>
+    </ul>
+
+    </section>
+
+  <section>
+    <h2>Patent Citations (4)</h2>
+    <table>
+      <caption>* Cited by examiner, † Cited by third party</caption>
+      <thead>
+        <tr>
+          <th>Publication number</th>
+          <th>Priority date</th>
+          <th>Publication date</th>
+          <th>Assignee</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="backwardReferences" itemscope repeat>
+          <td>
+            <a href="/patent/CN102347103A/zh">
+              <span itemprop="publicationNumber">CN102347103A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2011-06-28</td>
+          <td itemprop="publicationDate">2012-02-08</td>
+          <td><span itemprop="assigneeOriginal">江苏远洋东泽电缆股份有限公司</span></td>
+          <td itemprop="title">船舶及海洋用硬质乙丙橡胶绝缘仪表电缆及其制造方法 
+       </td>
+        </tr>
+        <tr itemprop="backwardReferences" itemscope repeat>
+          <td>
+            <a href="/patent/CN202905221U/zh">
+              <span itemprop="publicationNumber">CN202905221U</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2012-11-29</td>
+          <td itemprop="publicationDate">2013-04-24</td>
+          <td><span itemprop="assigneeOriginal">安徽新亚特电缆集团有限公司</span></td>
+          <td itemprop="title">海上平台用无卤耐泥浆抗干扰仪表电缆 
+       </td>
+        </tr>
+        <tr itemprop="backwardReferences" itemscope repeat>
+          <td>
+            <a href="/patent/CN106977825A/zh">
+              <span itemprop="publicationNumber">CN106977825A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2017-04-28</td>
+          <td itemprop="publicationDate">2017-07-25</td>
+          <td><span itemprop="assigneeOriginal">国网河南唐河县供电公司</span></td>
+          <td itemprop="title">一种耐寒电缆料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="backwardReferences" itemscope repeat>
+          <td>
+            <a href="/patent/CN208873541U/zh">
+              <span itemprop="publicationNumber">CN208873541U</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2018-10-19</td>
+          <td itemprop="publicationDate">2019-05-17</td>
+          <td><span itemprop="assigneeOriginal">常州船用电缆有限责任公司</span></td>
+          <td itemprop="title">一种耐火船用仪表通信电缆 
+     </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  
+
+  
+
+  <section>
+    <h2>Also Published As</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Publication number</th>
+          <th>Publication date</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="docdbFamily" itemscope repeat>
+          <td>
+            <a href="/patent/CN115132420A8/zh">
+              <span itemprop="publicationNumber">CN115132420A8</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="publicationDate">2023-11-10</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Similar Documents</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Publication</th>
+          <th>Publication Date</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN114188085B/zh">
+                <span itemprop="publicationNumber">CN114188085B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2022-05-06">2022-05-06</time>
+            
+            
+          </td>
+          <td itemprop="title">一种多芯柔软型矿物绝缘防火电缆及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN100392769C/zh">
+                <span itemprop="publicationNumber">CN100392769C</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2008-06-04">2008-06-04</time>
+            
+            
+          </td>
+          <td itemprop="title">纵向水密封电缆/电线 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN101656127B/zh">
+                <span itemprop="publicationNumber">CN101656127B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2011-01-19">2011-01-19</time>
+            
+            
+          </td>
+          <td itemprop="title">舰船通信或控制信号用薄壁交联低烟电缆及其制备方法 
+     </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN110607022B/zh">
+                <span itemprop="publicationNumber">CN110607022B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2022-06-14">2022-06-14</time>
+            
+            
+          </td>
+          <td itemprop="title">用于机车电缆外护套的复合材料及其制备方法、电缆外护套和机车电缆 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN113871064B/zh">
+                <span itemprop="publicationNumber">CN113871064B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2023-08-22">2023-08-22</time>
+            
+            
+          </td>
+          <td itemprop="title">一种105℃耐扭风能电缆的制造方法及电缆 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN105047285A/zh">
+                <span itemprop="publicationNumber">CN105047285A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2015-11-11">2015-11-11</time>
+            
+            
+          </td>
+          <td itemprop="title">用于低传导温度耐火电力缆的制造工艺 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN110718322B/zh">
+                <span itemprop="publicationNumber">CN110718322B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2021-02-09">2021-02-09</time>
+            
+            
+          </td>
+          <td itemprop="title">风机桥架电缆 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN108597640B/zh">
+                <span itemprop="publicationNumber">CN108597640B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2019-05-10">2019-05-10</time>
+            
+            
+          </td>
+          <td itemprop="title">一种硅胶绝缘车内高压软电缆及其制造方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN103226992A/zh">
+                <span itemprop="publicationNumber">CN103226992A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2013-07-31">2013-07-31</time>
+            
+            
+          </td>
+          <td itemprop="title">阻燃耐火船用复合电缆及其制造方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN105367882A/zh">
+                <span itemprop="publicationNumber">CN105367882A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2016-03-02">2016-03-02</time>
+            
+            
+          </td>
+          <td itemprop="title">一种柔性化学交联低烟无卤阻燃聚烯烃护套材料及制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN102403067A/zh">
+                <span itemprop="publicationNumber">CN102403067A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2012-04-04">2012-04-04</time>
+            
+            
+          </td>
+          <td itemprop="title">海洋工程用乙丙橡胶绝缘耐火中压电力电缆及制造方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN103187126B/zh">
+                <span itemprop="publicationNumber">CN103187126B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2016-03-30">2016-03-30</time>
+            
+            
+          </td>
+          <td itemprop="title">阻燃耐火船用双屏蔽仪表电缆及其制造方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN116194527A/zh">
+                <span itemprop="publicationNumber">CN116194527A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2023-05-30">2023-05-30</time>
+            
+            
+          </td>
+          <td itemprop="title">改性护套料、护套料的制备方法及矿用卷筒电缆 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN120954804B/zh">
+                <span itemprop="publicationNumber">CN120954804B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2025-12-12">2025-12-12</time>
+            
+            
+          </td>
+          <td itemprop="title">一种基于植酸阻燃体系的环保型耐火电缆及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN115011043B/zh">
+                <span itemprop="publicationNumber">CN115011043B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2023-04-18">2023-04-18</time>
+            
+            
+          </td>
+          <td itemprop="title">一种乙丙橡胶绝缘组合物及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN114597002B/zh">
+                <span itemprop="publicationNumber">CN114597002B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2024-04-05">2024-04-05</time>
+            
+            
+          </td>
+          <td itemprop="title">一种485线电缆制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN116554587A/zh">
+                <span itemprop="publicationNumber">CN116554587A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2023-08-08">2023-08-08</time>
+            
+            
+          </td>
+          <td itemprop="title">一种用于船舰的电缆及其制备方法和应用 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN114456516A/zh">
+                <span itemprop="publicationNumber">CN114456516A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2022-05-10">2022-05-10</time>
+            
+            
+          </td>
+          <td itemprop="title">一种网络组合线缆及其制备工艺 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN205900131U/zh">
+                <span itemprop="publicationNumber">CN205900131U</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2017-01-18">2017-01-18</time>
+            
+            
+          </td>
+          <td itemprop="title">一种机器人用气体保护电焊机电缆 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/WO2026040754A1/zh">
+                <span itemprop="publicationNumber">WO2026040754A1</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2026-02-26">2026-02-26</time>
+            
+            
+          </td>
+          <td itemprop="title">耐寒护套料及制备方法、耐寒船用电缆及制作方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN103227007B/zh">
+                <span itemprop="publicationNumber">CN103227007B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2015-12-09">2015-12-09</time>
+            
+            
+          </td>
+          <td itemprop="title">海洋风电用耐盐腐耐扭转复合电缆及其制造方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN110452471A/zh">
+                <span itemprop="publicationNumber">CN110452471A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2019-11-15">2019-11-15</time>
+            
+            
+          </td>
+          <td itemprop="title">风力发电机组用中压抗扭动力电缆及其护套材料 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN115477814A/zh">
+                <span itemprop="publicationNumber">CN115477814A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2022-12-16">2022-12-16</time>
+            
+            
+          </td>
+          <td itemprop="title">硬质乙丙绝缘、采煤机金属屏蔽橡套软电缆及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN103227003B/zh">
+                <span itemprop="publicationNumber">CN103227003B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2015-07-08">2015-07-08</time>
+            
+            
+          </td>
+          <td itemprop="title">阻燃耐火船用整体屏蔽仪表电缆及其制造方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN114005610A/zh">
+                <span itemprop="publicationNumber">CN114005610A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2022-02-01">2022-02-01</time>
+            
+            
+          </td>
+          <td itemprop="title">地铁阻燃级别适用的控制电缆的制造方法 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Legal Events</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Code</th>
+          <th>Title</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2022-09-30">2022-09-30</time></td>
+          <td itemprop="code">PB01</td>
+          <td itemprop="title">Publication</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2022-09-30">2022-09-30</time></td>
+          <td itemprop="code">PB01</td>
+          <td itemprop="title">Publication</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2022-10-25">2022-10-25</time></td>
+          <td itemprop="code">SE01</td>
+          <td itemprop="title">Entry into force of request for substantive examination</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2022-10-25">2022-10-25</time></td>
+          <td itemprop="code">SE01</td>
+          <td itemprop="title">Entry into force of request for substantive examination</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2023-11-10">2023-11-10</time></td>
+          <td itemprop="code">CI02</td>
+          <td itemprop="title">Correction of invention patent application</td>
+          <td>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Correction item</strong>:
+              <span itemprop="value">Inventor</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Correct</strong>:
+              <span itemprop="value">Liu Yanxin|Sui Minghui|Ren Shuai|Sandfish|Zhou Yijun</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">False</strong>:
+              <span itemprop="value">Liu Yanxin|Sui Minghui|Ren Shuai|Sandwort|Zhou Yijun</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Number</strong>:
+              <span itemprop="value">39-02</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Page</strong>:
+              <span itemprop="value">The title page</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Volume</strong>:
+              <span itemprop="value">38</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Correction item</strong>:
+              <span itemprop="value">Inventor</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Correct</strong>:
+              <span itemprop="value">Liu Yanxin|Sui Minghui|Ren Shuai|Sandfish|Zhou Yijun</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">False</strong>:
+              <span itemprop="value">Liu Yanxin|Sui Minghui|Ren Shuai|Sandwort|Zhou Yijun</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Number</strong>:
+              <span itemprop="value">39-02</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Volume</strong>:
+              <span itemprop="value">38</span>
+            </p>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2023-11-10">2023-11-10</time></td>
+          <td itemprop="code">CI02</td>
+          <td itemprop="title">Correction of invention patent application</td>
+          <td>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+</article>
+
+    </search-app>
+    
+    <script></script>
+    <script type="text/javascript" src="//www.gstatic.com/feedback/api.js"></script>
+    <script type="text/javascript" src="//www.gstatic.com/feedback/js/help/prod/service/lazy.min.js"></script>
+    <script type="text/javascript">
+      if (window.help && window.help.service) {
+        helpApi = window.help.service.Lazy.create(0, {apiKey: 'AIzaSyDTEI_0tLX4varJ7bwK8aT-eOI5qr3BmyI', locale: 'en-US'});
+        window.requestedSurveys = new Set();
+        window.requestSurvey = function(triggerId) {
+          if (window.requestedSurveys.has(triggerId)) {
+            return;
+          }
+          window.requestedSurveys.add(triggerId);
+          helpApi.requestSurvey({
+            triggerId: triggerId,
+            enableTestingMode: false,
+            callback: (requestSurveyCallbackParam) => {
+              if (!requestSurveyCallbackParam.surveyData) {
+                return;
+              }
+              helpApi.presentSurvey({
+                productData: {
+                  productVersion: window.version,
+                  customData: {
+                    "experiments": "",
+                  },
+                },
+                surveyData: requestSurveyCallbackParam.surveyData,
+                colorScheme: 1,
+                customZIndex: 10000,
+              });
+            }
+          });
+        };
+
+        window.requestSurvey('YXTwAsvoW0kedxbuTdH0RArc9VhT');
+      }
+    </script>
+    <script src="/sw/null_loader.js"></script>
+  </body>
+</html>

@@ -1,0 +1,124 @@
+{
+ "summary": [
+  {
+   "style": "标准",
+   "method": "D2",
+   "n": 12,
+   "exact": 12,
+   "sets": 12,
+   "scene": 12,
+   "miss": 0,
+   "false": 0,
+   "need": 18,
+   "out": 18
+  },
+  {
+   "style": "标准",
+   "method": "词表+D2",
+   "n": 12,
+   "exact": 12,
+   "sets": 12,
+   "scene": 12,
+   "miss": 0,
+   "false": 0,
+   "need": 18,
+   "out": 18
+  },
+  {
+   "style": "标准",
+   "method": "会话GPT",
+   "n": 12,
+   "exact": 12,
+   "sets": 12,
+   "scene": 12,
+   "miss": 0,
+   "false": 0,
+   "need": 18,
+   "out": 18
+  },
+  {
+   "style": "口语",
+   "method": "D2",
+   "n": 12,
+   "exact": 0,
+   "sets": 0,
+   "scene": 4,
+   "miss": 1,
+   "false": 147,
+   "need": 18,
+   "out": 164
+  },
+  {
+   "style": "口语",
+   "method": "词表+D2",
+   "n": 12,
+   "exact": 12,
+   "sets": 12,
+   "scene": 12,
+   "miss": 0,
+   "false": 0,
+   "need": 18,
+   "out": 18
+  },
+  {
+   "style": "口语",
+   "method": "会话GPT",
+   "n": 12,
+   "exact": 12,
+   "sets": 12,
+   "scene": 12,
+   "miss": 0,
+   "false": 0,
+   "need": 18,
+   "out": 18
+  },
+  {
+   "style": "迁移",
+   "method": "D2",
+   "n": 12,
+   "exact": 2,
+   "sets": 2,
+   "scene": 11,
+   "miss": 13,
+   "false": 25,
+   "need": 30,
+   "out": 42
+  },
+  {
+   "style": "迁移",
+   "method": "词表+D2",
+   "n": 12,
+   "exact": 2,
+   "sets": 2,
+   "scene": 11,
+   "miss": 11,
+   "false": 26,
+   "need": 30,
+   "out": 45
+  },
+  {
+   "style": "迁移",
+   "method": "会话GPT",
+   "n": 12,
+   "exact": 12,
+   "sets": 12,
+   "scene": 12,
+   "miss": 0,
+   "false": 0,
+   "need": 30,
+   "out": 30
+  }
+ ],
+ "confusion": {
+  "GPT": {
+   "YY": 7,
+   "NN": 42,
+   "UU": 15
+  },
+  "C2": {
+   "YY": 7,
+   "NN": 42,
+   "UU": 15
+  }
+ }
+}

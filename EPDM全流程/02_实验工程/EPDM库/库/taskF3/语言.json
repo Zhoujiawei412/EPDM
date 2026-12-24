@@ -1,0 +1,274 @@
+{
+ "新题": [
+  {
+   "method": "D2",
+   "n": 16,
+   "a": 16,
+   "exact": 7,
+   "executed": 10,
+   "matched": 8,
+   "leak": 7,
+   "miss": 9,
+   "strict": 7
+  },
+  {
+   "method": "F3 本地",
+   "n": 16,
+   "a": 16,
+   "exact": 8,
+   "executed": 9,
+   "matched": 9,
+   "leak": 0,
+   "miss": 0,
+   "strict": 8
+  },
+  {
+   "method": "直接 GPT + D2",
+   "n": 16,
+   "a": 16,
+   "exact": 16,
+   "executed": 14,
+   "matched": 14,
+   "leak": 0,
+   "miss": 0,
+   "strict": 14
+  },
+  {
+   "method": "直接 GPT + F3",
+   "n": 16,
+   "a": 16,
+   "exact": 16,
+   "executed": 16,
+   "matched": 16,
+   "leak": 0,
+   "miss": 0,
+   "strict": 16
+  },
+  {
+   "method": "词表 GPT + D2",
+   "n": 16,
+   "a": 16,
+   "exact": 16,
+   "executed": 14,
+   "matched": 14,
+   "leak": 0,
+   "miss": 0,
+   "strict": 14
+  },
+  {
+   "method": "词表 GPT + F3",
+   "n": 16,
+   "a": 16,
+   "exact": 16,
+   "executed": 16,
+   "matched": 16,
+   "leak": 0,
+   "miss": 0,
+   "strict": 16
+  }
+ ],
+ "命中": [
+  {
+   "method": "D2",
+   "n": 8,
+   "a": 8,
+   "exact": 1,
+   "executed": 3,
+   "matched": 2,
+   "leak": 3,
+   "miss": 4,
+   "strict": 1
+  },
+  {
+   "method": "F3 本地",
+   "n": 8,
+   "a": 8,
+   "exact": 1,
+   "executed": 2,
+   "matched": 2,
+   "leak": 0,
+   "miss": 0,
+   "strict": 1
+  },
+  {
+   "method": "直接 GPT + D2",
+   "n": 8,
+   "a": 8,
+   "exact": 8,
+   "executed": 7,
+   "matched": 7,
+   "leak": 0,
+   "miss": 0,
+   "strict": 7
+  },
+  {
+   "method": "直接 GPT + F3",
+   "n": 8,
+   "a": 8,
+   "exact": 8,
+   "executed": 8,
+   "matched": 8,
+   "leak": 0,
+   "miss": 0,
+   "strict": 8
+  },
+  {
+   "method": "词表 GPT + D2",
+   "n": 8,
+   "a": 8,
+   "exact": 8,
+   "executed": 7,
+   "matched": 7,
+   "leak": 0,
+   "miss": 0,
+   "strict": 7
+  },
+  {
+   "method": "词表 GPT + F3",
+   "n": 8,
+   "a": 8,
+   "exact": 8,
+   "executed": 8,
+   "matched": 8,
+   "leak": 0,
+   "miss": 0,
+   "strict": 8
+  }
+ ],
+ "未命中": [
+  {
+   "method": "D2",
+   "n": 8,
+   "a": 8,
+   "exact": 6,
+   "executed": 7,
+   "matched": 6,
+   "leak": 4,
+   "miss": 5,
+   "strict": 6
+  },
+  {
+   "method": "F3 本地",
+   "n": 8,
+   "a": 8,
+   "exact": 7,
+   "executed": 7,
+   "matched": 7,
+   "leak": 0,
+   "miss": 0,
+   "strict": 7
+  },
+  {
+   "method": "直接 GPT + D2",
+   "n": 8,
+   "a": 8,
+   "exact": 8,
+   "executed": 7,
+   "matched": 7,
+   "leak": 0,
+   "miss": 0,
+   "strict": 7
+  },
+  {
+   "method": "直接 GPT + F3",
+   "n": 8,
+   "a": 8,
+   "exact": 8,
+   "executed": 8,
+   "matched": 8,
+   "leak": 0,
+   "miss": 0,
+   "strict": 8
+  },
+  {
+   "method": "词表 GPT + D2",
+   "n": 8,
+   "a": 8,
+   "exact": 8,
+   "executed": 7,
+   "matched": 7,
+   "leak": 0,
+   "miss": 0,
+   "strict": 7
+  },
+  {
+   "method": "词表 GPT + F3",
+   "n": 8,
+   "a": 8,
+   "exact": 8,
+   "executed": 8,
+   "matched": 8,
+   "leak": 0,
+   "miss": 0,
+   "strict": 8
+  }
+ ],
+ "开发": [
+  {
+   "method": "D2",
+   "n": 12,
+   "a": 12,
+   "exact": 2,
+   "executed": 10,
+   "matched": 4,
+   "leak": 3,
+   "miss": 7,
+   "strict": 2
+  },
+  {
+   "method": "F3 本地",
+   "n": 12,
+   "a": 12,
+   "exact": 2,
+   "executed": 3,
+   "matched": 3,
+   "leak": 0,
+   "miss": 0,
+   "strict": 2
+  },
+  {
+   "method": "直接 GPT + D2",
+   "n": 12,
+   "a": 12,
+   "exact": 11,
+   "executed": 10,
+   "matched": 10,
+   "leak": 0,
+   "miss": 0,
+   "strict": 10
+  },
+  {
+   "method": "直接 GPT + F3",
+   "n": 12,
+   "a": 12,
+   "exact": 11,
+   "executed": 11,
+   "matched": 11,
+   "leak": 0,
+   "miss": 0,
+   "strict": 11
+  },
+  {
+   "method": "词表 GPT + D2",
+   "n": 12,
+   "a": 12,
+   "exact": 11,
+   "executed": 10,
+   "matched": 10,
+   "leak": 0,
+   "miss": 0,
+   "strict": 10
+  },
+  {
+   "method": "词表 GPT + F3",
+   "n": 12,
+   "a": 12,
+   "exact": 11,
+   "executed": 11,
+   "matched": 11,
+   "leak": 0,
+   "miss": 0,
+   "strict": 11
+  }
+ ]
+}

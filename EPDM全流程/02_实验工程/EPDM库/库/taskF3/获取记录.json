@@ -1,0 +1,97 @@
+[
+ {
+  "doc": "M",
+  "url": "https://doi.org/10.16105/j.dxdl.1672-6901.202306004",
+  "status": 200,
+  "final": "https://www.chndoi.org/Resolution/Handler?doi=10.16105/j.dxdl.1672-6901.202306004",
+  "bytes": 1709,
+  "sha": "932e2d0b0b0aba7ee1247e90fbaff364aa42f32dd029af56ce1dae238688bd79",
+  "pdf": false,
+  "error": "非 PDF，需另核全文",
+  "seconds": 1.8267
+ },
+ {
+  "doc": "P",
+  "url": "https://doi.org/10.16105/j.dxdl.1672-6901.202306005",
+  "status": 200,
+  "final": "https://www.chndoi.org/Resolution/Handler?doi=10.16105/j.dxdl.1672-6901.202306005",
+  "bytes": 1705,
+  "sha": "973f2c2b8c3d7496bf9c96a17740f019ac9c471d96a63f6c40bcf7301f8d4960",
+  "pdf": false,
+  "error": "非 PDF，需另核全文",
+  "seconds": 2.0251
+ },
+ {
+  "doc": "C",
+  "url": "https://jwc.cwc.net.cn/cn/article/pdf/preview/10.16105/j.dxdl.1672-6901.202202005.pdf",
+  "status": 200,
+  "final": "https://jwc.cwc.net.cn/cn/article/pdf/preview/10.16105/j.dxdl.1672-6901.202202005.pdf",
+  "bytes": 738637,
+  "sha": "1b5209c86d9412d8b3134df0c6a35e00955496c43952347b29f360a45d764d41",
+  "pdf": true,
+  "pages": 4,
+  "seconds": 0.7596
+ },
+ {
+  "doc": "L",
+  "url": "https://www.mdpi.com/2073-4360/14/21/4625",
+  "status": 200,
+  "final": "https://www.mdpi.com/2073-4360/14/21/4625",
+  "bytes": 408338,
+  "sha": "1b3108991faa1dd47a692db6d9b283986d2a93658381681816cc98b701cae578",
+  "pdf": false,
+  "error": "非 PDF，需另核全文",
+  "seconds": 5.8426
+ },
+ {
+  "doc": "Z",
+  "url": "https://doi.org/10.1049/hve2.12502",
+  "error": "HTTP Error 403: Forbidden",
+  "seconds": 1.8027
+ },
+ {
+  "doc": "D",
+  "url": "https://www.dow.com/documents/265/265-11001-01-nordel-epdm-product-selection-guide.pdf?iframe=true",
+  "error": "HTTP Error 403: Forbidden",
+  "seconds": 2.4193
+ },
+ {
+  "doc": "MI",
+  "url": "https://jp.mitsuichemicals.com/content/dam/mitsuichemicals/sites/mci/documents/service/product/mitsui-ept_brand_01.pdf.coredownload.inline.pdf",
+  "error": "HTTP Error 403: Forbidden",
+  "seconds": 0.7354
+ },
+ {
+  "doc": "S1",
+  "url": "https://sumitomo-chem.com.sg/files/505A-20220701.pdf",
+  "status": 200,
+  "final": "https://sumitomo-chem.com.sg/files/505A-20220701.pdf",
+  "bytes": 146215,
+  "sha": "86c1f077d947f91e2c2d8dee858bc7642805d46fbc559707352ab1759617d5fa",
+  "pdf": true,
+  "pages": 2,
+  "seconds": 11.9456
+ },
+ {
+  "doc": "S2",
+  "url": "https://sumitomo-chem.com.sg/files/5206-20220701.pdf",
+  "status": 200,
+  "final": "https://sumitomo-chem.com.sg/files/5206-20220701.pdf",
+  "bytes": 146128,
+  "sha": "46bb45cfe7c46e89c87d62fae92f70befe3dfd81ccd795ec677f15d737b1d324",
+  "pdf": true,
+  "pages": 2,
+  "seconds": 10.7307
+ },
+ {
+  "doc": "E",
+  "url": "https://www.eneos-materials.com/english/products/s_rubber/pdf/epm_epdm_en.pdf",
+  "status": 200,
+  "final": "https://www.eneos-materials.com/english/products/s_rubber/pdf/epm_epdm_en.pdf",
+  "bytes": 75546,
+  "sha": "13e85972ab98220309545b23b80037de37074167caac828b6e6df0a8df3fb04c",
+  "pdf": true,
+  "pages": 1,
+  "seconds": 2.1866
+ }
+]

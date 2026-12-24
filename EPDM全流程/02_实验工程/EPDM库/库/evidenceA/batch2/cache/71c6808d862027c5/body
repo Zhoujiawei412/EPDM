@@ -1,0 +1,1642 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>CN121748047B - 电缆及电缆制备方法 
+        - Google Patents</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+    <meta name="referrer" content="origin-when-crossorigin">
+    <link rel="canonical" href="https://patents.google.com/patent/CN121748047B/zh">
+    <meta name="description" content="
+     本申请涉及电缆及电缆制备方法，在电缆的长度方向上，保护层包覆于缆芯外；缆芯包括芯线及充气发泡填充层，充气发泡填充层被配置为预充有灭火气体，且在预设状态下释出灭火气体；芯线包括电缆导体及绝缘结构，在长度方向上，绝缘结构包覆于电缆导体外；电缆导体包括导线及股间压力缓冲中空管，至少一股间压力缓冲中空管位于相邻二导线之间，股间压力缓冲中空管被配置为在受挤压状态下发生弹性形变，及在外力消失状态下复原。电缆导体内部具有一定的隔离缓冲结构，电缆发生扭转时股间压力缓冲中空管受挤压发生弹性形变，实现缓冲吸能作用，从而减轻了导线与导线之间的相互挤压作用力，保护了芯线及其导线，进而提升了电缆的抗扭转特性。 
+     
+   
+   ">
+    <meta name="DC.type" content="patent">
+    <meta name="DC.title" content="电缆及电缆制备方法 
+       ">
+    <meta name="DC.date" content="2026-02-28" scheme="dateSubmitted">
+    <meta name="DC.description" content="
+     本申请涉及电缆及电缆制备方法，在电缆的长度方向上，保护层包覆于缆芯外；缆芯包括芯线及充气发泡填充层，充气发泡填充层被配置为预充有灭火气体，且在预设状态下释出灭火气体；芯线包括电缆导体及绝缘结构，在长度方向上，绝缘结构包覆于电缆导体外；电缆导体包括导线及股间压力缓冲中空管，至少一股间压力缓冲中空管位于相邻二导线之间，股间压力缓冲中空管被配置为在受挤压状态下发生弹性形变，及在外力消失状态下复原。电缆导体内部具有一定的隔离缓冲结构，电缆发生扭转时股间压力缓冲中空管受挤压发生弹性形变，实现缓冲吸能作用，从而减轻了导线与导线之间的相互挤压作用力，保护了芯线及其导线，进而提升了电缆的抗扭转特性。 
+     
+   
+   ">
+    <meta name="citation_patent_application_number" content="CN:202610238504.XA">
+    <meta name="citation_patent_number" content="CN:121748047:B">
+    <meta name="DC.date" content="2026-06-26" scheme="issue">
+    <meta name="DC.contributor" content="白飞正" scheme="inventor">
+    <meta name="DC.contributor" content="陈保龙" scheme="inventor">
+    <meta name="DC.contributor" content="赵崇" scheme="inventor">
+    <meta name="DC.contributor" content="李志现" scheme="inventor">
+    <meta name="DC.contributor" content="陈龙" scheme="inventor">
+    <meta name="DC.contributor" content="娄永超" scheme="inventor">
+    <meta name="DC.contributor" content="王林涛" scheme="inventor">
+    <meta name="DC.contributor" content="吉庆隆" scheme="inventor">
+    <meta name="DC.contributor" content="杨鹤" scheme="inventor">
+    <meta name="DC.contributor" content="陈麒麟" scheme="inventor">
+    <meta name="DC.contributor" content="Tbea Deyang Cable Stock Co ltd" scheme="assignee">
+    <meta name="DC.relation" content="CN:111370171:A" scheme="references">
+    <meta name="DC.relation" content="CN:112435783:A" scheme="references">
+    <meta name="DC.relation" content="CN:115762874:A" scheme="references">
+    <meta name="DC.relation" content="CN:115631884:A" scheme="references">
+    <meta name="DC.relation" content="CN:119993632:A" scheme="references">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:400,400italic,500,500italic,700">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Product+Sans">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700">
+
+    <style>
+      
+      #gb { position: absolute; top: 6px; left: auto; right: 0; width: auto; min-width: 135px !important; }   
+      body { transition: none; }
+    </style>
+    <script></script>
+
+    <script>
+      window.version = 'patent-search.search_20261106_RC00';
+
+      function sendFeedback() {
+        userfeedback.api.startFeedback({
+          'productId': '713680',
+          'bucket': 'patent-search-web',
+          'productVersion': window.version,
+        });
+      }
+
+      window.experiments = {};
+      window.experiments.patentCountries = "ae,ag,al,am,ao,ap,ar,at,au,aw,az,ba,bb,bd,be,bf,bg,bh,bj,bn,bo,br,bw,bx,by,bz,ca,cf,cg,ch,ci,cl,cm,cn,co,cr,cs,cu,cy,cz,dd,de,dj,dk,dm,do,dz,ea,ec,ee,eg,em,ep,es,fi,fr,ga,gb,gc,gd,ge,gh,gm,gn,gq,gr,gt,gw,hk,hn,hr,hu,ib,id,ie,il,in,ir,is,it,jo,jp,ke,kg,kh,km,kn,kp,kr,kw,kz,la,lc,li,lk,lr,ls,lt,lu,lv,ly,ma,mc,md,me,mg,mk,ml,mn,mo,mr,mt,mw,mx,my,mz,na,ne,ng,ni,nl,no,nz,oa,om,pa,pe,pg,ph,pl,pt,py,qa,ro,rs,ru,rw,sa,sc,sd,se,sg,si,sk,sl,sm,sn,st,su,sv,sy,sz,td,tg,th,tj,tm,tn,tr,tt,tw,tz,ua,ug,us,uy,uz,vc,ve,vn,wo,yu,za,zm,zw";
+      
+      
+      window.experiments.keywordWizard = true;
+      
+      
+      
+      window.experiments.definitions = true;
+      window.experiments.plogs = true;
+
+      window.Polymer = {
+        dom: 'shady',
+        lazyRegister: true,
+      };
+    </script>
+
+    <script src="//www.gstatic.com/patent-search/frontend/patent-search.search_20261106_RC00/scs/compiled_dir/webcomponentsjs/webcomponents-lite.min.js"></script>
+    <link rel="import" href="//www.gstatic.com/patent-search/frontend/patent-search.search_20261106_RC00/scs/compiled_dir/search-app-vulcanized.html">
+  </head>
+  <body unresolved>
+    
+    
+    <script></script>
+    <script src="//www.gstatic.com/patent-search/frontend/patent-search.search_20261106_RC00/scs/compiled_dir/search-app-vulcanized.js"></script>
+    <search-app>
+      
+      
+
+      <article class="result" itemscope itemtype="http://schema.org/ScholarlyArticle">
+  <h1 itemprop="pageTitle">CN121748047B - 电缆及电缆制备方法 
+        - Google Patents</h1>
+  <span itemprop="title">电缆及电缆制备方法 
+       </span>
+
+  <meta itemprop="type" content="patent">
+  
+  <h2>Info</h2>
+
+  <dl>
+    <dt>Publication number</dt>
+    <dd itemprop="publicationNumber">CN121748047B</dd>
+    <meta itemprop="numberWithoutCodes" content="121748047">
+    <meta itemprop="kindCode" content="B">
+    <meta itemprop="publicationDescription" content="Granted patent for invention">
+    <span>CN121748047B</span>
+    <span>CN202610238504.XA</span>
+    <span>CN202610238504A</span>
+    <span>CN121748047B</span>
+    <span>CN 121748047 B</span>
+    <span>CN121748047 B</span>
+    <span>CN 121748047B</span>
+    <span>  </span>
+    <span> </span>
+    <span> </span>
+    <span>CN 202610238504 A</span>
+    <span>CN202610238504 A</span>
+    <span>CN 202610238504A</span>
+    <span>CN 121748047 B</span>
+    <span>CN121748047 B</span>
+    <span>CN 121748047B</span>
+
+    <dt>Authority</dt>
+    <dd itemprop="countryCode">CN</dd>
+    <dd itemprop="countryName">China</dd>
+
+    <dt>Prior art keywords</dt>
+    <dd itemprop="priorArtKeywords" repeat>cable</dd>
+    <dd itemprop="priorArtKeywords" repeat>layer</dd>
+    <dd itemprop="priorArtKeywords" repeat>conductor</dd>
+    <dd itemprop="priorArtKeywords" repeat>core</dd>
+    <dd itemprop="priorArtKeywords" repeat>hollow tube</dd>
+
+    <dt>Prior art date</dt>
+    <dd><time itemprop="priorArtDate" datetime="2026-02-28">2026-02-28</time></dd>
+
+    <dt>Legal status (The legal status is an assumption and is not a legal conclusion. Google has not performed a legal analysis and makes no representation as to the accuracy of the status listed.)</dt>
+    <dd itemprop="legalStatusIfi" itemscope>
+      <span itemprop="status">Active</span>
+    </dd>
+  </dl>
+
+  <dt>Application number</dt>
+  <dd itemprop="applicationNumber">CN202610238504.XA</dd>
+
+  <dt>Other languages</dt>
+  <dd itemprop="otherLanguages" itemscope repeat>
+    <a href="/patent/CN121748047B/en">
+      <span itemprop="name">English</span> (<span itemprop="code">en</span>)
+    </a>
+  </dd>
+
+  <dt>Other versions</dt>
+  <dd itemprop="directAssociations" itemscope repeat>
+    <a href="/patent/CN121748047A/zh">
+      <span itemprop="publicationNumber">CN121748047A</span>
+      (<span itemprop="primaryLanguage">zh</span>
+    </a>
+  </dd>
+
+  <dt>Inventor</dt>
+  <dd itemprop="inventor" repeat>白飞正</dd>
+  <dd itemprop="inventor" repeat>陈保龙</dd>
+  <dd itemprop="inventor" repeat>赵崇</dd>
+  <dd itemprop="inventor" repeat>李志现</dd>
+  <dd itemprop="inventor" repeat>陈龙</dd>
+  <dd itemprop="inventor" repeat>娄永超</dd>
+  <dd itemprop="inventor" repeat>王林涛</dd>
+  <dd itemprop="inventor" repeat>吉庆隆</dd>
+  <dd itemprop="inventor" repeat>杨鹤</dd>
+  <dd itemprop="inventor" repeat>陈麒麟</dd>
+
+  <dt>Current Assignee (The listed assignees may be inaccurate. Google has not performed a legal analysis and makes no representation or warranty as to the accuracy of the list.)</dt>
+  <dd itemprop="assigneeCurrent" repeat>
+    Tbea Deyang Cable Stock Co ltd
+  </dd>
+
+  <dt>Original Assignee</dt>
+  <dd itemprop="assigneeOriginal" repeat>Tbea Deyang Cable Stock Co ltd</dd>
+
+  <dt>Priority date (The priority date is an assumption and is not a legal conclusion. Google has not performed a legal analysis and makes no representation as to the accuracy of the date listed.)</dt>
+  <dd><time itemprop="priorityDate" datetime="2026-02-28">2026-02-28</time></dd>
+
+  <dt>Filing date</dt>
+  <dd><time itemprop="filingDate" datetime="2026-02-28">2026-02-28</time></dd>
+
+  <dt>Publication date</dt>
+  <dd><time itemprop="publicationDate" datetime="2026-06-26">2026-06-26</time></dd>
+
+  
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2026-02-28">2026-02-28</time>
+    <span itemprop="title">Application filed by Tbea Deyang Cable Stock Co ltd</span>
+    <span itemprop="type">filed</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    
+    <span itemprop="assigneeSearch">Tbea Deyang Cable Stock Co ltd</span>
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2026-02-28">2026-02-28</time>
+    <span itemprop="title">Priority to CN202610238504.XA</span>
+    <span itemprop="type">priority</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    <span itemprop="documentId">patent/CN121748047B/zh</span>
+    
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2026-03-27">2026-03-27</time>
+    <span itemprop="title">Publication of CN121748047A</span>
+    <span itemprop="type">publication</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    <span itemprop="documentId">patent/CN121748047A/zh</span>
+    
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2026-06-26">2026-06-26</time>
+    <span itemprop="title">Application granted</span>
+    <span itemprop="type">granted</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    
+    
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2026-06-26">2026-06-26</time>
+    <span itemprop="title">Publication of CN121748047B</span>
+    <span itemprop="type">publication</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    <span itemprop="documentId">patent/CN121748047B/zh</span>
+    
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date">Status</time>
+    <span itemprop="title">Active</span>
+    <span itemprop="type">legal-status</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    <span itemprop="current" content="true" bool>Current</span>
+    
+    
+    
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2046-02-28">2046-02-28</time>
+    <span itemprop="title">Anticipated expiration</span>
+    <span itemprop="type">legal-status</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    
+    
+  </dd>
+
+  <h2>Links</h2>
+  <ul>
+    
+
+    <li itemprop="links" itemscope repeat>
+        <meta itemprop="id" content="espacenetLink">
+        <a href="https://worldwide.espacenet.com/publicationDetails/biblio?CC=CN&amp;NR=121748047B&amp;KC=B&amp;FT=D" itemprop="url" target="_blank"><span itemprop="text">Espacenet</span></a>
+      </li>
+      
+
+    
+
+    <li itemprop="links" itemscope repeat>
+      <meta itemprop="id" content="globalDossierLink">
+      <a href="https://globaldossier.uspto.gov/result/application/CN/202610238504/1" itemprop="url" target="_blank"><span itemprop="text">Global Dossier</span></a>
+    </li>
+
+    
+
+      
+
+      
+
+      
+      <li itemprop="links" itemscope repeat>
+        <meta itemprop="id" content="stackexchangeLink">
+        <a href="https://patents.stackexchange.com/questions/tagged/CN121748047B" itemprop="url"><span itemprop="text">Discuss</span></a>
+      </li>
+  </ul>
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  <section>
+    <h2>Landscapes</h2>
+    <ul>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Insulated Conductors</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+    </ul>
+  </section>
+
+
+  <section itemprop="abstract" itemscope>
+    <h2>Abstract</h2>
+    
+    <div itemprop="content" html><abstract lang="ZH" load-source="patent-office" mxw-id="PA785590868">
+    <div class="abstract" num="0001">本申请涉及电缆及电缆制备方法，在电缆的长度方向上，保护层包覆于缆芯外；缆芯包括芯线及充气发泡填充层，充气发泡填充层被配置为预充有灭火气体，且在预设状态下释出灭火气体；芯线包括电缆导体及绝缘结构，在长度方向上，绝缘结构包覆于电缆导体外；电缆导体包括导线及股间压力缓冲中空管，至少一股间压力缓冲中空管位于相邻二导线之间，股间压力缓冲中空管被配置为在受挤压状态下发生弹性形变，及在外力消失状态下复原。电缆导体内部具有一定的隔离缓冲结构，电缆发生扭转时股间压力缓冲中空管受挤压发生弹性形变，实现缓冲吸能作用，从而减轻了导线与导线之间的相互挤压作用力，保护了芯线及其导线，进而提升了电缆的抗扭转特性。</div>
+    </abstract>
+  </div>
+  </section>
+
+  <section itemprop="description" itemscope>
+    <h2>Description</h2>
+    
+    <div itemprop="content" html><div class="description" lang="ZH" load-source="patent-office" mxw-id="PDES533911816">
+    <invention-title id="title1" lang="ZH">电缆及电缆制备方法</invention-title>
+    <technical-field>
+      <div class="description-paragraph" id="p0001">技术领域</div>
+      <div class="description-paragraph" id="p0002" num="0001">本申请涉及电缆领域，特别是涉及电缆及电缆制备方法。</div>
+    </technical-field>
+    <background-art>
+      <div class="description-paragraph" id="p0003">背景技术</div>
+      <div class="description-paragraph" id="p0004" num="0002">海上风电作为清洁能源开发的核心领域，呈现规模化、深远化发展态势，海上风电机组单机容量持续攀升，与此同时，海上风电场布局逐步由近海向深海拓展，机组距岸距离从最初的数公里延伸至数十公里。在此背景下，深远海风电机组的安全可靠性面临极高考验。若海上机组发生火灾等突发事故，救援力量从陆地抵达现场需耗费大量时间，且受海洋环境、气象条件等因素制约，救援操作难度极大。因此，作为深远海风机关键电力传输部件的电缆，其综合性能必须满足极端工况下的严苛要求，为机组安全稳定运行提供核心保障。</div>
+      <div class="description-paragraph" id="p0005" num="0003">传统的中压抗扭电缆的工作状态说明如下。</div>
+      <div class="description-paragraph" id="p0006" num="0004">1、抗扭电缆在风机塔筒内部属于悬空状态敷设，一般悬空敷设10多米，电缆全寿命周期内，电缆的导体需24h承受10多米的自身的重量。</div>
+      <div class="description-paragraph" id="p0007" num="0005">2、随着电缆电压等级提高，绝缘厚度成倍增加，电缆重量也成几倍增加，电缆所有的重量都作用到了铜导体上，导体需要承受较高的负载。</div>
+      <div class="description-paragraph" id="p0008" num="0006">3、电等级6kV或者更高到35kV的抗扭转电缆，3相系统的电缆规格一般为3×70、3×95、3×120，或者更大。</div>
+      <div class="description-paragraph" id="p0009" num="0007">4、风机叶片和机舱需要迎不同方向的风，会随风向扭转，由于塔筒属于固定状态，悬垂段电缆就承载了风机固定的塔筒和扭转的机舱之间的电力连接，也就需要悬垂段的电缆在寿命周期内需要绕自身来回扭转。这样悬垂段电缆在寿命周期内需要承受自身较大重量同时，更需要随时绕自身进行扭转。对电缆绝缘线芯耐扭曲变形、护套耐撕裂防破损等要求提出了更高的要求。随着电压等级升高和电缆外径增大，电缆单位体积内的橡胶和塑料可燃物增多，对电缆的阻燃性能是个巨大考验。</div>
+      <div class="description-paragraph" id="p0010" num="0008">因此，传统中压风机用抗扭转电缆设计存在以下缺陷。</div>
+      <div class="description-paragraph" id="p0011" num="0009">1、中压风机用抗扭转电力电缆，采用常规软铜导体设计，风力发电机组随风向随时进行偏航，传输电力的抗扭电缆也会绕自身扭转，导体也会绕自身频繁扭转。有些设计方案在导体中增加了加强元件提升铜导体的抗张强度，然而实际使用过程中，仍然有超过10%以上的铜丝出现断裂现象，所以采用常规软铜导体和添加加强元件的设计思路，无法满足长时间、频繁扭转的苛刻需求。</div>
+      <div class="description-paragraph" id="p0012" num="0010">2、铜导体采用软铜导体设计，外包裹绝缘材料，铜导体外形就是圆柱状结构，在频繁绕自身扭转时，导体内相邻的铜股线之间并没有更大的空间实现相互位移，相互之间以硬碰硬方式发生挤压，内应力无法消除，时间一长，导体的各股线抗疲劳性能变差，就会出现断股、断丝现象，电气故障风险极高。</div>
+      <div class="description-paragraph" id="p0013" num="0011">3、中压绝缘线芯一般为3芯，绝缘线芯空隙之间一般填充橡胶胶条填充。胶条填充通常被设计为扇形，且比较密实，材料密度达到1.45g/mm<sup>3</sup>，填充虽然有一定的弹性，但在电缆扭转过程中，仍然限制了绝缘线芯的相对位移，缓冲作用不明显，不利于在扭转过程中实现对绝缘线芯的卸力，反而加重绝缘线芯损伤，最终引起电气绝缘性能的失效。</div>
+      <div class="description-paragraph" id="p0014" num="0012">4、35kV的中压抗扭转电缆的规格为3×70、3×95、3×120等，其护套厚度设计分别为6.2mm、6.4mm、6.7mm，电缆外径达到97.1mm、101.6mm、105.9mm。电缆中的橡胶体积占比分别为96.2%、95.6%、95.5%。而低压电缆相同规格的电缆，橡胶体积占比仅分别为85.2%、84.6%、83.7%。这样的设计，造成可燃物的体积大幅度提高，燃烧过程中，阻燃性能就更差，降低了阻燃性能。一旦发生火灾，这样高比例可燃物的抗扭风机电缆设计，对于深远海风电机组来说是个致命的缺陷。</div>
+    </background-art>
+    <disclosure>
+      <div class="description-paragraph" id="p0015">发明内容</div>
+      <div class="description-paragraph" id="p0016" num="0013">基于此，有必要提供一种电缆及电缆制备方法。</div>
+      <div class="description-paragraph" id="p0017" num="0014">本申请的一个实施例是，一种电缆，其包括缆芯及保护层；</div>
+      <div class="description-paragraph" id="p0018" num="0015">在所述电缆的长度方向上，所述保护层包覆于所述缆芯外；</div>
+      <div class="description-paragraph" id="p0019" num="0016">所述缆芯包括芯线及充气发泡填充层，所述充气发泡填充层被配置为预充有灭火气体，且在预设状态下释出所述灭火气体；</div>
+      <div class="description-paragraph" id="p0020" num="0017">所述芯线包括电缆导体及绝缘结构，在所述长度方向上，所述绝缘结构包覆于所述电缆导体外；</div>
+      <div class="description-paragraph" id="p0021" num="0018">所述电缆导体包括导线及股间压力缓冲中空管，至少一所述股间压力缓冲中空管位于相邻二所述导线之间，所述股间压力缓冲中空管被配置为在受挤压状态下发生弹性形变，及在外力消失状态下复原。</div>
+      <div class="description-paragraph" id="p0022" num="0019">上述电缆，通过缆芯与保护层相配合，一方面电缆导体中的股间压力缓冲中空管配合导线，使得电缆导体内部具有一定的隔离缓冲结构，电缆发生扭转时股间压力缓冲中空管受挤压发生弹性形变，实现缓冲吸能作用，从而减轻了导线与导线之间的相互挤压作用力，保护了芯线及其导线，进而提升了电缆的抗扭转特性；另一方面设计了具有充气发泡填充层的缆芯，使得充气发泡填充层在熔融、燃烧或破损等预设状态下释出灭火气体，阻断和隔离外部氧气接触电缆内部可燃材料，从而有利于延缓乃至阻止电缆内部可燃材料的燃烧，进而提升了电缆的阻燃特性；再一方面由于缆芯设有充气发泡填充层，因此减轻了芯线与芯线之间的相互挤压作用力，保护了芯线，进一步提升了电缆的抗扭转特性；又一方面充气发泡填充层的设计，不仅降低了电缆的重量，而且减少了可燃塑料在电缆中的体积占比，进一步提升了电缆的阻燃特性，还降低了电缆的重量，从而整体提升了电缆的安全性，适用于恶劣工况，减轻了维护的工作量，尤其适用于海上风力发电使用。</div>
+      <div class="description-paragraph" id="p0023" num="0020">在其中一些实施例中，在所述电缆的长度方向上，所述芯线与所述充气发泡填充层整体具有圆形的横截面；或者，所述芯线与所述充气发泡填充层的外边缘位于一个圆上。</div>
+      <div class="description-paragraph" id="p0024" num="0021">在其中一些实施例中，所述充气发泡填充层包括充气发泡填充壁及预充气体发泡体；</div>
+      <div class="description-paragraph" id="p0025" num="0022">在所述电缆的长度方向上，所述充气发泡填充壁围设于所述预充气体发泡体外。</div>
+      <div class="description-paragraph" id="p0026" num="0023">在其中一些实施例中，所述预充气体发泡体预充有二氧化碳及/或氮气，泡孔直径为0.1毫米至1毫米，气体锁定量不小于8.0cm<sup>3</sup>/g。</div>
+      <div class="description-paragraph" id="p0027" num="0024">在其中一些实施例中，所述电缆导体还包括纤维绳，在所述长度方向的横截面上，所述纤维绳位于所述电缆导体的中心。</div>
+      <div class="description-paragraph" id="p0028" num="0025">在其中一些实施例中，在所述横截面上，所述股间压力缓冲中空管相对于所述纤维绳呈中心对称设置。</div>
+      <div class="description-paragraph" id="p0029" num="0026">在其中一些实施例中，在所述电缆的长度方向上，所述股间压力缓冲中空管连续设置或者间断设置；或者，</div>
+      <div class="description-paragraph" id="p0030" num="0027">所述股间压力缓冲中空管的外径是所述导线的外径的90%至110%；或者，</div>
+      <div class="description-paragraph" id="p0031" num="0028">至少二所述股间压力缓冲中空管排列为中空管串，且所述电缆导体包括至少二所述中空管串，在所述长度方向的横截面上，各所述中空管串呈中心对称设置；或者，</div>
+      <div class="description-paragraph" id="p0032" num="0029">所述导线包括单股导体及至少二股导体形成的多股绞线。</div>
+      <div class="description-paragraph" id="p0033" num="0030">作为示例，对于间断设置的所述股间压力缓冲中空管，所述股间压力缓冲中空管的间断位置空置或者所述股间压力缓冲中空管的间断位置处设有充气发泡填充体。</div>
+      <div class="description-paragraph" id="p0034" num="0031">作为示例，所述股间压力缓冲中空管为塑料管或者半导体管。</div>
+      <div class="description-paragraph" id="p0035" num="0032">作为示例，所述股间压力缓冲中空管包括中空管壁及支撑所述中空管壁的力缓冲中空管隔断部，且所述力缓冲中空管隔断部于所述中空管壁形成相互间隔的至少二个中空管气仓。</div>
+      <div class="description-paragraph" id="p0036" num="0033">在其中一些实施例中，所述芯线的数量为三根，所述充气发泡填充层的数量为三条；且在所述电缆的长度方向上，三根所述芯线呈中心对称设置，三条所述充气发泡填充层呈中心对称设置；或者，</div>
+      <div class="description-paragraph" id="p0037" num="0034">所述保护层包括顺序设置的包带层及护套层，其中，所述包带层包覆于所述缆芯外。</div>
+      <div class="description-paragraph" id="p0038" num="0035">在其中一些实施例中，所述绝缘结构包括顺序设置的导体屏蔽层、绝缘层、绝缘屏蔽层及金属屏蔽层，其中，所述导体屏蔽层包覆于所述电缆导体外；</div>
+      <div class="description-paragraph" id="p0039" num="0036">所述导体屏蔽层与所述绝缘屏蔽层为半导电橡胶料，所述半导电橡胶料采用乙丙橡胶为基材，并且采用导电炭黑作为导电载体；</div>
+      <div class="description-paragraph" id="p0040" num="0037">所述绝缘层包括硬三元乙丙橡胶或者聚醚型聚氨酯；</div>
+      <div class="description-paragraph" id="p0041" num="0038">所述金属屏蔽层包括金属编织带。</div>
+      <div class="description-paragraph" id="p0042" num="0039">在其中一些实施例中，一种电缆制备方法，其用于制备任一实施例所述电缆；所述电缆制备方法包括步骤：</div>
+      <div class="description-paragraph" id="p0043" num="0040">导体材料拉丝；</div>
+      <div class="description-paragraph" id="p0044" num="0041">拉丝后的导体材料进行束线，得到导线；</div>
+      <div class="description-paragraph" id="p0045" num="0042">以挤出方式形成股间压力缓冲中空管；</div>
+      <div class="description-paragraph" id="p0046" num="0043">股间压力缓冲中空管与导线共同进行绞线，得到电缆导体；</div>
+      <div class="description-paragraph" id="p0047" num="0044">导体屏蔽层、绝缘层与绝缘屏蔽层配合电缆导体进行共挤，得到芯线的半成品；</div>
+      <div class="description-paragraph" id="p0048" num="0045">金属屏蔽层包覆于半成品外，得到芯线；</div>
+      <div class="description-paragraph" id="p0049" num="0046">芯线与充气发泡填充层进行共挤，得到缆芯；</div>
+      <div class="description-paragraph" id="p0050" num="0047">保护层包覆于缆芯外，得到电缆。</div>
+    </disclosure>
+    <description-of-drawings>
+      <div class="description-paragraph" id="p0051">附图说明</div>
+      <div class="description-paragraph" id="p0052" num="0048">为了更清楚地说明本申请实施例或传统技术中的技术方案，下面将对实施例或传统技术描述中所需要使用的附图作简单地介绍，显而易见地，下面描述中的附图仅是本申请的一些实施例，对于本领域普通技术人员而言，在不付出创造性劳动的前提下，还可以根据这些附图获得其他的附图。</div>
+      <div class="description-paragraph" id="p0053" num="0049">图1为本申请所述电缆一实施例的结构示意图。</div>
+      <div class="description-paragraph" id="p0054" num="0050">图2为图1所示实施例沿长度方向的横截面示意图。</div>
+      <div class="description-paragraph" id="p0055" num="0051">图3为图2所示实施例的芯线的结构示意图。</div>
+      <div class="description-paragraph" id="p0056" num="0052">图4为图3所示实施例的股间压力缓冲中空管的结构示意图。</div>
+      <div class="description-paragraph" id="p0057" num="0053">图5为图2所示实施例的充气发泡填充层的结构示意图。</div>
+      <div class="description-paragraph" id="p0058" num="0054">图6为本申请所述电缆制备方法一实施例的流程示意图。</div>
+      <div class="description-paragraph" id="p0059" num="0055">图7为本申请所述电缆制备方法另一实施例的流程示意图。</div>
+      <div class="description-paragraph" id="p0060" num="0056">附图标记：电缆100、缆芯200、芯线300、充气发泡填充层400、保护层500；</div>
+      <div class="description-paragraph" id="p0061" num="0057">长度方向110、电缆导体310、导线311、纤维绳312、股间压力缓冲中空管313、中空管壁314、中空管气仓315、力缓冲中空管隔断部316、导体屏蔽层320、绝缘层330、绝缘屏蔽层340、金属屏蔽层350、充气发泡填充壁410、预充气体发泡体420、包带层510、护套层520。</div>
+    </description-of-drawings>
+    <mode-for-invention>
+      <div class="description-paragraph" id="p0062">具体实施方式</div>
+      <div class="description-paragraph" id="p0063" num="0058">为使本申请的上述目的、特征和优点能够更加明显易懂，下面结合附图对本申请的具体实施方式做详细的说明。在下面的描述中阐述了很多具体细节以便于充分理解本申请。但是本申请能够以很多不同于在此描述的其它方式来实施，本领域技术人员可以在不违背本申请内涵的情况下做类似改进，因此本申请不受下面公开的具体实施例的限制。</div>
+      <div class="description-paragraph" id="p0064" num="0059">需要说明的是，当组件被称为“固定于”或“设置于”另一个组件，它可以直接在另一个组件上或者也可以存在居中的组件。当一个组件被认为是“连接”另一个组件，它可以是直接连接到另一个组件或者可能同时存在居中组件。本申请的说明书所使用的术语“垂直的”、“水平的”、“上”、“下”、“左”、“右”以及类似的表述只是为了说明的目的，并不表示是唯一的实施方式。</div>
+      <div class="description-paragraph" id="p0065" num="0060">此外，术语“第一”、“第二”仅用于描述目的，而不能理解为指示或暗示相对重要性或者隐含指明所指示的技术特征的数量。由此，限定有“第一”、“第二”的特征可以明示或者隐含地包括至少一个该特征。在本申请的描述中，“多个”的含义是至少两个，例如两个，三个等，除非另有明确具体的限定。</div>
+      <div class="description-paragraph" id="p0066" num="0061">在本申请中，除非另有明确的规定和限定，第一特征在第二特征“上”、“下”可以是第一特征直接和第二特征接触，或第一特征和第二特征间接地通过中间媒介接触。而且，第一特征在第二特征“之上”、“上方”和“上面”可以是第一特征在第二特征正上方或斜上方，或仅表示第一特征水平高度高于第二特征。第一特征在第二特征“之下”、“下方”和“下面”可以是第一特征在第二特征正下方或斜下方，或仅表示第一特征水平高度小于第二特征。</div>
+      <div class="description-paragraph" id="p0067" num="0062">除非另有定义，本申请的说明书所使用的所有的技术和科学术语与属于本申请的技术领域的技术人员通常理解的含义相同。在本申请的说明书中所使用的术语只是为了描述具体的实施方式的目的，不是旨在于限制本申请。本申请的说明书所使用的术语“及或”包括一个或多个相关的所列项目的任意的和所有的组合。</div>
+      <div class="description-paragraph" id="p0068" num="0063">在具体应用的一些实施例中，以深远海风力发电机组电力传输为例，深远海风力发电机组电力传输主要采用抗扭转中压电缆，传统抗扭转中压电缆通常为6kV到35kV的橡套抗扭转电缆。传统抗扭转中压电缆的产品设计标准采用GB/T 33606风力发电用耐扭曲软电缆，导体采用符合国家标准GB/T 3956的第5种软铜导体，绝缘采用中压乙丙橡胶绝缘，内外屏蔽均采用了半导电橡胶材质，绝缘屏蔽外无金属屏蔽结构设计；电缆结构采用3根主线加金属屏蔽的设计结构，护套设计为一层橡胶护套或聚氨酯弹性体即TPU材料。以35kV的抗扭转电缆为例，电缆规格普遍为3×70、3×95、3×120。电缆绝缘厚度达到了10.5mm，电缆大约外径分别为97.1mm、101.6mm、105.9mm,然而导体的外径大约为11.6mm、13.5mm、15.2mm，因此电缆外径已经是导体的外径的大概8.4倍、7.5倍、7.0倍。传统抗扭转中压电缆存在抗扭转不足及不具备阻燃特性等问题。</div>
+      <div class="description-paragraph" id="p0069" num="0064">为了提升电缆的抗扭转特性及阻燃特性，在本申请一个实施例中，一种电缆，其包括缆芯及保护层；在所述电缆的长度方向上，所述保护层包覆于所述缆芯外；所述缆芯包括芯线及充气发泡填充层，所述充气发泡填充层被配置为预充有灭火气体，且在预设状态下释出所述灭火气体；所述芯线包括电缆导体及绝缘结构，在所述长度方向上，所述绝缘结构包覆于所述电缆导体外；所述电缆导体包括导线及股间压力缓冲中空管，至少一所述股间压力缓冲中空管位于相邻二所述导线之间，所述股间压力缓冲中空管被配置为在受挤压状态下发生弹性形变，及在外力消失状态下复原。上述电缆，通过缆芯与保护层相配合，一方面电缆导体中的股间压力缓冲中空管配合导线，使得电缆导体内部具有一定的隔离缓冲结构，电缆发生扭转时股间压力缓冲中空管受挤压发生弹性形变，实现缓冲吸能作用，从而减轻了导线与导线之间的相互挤压作用力，保护了芯线及其导线，进而提升了电缆的抗扭转特性；另一方面设计了具有充气发泡填充层的缆芯，使得充气发泡填充层在熔融、燃烧或破损等预设状态下释出灭火气体，阻断和隔离外部氧气接触电缆内部可燃材料，从而有利于延缓乃至阻止电缆内部可燃材料的燃烧，进而提升了电缆的阻燃特性；再一方面由于缆芯设有充气发泡填充层，因此减轻了芯线与芯线之间的相互挤压作用力，保护了芯线，进一步提升了电缆的抗扭转特性；又一方面充气发泡填充层的设计，不仅降低了电缆的重量，而且减少了可燃塑料在电缆中的体积占比，进一步提升了电缆的阻燃特性，还降低了电缆的重量，从而整体提升了电缆的安全性，尤其适用于海上风力发电使用。</div>
+      <div class="description-paragraph" id="p0070" num="0065">在其中一些实施例中，一种电缆100如图1所示，其包括缆芯200及保护层500；在所述电缆100的长度方向110上，所述保护层500包覆于所述缆芯200外；结合图2，所述缆芯200包括芯线300及充气发泡填充层400，所述充气发泡填充层400被配置为预充有灭火气体，且在预设状态下释出所述灭火气体；所述芯线300包括电缆导体310及绝缘结构，在所述长度方向110上，所述绝缘结构包覆于所述电缆导体310外；所述电缆导体310包括导线311及股间压力缓冲中空管313，至少一所述股间压力缓冲中空管313位于相邻二所述导线311之间，所述股间压力缓冲中空管313被配置为在受挤压状态下发生弹性形变，及在外力消失状态下复原。</div>
+      <div class="description-paragraph" id="p0071" num="0066">这样的设计，通过缆芯200与保护层500相配合，一方面电缆导体310中的股间压力缓冲中空管313配合导线311，使得电缆导体310内部具有一定的隔离缓冲结构，电缆100发生扭转时股间压力缓冲中空管313受挤压发生弹性形变，实现缓冲吸能作用，从而减轻了导线311与导线311之间的相互挤压作用力，保护了芯线300及其导线311，进而提升了电缆100的抗扭转特性；另一方面设计了具有充气发泡填充层400的缆芯200，使得充气发泡填充层400在熔融、燃烧或破损等预设状态下释出灭火气体，阻断和隔离外部氧气接触电缆内部可燃材料，从而有利于延缓乃至阻止电缆内部可燃材料的燃烧，进而提升了电缆100的阻燃特性；再一方面由于缆芯200设有充气发泡填充层400，因此减轻了芯线300与芯线300之间的相互挤压作用力，保护了芯线300，进一步提升了电缆100的抗扭转特性；又一方面充气发泡填充层400的设计，不仅降低了电缆100的重量，而且减少了可燃塑料在电缆100中的体积占比，进一步提升了电缆100的阻燃特性，还降低了电缆100的重量，从而整体提升了电缆100的安全性，适用于恶劣工况，减轻了维护的工作量，尤其适用于海上风力发电使用。</div>
+      <div class="description-paragraph" id="p0072" num="0067">各实施例中，如图1所示，在所述电缆100的长度方向110上，所述保护层500包覆于所述缆芯200外；在其中一些实施例中，如图2所示，所述保护层500包括顺序设置的包带层510及护套层520，其中，所述包带层510包覆于所述缆芯200外。这样的设计，一方面包带层510紧密包覆缆芯200，为内部芯线300及充气发泡填充层400提供稳固防护，减少外部冲击对缆芯200的影响，保护核心结构完整性；另一方面顺序设置的包带层510与护套层520形成双重防护，提升保护层500的耐磨、抗腐蚀性能，适配恶劣工况。同时，包带层510的包覆作用增强了电缆100在长度方向110上的结构整体性，配合缆芯200的抗扭转设计，进一步优化电缆100使用稳定性，降低海上风力发电等场景下的维护频次，提升电力系统例如风电系统的整体安全可靠性。</div>
+      <div class="description-paragraph" id="p0073" num="0068">各实施例中，如图2所示，所述缆芯200包括芯线300及充气发泡填充层400；并且，所述充气发泡填充层400被配置为预充有灭火气体，且在预设状态下释出所述灭火气体；作为示例，所述预设状态包括熔融状态、燃烧状态及破损状态等。作为示例，所述灭火气体包括不可燃且不助燃气体，所述灭火气体包括二氧化碳、氮气及稀有气体，稀有气体亦称惰性气体，包括氦气、氖气、氩气、氪气及氙气等。</div>
+      <div class="description-paragraph" id="p0074" num="0069">这样的设计，一方面缆芯200的芯线300之间设计了充气发泡填充层400，减轻了电缆100的重量，大幅度减轻了芯线300上所承受的电缆100整体重量，有利于提升电缆100的整体抗扭性能100。另一方面充气发泡填充层400预充的二氧化碳、氮气及氦气等不可燃且不助燃的灭火气体，在熔融、燃烧或破损等预设状态下及时释出，能快速充斥电缆100内部空间，阻断外部氧气与缆芯200内可燃材料的接触，从燃烧根源抑制火势蔓延，有效延缓乃至终止燃烧反应，大幅提升电缆100的阻燃可靠性；再一方面充气发泡填充层400填充于芯线300之间，形成柔性缓冲结构，电缆100受扭转、挤压等外力时，可分散芯线300间的相互作用力，避免芯线300及绝缘结构受损，配合股间压力缓冲中空管313进一步强化抗扭转特性；又一方面充气发泡结构大幅降低电缆100整体重量，减少可燃塑料用量，既降低运输安装难度，又减少燃烧隐患，同时惰性气体的化学稳定性可避免与电缆内部部件发生反应，保护芯线300及电缆导体310性能稳定，尤其适配海上风力发电等维护难度大的恶劣工况，提升使用安全性与使用寿命，减轻维护成本。</div>
+      <div class="description-paragraph" id="p0075" num="0070">在其中一些实施例中，结合图3，在所述电缆100的长度方向110上，所述芯线300与所述充气发泡填充层400整体具有圆形的横截面；或者，在其中一些实施例中，所述芯线300与所述充气发泡填充层400的外边缘位于一个圆上。作为示例，在所述长度方向110的横截面上，至少二所述芯线300呈中心对称分布，且至少二所述充气发泡填充层400呈中心对称分布，相邻两所述芯线300之间具有一所述充气发泡填充层400，相邻两所述充气发泡填充层400之间具有一所述芯线300。在其中一些实施例中，如图2所示，所述芯线300的数量为三根，所述充气发泡填充层400的数量为三条；且在所述电缆100的长度方向110上，三根所述芯线300呈中心对称设置，三条所述充气发泡填充层400呈中心对称设置。</div>
+      <div class="description-paragraph" id="p0076" num="0071">这样的设计，一方面芯线300与充气发泡填充层400整体呈圆形横截面或外边缘共圆，使缆芯200结构分布均匀，受力时压力能沿圆周方向均衡传递，避免局部应力集中，配合股间压力缓冲中空管313，进一步提升电缆100的抗扭转、抗挤压能力，保护芯线300及电缆导体310不受损；另一方面使得缆芯200形成圆形结构，让保护层500能紧密贴合缆芯200，减少内部空隙，降低外部水汽、杂质侵入风险，同时提升电缆100整体结构稳定性，避免使用中出现移位、变形；再一方面均匀的圆形结构优化了电缆100的弯曲性能，便于铺设安装，且使灭火气体释出时能均匀扩散，快速覆盖可燃区域，强化阻燃效果，适配海上风力发电等恶劣工况，提升使用可靠性，减少维护成本。</div>
+      <div class="description-paragraph" id="p0077" num="0072">在其中一些实施例中，如图5所示，所述充气发泡填充层400包括充气发泡填充壁410及预充气体发泡体420；在所述电缆100的长度方向110上，所述充气发泡填充壁410围设于所述预充气体发泡体420外。在其中一些实施例中，所述预充气体发泡体420预充有二氧化碳及/或氮气，泡孔直径为0.1毫米至1毫米，气体锁定量不小于8.0cm<sup>3</sup>/g。</div>
+      <div class="description-paragraph" id="p0078" num="0073">这样的设计，预充气体发泡体420作为闭孔结构配合股间压力缓冲中空管313作为弹性基体，结合预充有二氧化碳及/或氮气等阻燃气体，一方面实现高弹性回复、高效阻燃与优异缓冲吸能性能，解决了电缆100在扭转过程中，通过3个芯线300的相互挤压，实现缓冲吸能作用，极大提升抗扭性能；另一方面发泡填充内充斥一定压力的二氧化碳及/或氮气作为阻燃气体，在电缆燃烧时，填充中的二氧化碳及/或氮气释放，阻断和隔离外氧气和电缆100内部可燃材料的接触，阻止和延缓材料的燃烧，使得电缆相比传统电缆具有更高的阻燃特性；再一方面发泡填充设计，不仅降低了电缆的重量，而且减少了可燃橡胶或塑料在电缆中的体积占比使用，进一步提高了电缆100的阻燃特性。又一方面这样的创新技术手段，兼顾了电缆100内部组件具有更大的位移和更高的回弹性，芯线300与芯线300之间的压力、导线311与导线311之间的压力具有更大缓冲余地、电缆内部可燃物实现最大程度的降低、燃烧过程中不燃气体二氧化碳及/或氮气的不断释放，也阻止了外部氧气参与电缆内部材料的燃烧过程，从而尽可能地提升了电缆的抗扭特性和阻燃性能，实现电缆100具备更高性能的抗扭特性和高阻燃特性。</div>
+      <div class="description-paragraph" id="p0079" num="0074">各实施例中，如图2所示，所述芯线300包括电缆导体310及绝缘结构，在所述长度方向110上，所述绝缘结构包覆于所述电缆导体310外；在其中一些实施例中，所述绝缘结构包括顺序设置的导体屏蔽层320、绝缘层330、绝缘屏蔽层340及金属屏蔽层350，其中，所述导体屏蔽层320包覆于所述电缆导体310外；在其中一些实施例中，所述导体屏蔽层320与所述绝缘屏蔽层340为半导电橡胶料，所述半导电橡胶料采用乙丙橡胶为基材，并且采用导电炭黑作为导电载体；所述绝缘层330包括硬三元乙丙橡胶或者聚醚型聚氨酯；所述金属屏蔽层350包括金属编织带。</div>
+      <div class="description-paragraph" id="p0080" num="0075">这样的设计，一方面导体屏蔽层320、绝缘层330、绝缘屏蔽层340及金属屏蔽层350顺序包覆于电缆导体310外，形成多重防护结构，乙丙橡胶基材搭配导电炭黑的半导电橡胶料，让导体屏蔽层320与绝缘屏蔽层340能均匀电场、消除局部放电，避免电缆导体310及绝缘层330受损，保障芯线300导电稳定性；另一方面硬三元乙丙橡胶或聚醚型聚氨酯制成的绝缘层330，具备优异的绝缘性能与耐老化、耐高低温特性，可有效阻断电流泄漏，适配恶劣工况下的绝缘需求，延长芯线300使用寿命。再一方面金属编织带构成的金属屏蔽层350，既能屏蔽外部电磁干扰，避免电缆100信号传输受影响，又能增强芯线300的机械防护能力，配合缆芯200的充气发泡填充层400与电缆100的保护层500，进一步提升整体结构强度。多重结构协同作用，既强化了电缆100的电气性能与抗干扰能力，又保障了电缆100的使用安全性。</div>
+      <div class="description-paragraph" id="p0081" num="0076">各实施例中，如图3所示，所述电缆导体310包括导线311及股间压力缓冲中空管313，至少一所述股间压力缓冲中空管313位于相邻二所述导线311之间，所述股间压力缓冲中空管313被配置为在受挤压状态下发生弹性形变，及在外力消失状态下复原。在其中一些实施例中，所述导线311包括单股导体及至少二股导体形成的多股绞线，单股导体亦即一根导体，多股绞线亦即多根导体绞结在一起。在其中一些实施例中，所述导线311为单股导体，或者，所述导线311为至少二股导体形成的多股绞线。作为示例，图3所示实施例中，所述导线311为7根导体形成的多股绞线。</div>
+      <div class="description-paragraph" id="p0082" num="0077">这样的设计，通过设置电缆导体310的导线311例如绞线的股间压力缓冲中空管313亦即层间压力缓冲中空管，确保导线311例如绞层的股线与股线之间有一定的隔离缓冲。一方面在电缆扭转过程中，芯线300内部的导线311每层的股线和股线也会向同一方向扭转，在扭转到极限位置时，相邻的股线和股线之间的会产生相互挤压作用力，由于有股间压力缓冲中空管313提供一定的导电衬垫和缓冲，股间压力缓冲中空管313会有一定的压缩，不存在股线和股线之间的硬碰硬问题，最大程度减轻了相邻股线之间的压缩和相互机械的作用力，对电缆的扭转特性非常有利。另一方面由于股线之间的中空管可采用橡胶质的EVA等弹性形变材料，当电缆扭转到原始状态时，具有较好的弹性，股线间的中空管可以恢复原状，股线之间的内应力可以达到消除的目的。电缆继续扭转，扭转方向朝向相反的方向扭转，股线之间的作用力和前述到极限位置时状况一样，不会出现硬碰硬现象。因此在电缆扭转过程中避免了股线和股线之间的直接作用力，且有一定的弹性位移，最大程度降低了导体的疲劳受力状况，提升了电缆的抗扭转特性。</div>
+      <div class="description-paragraph" id="p0083" num="0078">在其中一些实施例中，在所述电缆100的长度方向110上，所述股间压力缓冲中空管313连续设置。或者，在所述电缆100的长度方向110上，所述股间压力缓冲中空管313间断设置；作为示例，对于间断设置的所述股间压力缓冲中空管313，所述股间压力缓冲中空管313的间断位置空置或者所述股间压力缓冲中空管313的间断位置处设有充气发泡填充体。作为示例，所述充气发泡填充体的材质与所述充气发泡填充层400相同。</div>
+      <div class="description-paragraph" id="p0084" num="0079">这样的设计，一方面股间压力缓冲中空管313在电缆100长度方向110上连续设置时，能为电缆导体310内部提供全程、均匀的隔离缓冲，电缆100扭转或受挤压时，可全程分散导线311间的作用力，避免局部受力集中导致导线311损伤，持续保障芯线300完整性；另一方面间断设置的方式可灵活适配不同工况需求，间断位置空置能进一步减轻电缆100重量，而填充与充气发泡填充层400材质相同的充气发泡填充体，不仅可延续缓冲防护效果，而且兼顾了减重效果与阻燃特性。再一方面，上述两种设置方式均能配合缆芯200的充气发泡填充层400，双重强化电缆100的抗扭转、抗挤压能力，且不影响灭火气体释出效果，既保障了电缆导体310的导电稳定性，又提升了整体结构适配性，使得电缆100在恶劣工况下更具可靠性，从而有效地减少了维护成本与频次。</div>
+      <div class="description-paragraph" id="p0085" num="0080">所述股间压力缓冲中空管313的粗细与所述导线311的粗细可以相同亦可相异，在其中一些实施例中，所述股间压力缓冲中空管313的外径是所述导线311的外径的90%至110%；作为示例，所述股间压力缓冲中空管313为塑料管或者半导体管，其中，所述半导体管为具有导电能力且所述半导体管的导电能力弱于所述导线311的导电能力。</div>
+      <div class="description-paragraph" id="p0086" num="0081">这样的设计，一方面股间压力缓冲中空管313能与导线311形成适配的排布结构，确保电缆导体310内部受力均衡，挤压时弹性形变更均匀，缓冲吸能效果更稳定，有效减轻导线311间的相互作用力；另一方面塑料管或半导体管的材质选择灵活适配不同需求，半导体管兼具弱导电能力且不影响导线311主导电功能，既保障导电稳定性，又维持缓冲作用。再一方面两种粗细适配方式与两类管材搭配，能配合缆芯200的充气发泡填充层400，进一步强化电缆100的抗扭转特性，同时不额外增加结构负担。</div>
+      <div class="description-paragraph" id="p0087" num="0082">其中一些实施例中，如图3所示，至少二所述股间压力缓冲中空管313排列为中空管串，且所述电缆导体310包括至少二所述中空管串，在所述长度方向110的横截面上，各所述中空管串呈中心对称设置；作为示例，在所述长度方向110的横截面上，所述中空管串中的各所述股间压力缓冲中空管313的轴心位于同一直线上。作为示例，图3所示实施例中，所述电缆导体310包括三所述中空管串，在所述长度方向110的横截面上，相邻二所述中空管串形成120度的夹角。作为示例，在导线311例如导体绞线的每层股线上，按照一定角度对称设置所述股间压力缓冲中空管313，每个电缆导体310设置的所述中空管串的数量为3个，相邻两所述中空管串基于电缆导体310中心的夹角角度为120度。作为示例，所述芯线300对称设置3个中空管串，每个中空管串设有至少二个例如三个所述股间压力缓冲中空管313，每个中空管串中的所述股间压力缓冲中空管313可以上下紧紧相邻，也可以不相邻；不同芯线300中的所述股间压力缓冲中空管313可以上下紧紧相邻，也可以不相邻。</div>
+      <div class="description-paragraph" id="p0088" num="0083">这样的设计，一方面至少二所述股间压力缓冲中空管313排列为中空管串，且电缆导体310的至少二所述中空管串在长度方向110的横截面上呈中心对称设置，使电缆导体310内部缓冲结构分布均衡，受力时能从多个对称方向同步分散导线311间的挤压作用力，避免局部应力集中，配合股间压力缓冲中空管313的弹性形变特性，大幅提升电缆100的抗扭转、抗挤压能力，有效保护导线311及芯线300完整性；另一方面三中空管串呈120度夹角对称分布的设计，进一步优化了受力传递路径，电缆100扭转时各中空管串协同形变吸能，缓冲效果更稳定高效。再一方面导线311每层股线上按角度对称设置股间压力缓冲中空管313，让缓冲防护覆盖电缆导体310全结构，配合缆芯200的充气发泡填充层400，双重强化抗扭转特性。同时，对称结构保障了电缆导体310导电性能均匀，避免因结构偏移影响传输稳定性，有效地降低了导线311的损伤风险与减少了导线311的维护频次，整体提升了电缆100的安全可靠性与使用寿命。</div>
+      <div class="description-paragraph" id="p0089" num="0084">为了提升所述股间压力缓冲中空管313的抗扭转性能，作为示例，如图4所示，所述股间压力缓冲中空管313包括中空管壁314及支撑所述中空管壁314的力缓冲中空管隔断部316，且所述力缓冲中空管隔断部316于所述中空管壁314形成相互间隔的至少二个中空管气仓315。这样的设计，一方面股间压力缓冲中空管313的中空管壁314搭配力缓冲中空管隔断部316，形成相互间隔的至少二个中空管气仓315，让结构强度与弹性形变能力同步提升，电缆100扭转时，气仓可分散受力并协同吸能，避免中空管局部过度形变或破损，显著增强抗扭转耐久性。另一方面多气仓结构使缓冲吸能更均衡，能更高效减轻导线311间的相互挤压，配合缆芯200的充气发泡填充层400，双重强化电缆100抗扭转特性。再一方面分隔式气仓设计保障了股间压力缓冲中空管313的结构稳定性，即便单一气仓受损，其余气仓仍可维持缓冲功能，从而有效地提升了电缆导体310的运行可靠性。</div>
+      <div class="description-paragraph" id="p0090" num="0085">为了提升芯线300及其电缆导体310的抗张强度，在其中一些实施例中，如图3所示，所述电缆导体310还包括纤维绳312，在所述长度方向110的横截面上，所述纤维绳312位于所述电缆导体310的中心。在其中一些实施例中，在所述横截面上，所述股间压力缓冲中空管313相对于所述纤维绳312呈中心对称设置。作为示例，所述纤维绳312为超高分子量聚乙烯纤维即Ultra-High-Molecular-Weight Polyethylene，简称UHMWPE，超高分子量聚乙烯纤维由分子量在100万至500万之间的超高分子量聚乙烯制成，具有耐磨、抗冲击与韧性强等优点。这样的设计，一方面电缆导体310中心增加超高分子量聚乙烯纤维作为纤维绳312，大幅度提高了电缆100及其电缆导体310的整体抗张强度，且纤维绳312柔软弯曲性能好，对电缆100的弯曲性能和扭转性能提升起到了较大帮助。另一方面位于电缆导体310中心的纤维绳312，采用分子量100万至500万的超高分子量聚乙烯UHMWPE制成，其优异的耐磨、抗冲击及强韧性特性，大幅提升芯线300与电缆导体310的抗张强度，有效抵御拉伸外力对电缆100的破坏。再一方面股间压力缓冲中空管313相对于纤维绳312呈中心对称设置，使电缆导体310内部受力均衡，配合中空管的缓冲形变能力，进一步优化抗扭转、抗挤压效果。又一方面纤维绳312与股间压力缓冲中空管313协同作用，既强化了电缆导体310的结构稳定性，又保障了导电性能不受影响，适配各种恶劣工况，减少外力导致的故障风险，降低维护成本，提升电缆100的整体使用寿命与安全可靠性。</div>
+      <div class="description-paragraph" id="p0091" num="0086">在其中一些具体应用的实施例中，所述电缆100亦可称为高抗扭高阻燃风力发电抗扭转电缆，用以提高电缆导体的抗扭转特性和电缆整体的阻燃特性。在其中一些实施例中，所述电缆100包括3个动力绝缘线芯、3组充气发泡填充物、以及包覆在缆芯200表面的保护层500，保护层500包括包带层510及外护套层；其中动力绝缘线芯作为芯线300，充气发泡填充物作为充气发泡填充层400，外护套层亦即所述护套层520。</div>
+      <div class="description-paragraph" id="p0092" num="0087">作为示例，所述动力绝缘线芯包括电缆导体310及包覆在电缆导体310外的导体屏蔽层320、绝缘层330、绝缘屏蔽层340、金属屏蔽层350。电缆导体310包括中心位置的纤维绳312、外围的若干层铜股线、每层绞线层股线间的股间压力缓冲中空管313；其中，铜股线作为所述导线311，纤维绳312为中心有机纤维绳。</div>
+      <div class="description-paragraph" id="p0093" num="0088">作为示例，所述中心有机纤维绳采用超高分子量聚乙烯纤维制得，有利于大幅度提升电缆导体310的整体强度。作为示例，外围的若干层铜股线是采用多股铜丝束合在一起的股线亦即铜股线，股线的节径比一般控制在12倍至20倍之间。作为示例，每层绞线层股线间的股间压力缓冲中空管313，为圆形的塑料中空管，中空管的外径和铜股线基本直径一致，外径控制在2.0mm至4.0mm，压力缓冲中空管的壁厚控制在0.5mm至1.0mm。股间压力缓冲中空管313内部可以是整段电缆长度上相通的，亦即一根完整的管体；也可以是相互隔断的，亦即股间压力缓冲中空管313内有一段一段间隔开的空气段，相邻的空气段之间设计一段力缓冲中空管隔断部316，空气段的长度设置为5mm至200mm。这样的设计，通过芯线300之间或旁边设置有充气发泡填充层400，导线311之间或旁边设置有弹性的半导电的股间压力缓冲中空管313，解决了在电缆100扭转过程中，导线311和导线311之间产生直接的机械压力和应力，对扭转过程中防止导线311断裂起到了决定性作用。</div>
+      <div class="description-paragraph" id="p0094" num="0089">作为示例，所述股间压力缓冲中空管313采用邵氏硬度为78A至95A的半导电EVA材料制成，按照ISO868:2003，材料邵氏硬度为D60±2，兼具结构支撑性与挤压形变能力；压缩性能为：在20%压缩形变下应力≤8MPa，压缩回复率≥95%。按照GB/T 1041-2008，压缩性能的试验条件为：压缩时间30s，释放后10s内恢复；按照ISO 527-1:2019，弹性回复为100%拉伸形变后弹性回复率≥94%，以保障反复挤压后的形状稳定性；按照ASTM D1044-2016，在10N载荷下的耐磨性能为：磨耗量≤0.08cm³/1.61km，以适配导线311例如铜丝长期接触摩擦；耐腐蚀性为：在120℃环境下浸泡1000h，与铜丝接触后无氧化变色、无溶出物。这样的设计，通过在电缆导体310的导线311例如股线间设置股间压力缓冲中空管313，增加了缓冲距离，导线311上承受的扭曲力和变形大部分传导给了缓冲中空管，整体上大大消除了导线311和导线311的压力和扭曲力，大幅度增加了芯线300及其电缆导体310的抗扭转特性。</div>
+      <div class="description-paragraph" id="p0095" num="0090">作为示例，导体屏蔽层320与绝缘屏蔽层340为橡皮屏蔽材料，以乙丙橡胶为基材，以特种导电炭黑作为导电载体，制得半导电橡胶料。作为示例，所述半导电橡胶料以重量份计，包括：三元乙丙橡胶100份，交联剂2份至4份，增塑剂16份至20份，抗老化剂2份，导电炭黑20份至30份，分散助剂3份，石墨粉6份至10份。经特定工艺炼制成橡胶作为所述橡皮屏蔽材料，所得橡胶的20℃体积电阻率≤100Ω•m，90℃体积电阻率≤500Ω•m，邵氏A硬度≤80。其他实施例中，所述半导电橡胶料以重量份计，包括：三元乙丙橡胶100份，交联剂2份至4份，增塑剂12份至25份，抗老化剂2份，导电炭黑25份至35份，分散助剂4份，石墨粉5份至8份。同样经特定工艺炼制成橡胶作为所述橡皮屏蔽材料，所得橡胶的20℃体积电阻率≤100Ω•m，90℃体积电阻率≤500Ω•m，邵氏A硬度≤70。这样的设计，使得导体屏蔽层320与绝缘屏蔽层340具有良好的工艺性能和极好的绝缘屏蔽性能，且在高温下的导电性能保持稳定，能延长电缆100的使用寿命。</div>
+      <div class="description-paragraph" id="p0096" num="0091">作为示例，所述绝缘层330采用硬三元乙丙橡胶即Hard Grade EthylenePropylene Rubber，简称HEPR，所述绝缘层330具有如下特征：热氧老化性能在135℃达到168h，拉伸强度保留率≥80%，断裂伸长率保留率≥75%，耐电晕老化性能达到电晕老化1000h后介电强度保留率≥85%，耐湿热老化性能为70℃、95%RH、1000h，拉伸强度保留率≥85%，体积电阻率≥1×10<sup>13</sup>Ω•m。绝缘厚度根据电压等级不同而设计，作为示例，所述绝缘层330的厚度为3.4mm至10.5mm。</div>
+      <div class="description-paragraph" id="p0097" num="0092">作为示例，所述金属屏蔽层350为编织在绝缘屏蔽层340外的一层金属编织层。作为示例，金属丝采用直径为0.15mm至0.30mm的编织软铜丝，编织层锭子数为24锭至32锭，每锭的无氧铜铜丝股数为6股至12股。</div>
+      <div class="description-paragraph" id="p0098" num="0093">作为示例，所述缆芯200包括三根芯线300及三个充气发泡填充层400。作为示例，采用动力绝缘线芯作为芯线300，采用充气发泡填充作为所述充气发泡填充层400；亦即所述缆芯200采用3个动力绝缘线芯和3组充气发泡填充组成，例如采用3个动力线绝缘线芯、3组半导电充气发泡填充，按照一定的方向和节径比成缆而成，为了扎紧芯线300及充气发泡填充层400，缆芯200外绕包1层至2层的纤维布带作为包带层510。半导电充气发泡填充的外形类似三角形，通过成缆，3组半导电充气发泡填充能和3个动力绝缘线芯正好组成规则的圆形。这样的设计，在电缆100扭转过程中，芯线300和芯线300的相对位移和挤压力传导给了具有弹性的充气发泡填充层400，也是最大程度提高绝缘线芯的耐挤压力，防止扭转过程中的绝缘破损，因此提高了电缆100的电气绝缘性能，电缆100的抗扭性能也得以大幅度提高。</div>
+      <div class="description-paragraph" id="p0099" num="0094">作为示例，充气发泡填充壁410为厚度为0.5mm至1mm的均匀塑料层，塑料层内部为充气发泡状态的预充气体发泡体420，且充气发泡填充层400具有较好的弹性。发泡填充以乙烯-醋酸乙烯酯共聚物即EVA为基体，通过超临界流体发泡技术构建闭孔发泡结构。作为示例，充气发泡填充壁410的厚度亦即发泡填充外围厚度精准控制为0.5mm且公差≤±0.03mm的均匀的EVA材料，发泡结构的闭孔率≥98%，发泡率85%至90%，对应发泡度亦即发泡倍率为6.67倍至10倍；其中发泡度定义为发泡后制品体积与发泡前EVA基体材料体积的比值，泡孔呈均匀球形分布，发泡空腔内稳定锁闭CO<sub>2</sub>或N<sub>2</sub>等不燃气体，泡孔直径为0.1mm至1mm；气体锁定量≥8.0cm³/g，常温常压下存放12个月的气体保留率≥95%；该发泡度参数可平衡弹性回复与结构稳定性，确保制品在20%压缩形变下兼具低应力缓冲特性与高回复率。这样的设计，充气发泡填充中冲入一定压力的CO<sub>2</sub>及或N<sub>2</sub>气体，由于CO<sub>2</sub>与N<sub>2</sub>气体无燃烧特性，在电缆100燃烧过程中，随着CO<sub>2</sub>与N<sub>2</sub>气体不断释放，也阻止了外部氧气进入电缆100内部，阻止和延缓了内部可燃物的燃烧。对于橡胶或塑料体积占比较高的电缆100来说，显著提高了所述电缆100的阻燃和不燃特性，相比传统电缆，电缆100的阻燃性能得到大幅度提高，能实现高阻燃特性。</div>
+      <div class="description-paragraph" id="p0100" num="0095">作为示例，所述保护层500包括包带层510及护套层520。作为示例，所述包带层510是包覆在缆芯200外的一层、两层或几层的包带，以重叠方式扎紧，材料可以选用厚度为0.1mm至0.3mm的无纺布或玻璃纤维带等，带材的重叠率控制在10%至30%。作为示例，所述护套层520亦称外护套，是挤出在缆芯外包带层外的一层橡皮或塑料挤出层，挤出厚度为2.0mm至7.0mm。作为示例，所述护套层520采用橡胶材质或弹性体材质。作为示例，所述橡胶材质采用氯化聚乙烯材料，所述弹性体材料采用聚醚型的聚氨酯材料。所述聚醚型聚氨酯材料通过聚醚型多元醇与异氰酸酯反应而得到的，由于聚醚元醇分子结构中，醚键内聚能低，并易旋转，因此其与异氰酸酯反应得到的聚醚型聚氨酯材料具备抗扭性质。作为示例，所述护套层520的材料为耐低温、阻燃的氯化聚乙烯或聚氨酯弹性体。</div>
+      <div class="description-paragraph" id="p0101" num="0096">在其中一些具体应用的实施例中，如图2所示，所述缆芯200包括3组芯线300、芯线300间的3组充气发泡填充层400、包覆在缆芯200上的包带层510及护套层520。其中，芯线300由内而外包括电缆导体310、导体屏蔽层320、绝缘层330、绝缘屏蔽层340及金属屏蔽层350。作为示例，电缆导体310包括纤维绳312、纤维绳312外围的若干层导线311、每层导线311的股间压力缓冲中空管313，且按照一定的绞线方向、绞线节径比进行绞合。作为示例，所述电缆100或其缆芯200采用3根芯线300和3组充气发泡填充层400均匀分布排列方式，成缆节径比采用了16至25倍的设计，以实现电缆100整体结构稳定。</div>
+      <div class="description-paragraph" id="p0102" num="0097">为了实现高强度和抗扭的目的，作为示例，所述纤维绳312为纤维支数为500D至2000D的多束纤维组成的超高分子量聚乙烯纤维，UHMWPE纤维的比强度是优质钢的15倍，比模量仅次于特种碳纤维，拉伸强度可达3.6GPa以上。它的抗冲击和耐磨性也非常出色，能量吸收能力优于芳纶，耐磨性是HDPE的4倍，而密度仅0.97g/cm<sup>3</sup>，以使电缆导体310的整体强度得以提升。</div>
+      <div class="description-paragraph" id="p0103" num="0098">为了提高电缆导体310即绞线中的导线311即股线之间抗挤压能力，以降低导体的疲劳受力，及减少导线311断裂现象，作为示例，所述的股间压力缓冲中空管313设置在电缆导体310的导线31111之间，在电缆100扭转过程中，减少电缆100导线311与导线311之间的相互摩擦、相互挤压作用力，实现吸能和缓冲作用。在导体电缆导体310的每层导线311上，按照一定角度对称设置股间压力缓冲中空管313，每个电缆导体310层设置的股间压力缓冲中空管313所排列形成中空管串的数量为3个，相邻的中空管串之间的夹角亦即和导体中心的夹角角度为120°。</div>
+      <div class="description-paragraph" id="p0104" num="0099">作为示例，股间压力缓冲中空管313包括中空管壁314、中空管气仓315、力缓冲中空管隔断部316。在电缆100的长度方向110上，可以具有n个中空管气仓315和n个力缓冲中空管隔断部316。其他实施例中也可以是一个中空管壁314和一个中空管气仓315，也就是整个电缆100长度上，股间压力缓冲中空管313完全是个没有隔断中空管，不设置任何中间的力缓冲中空管隔断部316。作为示例，股间压力缓冲中空管313的外径控制在2.0mm至4.0mm，壁厚控制在0.5mm至1.0mm。采用空气段方案时，根据股间压力缓冲中空管313外径不同，空气段的长度设置为5mm至200mm。</div>
+      <div class="description-paragraph" id="p0105" num="0100">在其中一些实施例中，一种电缆制备方法，其用于制备任一实施例所述电缆100；如图6所示，所述电缆制备方法包括步骤：导体材料拉丝；拉丝后的导体材料进行束线，得到导线；以挤出方式形成股间压力缓冲中空管；股间压力缓冲中空管与导线共同进行绞线，得到电缆导体；导体屏蔽层、绝缘层与绝缘屏蔽层配合电缆导体进行共挤，得到芯线的半成品；金属屏蔽层包覆于半成品外，得到芯线；芯线与充气发泡填充层进行共挤，得到缆芯；保护层包覆于缆芯外，得到电缆。芯线与充气发泡填充层进行共挤之前，所述电缆制备方法还包括步骤：提供充气发泡填充层。可以理解的是，由于所述电缆制备方法用于制备任一实施例所述电缆100，因此所述电缆制备方法亦具有所述电缆100的有益技术效果，在此不作赘述。在其中一些实施例中，一种电缆制备方法如图7所示，其包括步骤：拉丝、束线、中空管挤出、绞线、三层共挤、金属屏蔽、充气填充挤出、成缆、护套。</div>
+      <div class="description-paragraph" id="p0106" num="0101">为提高电缆100整体的抗扭转特性和高阻燃特性，作为示例，充气发泡填充层400的形状为扇形或类似于扇形。作为示例，在3个芯线300之间设置3组扇形的充气发泡填充层400。充气发泡填充层400包括充气发泡填充壁410和预充气体发泡体420，充气发泡填充壁410围绕在预充气体发泡体420外围设置，并组成一个整体结构。其中，充气发泡填充层400或其预充气体发泡体420内部可以充一定压力的二氧化碳或者氮气。</div>
+      <div class="description-paragraph" id="p0107" num="0102">以中高压电力电缆为例，作为示例，所述电缆制备方法用于制备FDEH-26/35kV-3×95的电缆；其中，FDEH对应铜芯+交联聚乙烯绝缘+分相屏蔽+耐候型外护套的中高压电缆结构；26/35kV对应电缆长期工作的相电压≤26kV，线电压≤35kV；3×95对应三芯电缆且单芯标称截面积为95mm<sup>2</sup>。所述电缆制备方法包括以下步骤。</div>
+      <div class="description-paragraph" id="p0108" num="0103">拉丝：铜导体采用牌号为T1的铜杆为原料，采用连续退火大拉机拉丝，采用连拉连退方式拉制单丝到TR-2.9mm，再由中拉机继续拉制到TR-1.1mm，细拉机拉丝到TY-0.49mm。其中，TR-2.9mm对应纯铜软态、直径为2.90mm，TY-0.49mm对应纯铜硬态、直径为0.49mm。</div>
+      <div class="description-paragraph" id="p0109" num="0104">退火：采用40头退火机进行退火，退火温度1区到3区分别控制在：550±5℃、550±5℃、540±5℃，烘箱温度控制在180±10℃，退火的线速度控制在80±5m/min。</div>
+      <div class="description-paragraph" id="p0110" num="0105">束线：采用650B束线机进行束线，导线设计采用了38根直径为0.5mm纯铜丝，束线方向为右向，束线节距控制在90mm至120mm。</div>
+      <div class="description-paragraph" id="p0111" num="0106">股间压力缓冲中空管313的制备：将干燥后的原料通过输送装置送入单螺杆挤出机，设定各段温度参数：进料段110℃至120℃，压缩段130℃至140℃，均化段145℃至155℃，机头温度150℃至160℃；螺杆转速控制在30r/min至50r/min，进料速度5kg/h至8kg/h，确保原料充分熔融塑化，熔体压力稳定在15MPa至20MPa。熔融物料经环形机头挤出，形成初步中空管坯，挤出过程中通过机头预留气道通入压力为0.2MPa至0.3MPa的压缩空气，支撑管坯保持中空结构，防止塌陷。</div>
+      <div class="description-paragraph" id="p0112" num="0107">电缆导体310的制备：电缆导体310结构采用纤维绳312，电缆导体310最内层为3股导线311例如铜线和3根股间压力缓冲中空管313，最外层为9股铜线和3根股间压力缓冲中空管313。绞向方式是电缆导体310内层和最外层的绞向全部为左向，电缆导体310的节距分别控制在：190mm至230mm、260mm至320mm。</div>
+      <div class="description-paragraph" id="p0113" num="0108">绝缘：采用连硫生产线Ф60+Ф150+Ф90，实现导体屏蔽层320、绝缘层330与绝缘屏蔽层340一次共挤技术，其中Ф60设计采用1层40目滤网、Ф150采用3层滤网分别为40+80+40、Ф90采用1层40目滤网；挤出后采用高压饱和蒸汽连续硫化，硫化管道蒸汽压力采用1.5MPa至1.6MPa。导体屏蔽层320、绝缘层330、绝缘屏蔽层340的标称厚度分别设计为0.8mm、10.5mm、1.0mm。挤出的模具选取原则：模芯孔径=缆芯最大外径＋0.1mm至0.5mm；模套内孔直径=缆芯平均外径+护套标称厚度×2－0.5mm至2.0mm。加0.1mm至0.5mm与减0.5mm至2.0mm，用于在保证缆芯顺利通过的基础上，实现挤包层厚度均匀、贴合紧密，同时规避生产中的卡阻、刮伤、挤包缺陷等问题。</div>
+      <div class="description-paragraph" id="p0114" num="0109">充气发泡填充层400的制备：复合挤出成型：将干燥后的内外层原料分别送入共挤机双螺杆料筒，设定各段温度：进料段115℃至120℃，压缩段132℃至140℃，均化段155℃至165℃，复合机头温度152℃至162℃；主螺杆转速30r/min至50r/min，外层料进料速度8kg/h至10kg/h，内层料进料速度6kg/h至8kg/h，确保内外层熔体塑化均匀。内层熔体在均化段通过超临界气体注入装置注入氮气，注入压力2MPa至4MPa，熔体与气体充分混合后，与外层熔体在扇形机头内复合，形成外密内发的扇形坯料或近似扇形坯料，挤出过程中保持机头压力稳定在16MPa至22MPa。最后经过整形等工序，形成需求外形尺寸的充气发泡填充层400。</div>
+      <div class="description-paragraph" id="p0115" num="0110">成缆：采用3+3方式，通过成缆机一次成缆，3组充气发泡填充层400放置在3根芯线300间隙，120度均匀分布，成缆方向为右向，成缆节距控制在950mm至1200mm。成缆外采用2层无纺布绕包，绕包带材宽度70mm，重叠率控制在15%至25%。至此得到覆有包带层510的缆芯200。</div>
+      <div class="description-paragraph" id="p0116" num="0111">护套层520的制备：在Ф150挤橡机上挤出黑色氯化聚乙烯橡胶，橡胶标称厚度设计为6.4mm，硫化管道蒸汽压力采用1.6MPa至1.7MPa，为了满足护套硫化充分，挤出速度控制在1.5m/min至3.0m/min。至此得到电缆100。</div>
+      <div class="description-paragraph" id="p0117" num="0112">需要说明的是，本申请的其它实施例还包括，上述各实施例中的技术特征相互组合所形成的、能够实施的电缆及电缆制备方法。</div>
+      <div class="description-paragraph" id="p0118" num="0113">以上所述实施例的各技术特征可以进行任意的组合，为使描述简洁，未对上述实施例中的各个技术特征所有可能的组合都进行描述，然而，只要这些技术特征的组合不存在矛盾，都应当认为是本说明书记载的范围。</div>
+      <div class="description-paragraph" id="p0119" num="0114">以上所述实施例仅表达了本申请的几种实施方式，其描述较为具体和详细，但并不能因此而理解为对申请专利范围的限制。应当指出的是，对于本领域的普通技术人员来说，在不脱离本申请构思的前提下，还可以做出若干变形和改进，这些都属于本申请的保护范围。因此，本申请的专利保护范围应以所附权利要求为准。</div>
+    </mode-for-invention>
+  </div>
+  </div>
+  </section>
+
+  <section itemprop="claims" itemscope>
+    <h2>Claims (<span itemprop="count">12</span>)</h2>
+    
+    <div itemprop="content" html><div class="claims" lang="ZH" load-source="patent-office" mxw-id="PCLM528857024">
+    <div class="claim"> <div class="claim" id="zh-cl0001" num="0001">
+      <div class="claim-text">1.一种电缆（100），其特征在于，包括缆芯（200）及保护层（500）；</div>
+      <div class="claim-text">在所述电缆（100）的长度方向（110）上，所述保护层（500）包覆于所述缆芯（200）外；</div>
+      <div class="claim-text">所述缆芯（200）包括芯线（300）及充气发泡填充层（400），所述充气发泡填充层（400）被配置为预充有灭火气体，且在预设状态下释出所述灭火气体；其中，所述预设状态为破损状态；</div>
+      <div class="claim-text">所述芯线（300）包括电缆导体（310）及绝缘结构，在所述长度方向（110）上，所述绝缘结构包覆于所述电缆导体（310）外；</div>
+      <div class="claim-text">所述电缆导体（310）包括导线（311）及股间压力缓冲中空管（313），至少一所述股间压力缓冲中空管（313）位于相邻二所述导线（311）之间，所述股间压力缓冲中空管（313）被配置为在受挤压状态下发生弹性形变，及在外力消失状态下复原；</div>
+      <div class="claim-text">其中，所述电缆导体（310）还包括纤维绳（312），在所述长度方向（110）的横截面上，所述纤维绳（312）位于所述电缆导体（310）的中心，在所述横截面上，所述股间压力缓冲中空管（313）相对于所述纤维绳（312）呈中心对称设置；并且，在所述电缆（100）的长度方向（110）上，所述股间压力缓冲中空管（313）间断设置，所述股间压力缓冲中空管（313）的间断位置处设有充气发泡填充体；</div>
+      <div class="claim-text">所述股间压力缓冲中空管（313）包括中空管壁（314）及支撑所述中空管壁（314）的力缓冲中空管隔断部（316），且所述力缓冲中空管隔断部（316）于所述中空管壁（314）形成相互间隔的至少二个中空管气仓（315）。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0002" num="0002">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </div>
+      <div class="claim-text">2.根据权利要求1所述电缆（100），其特征在于，在所述电缆（100）的长度方向（110）上，所述芯线（300）与所述充气发泡填充层（400）整体具有圆形的横截面；或者，所述芯线（300）与所述充气发泡填充层（400）的外边缘位于一个圆上。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0003" num="0003">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </div>
+      <div class="claim-text">3.根据权利要求1所述电缆（100），其特征在于，所述充气发泡填充层（400）包括充气发泡填充壁（410）及预充气体发泡体（420）；</div>
+      <div class="claim-text">在所述电缆（100）的长度方向（110）上，所述充气发泡填充壁（410）围设于所述预充气体发泡体（420）外。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0004" num="0004">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0003"> </claim-ref>
+      </div>
+      <div class="claim-text">4.根据权利要求3所述电缆（100），其特征在于，所述预充气体发泡体（420）预充有二氧化碳及氮气，泡孔直径为0.1毫米至1毫米，气体锁定量不小于8.0cm<sup>3</sup>/g。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0005" num="0005">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0003"> </claim-ref>
+      </div>
+      <div class="claim-text">5.根据权利要求3所述电缆（100），其特征在于，所述预充气体发泡体（420）预充有二氧化碳或氮气，泡孔直径为0.1毫米至1毫米，气体锁定量不小于8.0cm<sup>3</sup>/g。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0006" num="0006">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </div>
+      <div class="claim-text">6.根据权利要求1所述电缆（100），其特征在于，所述股间压力缓冲中空管（313）的外径是所述导线（311）的外径的90%至110%。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0007" num="0007">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </div>
+      <div class="claim-text">7.根据权利要求1所述电缆（100），其特征在于，至少二所述股间压力缓冲中空管（313）排列为中空管串，且所述电缆导体（310）包括至少二所述中空管串，在所述长度方向（110）的横截面上，各所述中空管串呈中心对称设置。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0008" num="0008">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </div>
+      <div class="claim-text">8.根据权利要求1所述电缆（100），其特征在于，所述导线（311）包括单股导体及至少二股导体形成的多股绞线。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0009" num="0009">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </div>
+      <div class="claim-text">9.根据权利要求1所述电缆（100），其特征在于，所述芯线（300）的数量为三根，所述充气发泡填充层（400）的数量为三条；且在所述电缆（100）的长度方向（110）上，三根所述芯线（300）呈中心对称设置，三条所述充气发泡填充层（400）呈中心对称设置。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0010" num="0010">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </div>
+      <div class="claim-text">10.根据权利要求1所述电缆（100），其特征在于，所述保护层（500）包括顺序设置的包带层（510）及护套层（520），其中，所述包带层（510）包覆于所述缆芯（200）外。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0011" num="0011">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+        <claim-ref idref="zh-cl0002"> </claim-ref>
+        <claim-ref idref="zh-cl0003"> </claim-ref>
+        <claim-ref idref="zh-cl0004"> </claim-ref>
+        <claim-ref idref="zh-cl0005"> </claim-ref>
+        <claim-ref idref="zh-cl0006"> </claim-ref>
+        <claim-ref idref="zh-cl0007"> </claim-ref>
+        <claim-ref idref="zh-cl0008"> </claim-ref>
+        <claim-ref idref="zh-cl0009"> </claim-ref>
+        <claim-ref idref="zh-cl0010"> </claim-ref>
+      </div>
+      <div class="claim-text">11.根据权利要求1至10中任一项所述电缆（100），其特征在于，所述绝缘结构包括顺序设置的导体屏蔽层（320）、绝缘层（330）、绝缘屏蔽层（340）及金属屏蔽层（350），其中，所述导体屏蔽层（320）包覆于所述电缆导体（310）外；</div>
+      <div class="claim-text">所述导体屏蔽层（320）与所述绝缘屏蔽层（340）为半导电橡胶料，所述半导电橡胶料采用乙丙橡胶为基材，并且采用导电炭黑作为导电载体；</div>
+      <div class="claim-text">所述绝缘层（330）包括硬三元乙丙橡胶或者聚醚型聚氨酯；</div>
+      <div class="claim-text">所述金属屏蔽层（350）包括金属编织带。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0012" num="0012">
+      <div class="claim-text">12.一种电缆制备方法，其特征在于，用于制备如权利要求1至11中任一项所述电缆（100）；所述电缆制备方法包括步骤：</div>
+      <div class="claim-text">导体材料拉丝；</div>
+      <div class="claim-text">拉丝后的导体材料进行束线，得到导线（311）；</div>
+      <div class="claim-text">以挤出方式形成股间压力缓冲中空管（313）；</div>
+      <div class="claim-text">股间压力缓冲中空管（313）与导线（311）共同进行绞线，得到电缆导体（310）；</div>
+      <div class="claim-text">导体屏蔽层（320）、绝缘层（330）与绝缘屏蔽层（340）配合电缆导体（310）进行共挤，得到芯线（300）的半成品；</div>
+      <div class="claim-text">金属屏蔽层（350）包覆于半成品外，得到芯线（300）；</div>
+      <div class="claim-text">芯线（300）与充气发泡填充层（400）进行共挤，得到缆芯（200）；</div>
+      <div class="claim-text">保护层（500）包覆于缆芯（200）外，得到电缆（100）。</div>
+    </div>
+  </div> </div>
+  </div>
+  </section>
+
+  <section itemprop="application" itemscope>
+
+    <section itemprop="metadata" itemscope>
+      <span itemprop="applicationNumber">CN202610238504.XA</span>
+      <span itemprop="priorityDate">2026-02-28</span>
+      <span itemprop="filingDate">2026-02-28</span>
+      <span itemprop="title">电缆及电缆制备方法 
+       </span>
+      <span itemprop="ifiStatus">Active</span>
+      
+      <a href="/patent/CN121748047B/zh">
+        <span itemprop="representativePublication">CN121748047B</span>
+        (<span itemprop="primaryLanguage">zh</span>)
+      </a>
+    </section>
+
+    <h2>Priority Applications (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Application Number</th>
+          <th>Priority Date</th>
+          <th>Filing Date</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="priorityApps" itemscope repeat>
+          <td>
+            <span itemprop="applicationNumber">CN202610238504.XA</span>
+            
+            <a href="/patent/CN121748047B/zh">
+              <span itemprop="representativePublication">CN121748047B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="priorityDate">2026-02-28</td>
+          <td itemprop="filingDate">2026-02-28</td>
+          <td itemprop="title">电缆及电缆制备方法 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Applications Claiming Priority (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Application Number</th>
+          <th>Priority Date</th>
+          <th>Filing Date</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="appsClaimingPriority" itemscope repeat>
+          <td>
+            <span itemprop="applicationNumber">CN202610238504.XA</span>
+            <a href="/patent/CN121748047B/zh">
+              <span itemprop="representativePublication">CN121748047B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="priorityDate">2026-02-28</td>
+          <td itemprop="filingDate">2026-02-28</td>
+          <td itemprop="title">电缆及电缆制备方法 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+
+    
+
+    <h2>Publications (2)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Publication Number</th>
+          <th>Publication Date</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="pubs" itemscope repeat>
+          <td>
+            <span itemprop="publicationNumber">CN121748047A</span>
+            
+            <a href="/patent/CN121748047A/zh">
+              CN121748047A
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="publicationDate">2026-03-27</td>
+        </tr>
+        <tr itemprop="pubs" itemscope repeat>
+          <td>
+            <span itemprop="publicationNumber">CN121748047B</span>
+            
+            <span itemprop="thisPatent">true</span>
+            <a href="/patent/CN121748047B/zh">
+              CN121748047B
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="publicationDate">2026-06-26</td>
+        </tr>
+      </tbody>
+    </table>
+
+  </section>
+
+  <section itemprop="family" itemscope>
+    <h1>Family</h1>
+    <h2>ID=99156832</h2>
+
+    <h2>Family Applications (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Application Number</th>
+          <th>Title</th>
+          <th>Priority Date</th>
+          <th>Filing Date</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="applications" itemscope repeat>
+          <td>
+            <span itemprop="applicationNumber">CN202610238504.XA</span>
+            <span itemprop="ifiStatus">Active</span>
+            
+            <a href="/patent/CN121748047B/zh">
+              <span itemprop="representativePublication">CN121748047B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="priorityDate">2026-02-28</td>
+          <td itemprop="filingDate">2026-02-28</td>
+          <td itemprop="title">电缆及电缆制备方法 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+
+    
+
+    <h2>Country Status (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Country</th>
+          <th>Link</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="countryStatus" itemscope repeat>
+          <td>
+            <span itemprop="countryCode">CN</span>
+            (<span itemprop="num">1</span>)
+            <meta itemprop="thisCountry" content="true">
+          </td>
+          <td>
+            <a href="/patent/CN121748047B/zh">
+              <span itemprop="representativePublication">CN121748047B</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+
+    <h2>Families Citing this family (1)</h2>
+    <table>
+      <caption>* Cited by examiner, † Cited by third party</caption>
+      <thead>
+        <tr>
+          <th>Publication number</th>
+          <th>Priority date</th>
+          <th>Publication date</th>
+          <th>Assignee</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="forwardReferencesFamily" itemscope repeat>
+          <td>
+            <a href="/patent/CN122417565B/zh">
+              <span itemprop="publicationNumber">CN122417565B</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2026-06-01</td>
+          <td itemprop="publicationDate">2026-11-13</td>
+          <td><span itemprop="assigneeOriginal">湖北道旺新能源技术有限公司</span></td>
+          <td itemprop="title">一种多芯电缆成缆张力稳定控制装置 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Citations (5)</h2>
+    <table>
+      <caption>* Cited by examiner, † Cited by third party</caption>
+      <thead>
+        <tr>
+          <th>Publication number</th>
+          <th>Priority date</th>
+          <th>Publication date</th>
+          <th>Assignee</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="backwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN111370171A/zh">
+              <span itemprop="publicationNumber">CN111370171A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2020-04-16</td>
+          <td itemprop="publicationDate">2020-07-03</td>
+          <td>
+            <span itemprop="assigneeOriginal">安徽国电电缆股份有限公司</span>
+          </td>
+          <td itemprop="title">一种大型机械发动机用电力电缆 
+       </td>
+        </tr>
+        <tr itemprop="backwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN112435783A/zh">
+              <span itemprop="publicationNumber">CN112435783A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2020-10-30</td>
+          <td itemprop="publicationDate">2021-03-02</td>
+          <td>
+            <span itemprop="assigneeOriginal">深圳市恩联线缆有限公司</span>
+          </td>
+          <td itemprop="title">一种具备弹力的超柔性电缆 
+       </td>
+        </tr>
+        <tr itemprop="backwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN115631884A/zh">
+              <span itemprop="publicationNumber">CN115631884A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2022-12-21</td>
+          <td itemprop="publicationDate">2023-01-20</td>
+          <td>
+            <span itemprop="assigneeOriginal">特变电工(德阳)电缆股份有限公司</span>
+          </td>
+          <td itemprop="title">一种风力发电机用抗拉抗扭转中压电缆及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="backwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN115762874A/zh">
+              <span itemprop="publicationNumber">CN115762874A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2022-12-06</td>
+          <td itemprop="publicationDate">2023-03-07</td>
+          <td>
+            <span itemprop="assigneeOriginal">河北华通线缆集团股份有限公司</span>
+          </td>
+          <td itemprop="title">一种发泡铠装抗冲击电缆及其制作方法 
+       </td>
+        </tr>
+        <tr itemprop="backwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN119993632A/zh">
+              <span itemprop="publicationNumber">CN119993632A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2025-04-15</td>
+          <td itemprop="publicationDate">2025-05-13</td>
+          <td>
+            <span itemprop="assigneeOriginal">成都川缆电缆有限公司</span>
+          </td>
+          <td itemprop="title">一种耐燃电缆及制备方法 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Family Cites Families (3)</h2>
+    <table>
+      <caption>* Cited by examiner, † Cited by third party</caption>
+      <thead>
+        <tr>
+          <th>Publication number</th>
+          <th>Priority date</th>
+          <th>Publication date</th>
+          <th>Assignee</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="backwardReferencesFamily" itemscope repeat>
+          <td>
+            <a href="/patent/US6886638B2/en">
+              <span itemprop="publicationNumber">US6886638B2</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2001-10-03</td>
+          <td itemprop="publicationDate">2005-05-03</td>
+          <td><span itemprop="assigneeOriginal">Schlumbergr Technology Corporation</span></td>
+          <td itemprop="title">Field weldable connections 
+       </td>
+        </tr>
+        <tr itemprop="backwardReferencesFamily" itemscope repeat>
+          <td>
+            <a href="/patent/CN202996349U/zh">
+              <span itemprop="publicationNumber">CN202996349U</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2012-12-24</td>
+          <td itemprop="publicationDate">2013-06-12</td>
+          <td><span itemprop="assigneeOriginal">特变电工(德阳)电缆股份有限公司</span></td>
+          <td itemprop="title">一种新型耐火电缆 
+       </td>
+        </tr>
+        <tr itemprop="backwardReferencesFamily" itemscope repeat>
+          <td>
+            <a href="/patent/CN222785061U/zh">
+              <span itemprop="publicationNumber">CN222785061U</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2024-06-24</td>
+          <td itemprop="publicationDate">2025-04-22</td>
+          <td><span itemprop="assigneeOriginal">浙江物产中大线缆有限公司</span></td>
+          <td itemprop="title">防变形缓压型焊枪电缆 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <ul>
+      <li itemprop="applicationsByYear" itemscope repeat>
+        <span itemprop="year">2026</span>
+        <ul>
+          <li itemprop="application" itemscope repeat>
+            <span itemprop="filingDate">2026-02-28</span>
+            <span itemprop="countryCode">CN</span>
+            <span itemprop="applicationNumber">CN202610238504.XA</span>
+            <a href="/patent/CN121748047B/zh"><span itemprop="documentId">patent/CN121748047B/zh</span></a>
+            <span itemprop="legalStatusCat">active</span>
+            <span itemprop="legalStatus">Active</span>
+            <span itemprop="thisApp" content="true" bool></span>
+          </li>
+        </ul>
+      </li>
+    </ul>
+
+    </section>
+
+  <section>
+    <h2>Patent Citations (5)</h2>
+    <table>
+      <caption>* Cited by examiner, † Cited by third party</caption>
+      <thead>
+        <tr>
+          <th>Publication number</th>
+          <th>Priority date</th>
+          <th>Publication date</th>
+          <th>Assignee</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="backwardReferences" itemscope repeat>
+          <td>
+            <a href="/patent/CN111370171A/zh">
+              <span itemprop="publicationNumber">CN111370171A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2020-04-16</td>
+          <td itemprop="publicationDate">2020-07-03</td>
+          <td><span itemprop="assigneeOriginal">安徽国电电缆股份有限公司</span></td>
+          <td itemprop="title">一种大型机械发动机用电力电缆 
+       </td>
+        </tr>
+        <tr itemprop="backwardReferences" itemscope repeat>
+          <td>
+            <a href="/patent/CN112435783A/zh">
+              <span itemprop="publicationNumber">CN112435783A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2020-10-30</td>
+          <td itemprop="publicationDate">2021-03-02</td>
+          <td><span itemprop="assigneeOriginal">深圳市恩联线缆有限公司</span></td>
+          <td itemprop="title">一种具备弹力的超柔性电缆 
+       </td>
+        </tr>
+        <tr itemprop="backwardReferences" itemscope repeat>
+          <td>
+            <a href="/patent/CN115762874A/zh">
+              <span itemprop="publicationNumber">CN115762874A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2022-12-06</td>
+          <td itemprop="publicationDate">2023-03-07</td>
+          <td><span itemprop="assigneeOriginal">河北华通线缆集团股份有限公司</span></td>
+          <td itemprop="title">一种发泡铠装抗冲击电缆及其制作方法 
+       </td>
+        </tr>
+        <tr itemprop="backwardReferences" itemscope repeat>
+          <td>
+            <a href="/patent/CN115631884A/zh">
+              <span itemprop="publicationNumber">CN115631884A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2022-12-21</td>
+          <td itemprop="publicationDate">2023-01-20</td>
+          <td><span itemprop="assigneeOriginal">特变电工(德阳)电缆股份有限公司</span></td>
+          <td itemprop="title">一种风力发电机用抗拉抗扭转中压电缆及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="backwardReferences" itemscope repeat>
+          <td>
+            <a href="/patent/CN119993632A/zh">
+              <span itemprop="publicationNumber">CN119993632A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2025-04-15</td>
+          <td itemprop="publicationDate">2025-05-13</td>
+          <td><span itemprop="assigneeOriginal">成都川缆电缆有限公司</span></td>
+          <td itemprop="title">一种耐燃电缆及制备方法 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  
+
+  
+
+  <section>
+    <h2>Also Published As</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Publication number</th>
+          <th>Publication date</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="docdbFamily" itemscope repeat>
+          <td>
+            <a href="/patent/CN121748047A/zh">
+              <span itemprop="publicationNumber">CN121748047A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="publicationDate">2026-03-27</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Similar Documents</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Publication</th>
+          <th>Publication Date</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/ES2448571T3/es">
+                <span itemprop="publicationNumber">ES2448571T3</span>
+                (<span itemprop="primaryLanguage">es</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2014-03-14">2014-03-14</time>
+            
+            
+          </td>
+          <td itemprop="title">Cable de corriente eléctrica con capas poliméricas expandidas 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN101987902B/zh">
+                <span itemprop="publicationNumber">CN101987902B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2013-01-02">2013-01-02</time>
+            
+            
+          </td>
+          <td itemprop="title">无卤热塑性弹性体及制造方法和使用其的环保电线电缆 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN102760519B/zh">
+                <span itemprop="publicationNumber">CN102760519B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2014-06-25">2014-06-25</time>
+            
+            
+          </td>
+          <td itemprop="title">额定电压3.6/6kV-12/20kV光电复合中压卷筒电缆及加工工艺 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN121748047A/zh">
+                <span itemprop="publicationNumber">CN121748047A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2026-03-27">2026-03-27</time>
+            
+            
+          </td>
+          <td itemprop="title">电缆及电缆制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/WO2024244119A1/zh">
+                <span itemprop="publicationNumber">WO2024244119A1</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2024-12-05">2024-12-05</time>
+            
+            
+          </td>
+          <td itemprop="title">一种自浮力水面机器人用的漂浮电缆及其制作方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN105023636A/zh">
+                <span itemprop="publicationNumber">CN105023636A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2015-11-04">2015-11-04</time>
+            
+            
+          </td>
+          <td itemprop="title">一种超轻型无卤低烟阻燃舰船电缆 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN115631884B/zh">
+                <span itemprop="publicationNumber">CN115631884B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2023-04-25">2023-04-25</time>
+            
+            
+          </td>
+          <td itemprop="title">一种风力发电机用抗拉抗扭转中压电缆及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN115132407A/zh">
+                <span itemprop="publicationNumber">CN115132407A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2022-09-30">2022-09-30</time>
+            
+            
+          </td>
+          <td itemprop="title">极地船用耐低温耐油无卤阻燃软电缆以及制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN114773746B/zh">
+                <span itemprop="publicationNumber">CN114773746B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2023-05-09">2023-05-09</time>
+            
+            
+          </td>
+          <td itemprop="title">一种中压电力电缆及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN115312242A/zh">
+                <span itemprop="publicationNumber">CN115312242A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2022-11-08">2022-11-08</time>
+            
+            
+          </td>
+          <td itemprop="title">新能源汽车用充电电缆及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN202183242U/zh">
+                <span itemprop="publicationNumber">CN202183242U</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2012-04-04">2012-04-04</time>
+            
+            
+          </td>
+          <td itemprop="title">2mw风力发电用低温扭转柔性电缆 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN116741457A/zh">
+                <span itemprop="publicationNumber">CN116741457A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2023-09-12">2023-09-12</time>
+            
+            
+          </td>
+          <td itemprop="title">一种海上风力发电用抗拉抗扭转66kV高压电缆及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/WO2013112781A1/en">
+                <span itemprop="publicationNumber">WO2013112781A1</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2013-08-01">2013-08-01</time>
+            
+            
+          </td>
+          <td itemprop="title">Power cable design 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN115394490A/zh">
+                <span itemprop="publicationNumber">CN115394490A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2022-11-25">2022-11-25</time>
+            
+            
+          </td>
+          <td itemprop="title">一种高性能复合电缆及其制造方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN212032714U/zh">
+                <span itemprop="publicationNumber">CN212032714U</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2020-11-27">2020-11-27</time>
+            
+            
+          </td>
+          <td itemprop="title">一种高抗撕硅胶电力电缆 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN211907006U/zh">
+                <span itemprop="publicationNumber">CN211907006U</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2020-11-10">2020-11-10</time>
+            
+            
+          </td>
+          <td itemprop="title">一种铜芯交联聚乙烯绝缘耐寒型阻燃软电缆 
+     </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN210295985U/zh">
+                <span itemprop="publicationNumber">CN210295985U</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2020-04-10">2020-04-10</time>
+            
+            
+          </td>
+          <td itemprop="title">一种用于竖井或高层建筑的中压防火电缆 
+     </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN210073392U/zh">
+                <span itemprop="publicationNumber">CN210073392U</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2020-02-14">2020-02-14</time>
+            
+            
+          </td>
+          <td itemprop="title">一种环保型耐高低温矿用控制电缆 
+     </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN112735636A/zh">
+                <span itemprop="publicationNumber">CN112735636A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2021-04-30">2021-04-30</time>
+            
+            
+          </td>
+          <td itemprop="title">一种耐高温防火软电缆及其制造方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN119581117A/zh">
+                <span itemprop="publicationNumber">CN119581117A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2025-03-07">2025-03-07</time>
+            
+            
+          </td>
+          <td itemprop="title">一种低压电缆及其制造方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN114596987B/zh">
+                <span itemprop="publicationNumber">CN114596987B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2023-02-17">2023-02-17</time>
+            
+            
+          </td>
+          <td itemprop="title">一种含有非牛顿流体的电缆及其安装、维护方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN117352214A/zh">
+                <span itemprop="publicationNumber">CN117352214A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2024-01-05">2024-01-05</time>
+            
+            
+          </td>
+          <td itemprop="title">一种抗冲击中压铝合金软电缆 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN201323079Y/zh">
+                <span itemprop="publicationNumber">CN201323079Y</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2009-10-07">2009-10-07</time>
+            
+            
+          </td>
+          <td itemprop="title">油井加热器用耐油耐高温高抗拉电缆 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN219800528U/zh">
+                <span itemprop="publicationNumber">CN219800528U</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2023-10-03">2023-10-03</time>
+            
+            
+          </td>
+          <td itemprop="title">一种耐高低温信号电缆 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN122739018B/zh">
+                <span itemprop="publicationNumber">CN122739018B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2026-10-23">2026-10-23</time>
+            
+            
+          </td>
+          <td itemprop="title">一种介质自适应空海跨域光电复合脐带缆 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Legal Events</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Code</th>
+          <th>Title</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2026-03-27">2026-03-27</time></td>
+          <td itemprop="code">PB01</td>
+          <td itemprop="title">Publication</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2026-03-27">2026-03-27</time></td>
+          <td itemprop="code">PB01</td>
+          <td itemprop="title">Publication</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2026-04-14">2026-04-14</time></td>
+          <td itemprop="code">SE01</td>
+          <td itemprop="title">Entry into force of request for substantive examination</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2026-04-14">2026-04-14</time></td>
+          <td itemprop="code">SE01</td>
+          <td itemprop="title">Entry into force of request for substantive examination</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2026-06-26">2026-06-26</time></td>
+          <td itemprop="code">GR01</td>
+          <td itemprop="title">Patent grant</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2026-06-26">2026-06-26</time></td>
+          <td itemprop="code">GR01</td>
+          <td itemprop="title">Patent grant</td>
+          <td>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+</article>
+
+    </search-app>
+    
+    <script></script>
+    <script type="text/javascript" src="//www.gstatic.com/feedback/api.js"></script>
+    <script type="text/javascript" src="//www.gstatic.com/feedback/js/help/prod/service/lazy.min.js"></script>
+    <script type="text/javascript">
+      if (window.help && window.help.service) {
+        helpApi = window.help.service.Lazy.create(0, {apiKey: 'AIzaSyDTEI_0tLX4varJ7bwK8aT-eOI5qr3BmyI', locale: 'en-US'});
+        window.requestedSurveys = new Set();
+        window.requestSurvey = function(triggerId) {
+          if (window.requestedSurveys.has(triggerId)) {
+            return;
+          }
+          window.requestedSurveys.add(triggerId);
+          helpApi.requestSurvey({
+            triggerId: triggerId,
+            enableTestingMode: false,
+            callback: (requestSurveyCallbackParam) => {
+              if (!requestSurveyCallbackParam.surveyData) {
+                return;
+              }
+              helpApi.presentSurvey({
+                productData: {
+                  productVersion: window.version,
+                  customData: {
+                    "experiments": "",
+                  },
+                },
+                surveyData: requestSurveyCallbackParam.surveyData,
+                colorScheme: 1,
+                customZIndex: 10000,
+              });
+            }
+          });
+        };
+
+        window.requestSurvey('YXTwAsvoW0kedxbuTdH0RArc9VhT');
+      }
+    </script>
+    <script src="/sw/null_loader.js"></script>
+  </body>
+</html>

@@ -1,0 +1,222 @@
+{
+ "M": {
+  "文献待定|2032PM": {
+   "sample": "文献待定|2032PM|M|配方试样||§1.3 EPDM100 ZnO3 改性陶土70 石蜡油5 石蜡1 DCP3 RD1.5 MB1 A172 3|165℃ 15min",
+   "values": {
+    "strength": "13.5",
+    "elongation": "415",
+    "rho": "19000000000000000"
+   },
+   "ids": {
+    "strength": "A2597",
+    "elongation": "A2598",
+    "rho": "A2599"
+   }
+  },
+  "文献待定|3112PM": {
+   "sample": "文献待定|3112PM|M|配方试样||§1.3 EPDM100 ZnO3 改性陶土70 石蜡油5 石蜡1 DCP3 RD1.5 MB1 A172 3|165℃ 15min",
+   "values": {
+    "strength": "8.9",
+    "elongation": "463",
+    "rho": "26000000000000000"
+   },
+   "ids": {
+    "strength": "A2603",
+    "elongation": "A2604",
+    "rho": "A2605"
+   }
+  },
+  "文献待定|3110MH": {
+   "sample": "文献待定|3110MH|M|配方试样||§1.3 EPDM100 ZnO3 改性陶土70 石蜡油5 石蜡1 DCP3 RD1.5 MB1 A172 3|165℃ 15min",
+   "values": {
+    "strength": "6.8",
+    "elongation": "516",
+    "rho": "5400000000000000"
+   },
+   "ids": {
+    "strength": "A2609",
+    "elongation": "A2610",
+    "rho": "A2611"
+   }
+  },
+  "文献待定|4110M": {
+   "sample": "文献待定|4110M|M|配方试样||§1.3 EPDM100 ZnO3 改性陶土70 石蜡油5 石蜡1 DCP3 RD1.5 MB1 A172 3|165℃ 15min",
+   "values": {
+    "strength": "7.5",
+    "elongation": "546",
+    "rho": "6800000000000000"
+   },
+   "ids": {
+    "strength": "A2615",
+    "elongation": "A2616",
+    "rho": "A2617"
+   }
+  },
+  "文献待定|X-3012P": {
+   "sample": "文献待定|X-3012P|M|配方试样||§1.3 EPDM100 ZnO3 改性陶土70 石蜡油5 石蜡1 DCP3 RD1.5 MB1 A172 3|165℃ 15min",
+   "values": {
+    "strength": "12.4",
+    "elongation": "325",
+    "rho": "4200000000000000"
+   },
+   "ids": {
+    "strength": "A2621",
+    "elongation": "A2622",
+    "rho": "A2623"
+   }
+  },
+  "KEP|510": {
+   "sample": "KEP|510|M|配方试样||§1.3 EPDM100 ZnO3 改性陶土70 石蜡油5 石蜡1 DCP3 RD1.5 MB1 A172 3|165℃ 15min",
+   "values": {
+    "strength": "12",
+    "elongation": "412",
+    "rho": "3500000000000000"
+   },
+   "ids": {
+    "strength": "A2627",
+    "elongation": "A2628",
+    "rho": "A2629"
+   }
+  },
+  "KUMHOPOLYCHEM|KEP210": {
+   "sample": "KUMHOPOLYCHEM|KEP210|M|配方试样||§1.3 EPDM100 ZnO3 改性陶土70 石蜡油5 石蜡1 DCP3 RD1.5 MB1 A172 3|165℃ 15min",
+   "values": {
+    "strength": "8.4",
+    "elongation": "436",
+    "rho": "3900000000000000"
+   },
+   "ids": {
+    "strength": "A2633",
+    "elongation": "A2634",
+    "rho": "A2635"
+   }
+  },
+  "DOW|NORDELIP3722P": {
+   "sample": "DOW|NORDELIP3722P|M|配方试样||§1.3 EPDM100 ZnO3 改性陶土70 石蜡油5 石蜡1 DCP3 RD1.5 MB1 A172 3|165℃ 15min",
+   "values": {
+    "strength": "9.9",
+    "elongation": "518",
+    "rho": "2900000000000000"
+   },
+   "ids": {
+    "strength": "A2639",
+    "elongation": "A2640",
+    "rho": "A2641"
+   }
+  },
+  "文献待定|Mitsur 4045": {
+   "sample": "文献待定|Mitsur 4045|M|配方试样||§1.3 EPDM100 ZnO3 改性陶土70 石蜡油5 石蜡1 DCP3 RD1.5 MB1 A172 3|165℃ 15min",
+   "values": {
+    "strength": "8.2",
+    "elongation": "265",
+    "rho": "380000000000000.0"
+   },
+   "ids": {
+    "strength": "A2645",
+    "elongation": "A2646",
+    "rho": "A2647"
+   }
+  }
+ },
+ "P": {
+  "DUTRAL|TER4044": {
+   "sample": "DUTRAL|TER4044|P|配方试样||EPDM100 RD1 R983 100 DCP2.7|175℃ 10min，18–28℃停放16h",
+   "values": {
+    "strength": "12.5",
+    "elongation": "320",
+    "rho": "6200000000000000.0"
+   },
+   "ids": {
+    "strength": "A2649",
+    "elongation": "A2650",
+    "rho": "A2651"
+   }
+  },
+  "KEP|510": {
+   "sample": "KEP|510|P|配方试样||EPDM100 RD1 R983 100 DCP2.7|175℃ 10min，18–28℃停放16h",
+   "values": {
+    "strength": "13.7",
+    "elongation": "286",
+    "rho": "9600000000000000.0"
+   },
+   "ids": {
+    "strength": "A2652",
+    "elongation": "A2653",
+    "rho": "A2654"
+   }
+  },
+  "DOW|NORDELIP3722P": {
+   "sample": "DOW|NORDELIP3722P|P|配方试样||EPDM100 RD1 R983 100 DCP2.7|175℃ 10min，18–28℃停放16h",
+   "values": {
+    "strength": "15.6",
+    "elongation": "316",
+    "rho": "8100000000000000.0"
+   },
+   "ids": {
+    "strength": "A2655",
+    "elongation": "A2656",
+    "rho": "A2657"
+   }
+  },
+  "文献待定|EPDM 2270E": {
+   "sample": "文献待定|EPDM 2270E|P|配方试样||EPDM100 RD1 R983 100 DCP2.7|175℃ 10min，18–28℃停放16h",
+   "values": {
+    "strength": "14.3",
+    "elongation": "324",
+    "rho": "16000000000000000.0"
+   },
+   "ids": {
+    "strength": "A2658",
+    "elongation": "A2659",
+    "rho": "A2660"
+   }
+  }
+ },
+ "C": {
+  "DUTRAL|TER4044": {
+   "sample": "DUTRAL|TER4044|C|配方试样||EPDM100 BIPB2.8|170℃ 8min，室温停放16h",
+   "values": {
+    "strength": "14.8",
+    "elongation": "286",
+    "tan": "0.00062",
+    "rho": "9E+15"
+   },
+   "ids": {
+    "strength": "A2661",
+    "elongation": "A2662",
+    "tan": "A2664",
+    "rho": "A2665"
+   }
+  },
+  "双力|J4045": {
+   "sample": "双力|J4045|C|配方试样||EPDM100 BIPB2.8|170℃ 8min，室温停放16h",
+   "values": {
+    "strength": "15.2",
+    "elongation": "323",
+    "tan": "0.00058",
+    "rho": "1.5E+16"
+   },
+   "ids": {
+    "strength": "A2666",
+    "elongation": "A2667",
+    "tan": "A2669",
+    "rho": "A2670"
+   }
+  },
+  "DOW|NORDELIP4725P": {
+   "sample": "DOW|NORDELIP4725P|C|配方试样||EPDM100 BIPB2.8|170℃ 8min，室温停放16h",
+   "values": {
+    "strength": "16.3",
+    "elongation": "260",
+    "tan": "0.000459",
+    "rho": "2.2E+16"
+   },
+   "ids": {
+    "strength": "A2671",
+    "elongation": "A2672",
+    "tan": "A2674",
+    "rho": "A2675"
+   }
+  }
+ }
+}

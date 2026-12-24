@@ -1,0 +1,74 @@
+{
+ "old": {
+  "direct_标准": {
+   "total": 12,
+   "correct": 12
+  },
+  "terms_标准": {
+   "total": 12,
+   "correct": 12
+  },
+  "direct_口语": {
+   "total": 12,
+   "correct": 12
+  },
+  "terms_口语": {
+   "total": 12,
+   "correct": 12
+  },
+  "direct_迁移": {
+   "total": 12,
+   "correct": 12
+  },
+  "terms_迁移": {
+   "total": 12,
+   "correct": 12
+  },
+  "table": {
+   "total": 64,
+   "correct": 64
+  }
+ },
+ "new": [
+  {
+   "method": "D2",
+   "numeric": 2,
+   "ask": 5,
+   "noDispute": 7,
+   "sets": 4,
+   "outputsOnAsk": 3
+  },
+  {
+   "method": "词表+D2",
+   "numeric": 2,
+   "ask": 5,
+   "noDispute": 7,
+   "sets": 5,
+   "outputsOnAsk": 3
+  },
+  {
+   "method": "直接 GPT",
+   "numeric": 11,
+   "ask": 12,
+   "noDispute": 23,
+   "sets": 10,
+   "outputsOnAsk": 0
+  },
+  {
+   "method": "词表+GPT",
+   "numeric": 11,
+   "ask": 12,
+   "noDispute": 23,
+   "sets": 10,
+   "outputsOnAsk": 0
+  },
+  {
+   "method": "独立核对",
+   "numeric": 11,
+   "ask": 12,
+   "noDispute": 23,
+   "sets": 10,
+   "outputsOnAsk": 0
+  }
+ ]
+}

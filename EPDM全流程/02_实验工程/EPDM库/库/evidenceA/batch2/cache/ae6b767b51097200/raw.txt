@@ -1,0 +1,372 @@
+                                          POLITECNICO DI TORINO
+                                          Repository ISTITUZIONALE
+
+
+
+Design aspects on HVDC cable joints
+
+
+
+ Original
+ Design aspects on HVDC cable joints / Ye, H., Han, Z., Luo, Y., Zhuang, Q., Fechner, T., Wang, H., Lei, X.. - STAMPA. -
+ (2018), pp. 300-304. (12th IEEE International Conference on the Properties and Applications of Dielectric Materials -
+ Xi'an - China ) [10.1109ICPADM.2018.8401269].
+
+
+
+ Availability:
+ This version is available at: 11583/2713386 since: 2018-09-27T02:45:22Z
+
+ Publisher:
+ IEEE
+
+ Published
+ DOI:10.1109ICPADM.2018.8401269
+
+
+ Terms of use:
+
+ This article is made available under terms and conditions as specified in the corresponding bibliographic description in
+ the repository
+
+
+
+
+ Publisher copyright
+ IEEE postprint/Author's Accepted Manuscript
+
+ ©2018 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any
+ current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating
+ new collecting works, for resale or lists, or reuse of any copyrighted component of this work in other works.
+
+
+
+
+                                               (Article begins on next page)
+
+
+
+
+ 13 December 2026
+                   Design Aspects on HVDC Cable Joints
+                        1
+                            Hanyu Ye, 1Zhengyi Han, 1Yi Luo, 1Qikai Zhuang, 1Tobias Fechner, 2Xi Lei
+                                   1
+                                Global Energy Interconnection Research Institute Europe GmbH
+                                         Markgrafenstr. 34, 10117 Berlin, Germany
+2
+  State Key Laboratory of Advanced Power Transmission Technology (Global Energy Interconnection Research Institute Co., Ltd)
+                     No. 18 Binhe Avenue, Future Science Park, Changping District, Beijing, 102211, China
+
+                                                                         Cable joints are often the weakest and the most critical link of
+  Abstract - Today’s power utilities are evolving towards a more        a cable system due to the high complexity of their electrical,
+environment-friendly form. Particularly, in undersea power
+transmission, offshore renewable energy integration, and urban          thermal and mechanical designs as well as the high possibility
+power transmission, HVDC cable systems play a significant role.
+As an essential part of the cable systems, cable joints are often the
+                                                                        of environmental pollution and insulation defects. These factors
+weakest and the most critical point. Hence, the safe operation of       make the joints more challenging to design than other
+cable joints under different operational stages is one of the key       components in the HVDC cable system.
+issues to make the cable systems reliable. In this paper, the
+development of HVDC cable joints has been reviewed. The design           In this paper, the governed physical background for the
+aspects, including geometry, insulation materials, and interfaces       calculation the electric field distribution of HVDC cable
+are briefly discussed.                                                  systems are introduced. Based on the introduction, we discuss
+                                                                        our main concern on the selection of insulation materials of
+                        I. INTRODUCTION                                 joints, as well as on the main aspects of the geometric design of
+                                                                        HVDC cable joints. These principles guide our future work of
+ Recently, the demand for power increases dramatically in               developing cables joints up to 500 kV level.
+developing areas, and the energy supply transits towards low
+carbon and clean sources. Both increase the demand on the
+long-distance power transmission, the interconnection of                          II. GENERAL PHYSICAL BACKGROUND
+asynchronous AC-grids and the integration of renewable energy
+in the main power networks [1][2][3]. Therefore, High-Voltage            The electric field distribution in an HVDC cable and its
+Direct Current (HVDC) power transmission becomes more and               accessories (joints and terminations) are governed by the
+more competitive compared to High-Voltage Alternative                   following equations:
+Current (HVAC) power transmission.                                                                𝐸⃗ = −∇𝜑                    (1)
+                                                                                                   𝐽 = 𝜅 ∙ 𝐸⃗                 (2)
+ Submarine cables are often utilized for long-distance HVDC
+                                                                                              𝜌𝑒 = ∇ ∙ (𝜀0 𝜀𝑟 𝐸⃗ )            (3)
+power transmission across the sea and/or towards offshore wind                                           𝜕𝜌𝑒
+farms [4]. For the onshore HVDC power transmission,                                            ∇∙𝐽 =−          ,              (4)
+                                                                                                               𝜕𝑡
+underground systems may be more favorable to the public than
+overhead lines despite the latter is much cheaper, due to the           where 𝐸⃗ is the electric field, 𝜑 is the scalar potential, 𝐽 is the
+public’s aesthetic sensibilities and living environment [5].            current density, 𝜅 is the electrical conductivity, 𝜌𝑒 is the space
+Hence, HVDC cable systems become more and more widely                   charge, 𝜀0 is the vacuum permittivity and 𝜀𝑟 is the relative
+applied nowadays.                                                       permittivity. The following equation can be derived from eqn.
+                                                                        (1) to (4):
+  For the development of HVDC cables systems, several aspects                                       𝜀 𝜀 𝜕𝜌           𝜀 𝜀
+                                                                                            𝜌𝑒 = − 0 𝑟 𝑒 + 𝐽 ∙ ∇ ( 0 𝑟 ) .              (5)
+must be considered. In view of the electrical design, the electric                                    𝜅   𝜕𝑡               𝜅
+field distribution in HVDC cable components under DC
+                                                                                           𝜀 𝜀 𝜕𝜌
+operation is affected not only by temperature and electric field         The first term − 0 𝑟 𝑒 in eqn. (5) indicates the rate at which
+                                                                                            𝜅 𝜕𝑡
+dependent electrical conductivity but also by space charge              the long-term steady state is achieved. This is determined by the
+effects in the insulation materials [6]. Therefore, the following                                      𝜀 𝜀
+                                                                        dielectric time constant 𝜏 = 0 𝑟 . When the first term equals
+points should be considered in the development:                                                         𝜅
+   •    The temperature and electric field dependent electrical         zero, which means the charge and the electric field becomes
+        conductivity                                                    steady, the eqn. (5) can be simplified to
+   •    Space charge behavior in insulation materials and                                                           𝜀 𝜀
+        interfaces                                                                                  𝜌𝑒 = 𝐽 ∙ ∇ ( 0 𝑟 ) .               (6)
+                                                                                                                     𝜅
+   •    DC and impulse breakdown strength of the cable and
+        accessories.                                                     This implies the accumulated charge in the insulation
+                                                                        materials due to the discontinuities of permittivity and
+                                                                        conductivity. It should be noted, that this charge does not
+account for the charge stored locally at trapping centers             cable conductor immediately after reversing the polarity of the
+associated with insulation microstructure, which can only be          voltage [9]. The insulation is especially vulnerable if the cable
+measured with diverse measurements techniques [7].                    is loaded and there is a temperature gradient, which leads to
+                                                                      space charge accumulation in the insulation materials.
+ The electrical conductivity 𝜅(𝑇, 𝐸) of the insulation materials      Immediately after the polarity reversal, the electric field can be
+for HVDC cable systems highly depends on temperature and,             calculated according to
+to a less extent, on elethe ctric field [4]. Such dependence is
+often described using the following equation [8]:                                 𝐸(𝑡 = 0+ ) = 𝐸(𝑡 = 0− ) − 2𝐸𝑐𝑎𝑝𝑎𝑐𝑖𝑡𝑖𝑣𝑒 ,            (13)
+
+                 𝜅(𝑇, 𝐸) = 𝜅0 ∙ 𝑒 (𝛼(𝑇−𝑇0)+𝛽(𝐸−𝐸0)) ,          (7)    in which 𝐸(𝑡 = 0+ ) is the electric field just after the polarity
+                                                                      reversal and 𝐸(𝑡 = 0− ) is the field just prior to it. 𝐸𝑐𝑎𝑝𝑎𝑐𝑖𝑡𝑖𝑣𝑒 is
+where 𝜅0 is the electrical conductivity at the reference              the capacitive field given by equation (10). In VSC (Voltage
+temperature 𝑇0 and at the reference electric field 𝐸0 , 𝛼 and 𝛽       Source Converter) systems, the current flow direction is
+are the temperature and electric field coefficient respectively.      reversed when a power flow direction reversal occurs. In this
+                                                                      case, the voltage polarity reversal is not required anymore.
+ To estimate the electric field distribution in an HVDC cable
+system, the distribution of the temperature should be known as          After polarity reversal, the electric field gradually changes
+well. This can be calculated by solving the heat conduction           from the field calculated via equation (13) to a stable field
+equation:                                                             gained by the reverse voltage source. In this progress, the
+                          𝜕𝑇                                          electric field is time-dependent and can be determined by
+                  𝜌𝑚 ∙ 𝐶𝑝 = ∇ ∙ (𝜆 ∙ ∇𝑇) + 𝑆ℎ𝑒𝑎𝑡 ,         (8)
+                           𝜕𝑡
+                                                                      equations (1) - (5).
+where  m is the mass density, C p is the specific heat capacity
+and  is the thermal conductivity. The term S heat represents
+                                                                        In operation, DC cable systems have to endure switching over-
+                                                                      voltages and, in the case of a cable-overhead line hybrid system,
+the ohmic losses in the conductor and in the insulation               lightning over-voltages from the overhead line. In these cases,
+materials, which is given by                                          the impulses are superimposed on the DC operating voltage.
+                          𝑆ℎ𝑒𝑎𝑡 = 𝜅 ∙ 𝐸 2 .          (9)              Suppose the peak value of the superimposed voltage is 𝑈𝑝 and
+                                                                      the DC operating voltage is 𝑈𝐷𝐶 , the superimposed electric field
+                                                                      𝐸⃗𝑠𝑢𝑝𝑒𝑟𝑖𝑚𝑝𝑜𝑠𝑒𝑑 can be divided into two parts as follows:
+           III. DIFFERENT OPERATIONAL STAGES
+
+ There are several operational stages of HVDC cable systems.                          𝐸⃗𝑠𝑢𝑝𝑒𝑟𝑖𝑚𝑝𝑜𝑠𝑒𝑑 = 𝐸⃗𝐷𝐶 + 𝐸⃗𝑖𝑚𝑝𝑢𝑙𝑠𝑒 ,             (14)
+To ensure the cable system works reliably, the developer should
+estimate electric fields under different operational stages and       where 𝐸⃗𝐷𝐶 is the steady resistive DC field under the operating
+ensure them to be lower than the threshold values in each stage.      voltage 𝑈𝐷𝐶 and 𝐸⃗𝑖𝑚𝑝𝑢𝑙𝑠𝑒 is the capacitive field of the applied
+For example, when raising the DC voltage, the distribution of         impulse voltage 𝑈𝑃 − 𝑈𝐷𝐶 . More information about how to
+the electric field is at first capacitive, i.e. determined by the     numerically calculate the electric field distribution at various
+permittivity of the insulation materials:                             operational stages can be found in [10].
+
+                         ∇ ∙ (𝜀 ∙ 𝐸⃗ ) = 0 .                  (10)                        IV. HVDC CABLE JOINTS
+
+ Then the transition from a capacitive to a resistive field occurs.    Cable joints are devices which connect two cable segments
+In this stage, the electric field distribution is time- dependent,    with each other.
+which is governed by equations (1) – (5). After a sufficiently
+long time, usually 10𝜏, the electric field does not vary anymore      A. Types of cable joints
+and becomes steady resistive. The governed equations in this           There are various types of cable joints. For oil-impregnated
+stage can be simplified as the following:                             and mass-impregnated cables, cable joints and terminations are
+                                                                      wound by paper and impregnated in oil [11]. At sea, the length
+                      ∇ ∙ (𝜅(𝑇, 𝐸) ∙ 𝐸⃗ ) = 0                 (11)    of a cable segment can exceed 100 km because heavy cable
+                    ∇ ∙ (𝜆 ∙ ∇𝑇) + 𝑆ℎ𝑒𝑎𝑡 = 0 .                (12)    drums can be transported on boats. In this case, factory joints
+                                                                      are most common for extruded submarine cables. For land
+In this case, the accumulated space charge in the insulation          applications, the longest cable segment is less than 1 km
+materials is given by equation (6).                                   because of the limited transport capacity on land. Hence,
+                                                                      prefabricated joints are mostly used for the land application.
+ In CSC (Current Source Converter) systems power flow
+direction reversal is accomplished via inverting the voltage           The main advantage of factory joints is that they can be
+polarity. It is known that high electric field may occur at the       installed on the cable in a well-controlled environment. In this
+case, the pollutants entering the joint can be minimized.                C. Insulation material
+Furthermore, the joint is made of the same insulation materials           SiR and EPDM are the two most used materials for the
+as the cables. Therefore, problems such as matching different            insulation body of cable joints. A comparison of these two
+dielectric materials on the interface can be avoided.                    materials is summarized in table 1.
+Nevertheless, the time for installing a factory joint on the cable
+is much longer than the time needed for a prefabricated joint.                        Table 1: Some properties of EPDM and SiR [13]
+
+                                                                                                             EPDM                         SiR
+ Prefabricated joints made of elastomeric materials, such as
+                                                                              Chemical Structure         C-chain as basic          O-Si chains as basic
+ethylene propylene diene monomer (EPDM) or silicone rubber                The range of temperature at
+(SiR), can be slipped on or shrank onto the cable insulation.                 which electrical and       -40°C ~ +100°C              -50°C ~ +180°C
+According to different technologies, the insulation body of               mechanical properties remain
+cable joints can be classified into the following ones:                              stable
+                                                                           Corona and ozone stability            None                    High
+  •     Cold shrink elements                                                       Elasticity                   Limited                  High
+  •     Three-piece slip-on elements                                         Mechanical strength                 High                  Medium
+  •     One-piece slip-on elements                                             Lifetime factor n1                 20                    >40
+                                                                             Breakdown Strength                20 kV/mm              >23 kV/mm
+  The cold shrink elements and the three-piece slip-on elements
+are mostly used at medium voltage levels. For high voltage                The comparison shows that SiR has advantages over EPDM
+levels, one-piece slip-on elements are most commonly used.               in high voltage applications. Specifically, SiR has higher
+The main advantage of the one-piece slip-on elements lies in             electric breakdown strength, prolonged lifetime and a
+their design. On one hand, they are prefabricated and can be             considerably wider temperature range at which electrical and
+produced in a clean surrounding in the factory, which results in         mechanical properties remain stable. Furthermore, SiR
+higher quality. On the other hand one-piece, slip-on elements            materials can fit the joint insulation better to the surface of the
+can be pre-tested in the factory.                                        extruded cables than EPDM, which ensures the appropriate
+                                                                         pressure on this interface. For these reasons, SiR is the most
+B. Basic Design                                                          widely used material for high voltage AC joints. However, for
+ Although a variety of different types of joints exists, the basic       HVDC joints, EPDM is more common, since it is much more
+design of joints for extruded cables is very similar and consists        challenging to compound SiR materials than EPDM materials
+of the following components (see fig. 1):                                to achieve the desired electrical properties.
+   •     Conductor clamps connecting both conductor ends of
+         the cables. The main methods to connect two cable               D. Interfacial Behaviors
+         ends are pressing, welding and screw-fastened                     For designing HVDC cable joints, a key issue is the charge
+         connections.                                                    dynamic at the interface of the cable insulation and the joint
+   •     Insulation body consisting of semi-conductive                   body insulation. As important is the understanding of the charge
+         deflectors, a semi-conductive middle electrode, a solid         dynamics at the interface of different insulation materials. This
+         insulation compound and a conductive layer outside the          is usually modeled via the Maxwell-Wagner-Sillars (MWS)
+         insulation compound. The materials used for the                 polarization [14] [15]. Assuming a voltage 𝑈0 is applied across
+         insulation compound are usually EPDM or SiR.                    two dielectrics, the charge on the interface is given as follows
+   •     A metallic shield covering the polymeric insulation for
+                                                                                                                                   𝑡
+         moisture protection. The metallic shield is often made                                𝜀𝐴 𝜅𝐵 −𝜀𝐵 𝜅𝐴                  (−       )
+                                                                                      𝜌(𝑡) =                  𝑈0 (1 − 𝑒          𝜏𝑀𝑊𝑆     ),       (15)
+         of a copper or aluminum corrugated sheath, lead sheath                                𝜅𝐴 𝑑𝐵 +𝜅𝐵 𝑑𝐴
+         or copper and aluminum-laminated sheath.
+   •     Cover for mechanical protection. Depending on                   where 𝜀𝐴 and 𝜀𝐵 are the permittivities of the dielectrics A and
+         different applications, diverse designs for the                 B; 𝜅𝐴 and 𝜅𝐵 are the respective conductivities; 𝑑𝐴 and 𝑑𝐵 are
+         mechanical protection are available.                            the thickness; the polarization time constant 𝜏𝑀𝑊𝑆 is given by
+
+                                                                                                              𝑑𝐴 𝜀𝐵 +𝑑𝐵 𝜀𝐴
+                                                                                                𝜏𝑀𝑊𝑆 =                       .                     (16)
+                                                                                                              𝑑𝐴 𝜅𝐵 +𝑑𝐵 𝜅𝐴
+
+
+                                                                         From the equation (15) it can be concluded that the charge will
+                                                                         accumulate at the interface in proportion to the divergence of
+                                                                         the permittivity/conductivity ratios in the two dielectrics.
+                                                                         Obviously, the ratio depends on the temperature, thus any
+             Fig. 1: Basic design of a joint for polymeric cables [12]   changes of the cable load will change the interfacial charge and
+
+
+1 Tested under AC. Corresponding values under DC are not available
+
+in literature.
+hence the electric field distribution. Accordingly, the insulation               better design. Besides, an increase in the thermal conductivity
+material of the joint should be compatible with that of the cable,               of the insulation material seems to be beneficial for two reasons.
+primarily in terms of the temperature dependence of the                          On one hand, it will lead to a reduction of the temperature
+insulation resistivity. To avoid local electric field                            gradient in the insulation and consequently to a more uniform
+enhancements, a proper grading of the electric field can be                      electric field distribution (see fig. 3). On the other hand, it will
+realized if the two insulation materials are carefully selected                  reduce the probability of the thermal instability.
+and tuned.
+
+        III. CONCERNS OF DESIGNING HVDC CABLE
+                        JOINTS
+
+ In previous sections, the physical background for HVDC cable
+systems and the important points of cable joints are introduced.
+In this section, two aspects, which we believe to be critical in
+future designs of HVDC cable joints are discussed.
+
+A. Selection of the insulation material for the joint body
+  For AC joints, SiR is the most widely used insulation material
+for high voltage applications. However, in the case of DC joints,
+this material can cause problems. One solution is using EPDM,
+which, due to lower volume resistivity, reduces accumulation
+of space charges in HVDC joints, especially at higher voltage
+levels. Another solution which has been applied in 320 kV
+HVDC joints is the treatment of silicone with nano-scale fillers
+[16].
+
+  Moreover, special attention needs to be paid to the tangential
+field along the insulation materials of joint body and cable
+under different loads of the cable. To achieve a reasonable                          Fig. 3: Comparison of temperature and electric field distributions in a
+tangential field distribution along the interface, the temperature                 simplified 150kV HVDC joint with two different materials. The conductor
+                                                                                  temperature is set to 363 Kelvin. The material with the thermal conductivity
+and field dependent conductivities of both insulation materials                  λ1 has a better distribution than the material 2 with the thermal conductivity λ2
+should be matched. Ideally, the temperature and field                                                                   > λ1.
+dependence of both materials should be equal. However, this is
+quite difficult to achieve. This effect is shown in fig. 2. Two
+simulations are performed to evaluate the tangential electric                    B. Deflector Design
+field distributions in a simplified 150kV HVDC joint with                          To achieve a qualified design, the electric field distribution
+different joint body materials respectively. Material 2 has a                    under a transient voltage must be acceptable. In transient states,
+temperature dependence more similar to XLPE than material 1.                     the shape of the deflector plays a vital role in the field grading.
+The results show that the joint with the material 2 has a better                 The deflector is made of semi-conductive rubber material and
+tangential electric field distribution along the interface                       its outer shape serves to guarantee homogenous field
+compared to material 1.                                                          distribution. The shape can be studied in finite-element-method
+                                                                                 simulations and determined in a way that the electric field
+                                                                                 inside the insulation material and along the interface between
+                                                                                 the cable and the joint is under a threshold value, which is
+                                                                                 proven to be reliable based on long-term experience.
+
+                                                                                  For cable joints, a stress cone has to be installed on a cable
+                                                                                 with an expansion to generate the surface pressure, so that the
+                                                                                 electric field between the stress cone and the cable surface can
+                                                                                 be withstood. However, it should be noted, that the stress cone
+                                                                                 loses its original shape when being expended. As a result, the
+                                                                                 wall thickness is reduced, and the deformation changes the
+                                                                                 outline of the deflector surface, as shown in fig. 4 [17]. In this
+  Fig. 2: Comparison of the normalized tangential electric field distributions   case, the installed joints may perform worse than predicted by
+ along the interface in a simplified HVDC joint with two different materials.    the simulation.
+
+ It is clear, that a matching of the dielectrics and a reduction of
+the temperature dependence of the conductivity will lead to a
+                                                                                    [5]  M. Byggeth, K. Johannesson, C. Liljegren, L. Palmqvist, U. Axelsson, J.
+                                                                                         Jonsson, and C. Tornkvist, “The development of an extruded HVDC cable
+                                                                                         system and its first application in the Gotland HVDC Light project”, in
+                                                                                         Proceedings of Fifth International Conference on Insulated Power Cables,
+                                                                                         JICABLE, 1999, pp. 538–542.
+                                                                                    [6] G. Chen, M. Hao, Z. Xu, A. Vaughan, J. Cao and H. Wang, "Review of
+                                                                                         high voltage direct current cables", in CSEE Journal of Power and Energy
+                                                                                         Systems, vol. 1, no. 2, pp. 9-21, June 2015.
+                                                                                    [7] N. H. Ahmed and N. N. Srinivas, “Review of space charge measurements
+                                                                                         in dielectrics”, IEEE Trans. Dielectr. Electr. Insul., Vol. 4, No. 5, pp. 644-
+                                                                                         656, October 1997.
+                                                                                    [8] M. S. Khalil and A. Gastli, "Dependence of DC insulation resistivity of
+                                                                                         polyethylene on temperature and electric field," IEEE 1997 Annual
+                                                                                         Report Conference on Electrical Insulation and Dielectric Phenomena,
+                                                                                         Minneapolis, MN, 1997, pp. 296-299, vol.1.
+                                                                                    [9] CIGRE Working Group 02 of Study Committee No. 21,
+                                                                                         “Recommendations for Tests of Power Transmission DC Cables for a
+                                                                                         Rated Voltage up to 600 kV”, Electra No. 72, pp. 105-114, 1980.
+                                                                                    [10] M.J.P. Jeroense and P.H.F. Morshuis, “Electric fields in HVDC Paper-
+                                                                                         Insulated Cables”, IEEE Trans. Dielectr. Electr. Insul., vol. 5, No. 2, pp.
+                                                                                         225-236, April 1998.
+                                                                                    [11] Andreas Küchler, “High voltage engineering”, ISBN 978-3-642-11992-7,
+                                                                                         Springer Vieweg Verlag, 2017.
+      Fig. 4: Illustration of the deformation of a semi-conductive deflector with   [12] Ruben Vogelsang, Hans-Jörg Winter, Hansjörg Gramespacher, Martin
+                            and without the expansion [12].                              Grunwald, „Silicone technology for reliable performance of joints and
+                                                                                         terminations for high voltage polymer power cables”, 8th International
+                                                                                         Conference on Insulated Power Cables, Versailles, France, 2011.
+                                                                                    [13] Hansjörg Gramespacher, Ruben Vogelsang and Matthias Freilinger,
+                               IV. CONCLUSIONS                                           “Application guide for high voltage accessories”, 2nd edition, a
+                                                                                         publication of the Brugg Cables Academy. ISBN: 978-3-033-04936-9.
+ The demand on HVDC cable systems keeps growing. A large                            [14] Wagner K W, “Erklärung der dielektrischen Nachwirkungsvorgänge auf
+amount of knowledge has been gained on designing various                                 Grund Maxwellscher Vorstellung”, Archiv für Elektrotechnik, vol. 2, no.
+                                                                                         9, pp. 371-387, 1914.
+types of cable joints, as this is the most vulnerable link in cable
+                                                                                    [15] Sillars R W, “The properties of a dielectric containing semiconducting
+systems. As a preparation work, the most critical aspects of                             particles of various shapes”, Journal of the insulation of electrical
+HVDC cable joint design are reviewed and two aspects were                                engineers, vol. 80, no. 484, pp. 378-394, 1937.
+further discussed as the guide to future work. The first is the                     [15] Sillars R W, “The properties of a dielectric containing semiconducting
+                                                                                         particles of various shapes”, Journal of the insulation of electrical
+comparison between EPDM and SiR as the main dielectric for
+                                                                                         engineers, vol. 80, no. 484, pp. 378-394, 1937.
+the joint body. The second are the main concerns in geometric                       [16] K. D. Haim, “HVDC cable insulation & accessory designs”, INMR
+design, namely the transient states and the deformation of the                           Article, June 2016.
+deflector.                                                                          [17] Stefan Zierhut, Thomas Klein, Eckhard Wendt and Lutz Zühlke,
+                                                                                         “Influence of expansion on electric field distribution of stress cones for
+                                                                                         high voltage cable accessories”, 9th International Conference on Insulated
+                                                                                         Power Cables, Versailles, France, 2015.
+                                ACKNOWLEDGMENT
+
+ This work was supported by the National Key Research and
+Development Program of China in its project entitle “Critical
+Technologies for Designing and Manufacturing ±500 kV DC
+Cables and their Accessories” (No. 2016YFB0900703);
+Science and Technology Project of SGCC (Research on Key
+Technologies for ±500kV Direct Current Cable：Research on
+Key Technologies for the Preparation of DC Cable
+Accessories).
+
+                                     REFERENCES
+
+[1]     De Clercq, B, et al, “Towards a governance model for the European
+        electricity transmission network in 2050”, e-Highway 2050 milestone
+        D5.1, 2015.
+[2]     U.S. Department of Energy, “A national offshore wind strategy: creating
+        an offshore wind energy industry in the United States”, 2011.
+[3]     China National Energy Administration, “Development plan (2014-2016)
+        for national offshore wind power”, 2014.
+[4]     T. Worzyk, “Submarine power cables: design, installation, repair,
+        environmental aspects”, Springer Science & Business Media, 2009.
+

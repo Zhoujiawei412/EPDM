@@ -1,0 +1,76 @@
+[
+ {
+  "key": "ENEOSMATERIALS|EP57FC",
+  "old": "DB5042 原文待核 暂缓",
+  "source": "https://www.eneos-materials.com/english/products/s_rubber/ep/",
+  "note": "EP 57F／C 表列 0 PHR、ML 58，形态为 friable/crumb。不能确认压缩键对应独立牌号。",
+  "action": "不新增数值零，不自动合并"
+ },
+ {
+  "key": "MITSUICHEMICALS|2060M",
+  "old": "DB102 转录待核 暂缓",
+  "source": "https://jp.mitsuichemicals.com/content/dam/mitsuichemicals/sites/mci/documents/service/product/mitsui-ept_brand_01.pdf.coredownload.inline.pdf",
+  "note": "目录非油展，油栏横线。保留定性信息，前缀别名单独确认。",
+  "action": "不新增数值零，不自动合并"
+ },
+ {
+  "key": "MITSUICHEMICALS|4045M",
+  "old": "DB236 转录待核 暂缓 / DB5889 原文待核 暂缓",
+  "source": "https://jp.mitsuichemicals.com/content/dam/mitsuichemicals/sites/mci/documents/service/product/mitsui-ept_brand_01.pdf.coredownload.inline.pdf",
+  "note": "目录非油展，油栏横线。保留定性信息，前缀别名单独确认。",
+  "action": "不新增数值零，不自动合并"
+ },
+ {
+  "key": "MITSUICHEMICALS|MITSUIEPT4045",
+  "old": "未找到同键记录，待核别名",
+  "source": "https://jp.mitsuichemicals.com/content/dam/mitsuichemicals/sites/mci/documents/service/product/mitsui-ept_brand_01.pdf.coredownload.inline.pdf",
+  "note": "目录未确认不带 M 的 4045，禁止替换成 4045M。",
+  "action": "不新增数值零，不自动合并"
+ },
+ {
+  "key": "MITSUICHEMICALS|MITSUIEPT4045M",
+  "old": "未找到同键记录，待核别名",
+  "source": "https://jp.mitsuichemicals.com/content/dam/mitsuichemicals/sites/mci/documents/service/product/mitsui-ept_brand_01.pdf.coredownload.inline.pdf",
+  "note": "目录非油展，油栏横线。保留定性信息，前缀别名单独确认。",
+  "action": "不新增数值零，不自动合并"
+ },
+ {
+  "key": "MITSUICHEMICALS|MITSUIEPT4070",
+  "old": "未找到同键记录，待核别名",
+  "source": "https://jp.mitsuichemicals.com/content/dam/mitsuichemicals/sites/mci/documents/service/product/mitsui-ept_brand_01.pdf.coredownload.inline.pdf",
+  "note": "目录非油展，油栏横线。保留定性信息，前缀别名单独确认。",
+  "action": "不新增数值零，不自动合并"
+ },
+ {
+  "key": "SUMITOMOCHEMICAL|SUMITOMOEPDM505A",
+  "old": "DB311 转录待核 暂缓",
+  "source": "https://sumitomo-chem.com.sg/files/505A-20220701.pdf",
+  "note": "Non-Oil Grade，仅定性。门尼 45 @100 ℃",
+  "action": "不新增数值零，不自动合并"
+ },
+ {
+  "key": "SUMITOMOCHEMICAL|SUMITOMOEPDM5206",
+  "old": "DB314 转录待核 暂缓",
+  "source": "https://sumitomo-chem.com.sg/files/5206-20220701.pdf",
+  "note": "Non-Oil Grade，仅定性。门尼 82 @125 ℃",
+  "action": "不新增数值零，不自动合并"
+ },
+ {
+  "key": "L",
+  "source": "https://www.mdpi.com/2073-4360/14/21/4625",
+  "note": "§2.4、图6和表4场强单位不一致",
+  "action": "保留原单位，暂停换算"
+ },
+ {
+  "key": "Z",
+  "source": "https://doi.org/10.1049/hve2.12502",
+  "note": "§2.1 未明确未填充对照是否完全同工艺",
+  "action": "限定文内描述比较"
+ },
+ {
+  "key": "M",
+  "source": "https://doi.org/10.16105/j.dxdl.1672-6901.202306004",
+  "note": "表2 门尼20，与 https://www.dow.com/documents/265/265-11001-01-nordel-epdm-product-selection-guide.pdf?iframe=true 第2页18冲突",
+  "action": "3722P 在上限19时暂缓"
+ }
+]

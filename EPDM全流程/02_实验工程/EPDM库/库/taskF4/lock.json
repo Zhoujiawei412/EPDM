@@ -1,0 +1,11 @@
+{
+ "gold.json": "1ab2923f07922a3df92262e8453efcef3d197a6d743f0f668f05e926848979e2",
+ "questions0.json": "99a6f9cb1b336d6290e48f179e110e6867e493bffd9188ed8880d31399633c7a",
+ "questions1.json": "e1fad270d6f94e4d56c911b1a02510986486b41604c3a0f2a31d4a16a5460ccb",
+ "plan.md": "7584ea7cc0240e318077fa538ac921f88365bac8c10a609d4f4656526fdfcd3b",
+ "../taskF3/candidate.py": "360fcc1e78e57f7c4e8dbef566d02bdca72d3ea862fa5f654eb62c417b54447a",
+ "../taskF3/gate.py": "6789b5f4fcfe4a0fe07f462821ca194d5c02caa5a820eeaed5060a115feac7b0",
+ "../taskD/compiler.cjs": "cdd58126f32929283ad8839cb4382609120aef5b1deb8d95993ab9b1b71f6506",
+ "../taskD/D2快照.json": "8c99180ee91e704c7a37d05a762b0f7f5ffc8ddf8bdfbf5f9d8505b894285da2",
+ "../taskF3/配对.npz": "5fb8f2d0c87efbedd34830ba9b58dc58e92267ba01319460f8325beb30b3a49a"
+}

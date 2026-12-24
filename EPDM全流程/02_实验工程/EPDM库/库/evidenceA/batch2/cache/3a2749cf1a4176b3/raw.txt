@@ -1,0 +1,1261 @@
+              polymers
+Article
+Direct Current Electrical Performances of Cable Accessory
+Insulation EPDM Modified by Grafting Polar-Group
+Compound
+Zhong-Yuan Li 1 , Wei-Feng Sun 2, * , Jian Zhang 1 , Jian-Quan Liang 1 , Lei Wang 1 and Ke-Xin Zhang 1
+
+                                           1   Electric Power Research Institute, State Grid Heilongjiang Electric Power Co., Ltd., Harbin 150030, China
+                                           2   School of Electrical and Electronic Engineering, Nanyang Technological University,
+                                               Singapore 639798, Singapore
+                                           *   Correspondence: weifeng.sun@ntu.edu.sg
+
+
+                                           Abstract: In order to improve electrical matching between ethylene-propylene-diene misch-polymere
+                                           (EPDM) reinforce insulation and crosslinked polyethylene (XLPE) main insulation in direct current
+                                           (DC) cable accessories, the glyceryl monooleate (GMO) organic compound composed of several
+                                           polar-groups and one long carbon chain is employed for chemical graft modification on EPDM to
+                                           ameliorate DC electrical performances. Charge trap characteristics are analyzed by testing thermal
+                                           stimulation current (TSC) and verified by calculating first-principles electronic properties to elucidate
+                                           the GMO-graft-modified charge trapping mechanism accounting for DC electric conductance and
+                                           dielectric breakdown. The grafted GMO molecules introduce substantial shallow charge traps that
+                                           lead to nonlinear profiles of electric conduction versus electric field and cause hopping transports
+                                           of percolation conductance. Electric conductance of EPDM is significantly improved by GMO graft
+Citation: Li, Z.-Y.; Sun, W.-F.; Zhang,
+                                           for electrical matching with XLPE, while a high level of dielectric breakdown strength is retained
+J.; Liang, J.-Q.; Wang, L.; Zhang, K.-X.   sufficiently for reinforce insulation in cable accessories. Shallow charge traps introduced by GMO
+Direct Current Electrical                  graft are capable of capturing charge carriers to form homocharge layers near electrodes which can
+Performances of Cable Accessory            scatter the transporting charge carriers and exclude further charge injections, thus to mitigate the
+Insulation EPDM Modified by                dielectric breakdown strength reduction caused by electric conductivity improvement. Electric field
+Grafting Polar-Group Compound.             finite-element simulations demonstrate that the electric field in DC cable terminals can be evidently
+Polymers 2022, 14, 4625.                   homogenized by using GMO-grafted EPDM as reinforce insulation.
+https://doi.org/10.3390/
+polym14214625                              Keywords: power cable accessory; polar-group molecule; rubber reinforce insulation; electric con-
+Academic Editor: Geoffrey                  duction nonlinearity; dielectric breakdown strength
+R. Mitchell
+
+Received: 5 October 2022
+Accepted: 28 October 2022
+                                           1. Introduction
+Published: 31 October 2022
+                                                Ethylene-propylene-diene misch-polymere (EPDM) is comprehensively used as an
+Publisher’s Note: MDPI stays neutral
+                                           assistant insulation material in high voltage direct current (HVDC) cables due to its excellent
+with regard to jurisdictional claims in
+                                           dielectric and thermal-mechanical properties, which are appropriate to reinforce insulation
+published maps and institutional affil-
+                                           in cable accessories. In the multi-layer structure of cable accessories, which is the most weak
+iations.
+                                           component in power transmission cable system, the considerable discrepancy in electric
+                                           conductivity between two adjacent dielectric layers leads to electric field distortion and
+                                           causes space charge accumulations so as to initiate partial discharges at dielectric interfaces,
+Copyright: © 2022 by the authors.
+                                           especially between crosslinked polyethylene (XLPE) main insulation and EPDM reinforce
+Licensee MDPI, Basel, Switzerland.         insulation, which will eventually develop into insulation failures of cable accessories [1,2].
+This article is an open access article          Polymer dielectric composites made by filling inorganic nanoparticles into polymer
+distributed under the terms and            dielectrics have been comprehensively exploited to improve dielectric performances of
+conditions of the Creative Commons         polymer insulation materials, which is essentially attributed to the generally recognized
+Attribution (CC BY) license (https://      charge trapping mechanism of inhibiting space-charge accumulation and impeding electric
+creativecommons.org/licenses/by/           conduction [3–6]. Inorganic fillers (SiC, ZnO, carbon black, graphite, etc.) in nonlinear di-
+4.0/).                                     electric composites especially give rise to a nonlinear dependence of electrical conductivity
+
+
+
+Polymers 2022, 14, 4625. https://doi.org/10.3390/polym14214625                                                https://www.mdpi.com/journal/polymers
+Polymers 2022, 14, 4625                                                                                            2 of 13
+
+
+
+
+                          or dielectric permittivity on electric field strength, as described by “electric conduction
+                          nonlinearity” [7–13]. Nevertheless, traditional inorganic/polymer composites with electric
+                          conduction nonlinearity requiring for high filling contents lead to remarkable degradation
+                          in electric-breakdown resistance and processing feasibility.
+                                Recently, chemistry modifications of grafting polar-group molecules to improve insu-
+                          lation performances of polymer dielectrics have gained unprecedented attentions, which is
+                          realized by a minimal graft content without introducing substantial impurities or degrad-
+                          ing polymer processability. By grafting maleic anhydride (MAH) to polypropylene (PP)
+                          molecular-chains, a sufficient amount of uniformly distributed deep charge traps can be
+                          introduced into PP matrix, accounting for impeding charge carrier transport and raising
+                          charge injection barrier, which results in significant improvements of electric resistance and
+                          DC breakdown strength [14]. By means of UV-initiated crosslinking technique to avoid
+                          the scorched substance, described as an “amber color”, that will severely deteriorate cable
+                          insulation, the chloroacetic acid allyl ester (CAAE) was successfully grafted onto polyethy-
+                          lene through UV-irradiated crosslinking process [15]. Carbonyl polar-groups of the grafted
+                          CAAE render substantial deep charge traps to effectively inhibit space charge accumula-
+                          tion, decrease electric conduction current, and improve dielectric breakdown resistance.
+                          Chemical modifications of grafting MAH and acrylic acid derivatives can significantly
+                          improve dielectric breakdown strength and give rise to a distinct nonlinearity in electric
+                          conduction characteristics. The other prototype of organic molecules used for chemical
+                          graft modifications on polymer insulation materials are composed of specific polar-groups
+                          bonding to benzene rings, described as a voltage stabilizer, such as 4-propylene oxyxy-
+                          2-hydroxydibenzenone, and has been suggested to dissipate kinetic energies of thermal
+                          carriers for restricting electric-tree growth in polyethylene materials [16].
+                                To date, the studies on polar-group graft modifications to improve DC electrical
+                          performances in polymer insulation materials have primarily focused on semi-crystalline
+                          polyethylene and polypropylene. However, for rubbery amorphous phase materials, it is
+                          impossible to ameliorate material properties by ameliorating crystalline morphology or
+                          crystallinity, and the other modification mechanisms should be emphasized. Therefore,
+                          in the present study, an organic compound—glyceryl monooleate (GMO)—is adopted for
+                          chemical graft modification on EPDM, which possesses multiple polar-groups and one
+                          long carbon backbone chain in favor of introducing shallow charge traps and preventing
+                          thermal migration out of polymer matrix, respectively. Electric conductance and dielectric
+                          breakdown strength are focused to improve electrical matching between EPDM and XLPE
+                          in cable terminals while persisting a sufficient reinforce insulation strength. First-principles
+                          electronic property calculations and thermal stimulation current analyses are performed
+                          to elucidate charge trap characteristics introduced by GMO graft, which accounts for
+                          charge carrier transport and dielectric breakdown of GMO-grafted EPDM (EPDM-g-GMO)
+                          material. Conforming to 200 kV voltage engineering applications, the electric-thermal
+                          coupling finite-element simulations on cable terminals are performed to verify EPDM-g-
+                          GMO competence as reinforce insulation for homogenizing electric field in cable accessories.
+
+                          2. Experimental and Theoretical Methods
+                          2.1. Material Preparation
+                               With melting blend and hot press methods, the graft modified EPDM material is
+                          prepared with pristine EPDM (4725P, American DuPont Co., Ltd., Chicago, IL, USA) as
+                          parent material, the dicumyl peroxide (DCP, Nobel Co., Ltd., Aksu, China) as a crosslink-
+                          ing/grafting initiation agent, and the glyceryl monooleate (GMO, Sinopec Company Ltd.,
+                          Beijing, China) as graft modification agent (as shown by schematic molecular structure
+                          in Figure 1): (1) EPDM raw material is hot-degassed in vacuum oven at 60 ◦ C for 24 h to
+                          eliminate moisture; (2) the hot-degassed EPDM with 0.5 phr GMO and 2.0 phr DCP are
+                          mixed into torque rheometer (RM200C, Hapro Co., Ltd., Harbin, China) with a rotating rate
+                          of 60 r/min, being blended at 100 ◦ C for 10 min; (3) the prepared blend material is pressed
+                          to melting under 15 MPa at 110 ◦ C for 15 min in plate vulcanizer and then heated to 175 ◦ C
+                          material, the dicumyl peroxide (DCP, Nobel Co., Ltd., Aksu, China) as a crosslink-
+                          ing/grafting initiation agent, and the glyceryl monooleate (GMO, Sinopec Company Ltd.,
+                          Beijing, China) as graft modification agent (as shown by schematic molecular structure in
+                          Figure 1): (1) EPDM raw material is hot-degassed in vacuum oven at 60 °C for 24 h to
+                          eliminate moisture; (2) the hot-degassed EPDM with 0.5 phr GMO and 2.0 phr DCP are
+Polymers 2022, 14, 4625                                                                                               3 of 13
+                          mixed into torque rheometer (RM200C, Hapro Co., Ltd., Harbin, China) with a rotating
+                          rate of 60 r/min, being blended at 100 °C for 10 min; (3) the prepared blend material is
+                          pressed to melting under 15 MPa at 110 °C for 15 min in plate vulcanizer and then heated
+                          with a heating
+                          to 175 °C withrate   of 5 ◦ C/min
+                                           a heating   rate ofand   persisting
+                                                               5 °C/min   and for  30 min,for
+                                                                               persisting   during which
+                                                                                               30 min,     crosslinking
+                                                                                                       during           and
+                                                                                                               which cross-
+                          grafting reactions  are  realized;  (4) the crosslinked    material is naturally cooled  down
+                          linking and grafting reactions are realized; (4) the crosslinked material is naturally cooled    to
+                          room  temperature,    and   then  hot-degassed    at 80 ◦ C for 3 days in vacuum oven to relax
+                          down to room temperature, and then hot-degassed at 80 °C for 3 days in vacuum oven to
+                          thermal  stresses
+                          relax thermal     and remove
+                                         stresses          residual
+                                                   and remove        molecular
+                                                                  residual      by-products.
+                                                                            molecular  by-products.
+
+
+
+
+                          Figure 1.
+                          Figure  1. Schematic GMO molecule
+                                     Schematic GMO            structure, with
+                                                     molecule structure, with the gray, red
+                                                                                        red and
+                                                                              the gray,         white spheres
+                                                                                            and white           representing
+                                                                                                       spheres representing
+                          carbon, oxygen  and  hydrogen atoms respectively.
+                          carbon, oxygen and hydrogen atoms respectively.
+
+                           2.2. Infrared
+                          2.2.  Infrared Spectroscopy
+                                          Spectroscopy
+                                 Infrared                                                                                −1 with
+                                            absorption spectra
+                                  Infrared absorption               are tested
+                                                           spectra are          in wavenumber range of 500~4000 cm−1 with
+                                                                        tested in                                                a
+                          aresolution          cm
+                             resolutionofof2 2cm    − 1 , as implemented
+                                                  −1, as  implemented     by by  Fourier-transform
+                                                                             Fourier-transform        infrared
+                                                                                                  infrared      (FTIR)
+                                                                                                             (FTIR)    spectrom-
+                                                                                                                    spectrometer
+                          eter   (FT/IR-6100,
+                           (FT/IR-6100,    JiascoJiasco
+                                                    TradingTrading  Co., Ltd.,
+                                                               Co., Ltd.,       Shenyang,
+                                                                          Shenyang,         China)
+                                                                                       China)       forprepared
+                                                                                               for the   the prepared  materials
+                                                                                                                   materials indi-
+                           vidually with and without passing through the crosslinking process through whichwhich
+                          individually     with  and     without  passing   through   the crosslinking   process  through   GMO
+                          GMO
+                           graftinggrafting  reaction
+                                      reaction           is simultaneously
+                                                is simultaneously             realized.
+                                                                       realized.        Chemical
+                                                                                  Chemical         graft
+                                                                                             graft of GMO of GMO   onto EPDM
+                                                                                                              onto EPDM         is
+                                                                                                                          is char-
+                          characterized     by  contrasting     infrared  absorption   peaks  of GMO    chemical
+                           acterized by contrasting infrared absorption peaks of GMO chemical groups before and    groups  before
+                           afterafter
+                          and          crosslinking
+                                  crosslinking         (grafting)
+                                                 (grafting)        reaction.
+                                                               reaction.
+                          2.3. Differential Scanning Calorimetry and Thermogravimetrics
+                           2.3. Differential Scanning Calorimetry and Thermogravimetrics
+                                 Differential scanning calorimetry (DSC) is adopted to test heat-flow through 10 mg
+                                  Differential scanning calorimetry (DSC) is adopted to test heat-flow through 10 mg
+                          samples of graft-modified EPDM material in reference to EPDM benchmark, when being
+                           samples of graft-modified EPDM material in reference to EPDM benchmark, when being
+                          gradually heated/cooled by a rate of 5 ◦ C/min under nitrogen atmosphere and 1 atm pres-
+                           gradually heated/cooled by a rate of 5 °C/min under nitrogen atmosphere and 1 atm pres-
+                          sure in temperature range of 0–90 ◦ C passing through phase transition between glassy and
+                           sure in temperature range of 0–90 °C passing through phase transition between glassy
+                          elastomeric states of EPDM materials, as implemented by differential scanning calorimeter
+                           and elastomeric states of EPDM materials, as implemented by differential scanning calo-
+                          (DSC822e, METTLER TOLEDO, Zurich, Switzerland). Thermogravimetric analysis (TGA)
+                           rimeter (DSC822e, METTLER TOLEDO, Zurich, Switzerland). Thermogravimetric analy-
+                          is performed, as implemented by synchronous thermogravimetric analyzer (TG209F1-Libra,
+                           sis (TGA) is performed, as implemented by synchronous thermogravimetric analyzer
+                          NETZSCH Co., Ltd., Berlin, German), to evaluate mass loss in heating process from 100 to
+                           (TG209F1-Libra,
+                          500                     NETZSCH
+                                ◦ C with a heating-rate      of Co.,   Ltd., Berlin, German), to evaluate mass loss in heating
+                                                                 5 ◦ C/min.
+                           process from 100 to 500 °C with a heating-rate of 5 °C/min.
+                          2.4. Electric Conductance
+                           2.4. Electric Conductance
+                                 Electric conduction characteristics are profiled by testing electric current density versus
+                          electricElectric  conduction
+                                     field strength        characteristics
+                                                        at diverse            are profiled
+                                                                     temperatures     of 30–70   ◦ C, as implemented
+                                                                                             by testing   electric current  indensity
+                                                                                                                                a standardver-
+                           sus  electric  field  strength   at diverse    temperatures    of  30–70   °C,  as implemented
+                          three-electrode system consisting of DC high voltage power (Keithley 2290-10, Tektronix                in  a stand-
+                           ard three-electrode
+                          Co.,   Ltd., Biaverpton,   system    consisting
+                                                         OR, USA)       and of  DC high
+                                                                             electric      voltage
+                                                                                       current   meterpower     (Keithley
+                                                                                                          (EST-122,     Huace2290-10,    Tek-
+                                                                                                                                  Co., Ltd.,
+                           tronix Co.,
+                          Beijing,        Ltd.,The
+                                     China).      Biaverpton,     OR, USA)
+                                                    tested materials                      intocurrent
+                                                                               and electric
+                                                                         are fabricated        100 × 100     mm(EST-122,
+                                                                                                         meter    2 square film Huace     Co.,
+                                                                                                                                    samples
+                           Ltd.,
+                          of  0.2 Beijing,   China).AThe
+                                   mm thickness.             tested materials
+                                                         cylindrical              are fabricated
+                                                                       copper column      of 50 mminto      100×100
+                                                                                                       diameter         mmas
+                                                                                                                   is used   2 square film
+                                                                                                                                 the testing
+                           samples of
+                          electrode     to0.2       thickness.
+                                               mmcurrent
+                                           detect                 A cylindrical
+                                                              signal;              copper
+                                                                        high voltage        column
+                                                                                       electrode       of 50
+                                                                                                    is an     mm diameter
+                                                                                                           aluminum       plate ofis used
+                                                                                                                                      78 mm as
+                           the testing
+                          diameter     inelectrode
+                                          contact with to detect  current
+                                                            DC high         signal;
+                                                                        voltage     highsupply;
+                                                                                 power     voltageprotection
+                                                                                                     electrode is     an aluminum
+                                                                                                                  electrode             plate
+                                                                                                                                is a copper
+                                  mm diameter
+                           of 78column
+                          ring               with 76    contact
+                                                    in mm    outerwith   DC highand
+                                                                      diameter     voltage
+                                                                                        54 mmpower
+                                                                                                 innersupply;    protection
+                                                                                                         diameter.       Beforelectrode
+                                                                                                                                   applying  is
+                           a copperthe
+                          voltage,     ringthree-electrode
+                                              column with 76   testmm    outerand
+                                                                     system        sampleand
+                                                                                diameter     are 54
+                                                                                                 heated
+                                                                                                     mm inner  oven    for 5 min
+                                                                                                                   diameter.        to attain
+                                                                                                                                 Before    ap-
+                          thermal     equilibrium
+                           plying voltage,            in sample and test
+                                                the three-electrode          systematand
+                                                                         electrode     eachsample     aretesting
+                                                                                              objective    heated temperature.
+                                                                                                                     in oven for 5 min Stable
+                                                                                                                                            to
+                          conductance
+                           attain thermal   current  is measured
+                                               equilibrium            after applying
+                                                              in sample                DC voltage
+                                                                            and electrode    at eachfor   40 min testing
+                                                                                                       objective    at each temperature.
+                                                                                                                              testing point
+                          of electric field strength by a step-up of 5 kV/mm in 5–45 kV/mm range.
+
+                          2.5. Thermal Stimulation Current
+                               Thermal stimulation depolarization current versus temperature is tested to analyze
+                          energetic distributions of charge traps, as implemented in the temperature-controlled dual-
+                          electrode system (TSC, Harbin University of Science and Technology, Harbin, China). The
+                          tested film samples of 100 ± 10 µm thickness are polarized by applying electric field of
+                          40 kV/mm for 30 min at 50 ◦ C and then promptly cooled down to −50 ◦ C persisting for
+                          5 min in liquid nitrogen. Depolarization currents are continuously measured on short-
+                          2.5. Thermal Stimulation Current
+                                 Thermal stimulation depolarization current versus temperature is tested to analyze
+                           energetic distributions of charge traps, as implemented in the temperature-controlled
+                           dual-electrode system (TSC, Harbin University of Science and Technology, Harbin,
+                           China). The tested film samples of 100 ± 10 μm thickness are polarized by applying electric
+Polymers 2022, 14, 4625                                                                                          4 of 13
+                           field of 40 kV/mm for 30 min at 50 °C and then promptly cooled down to −50 °C persisting
+                           for 5 min in liquid nitrogen. Depolarization currents are continuously measured on short-
+                           circuiting samples whilst raising temperature from −50 to 170 °C with a heating rate of 3
+                           °C/min. samples whilst raising temperature from −50 to 170 ◦ C with a heating rate of
+                          circuiting
+                          3 ◦ C/min.
+                           2.6. Electric Breakdown Experiment
+                          2.6. Electric  Breakdown
+                                 Dielectric        Experiment
+                                             breakdown  strength is evaluated by measuring DC electric-breakdown
+                                Dielectric
+                           voltages           breakdown
+                                      at a diversity         strength isfrom
+                                                      of temperatures           30 to 70by
+                                                                            evaluated      °C.measuring       DC electric-breakdown
+                                                                                                The tested materials     are fabricated
+                          voltages   at a diversity  of  temperatures     from  30  to 70   ◦ C. The tested materials are fabricated
+                           into circular film samples of 50 mm diameter and 0.15 mm thickness. Asymmetric colum-
+                          into circular film
+                           nar electrodes    of samples
+                                                25 and 70ofmm50 mm    diameter
+                                                                 diameters       used0.15
+                                                                             areand     formm highthickness.
+                                                                                                    voltage and Asymmetric      columnar
+                                                                                                                   ground electrodes,
+                          electrodes
+                           respectively.of At  andend
+                                           25 the       of thediameters
+                                                    70 mm       continuouslyare used   for high
+                                                                                increasing          voltage
+                                                                                                         fieldand
+                                                                                                electric        at aground
+                                                                                                                     rate of 4electrodes,
+                                                                                                                               kV/s, the
+                          respectively.
+                           maximum voltage At therecorded
+                                                    end of the    continuously
+                                                               just                increasing
+                                                                    before dielectric     breakdown       is field
+                                                                                                   electric         at aas
+                                                                                                              granted    rate of 4 kV/s,
+                                                                                                                           breakdown
+                          the  maximum
+                           voltage.          voltage
+                                     To prevent       recorded
+                                                   creepage       just before
+                                                               discharge       dielectric
+                                                                           on sample          breakdown
+                                                                                        surface,    both theis sample
+                                                                                                                grantedandas breakdown
+                                                                                                                             electrodes
+                          voltage.   To prevent
+                           are immersed            creepage
+                                             in dimethyl       discharge
+                                                            silicon        on sample
+                                                                     oil during  voltage surface,   bothprocess.
+                                                                                             applying      the sample    and electrodes
+                                                                                                                    For each    material
+                          are immersed      in dimethyl   silicon  oil during  voltage   applying     process.
+                           and testing temperature, electric breakdown experiment is repeated for 11 times,      For  each  material  and
+                                                                                                                                with the
+                          testing  temperature,    electric  breakdown     experiment     is  repeated   for  11 times,
+                           results being fitted by two-parameter Weibull statistics to evaluate dielectric breakdown     with  the results
+                          being  fitted by two-parameter Weibull statistics to evaluate dielectric breakdown strength.
+                           strength.
+
+                           2.7. Electric-Thermal
+                          2.7.   Electric-Thermal Coupling   Simulation
+                                                   Coupling Simulation
+                                  HVDC cable
+                                 HVDC            terminal on
+                                           cable terminal     200 kV
+                                                           on 200   kV voltage   levelcomposed
+                                                                        voltage level   composedof      EPDMor
+                                                                                                     ofEPDM         EPDM-g-GMO
+                                                                                                                orEPDM-g-GMO
+                           reinforce insulation, XLPE main insulation and silicone-oil-filled insulation isismodeled
+                          reinforce    insulation,   XLPE   main   insulation   and   silicone-oil-filled  insulation     modeled
+                          according     to geometries   and  dimensions     as illustrated  in Figure   2 and  Table
+                           according to geometries and dimensions as illustrated in Figure 2 and Table 1. The entire  1. The entire
+                          length   of  cable terminal   model  is specified  as  2600  mm,   around   which   air
+                           length of cable terminal model is specified as 2600 mm, around which air ambient domainambient  domain
+                          isisalso                                                             2 ·K). Conductive core is applied
+                                    specified by
+                              alsospecified          convection heat
+                                               by aa convection   heat transfer
+                                                                       transfer of   10 W/(m
+                                                                                  of 10 W/(m2·K).    Conductive core is applied
+                          by   DC   high  voltage,   and internal  edge  of semi-conductive
+                           by DC high voltage, and internal edge of semi-conductive outer shield  outer             grounded.The
+                                                                                                         shieldisisgrounded.   The
+                           temperatures of conductive core and ambient air domain are set as constant values of 7070
+                          temperatures      of conductive   core  and   ambient    air domain    are set as constant   values of
+                          and       ◦ C, respectively.
+                           and20 20 °C,  respectively.
+
+
+
+
+                           Figure2.
+                          Figure   2. Geometry                          terminal: 1—conductive
+                                      Geometry model of HVDC cable terminal:                     core;2—inner
+                                                                                   1—conductivecore;            shield;3—XLPE
+                                                                                                       2—innerShield;   3—XLPE
+                           main insulation;
+                          main   insulation; 4—silicone   oil; 5—ceramic
+                                             4—silicone oil;   5—ceramictube;   6—reinforce insulation;
+                                                                          tube;6—reinforced insulation;7—stress
+                                                                                                        7—stresscone;
+                                                                                                                  cone;8—outer
+                                                                                                                        8—outer
+                           shield. a—stress cone front terminal; b—stress cone root; c,d—stress cone interface; e—common
+                          shield. a—stress cone front terminal; b—stress cone root; c,d—stress cone interface; e—common point
+                           point of main insulation, silicone oil and reinforce insulation.
+                          of main insulation, silicone oil and reinforce insulation; f—cable outer shield.
+
+                          Table 1. Dimensions of individual components in cable terminal.
+
+                                              Components                                            Dimension/mm
+                                              Core radius                                                  19
+                                            XLPE thickness                                                 16
+                                    Reinforced insulation thickness                                        64
+                                        Shield layer thickness                                              1
+                                      Axial length of stress cone                                          160
+
+
+                               Material properties of XLPE main insulation and inner shield layers in the present
+                          electric-thermal coupling simulations are listed in Table 2 [17]. Since the present study
+                          focuses on DC electrical performances of EPDM used for DC cable accessories that are
+                          simulated under coupling physical loads of electrostatic field and heat transfer, the relative
+                          dielectric permittivity under DC electric field is specified for XLPE main insulation and
+Polymers 2022, 14, 4625                                                                                                             5 of 13
+
+
+
+
+                               inner shield layers, as shown in Table 2. With Delaunay triangulation algorithm, the free
+                               triangular elements are used for finite-element meshing by an element growth rate of 1.5
+                               and narrow region relaxation of 1.0, which are further refined at the locations where electric
+                               field strength and temperature vary dramatically in cable terminal model. The maximum
+                               and minimum numbers of triangular elements are adjusted until no obtuse angle arises.
+
+                               Table 2. Material properties specified in electric-thermal coupling simulations.
+
+                           Density                  Relative               Thermal Conductivity                   Heat Capacity
+     Materials
+                          /(g·cm−3 )               Permittivity           Coefficient /(W·m− 1 ·K− 1 )            /(J·kg−1 ·K−1 )
+       XLPE                  0.91                      2.27                          1640                             0.285
+    Inner Shield             0.95                     100.00                         2500                             0.510
+
+
+                               2.8. Molecular Modeling and First-Principles Schemes
+                                     Electronic properties of EPDM, GMO and EPDM-g-GMO are calculated with first-
+                               principles all-electron atomic-orbit schemes, as implemented by DMol3 module of Materials
+                               Studio package (Accelrys Inc., Materials Studio version 2020.08, San Diego, CA, USA).
+                               Initial polymer models in 30 polymerization degrees of EPDM and EPDM-g-GMO and
+                               the molecular model of GMO are constructed by rotational isomeric state method [18],
+                               which is geometrically optimized to approach atom relaxations by conjugate gradient
+                               algorithm under iteration tolerance of 1.0 × 10−5 eV/atom energy, 0.03 eV/Å atomic
+                               force and 0.001 Å atom displacement. Atomic projected density of electronic-states and
+                               other electronic properties of electron affinity, ionization potential and energy gap are
+                               calculated to elucidate the shallow charge traps and the exacerbated electron impact
+                               ionization deriving from GMO graft.
+
+                               3. Results and Discussion
+                               3.1. Molecular Group Characterization
+                                        As shown by infrared transmission spectra of EPDM materials from blend to crosslinked
+                                   EPDM-g-GMO in Figure 3, the ungrafted GMO molecules containing an alkene double
+                                   bond (C=C) are characterized by the infrared absorption peaks in 800–1100 cm−1 range
+Polymers 2022, 14, x FOR PEER REVIEW                                                                                  6 of 13
+                                   from the in-plane bending vibrations of C-H bonds adjacent to C=C, which decline notably
+                                   after crosslinking process.
+
+
+
+
+                                Figure 3.
+                               Figure                transmission spectra
+                                           Infrared transmission
+                                       3. Infrared                        of EPDM
+                                                                  spectra of      and GMO/EPDM
+                                                                             EPDM and          blendbefore
+                                                                                      GMO/EPDMblend  beforeand  aftercrosslink-
+                                                                                                            andafter  crosslink-
+                               ing process.
+                                ing process.
+
+                                    The pure
+                                   The  pure EPDM    after crosslinking
+                                              EPDM after                process shows
+                                                           crosslinking process          characteristic absorption
+                                                                                                        absorption peak
+                                                                                shows aa characteristic                 at
+                                                                                                                   peak at
+                                      −1 of the saturated ketone group (C=O). The GMO/EPDM blend, without passing
+                               1731 cm−1 of the saturated ketone group (C=O). The GMO/EPDM blend, without passing
+                               through crosslinking process, gives rise to an characteristic peak of C=C at 1595 cm−1,
+                               which vanishes after crosslinking process, in contrast to the newly appeared 1692 cm −1
+                               peak derived from C=O of carboxylate group. Infrared spectroscopy indicates that the
+                               C=C and C–H bonds of GMO molecules accounting for grafting reaction disappear after
+                          Figure 3. Infrared transmission spectra of EPDM and GMO/EPDM blend before and after crosslink-
+                          ing process.
+
+                               The pure EPDM after crosslinking process shows a characteristic absorption peak at
+Polymers 2022, 14, 4625   1731 cm−1 of the saturated ketone group (C=O). The GMO/EPDM blend, without passing          6 of 13
+                          through crosslinking process, gives rise to an characteristic peak of C=C at 1595 cm−1,
+                          which vanishes after crosslinking process, in contrast to the newly appeared 1692 cm −1
+                          peak  derived
+                          through        from C=O
+                                   crosslinking     of carboxylate
+                                                 process,  gives risegroup.  Infrared spectroscopy
+                                                                      to an characteristic            indicates
+                                                                                            peak of C=C   at 1595that
+                                                                                                                    cmthe−1 ,
+                          C=C  and  C–H   bonds of GMO    molecules  accounting   for grafting reaction  disappear−
+                          which vanishes after crosslinking process, in contrast to the newly appeared 1692 cm peak 1  after
+                          derived fromprocess,
+                          crosslinking  C=O of while   retaining
+                                                carboxylate      C=OInfrared
+                                                             group.    groupsspectroscopy
+                                                                               that cannot participate       grafting
+                                                                                                        intothe
+                                                                                             indicates that     C=C and  re-
+                          action, which demonstrates    the successful GMO    graft onto EPDM    by radical  addition
+                          C–H bonds of GMO molecules accounting for grafting reaction disappear after crosslinking       re-
+                          action. while retaining C=O groups that cannot participate into grafting reaction, which
+                          process,
+                          demonstrates the successful GMO graft onto EPDM by radical addition reaction.
+                          3.2. Glassy–Elastomeric Phase Transition and Thermogravimetrics
+                          3.2. Glassy–Elastomeric
+                                Glassy–elastomericPhase Transition
+                                                    phase          and Thermogravimetrics
+                                                           transitions of EPDM and EPDM-g-GMO are represented
+                          by endothermic    and exothermic
+                               Glassy–elastomeric              heat-flowsof
+                                                      phase transitions     ofEPDM
+                                                                               DSC temperature   spectra inare
+                                                                                     and EPDM-g-GMO          inverse   heated
+                                                                                                                represented
+                          and  cooled processes
+                          by endothermic          as shown in
+                                             and exothermic       Figure 4 and
+                                                               heat-flows       Table
+                                                                            of DSC    3. The grafted
+                                                                                   temperature        GMO
+                                                                                                 spectra     on EPDM
+                                                                                                         in inverse      mo-
+                                                                                                                       heated
+                          and cooled processes
+                          lecular-chains                a slightinincrease/decrease
+                                                    as shown
+                                           results in               Figure 4 and Table   3. The grafted
+                                                                                     in heat-flow   peak GMO      on EPDM
+                                                                                                          temperature     for
+                          molecular-chains
+                          phase               results
+                                 transition from       in a slight increase/decrease
+                                                   glassy/elastomeric                  in heat-flow
+                                                                         to elastomeric/glassy statespeak  temperature
+                                                                                                      and causes          for
+                                                                                                                    a consid-
+                          phase  transition from  glassy/elastomeric    to elastomeric/glassy states and causes   a
+                          erable reduction in phase transition enthalpy, as indicated by integral areas of heat-flowconsider-
+                          able reduction in phase transition enthalpy, as indicated by integral areas of heat-flow peaks.
+                          peaks.
+
+
+
+
+                          Figure 4. DSC
+                          Figure 4. DSC temperature     spectra of
+                                          temperature spectra   of heat  flow in
+                                                                   heat flow      heating (left
+                                                                               in heating  (left panel) and cooling
+                                                                                                 panel) and         (right panel)
+                                                                                                            cooling (right panel)
+                          processes for
+                          processes for the crosslinked EPDM
+                                        the crosslinked EPDM and    EPDM-g-GMO materials.
+                                                                and EPDM-g-GMO        materials.
+
+                          Table 3. Thermal parameters of glassy–elastomeric phase transitions from DSC spectra.
+
+                                                                            Heat-Flow Peak Temperature /◦ C
+                                      Material
+                                                                         Heated                            Cooling
+                                      EPDM                                39.36                              23.73
+                                   EPDM-g-GMO                             39.51                              22.73
+
+
+                               The polar-groups on the grafted GMO molecules provide dipoles into EPDM, which
+                          increases the dipole moment interaction between EPDM molecular-chains and, thus, en-
+                          hances the restriction on thermal motions of molecular-chains. Therefore, the grafted
+                          GMO accounts for restraining phase transition process in EPDM material, as manifested
+                          by the increased difference between two phase transition temperatures in heating and
+                          cooling processes and by the substantial abatement of phase transition enthalpy (heat-flow
+                          peak magnitude).
+                               As shown by TGA profiles of EPDM and EPDM-g-GMO in Figure 5, it is evident
+                          that EPDM and EPDM-g-GMO almost represent an identical mass loss process with a
+                          decomposition temperature of 273 ◦ C, indicating the added GMO component cannot be
+                          evaporated out of EPDM in the heating process until EPDM decomposition occurs. It is
+                          hereby confirmed by TGA with infrared spectroscopy that the successful graft of GMO
+                          molecules onto EPDM molecular-chains is realized by crosslinking process.
+                                     cooling processes and by the substantial abatement of phase transition enthalpy (heat-
+                                     flow peak magnitude).
+                                          As shown by TGA profiles of EPDM and EPDM-g-GMO in Figure 5, it is evident that
+                                     EPDM and EPDM-g-GMO almost represent an identical mass loss process with a decom-
+                                     position temperature of 273 °C, indicating the added GMO component cannot be evapo-
+Polymers 2022, 14, 4625              rated out of EPDM in the heating process until EPDM decomposition occurs. It is hereby                            7 of 13
+                                     confirmed by TGA with infrared spectroscopy that the successful graft of GMO molecules
+                                     onto EPDM molecular-chains is realized by crosslinking process.
+
+
+
+
+                                     Figure5.5.TGA
+                                     Figure     TGAprofiles
+                                                    profilesof weight lossloss
+                                                               of weight   versus temperature
+                                                                               versus         for thefor
+                                                                                      temperature     crosslinked EPDM and
+                                                                                                         the crosslinked   EPDM-g-
+                                                                                                                         EPDM and EPDM-g-
+                                     GMO materials.
+                                     GMO materials.
+
+                                     3.3. Electric
+                                     3.3. ElectricConduction
+                                                   ConductionCharacteristics
+                                                               Characteristics
+                                               Characteristic profiles of electric current density versus electric field density (J-E
+                                                Characteristic profiles of electric current density versus electric field density (J-E
+                                       curves) in double-logarithmic coordinates represent a two-stage linearity, as shown in
+                                       curves) in double-logarithmic coordinates represent a two-stage linearity, as shown in
+                                       Figure 6a. The linearly fitted slopes β1 and β2 are called linear and nonlinear coefficients,
+                                       Figure 6a. The linearly fitted slopes β and β2 are
+                                       respectively, and the position of crossing1point by
+                                                                                                          called linear and nonlinear coefficients,
+                                                                                                      the two linearly fitted lines is called
+                                       respectively,       and   the position     of  crossing   point
+                                       critical electric field Eth, which arises merely in EPDM-g-GMO    by  the two
+                                                                                                                   ratherlinearly
+                                                                                                                            than EPDM        lines is called
+                                                                                                                                     fittedbench-
+                                       critical    electric  field E
+                                       mark, as shown by the fitted values in Table 4. As the electric field is raised, the electric
+                                                                     th ,  which  arises   merely   in  EPDM-g-GMO            rather   than  EPDM bench-
+                                       mark, as shown
+                                       conductance             byfrom
+                                                        transits   the fitted   values
+                                                                           Schottky       in Table
+                                                                                     injected        4. As the
+                                                                                               conduction   (β1 ≈electric
+                                                                                                                  1) to spacefieldcharge
+                                                                                                                                    is raised,   the electric
+                                                                                                                                           limited
+                                       conductance
+                                       conduction     (β2 >transits  from Schottky
+                                                            2) in EPDM-g-GMO,            injected
+                                                                                      which         conduction
+                                                                                                           just by (β
+                                                                                             is identified               ≈ 1)
+                                                                                                                    Eth1and     to space
+                                                                                                                              indicates  thecharge
+                                                                                                                                              trap- limited
+                                       conduction
+                                       ping–detrapping
+                          Polymers 2022,                 (β2 behavior
+                                         14, x FOR PEER REVIEW> 2) in EPDM-g-GMO,            which isdue
+                                                                          in charge carrier transport        to GMO just
+                                                                                                         identified     graftby    Eth and indicates
+                                                                                                                               modification.         8 of 13the
+                                     trapping–detrapping behavior in charge carrier transport due to GMO graft modification.
+
+
+
+
+                                                                                         (a)
+
+
+
+
+                                                                                        (b)
+                                                      Figure 6. Electric conduction J-E characteristics of EPDM (left panels) and EPDM-g-GMO (right
+                                     Figure 6. Electric conduction J-E characteristics of EPDM (left panels) and EPDM-g-GMO (right
+                                                      panels) at diverse temperatures from 30 to 70 °C in (a) double logarithm coordinates curves for
+                                     panels) at diverse  temperatures       from   30double ◦ C in (a) double logarithm coordinates curves for
+                                                                                      to 70linear
+                                                      stepwise linear fitting and (b)             coordinates for hopping conductance fitting.
+                                     stepwise linear fitting and (b) double linear coordinates for hopping conductance fitting.
+                                                          Table 4. Electric conduction characteristic parameters of EPDM-g-GMO at various temperatures.
+
+                                                              Temperature /°C              Eth /(MV/mm)                 β1                   β2
+                                                                   30                            17.5                  1.01                 2.66
+                                                                   40                            16.5                  1.11                 2.62
+                                                                   50                            13.8                  1.12                 2.41
+Polymers 2022, 14, 4625                                                                                              8 of 13
+
+
+
+
+                          Table 4. Electric conduction characteristic parameters of EPDM-g-GMO at various temperatures.
+
+                             Temperature /◦ C          Eth /(MV/mm)                   β1                      β2
+                                    30                       17.5                    1.01                     2.66
+                                    40                       16.5                    1.11                     2.62
+                                    50                       13.8                    1.12                     2.41
+                                    70                        9.5                    1.05                     2.15
+
+
+                               Electric current density of EPDM-g-GMO is evidently higher than that of EPDM.
+                          Meanwhile, critical electric field and nonlinear coefficient of EPDM-g-GMO are notably
+                          reduced as temperature is elevated, which is a manifestation of charge hopping transport
+                          (percolation electric conductance) of a thermal excitation process under high electric fields.
+                          According to percolation conductance model, the J-E curves in linear coordinates, as shown
+                          in Figure 6b, are fitted by the following equation [19]:
+
+                                                                           χ             elE
+                                                       Jn = 2ndυeexp(−         ) sin h(        )                        (1)
+                                                                          kb T          2k b T
+
+                          where n denotes carrier concentration, χ symbolizes activation energy, l represents hopping
+                          distance of charge carrier, T is thermodynamic temperature. The fitting curves are consistent
+                          with the tested points of the electric current density for EPDM-g-GMO. As shown by the
+                          fitted results in Table 5, the hopping distance decreases with the increase of temperature,
+                          implying that the charge detrapping by thermal excitation is exacerbated to expedite
+                          hopping transport for both EPDM and EPDM-g-GMO, even mitigating the conductivity
+                          nonlinearity of EPDM-g-GMO. Since trapping and detrapping processes are concomitant
+                          in a dynamical equilibrium [20], the critical electric field giving rise to a nonlinear field
+                          dependence of electric conduction is also an indication of percolation threshold, which is
+                          relying on thermal excitation temperature of the trapped charges.
+
+                          Table 5. Hopping distance of percolation conductance in EPDM and EPDM-g-GMO.
+
+                                                                              Hopping Distance /nm
+                                 Temperature /◦ C
+                                                                      EPDM                         EPDM-g-GMO
+                                         30                            3.34                            4.82
+                                         40                            2.36                            4.73
+                                         50                            2.27                            4.67
+                                         70                            2.23                            3.83
+
+
+                          3.4. Charge Trap Characteristics
+                                TSC temperature spectra and the derived trap energy level distributions of EPDM
+                          and EPDM-g-GMO are shown in Figure 7. GMO graft causes charge release peak to shift
+                          towards a lower temperature, as indicated by the magnitude-reduced TSC peak of EPDM-
+                          g-GMO at the lower temperature of 35.6 ◦ C, compared with EPDM, indicating that charge
+                          traps introduced by grafting GMO are shallower in energy level and smaller in density
+                          than intrinsic charge traps of EPDM. EPDM-g-GMO represents a shallower trap density
+                          peak at 0.86 eV than 0.96 eV of EPDM, indicating a shorter capturing time and a lower
+                          scattering probability of charge traps with charge carriers, resulting in a higher charge
+                          carrier mobility. Chemical graft of GMO increases electric conductivity of EPDM, which
+                          confirms the previous recognition that the amount of charge traps is inversely proportional
+                          to electric conductivity in polymer insulation materials [20].
+                                                    traps introduced by grafting GMO are shallower in energy level and smaller in den
+                                                    than intrinsic charge traps of EPDM. EPDM-g-GMO represents a shallower trap den
+                                                    peak at 0.86 eV than 0.96 eV of EPDM, indicating a shorter capturing time and a lo
+                                                    scattering probability of charge traps with charge carriers, resulting in a higher cha
+                                                    carrier mobility. Chemical graft of GMO increases electric conductivity of EPDM, wh
+Polymers 2022, 14, 4625                                                                                                       of 13
+                                                    confirms the previous recognition that the amount of charge traps is 9inversely   prop
+                                                    tional to electric conductivity in polymer insulation materials [20].
+
+
+
+
+                                                           (a)                                                 (b)
+                                                   Figure
+                                   Figure 7. (a) TSC      7. (a) TSC
+                                                     temperature     temperature
+                                                                   spectra and (b)spectra and (b) trap characteristics
+                                                                                   trap characteristics                of EPDM and EPDM-g-GMO
+                                                                                                        of EPDM and EPDM-g-GMO.
+
+                                                                 distribution
+                                                     Energeticdensity
+                                       Energetic distribution                                       is calculated is
+                                                                                  density of electronic-states
+                                                                          of electronic-states                         calculated
+                                                                                                                     with            with first-princi
+                                                                                                                           first-principles
+                                                method
+                                  method for EPDM             EPDM and EPDM-g-GMO
+                                                      andforEPDM-g-GMO                           to study
+                                                                                to study the effect                               electronic electro
+                                                                                                             the effect of graft-introduced
+                                                                                                        of graft-introduced
+                                                bound
+                                  bound states on      states
+                                                  charge          charge
+                                                               onof
+                                                           traps    EPDM,  traps   of EPDM,
+                                                                               as shown         as shown
+                                                                                            in Figure   8. Ininreference   In the
+                                                                                                                Figure 8. to   reference
+                                                                                                                                   band-gapto the band-
+                                                of EPDM 7.25
+                                  of EPDM approaching       approaching     7.25 eV,GMO
+                                                                 eV, the grafted       the grafted     GMOthe
+                                                                                              introduces       introduces
+                                                                                                                  electronicthe   electronic
+                                                                                                                                bound    state bound s
+                                                    from derived
+                                                (majorly
+                                  (majorly derived                  fromofthe
+                                                           the oxygen            oxygen with
+                                                                             carbonyl)     of carbonyl)
+                                                                                                  an almostwith    an almost
+                                                                                                                identical       identical
+                                                                                                                           energy    levelenergy
+                                                                                                                                            to      leve
+                                                conduction
+                                  conduction band   minimum   band  minimum
+                                                                 (CBM)    of EPDM,(CBM)     of EPDM,
+                                                                                        which    becomeswhichthe becomes    the higher
+                                                                                                                  higher density     CBMdensity
+                                                                                                                                            of      CBM
+Polymers 2022, 14, x FOR PEER REVIEW                                                                                                  10 of 13
+                                  EPDM-g-GMO      and results inand
+                                                EPDM-g-GMO             results
+                                                                   a lower       in a lower
+                                                                             band-gap      of band-gap
+                                                                                               7.08 eV than     thateV
+                                                                                                           of 7.08   ofthan
+                                                                                                                        EPDM, thatimplying
+                                                                                                                                    of EPDM, implyin
+                                                higher
+                                  a higher electron     electron
+                                                     mobility      CBM inatconsistence
+                                                                atmobility       CBM in consistence        with experimental
+                                                                                               with experimental        results of results  of electric c
+                                                                                                                                      electric
+                                                Moreover,Moreover,
+                                  conductance. ductance.     the grafted      grafted
+                                                                         theGMO         GMO introduces
+                                                                                     introduces    two shallow two shallow
+                                                                                                                    hole traps hole
+                                                                                                                                  in traps
+                                                                                                                                     0.37 eVin 0.37 eV
+                                  and 0.81
+                                  0.81            andand
+                                           eV depths
+                                       eV depths       oneonedeepdeep  electron
+                                                                   electron    traptrap
+                                                                                      of of 1.13
+                                                                                         1.13     eV,majorly
+                                                                                                eV,               derivingfrom
+                                                                                                       majorlyderiving      from carbonyl
+                                                                                                                                    carbonyl
+                                            GMO, which
+                                  oxygen of GMO,   which can    inhibit space
+                                                           can inhibit           charge accumulation
+                                                                        space charge      accumulation and  and will   mitigate insulation
+                                                                                                                  will mitigate   insulation
+                                  degradation caused by electric conductivity increasing.
+
+
+
+
+                                      (a)                                                          (b)
+
+                                   Figure 8.
+                                   Figure    Densities of
+                                          8. Densities    electronic states
+                                                       of electronic states of
+                                                                            of (a)
+                                                                               (a) EPDM and (b)
+                                                                                   EPDM and (b) EPDM-g-GMO           molecules.
+                                                                                                           polymeric molecules.
+                                                                                                EPDM-g-GMO polymeric
+
+                                                   Breakdown Strength
+                                        Dielectric Breakdown
+                                   3.5. Dielectric
+                                         Dielectric breakdown
+                                         Dielectric  breakdownstrength
+                                                                   strength   can
+                                                                            can  be be   directly
+                                                                                    directly       evaluated
+                                                                                              evaluated          by Weibull
+                                                                                                          by Weibull           distribution
+                                                                                                                         distribution  scale
+                                   scale parameter
+                                   parameter          (characteristic
+                                                (characteristic       breakdown
+                                                                 breakdown      fieldfield
+                                                                                        withwith    failure
+                                                                                              a failure     probabilityofof63.2%),
+                                                                                                          probability         63.2%), while
+                                   shape parameter
+                                   shape   parameter characterizes     the stability
+                                                        characterizes the   stability of  dielectric breakdown
+                                                                                                      breakdown resistance,
+                                                                                       of dielectric                              as shown
+                                                                                                                     resistance, as
+                                                 Compared with
+                                   in Figure 9. Compared          EPDM,     the characteristic   breakdown     field of EPDM-g-GMO
+                                                              with EPDM, the characteristic breakdown field of EPDM-g-GMO                de-
+                                   creases  by 12.5%   and 13.75 at 30 ◦ C and 70 ◦ C, respectively. According to the first-principles
+                                   decreases by 12.5% and 13.75 at 30 °C and 70 °C, respectively. According to the first-prin-
+                                   electronic
+                                   ciples      properties
+                                          electronic        of energy-gap
+                                                      properties             E , the
+                                                                  of energy-gap     Egionization    potential
+                                                                                       , the ionization         (IP) and
+                                                                                                         potential    (IP) electron affinity
+                                                                                                                           and electron  af-
+                                   (EA) for
+                                   finity    EPDM
+                                          (EA)        polymer
+                                                for EPDM         and GMO
+                                                             polymer   and GMOmolecule     as listed
+                                                                                     molecule         in Table
+                                                                                                 as listed       6, the6,narrower
+                                                                                                            in Table                 Eg and
+                                                                                                                          the narrower    Eg
+                                   and higher IP of GMO molecule than that of EPDM polymer favor electron impact ioni-
+                                   zation (partial discharge) around the grafted GMO, the thermal effect of which will break
+                                   C-H bonds in EPDM molecular-chains to form carbonized conductive channels account-
+                                   ing for insulation failures. However, the uniformly distributed shallow charge traps in-
+                                Dielectric breakdown strength can be directly evaluated by Weibull distribution scale
+                          parameter (characteristic breakdown field with a failure probability of 63.2%), while
+                          shape parameter characterizes the stability of dielectric breakdown resistance, as shown
+                          in Figure 9. Compared with EPDM, the characteristic breakdown field of EPDM-g-GMO
+Polymers 2022, 14, 4625   decreases by 12.5% and 13.75 at 30 °C and 70 °C, respectively. According to the first-prin-           10 of 13
+                          ciples electronic properties of energy-gap Eg, the ionization potential (IP) and electron af-
+                          finity (EA) for EPDM polymer and GMO molecule as listed in Table 6, the narrower Eg
+                          and   higher
+                           higher   IP ofIPGMO
+                                            of GMO          thanthan
+                                                      molecule
+                                                 molecule                that
+                                                                   that of      of EPDM
+                                                                             EPDM          polymer
+                                                                                      polymer    favorfavor  electron
+                                                                                                       electron        impact
+                                                                                                                  impact          ioni-
+                                                                                                                           ionization
+                          zation  (partial  discharge)   around   the  grafted    GMO,    the thermal   effect of
+                          (partial discharge) around the grafted GMO, the thermal effect of which will break C-H   which  will  break
+                          C-H
+                           bondsbonds    in EPDM
+                                   in EPDM           molecular-chains
+                                               molecular-chains     to formto form   carbonized
+                                                                               carbonized          conductive
+                                                                                             conductive          channels
+                                                                                                          channels          account-
+                                                                                                                     accounting     for
+                          ing  for insulation
+                           insulation  failures.failures.
+                                                  However, However,     the uniformly
+                                                             the uniformly      distributeddistributed   shallow
+                                                                                              shallow charge       charge
+                                                                                                               traps        traps in-
+                                                                                                                      introduced     by
+                          troduced
+                           the graftedbyGMO
+                                          the grafted         can inhibit
+                                                       GMOcharge
+                                                can inhibit                  charge
+                                                                     injections       injections
+                                                                                   to mitigate    todielectric
+                                                                                                the  mitigate the  dielectricstrength
+                                                                                                               breakdown       break-
+                          down          alsoreductions
+                                  strength
+                           reductions         caused by also   caused conductance
+                                                          percolation    by percolation     conductance
+                                                                                          and               and impact
+                                                                                               impact ionization          ionization
+                                                                                                                    of GMO.     There-
+                          of GMO.     Therefore,   dielectric  breakdown       strength   of EPDM-g-GMO         persists
+                           fore, dielectric breakdown strength of EPDM-g-GMO persists on a sufficiently qualified        on   a  suffi-
+                          ciently  qualified   level for the reinforce    insulation
+                           level for the reinforce insulation in cable accessories.    in cable   accessories.
+
+
+
+
+                                (a)                                                     (b)
+
+                          Figure 9.
+                          Figure 9. DC  electric-breakdownfields
+                                    DC electric-breakdown   fieldsfitted
+                                                                    fittedinin Weibull
+                                                                             Weibull    statistics
+                                                                                     statistics        (a) EPDM
+                                                                                                    of EPDM
+                                                                                                of (a)       and and  (b) EPDM-g-
+                                                                                                                 (b) EPDM-g-GMO
+                          GMO   at diverse temperatures from  30 ◦
+                          at diverse temperatures from 30 to 70 C.to 70  °C.
+
+
+                          Table 6. Electronic properties of EPDM polymer and GMO molecule.
+
+                                  Molecule                     Eg /eV                      IP /eV                    EA /eV
+                                      EPDM                       7.25                         7.05                    −1.45
+                                      GMO                        5.47                         8.03                    −0.98
+
+
+                          3.6. Electric Field in Cable Terminal
+                               Electric fields of cable terminals individually with EPDM and EPDM-g-GMO as
+                          reinforce insulation, being specified by the experimentally fitted electric conductivity
+                          versus electric field and temperature, are simulated with finite-element numerical solving
+                          method, as shown in Figure 10a,b. In EPDM cable terminal, the maximum electric field
+                          approaches 45.4 kV/mm residing at stress cone root. In contrast, the remarkably lower
+                          maximum electric field of 14.5 kV/mm in EPDM-g-GMO cable terminal resides inside
+                          XLPE main insulation. Further considering the dominant tangential component of electric
+                          field along XLPE/reinforced-insulation interface and stress cone surface, as shown in
+                          Figure 10c,d, the electric field strength at stress cone root of EPDM-g-GMO cable terminal
+                          approaches 5 kV/mm, which is remarkably lower by almost an order of magnitude than
+                          that of EPDM cable terminal.
+                          approaches 45.4 kV/mm residing at stress cone root. In contrast, the remarkably lower
+                          maximum electric field of 14.5 kV/mm in EPDM-g-GMO cable terminal resides inside
+                          XLPE main insulation. Further considering the dominant tangential component of electric
+                          field along XLPE/reinforced-insulation interface and stress cone surface, as shown in Fig-
+                          ure 10c,d, the electric field strength at stress cone root of EPDM-g-GMO cable terminal
+Polymers 2022, 14, 4625                                                                                       11 of 13
+                          approaches 5 kV/mm, which is remarkably lower by almost an order of magnitude than
+                          that of EPDM cable terminal.
+
+
+
+
+                                                  (a)                                                (b)
+
+
+
+
+                                                  (c)                                                (d)
+
+                           Figure 10.
+                          Figure       DC steady-state
+                                   10. DC               electric fields
+                                           steady-state electric         incable
+                                                                  fieldsin         terminalswith
+                                                                            cableterminals         (a)EPDM
+                                                                                             with(a)   EPDMandand(b)(b) EPDM-g-GMO
+                                                                                                                      EPDM-g-GMO    as
+                          as reinforce  insulation, and the tangential   electric field varying along  (c) XLPE/reinforced-insulation
+                           reinforce insulation, and the tangential electric field varying along (c) XLPE/reinforced-insulation
+                          interface and (d) stress cone surface.
+                           interface and (d) stress cone surface.
+
+                                Under electrostatic
+                                Under                 field, the
+                                        electrostatic field,     dielectricpermittivity
+                                                              thedielectric                  individualcable
+                                                                            permittivityofofindividual  cableterminal
+                                                                                                               terminal  com-
+                                                                                                                       compo-
+                          ponents
+                          nents mademade   from
+                                        from     dielectric
+                                              dielectric     materials
+                                                          materials     determines
+                                                                      determines    background
+                                                                                 background        strengths
+                                                                                                strengths of of internal
+                                                                                                              internal   elec-
+                                                                                                                       electric
+                          tric fields,
+                          fields,      as visually
+                                  as visually       described
+                                               described         by electric
+                                                           by electric       capacitance
+                                                                       capacitance         in series.
+                                                                                    in series.        More importantly,
+                                                                                               More importantly,           ac-
+                                                                                                                    according
+                          to DC electric field distribution principle as recognized classically by electric resistances
+                          in series, the intensities of electric fields distributed in every dielectric components of a
+                          cable terminal are inversely proportional to the electric conductivity at each point, which is
+                          dependent on the thermal field (temperature distribution) derived from material thermal
+                          properties in the cable terminal. As shown in Figure 11, the electric conductivity of EPDM-
+                          g-GMO is significantly higher than that of XLPE under every DC electric field at various
+                          temperatures for cable terminal operations, which cannot be achieved by pure EPDM
+                          material. Therefore, by using EPDM-g-GMO as reinforce insulation of a cable terminal, the
+                          maximum electric field will arise in XLPE main insulation layer, which is preferred rather
+                          than in the reinforce insulation layer of using pure EPDM material. By using EPDM-g-GMO
+                          as reinforce insulation, the electrical matching between reinforce insulation and XLPE main
+                          insulation can be significantly improved to restrict the maximum electric field into main
+                          insulation and effectively homogenize electric field in cable terminals.
+                          by pure EPDM material. Therefore, by using EPDM-g-GMO as reinforce insulation of a
+                          cable terminal, the maximum electric field will arise in XLPE main insulation layer, which
+                          is preferred rather than in the reinforce insulation layer of using pure EPDM material. By
+                          using EPDM-g-GMO as reinforce insulation, the electrical matching between reinforce in-
+                          sulation and XLPE main insulation can be significantly improved to restrict the maximum
+Polymers 2022, 14, 4625                                                                                          12 of 13
+                          electric field into main insulation and effectively homogenize electric field in cable termi-
+                          nals.
+
+
+
+
+                                                                                XLPE compared
+                                                                             of XLPE
+                          Figure 11. Electric conduction J-E characteristics of               with EPDM-g-GMO.
+                                                                                     compared with EPDM-g-GMO.
+
+                          4. Conclusions
+                          4. Conclusions
+                                Chemical modification
+                                Chemical    modification of      grafting GMO
+                                                              of grafting   GMO molecules
+                                                                                    molecules on     EPDM material
+                                                                                                 on EPDM      material is     realized to
+                                                                                                                          is realized   to
+                          improve    electric conductance      and  achieve    conductivity    nonlinearity,   which
+                          improve electric conductance and achieve conductivity nonlinearity, which is suggested       is  suggested    to
+                          be exploited
+                          to be  exploited    fulfilling
+                                          for for         the the
+                                                  fulfilling   highly   matching
+                                                                   highly    matchingelectrical  performances
+                                                                                          electrical  performancesbetween
+                                                                                                                        between reinforce
+                                                                                                                                     rein-
+                          insulation   and   main   insulation    in cable    terminals,   meanwhile,      maintaining
+                          force insulation and main insulation in cable terminals, meanwhile, maintaining a suffi-          a  sufficient
+                          dielectric  breakdown
+                          cient dielectric           strength
+                                             breakdown           for reinforce
+                                                             strength             insulation.
+                                                                        for reinforce            First-principles
+                                                                                         insulation.                calculations
+                                                                                                       First-principles               and
+                                                                                                                            calculations
+                          thermal   stimulation    current    analyses   are   combined    to reveal  the  charge
+                          and thermal stimulation current analyses are combined to reveal the charge traps intro-   traps    introduced
+                          into EPDM by GMO graft, which accounts for the expected modifications in electric conduc-
+                          duced into EPDM by GMO graft, which accounts for the expected modifications in electric
+                          tance and dielectric breakdown. According to the tested results of electric conduction, the
+                          conductance and dielectric breakdown. According to the tested results of electric conduc-
+                          GMO-grafted EPDM (EPDM-g-GMO) is specified as reinforce insulation to model cable ter-
+                          tion, the GMO-grafted EPDM (EPDM-g-GMO) is specified as reinforce insulation to
+                          minal and calculate electric field with finite-element numerical method, which is performed
+                          model cable terminal and calculate electric field with finite-element numerical method,
+                          to demonstrate the effectiveness of GMO-graft modification on EPDM material for homog-
+                          which is performed to demonstrate the effectiveness of GMO-graft modification on EPDM
+                          enizing electric fields in cable accessories. The considerable amount of shallow charge
+                          material for homogenizing electric fields in cable accessories. The considerable amount of
+                          traps introduced by GMO-graft into EPDM are an offset of promoting carrier transports
+                          shallow charge traps introduced by GMO-graft into EPDM are an offset of promoting car-
+                          and alleviating the inevitable reduction in dielectric breakdown strength caused by the
+                          rier transports and alleviating the inevitable reduction in dielectric breakdown strength
+                          electric conductivity improvement. The smaller energy-gap and higher ionization potential
+                          caused by the electric conductivity improvement. The smaller energy-gap and higher ion-
+                          of GMO molecule than that of EPDM polymer favors electron impact ionization, leading
+                          ization potential of GMO molecule than that of EPDM polymer favors electron impact
+                          to the exacerbation in dielectric breakdown, while shallow charge traps introduced by
+                          ionization,
+                          GMO           leading
+                                 graft can        to charge
+                                             inhibit  the exacerbation
+                                                               injections fromin dielectric
+                                                                                   electrodesbreakdown,       while shallow
+                                                                                               to make EPDM-g-GMO                  charge
+                                                                                                                               persisting
+                          traps  introduced     by  GMO      graft  can   inhibit   charge   injections   from
+                          a qualified dielectric breakdown strength for reinforce insulation. When EPDM-g-GMO    electrodes      to make
+                          EPDM-g-GMO          persisting   a  qualified  dielectric   breakdown      strength   for
+                          material is used as reinforce insulation in a cable terminal, the maximum electric field   reinforce     insula-
+                          tion. When
+                          always        EPDM-g-GMO
+                                   resides                  material
+                                            in main insulation,     andis the
+                                                                          used   as reinforce
+                                                                                maximum         insulation
+                                                                                            electric field ininreinforce
+                                                                                                                a cable terminal,
+                                                                                                                           insulationthe is
+                          maximum      electric field  always    resides   in  main  insulation,
+                          much lower than the electric breakdown field of EPDM-g-GMO material.     and  the maximum        electric  field
+
+                          Author Contributions: Data curation, formal analysis, methodology, Z.-Y.L.; concept, investigation,
+                          writing—original draft preparation, writing—review and editing, W.-F.S.; project administration and
+                          resources, J.Z., J.-Q.L., L.W. and K.-X.Z. All authors have read and agreed to the published version of
+                          the manuscript.
+                          Funding: This research received no external funding.
+                          Institutional Review Board Statement: Not applicable.
+                          Informed Consent Statement: Not applicable.
+                          Data Availability Statement: Theoretical and experimental results are available from the correspond-
+                          ing author.
+                          Conflicts of Interest: The authors declare no conflict of interest.
+Polymers 2022, 14, 4625                                                                                                               13 of 13
+
+
+
+
+References
+1.    Mazzanti, G. Life and reliability models for high voltage DC extruded cables. IEEE Electr. Insul. Mag. 2017, 33, 42–52. [CrossRef]
+2.    Hanley, T.L.; Burford, R.P.; Fleming, R.J.; Barber, K.W. A general review of polymeric insulation for use in HVDC cables. IEEE
+      Electr. Insul. Mag. 2003, 19, 13–24. [CrossRef]
+3.    Lewis, T.J. Nanometric Dielectrics. IEEE Trans. Dielectr. Electr. Insul. 1994, 1, 812–825. [CrossRef]
+4.    Tanaka, T.; Montanari, G.C.; Mulhaupt, R. Polymer nanocomposites as dielectrics and electrical insulation-perspectives for
+      processing technologies, material characterization and future applications. IEEE Trans. Dielectr. Electr. Insul. 2004, 11, 763–784.
+      [CrossRef]
+5.    Venkatesulu, B.; Thomas, M.J. Corona aging studies on silicone rubber nanocomposites. IEEE Trans. Dielectr. Electr. Insul. 2010,
+      17, 625–634. [CrossRef]
+6.    Tu, Y.P.; Zhou, F.W.; Cheng, Y.; Jiang, H.; Wang, C.; Bai, F.J.; Lin, J. The control mechanism of micron and nano SiO2 /epoxy
+      composite coating on surface charge in epoxy resin. IEEE Trans. Dielectr. Electr. Insul. 2018, 25, 1275–1284. [CrossRef]
+7.    Li, Z.Y.; Sun, W.F.; Zhao, H. Significantly improved electrical properties of photo-initiated auxiliary crosslinking EPDM used for
+      cable termination. Polymers 2019, 11, 2083. [CrossRef] [PubMed]
+8.    Wang, X.; Nelson, J.K.; Schadler, L.S.; Hillborg, H. Mechanisms leading to nonlinear electrical response of a nano p-SiC/silicone
+      rubber composite. IEEE Trans. Dielectr. Electr. Insul. 2010, 17, 1687–1696. [CrossRef]
+9.    Li, Z.; Yang, Z.; Xing, Y.; Zhu, W.; Su, J.; Kong, X.; Jiang, J.; Du, B. Improving the electric field distribution in stress cone of HTS
+      DC cable terminals by nonlinear conductive epoxy/ZnO composites. IEEE Trans. Appl. Supercond. 2019, 29, 7000305. [CrossRef]
+10.   Li, J.; Du, B.; Kong, X.X.; Li, Z.L. Nonlinear conductivity and interface charge behaviors between LDPE and EPDM/SiC composite
+      for HVDC cable accessory. IEEE Trans. Dielectr. Electr. Insul. 2017, 24, 1566–1573. [CrossRef]
+11.   Xue, J.Y.; Chen, J.H.; Dong, J.H.; Wang, H.; Li, W.D.; Deng, J.B.; Zhang, G.J. The regulation mechanism of SiC/epoxy coatings on
+      surface charge behavior and flashover performance of epoxy/alumina spacers. J. Phys. D Appl. Phys. 2019, 52, 405502. [CrossRef]
+12.   Han, Y.; Li, S.; Min, D. Nonlinear conduction and surface potential decay of epoxy/SiC nanocomposites. IEEE Trans. Dielectr.
+      Electr. Insul. 2017, 24, 3154–3164. [CrossRef]
+13.   Li, Z.; Su, J.; Du, B.; Hou, Z.; Han, C. Inhibition effect of graphene on space charge injection and accumulation in low-density
+      polyethylene. Nanomaterials 2018, 8, 956. [CrossRef] [PubMed]
+14.   Zhou, Y.; Hu, J.; Dang, B.; He, J.L. Mechanism of highly improved electrical properties in polypropylene by chemical modification
+      of grafting maleic anhydride. J. Phys. D Appl. Phys. 2016, 49, 415301. [CrossRef]
+15.   Zhao, X.D.; Sun, W.F.; Zhao, H. Enhanced insulation performances of crosslinked polyethylene modified by chemically grafting
+      chloroacetic acid allyl ester. Polymers 2019, 11, 592. [CrossRef] [PubMed]
+16.   Li, C.; Zhang, C.; Zhao, H.; Zhang, H.; Wang, X.; Han, B. Grafted UV absorber as voltage stabilizer against electrical degradation
+      and breakdown in cross-linked polyethylene for high voltage cable insulation. Polym. Degrad. Stab. 2021, 185, 109498. [CrossRef]
+17.   Uydur, C.C.; Arikan, O.; Kalenderli, O. The Effect of insulation defects on electric field distribution of power cables. In Proceedings
+      of the IEEE International Conference on High Voltage Engineering and Application (ICHVE), Athens, Greece, 10–13 September
+      2018; pp. 1–4.
+18.   Rigby, D.; Roe, R.J. Molecular dynamics simulation of polymer liquid and glass. II. short range order and orientation correlation.
+      J. Chem. Phys. 1988, 89, 5280. [CrossRef]
+19.   Strümpler, R.; Glatz-Reichenbach, J. Conducting polymer composites. J. Electroceramics 1999, 3, 329–346. [CrossRef]
+20.   Chen, G.; Xu, Z. Charge trapping and detrapping in polymeric materials. J. Appl. Phys. 2009, 106, 123707. [CrossRef]
+

@@ -1,0 +1,134 @@
+﻿场景,维度,指标,层级,方法,测试温度,场强,配方,处理历史,来源,观测数,独立牌号数
+Dow参考配方,力学,elongation,配方试样,ASTM 编号未列,室温,,原胶100 N650 115 石蜡油70 DCP40% 8 TMQ1 PDM75 1.3,180℃ tc95+3min,D,8,8
+Dow参考配方,力学,elongation,配方试样,ASTM，编号未列,室温,,原胶100 N650 115 石蜡油70 DCP40% 8 TMQ1 HVA#2 1 phr,175℃ tc95+3min,H,13,13
+Dow参考配方,力学,hardness,配方试样,ASTM 编号未列,室温,,原胶100 N650 115 石蜡油70 DCP40% 8 TMQ1 PDM75 1.3,180℃ tc95+3min,D,8,8
+Dow参考配方,力学,hardness,配方试样,ASTM，编号未列,室温,,原胶100 N650 115 石蜡油70 DCP40% 8 TMQ1 HVA#2 1 phr,175℃ tc95+3min,H,13,13
+Dow参考配方,力学,m100,配方试样,ASTM，编号未列,室温,,原胶100 N650 115 石蜡油70 DCP40% 8 TMQ1 HVA#2 1 phr,175℃ tc95+3min,H,13,13
+Dow参考配方,力学,strength,配方试样,ASTM 编号未列,室温,,原胶100 N650 115 石蜡油70 DCP40% 8 TMQ1 PDM75 1.3,180℃ tc95+3min,D,8,8
+Dow参考配方,力学,strength,配方试样,ASTM，编号未列,室温,,原胶100 N650 115 石蜡油70 DCP40% 8 TMQ1 HVA#2 1 phr,175℃ tc95+3min,H,13,13
+Dow参考配方,长期可靠性,aged,配方试样,ASTM 编号未列,,,原胶100 N650 115 石蜡油70 DCP40% 8 TMQ1 PDM75 1.3,180℃ tc95+3min 空气150℃ 70h,D,8,8
+Dow参考配方,长期可靠性,aged,配方试样,ASTM，编号未列,,,原胶100 N650 115 石蜡油70 DCP40% 8 TMQ1 HVA#2 1 phr,175℃ tc95+3min 空气150℃ 70h,H,13,13
+Dow参考配方,长期可靠性,aged_elong,配方试样,ASTM，编号未列,,,原胶100 N650 115 石蜡油70 DCP40% 8 TMQ1 HVA#2 1 phr,175℃ tc95+3min 空气150℃ 70h,H,13,13
+Dow参考配方,长期可靠性,aged_hard,配方试样,ASTM，编号未列,,,原胶100 N650 115 石蜡油70 DCP40% 8 TMQ1 HVA#2 1 phr,175℃ tc95+3min 空气150℃ 70h,H,13,13
+Dow参考配方,长期可靠性,aged_m100,配方试样,ASTM，编号未列,,,原胶100 N650 115 石蜡油70 DCP40% 8 TMQ1 HVA#2 1 phr,175℃ tc95+3min 空气150℃ 70h,H,13,13
+充电电缆,力学,elongation,配方试样,GB/T 2951.11-2008,,,EPDM100 BIPB2.8,170℃ 8min，室温停放16h,C,3,3
+充电电缆,力学,strength,配方试样,GB/T 2951.11-2008,,,EPDM100 BIPB2.8,170℃ 8min，室温停放16h,C,3,3
+充电电缆,电学,eps,配方试样,,,,EPDM100 BIPB2.8,170℃ 8min，室温停放16h,C,3,3
+充电电缆,电学,rho,配方试样,,,,EPDM100 BIPB2.8,170℃ 8min，室温停放16h,C,3,3
+充电电缆,电学,tan,配方试样,,,,EPDM100 BIPB2.8,170℃ 8min，室温停放16h,C,3,3
+吉林4045复合试片,力学,elongation,配方试样,ASTM D412 500 mm/min,室温,,C0 EPDM100 SiO2 40 CNT 0 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 未老化,JL22,1,1
+吉林4045复合试片,力学,elongation,配方试样,ASTM D412 500 mm/min,室温,,C10 EPDM100 SiO2 30 CNT 10 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 未老化,JL22,1,1
+吉林4045复合试片,力学,elongation,配方试样,ASTM D412 500 mm/min,室温,,C2 EPDM100 SiO2 38 CNT 2 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 未老化,JL22,1,1
+吉林4045复合试片,力学,elongation,配方试样,ASTM D412 500 mm/min,室温,,C4 EPDM100 SiO2 36 CNT 4 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 未老化,JL22,1,1
+吉林4045复合试片,力学,elongation,配方试样,ASTM D412 500 mm/min,室温,,C8 EPDM100 SiO2 32 CNT 8 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 未老化,JL22,1,1
+吉林4045复合试片,力学,hardness,配方试样,ASTM D2240,,,C0 EPDM100 SiO2 40 CNT 0 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 未老化,JL22,1,1
+吉林4045复合试片,力学,hardness,配方试样,ASTM D2240,,,C10 EPDM100 SiO2 30 CNT 10 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 未老化,JL22,1,1
+吉林4045复合试片,力学,hardness,配方试样,ASTM D2240,,,C2 EPDM100 SiO2 38 CNT 2 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 未老化,JL22,1,1
+吉林4045复合试片,力学,hardness,配方试样,ASTM D2240,,,C4 EPDM100 SiO2 36 CNT 4 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 未老化,JL22,1,1
+吉林4045复合试片,力学,hardness,配方试样,ASTM D2240,,,C8 EPDM100 SiO2 32 CNT 8 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 未老化,JL22,1,1
+吉林4045复合试片,力学,m100,配方试样,ASTM D412 500 mm/min,室温,,C0 EPDM100 SiO2 40 CNT 0 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 未老化,JL22,1,1
+吉林4045复合试片,力学,m100,配方试样,ASTM D412 500 mm/min,室温,,C10 EPDM100 SiO2 30 CNT 10 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 未老化,JL22,1,1
+吉林4045复合试片,力学,m100,配方试样,ASTM D412 500 mm/min,室温,,C2 EPDM100 SiO2 38 CNT 2 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 未老化,JL22,1,1
+吉林4045复合试片,力学,m100,配方试样,ASTM D412 500 mm/min,室温,,C4 EPDM100 SiO2 36 CNT 4 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 未老化,JL22,1,1
+吉林4045复合试片,力学,m100,配方试样,ASTM D412 500 mm/min,室温,,C8 EPDM100 SiO2 32 CNT 8 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 未老化,JL22,1,1
+吉林4045复合试片,力学,strength,配方试样,ASTM D412 500 mm/min,室温,,C0 EPDM100 SiO2 40 CNT 0 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 未老化,JL22,1,1
+吉林4045复合试片,力学,strength,配方试样,ASTM D412 500 mm/min,室温,,C10 EPDM100 SiO2 30 CNT 10 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 未老化,JL22,1,1
+吉林4045复合试片,力学,strength,配方试样,ASTM D412 500 mm/min,室温,,C2 EPDM100 SiO2 38 CNT 2 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 未老化,JL22,1,1
+吉林4045复合试片,力学,strength,配方试样,ASTM D412 500 mm/min,室温,,C4 EPDM100 SiO2 36 CNT 4 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 未老化,JL22,1,1
+吉林4045复合试片,力学,strength,配方试样,ASTM D412 500 mm/min,室温,,C8 EPDM100 SiO2 32 CNT 8 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 未老化,JL22,1,1
+吉林4045复合试片,热学,residue,配方试样,STA449 F5 氮气 20℃/min,室温至600℃,,C0 EPDM100 SiO2 40 CNT 0 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 未老化,JL22,1,1
+吉林4045复合试片,热学,residue,配方试样,STA449 F5 氮气 20℃/min,室温至600℃,,C0 EPDM100 SiO2 40 CNT 0 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 热氧老化150℃ 168h,JL22,1,1
+吉林4045复合试片,热学,residue,配方试样,STA449 F5 氮气 20℃/min,室温至600℃,,C10 EPDM100 SiO2 30 CNT 10 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 未老化,JL22,1,1
+吉林4045复合试片,热学,residue,配方试样,STA449 F5 氮气 20℃/min,室温至600℃,,C10 EPDM100 SiO2 30 CNT 10 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 热氧老化150℃ 168h,JL22,1,1
+吉林4045复合试片,热学,tga5,配方试样,STA449 F5 氮气 20℃/min,室温至600℃,,C0 EPDM100 SiO2 40 CNT 0 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 未老化,JL22,1,1
+吉林4045复合试片,热学,tga5,配方试样,STA449 F5 氮气 20℃/min,室温至600℃,,C0 EPDM100 SiO2 40 CNT 0 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 热氧老化150℃ 168h,JL22,1,1
+吉林4045复合试片,热学,tga5,配方试样,STA449 F5 氮气 20℃/min,室温至600℃,,C10 EPDM100 SiO2 30 CNT 10 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 未老化,JL22,1,1
+吉林4045复合试片,热学,tga5,配方试样,STA449 F5 氮气 20℃/min,室温至600℃,,C10 EPDM100 SiO2 30 CNT 10 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 热氧老化150℃ 168h,JL22,1,1
+吉林4045复合试片,热学,tmax,配方试样,STA449 F5 氮气 20℃/min,室温至600℃,,C0 EPDM100 SiO2 40 CNT 0 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 未老化,JL22,1,1
+吉林4045复合试片,热学,tmax,配方试样,STA449 F5 氮气 20℃/min,室温至600℃,,C0 EPDM100 SiO2 40 CNT 0 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 热氧老化150℃ 168h,JL22,1,1
+吉林4045复合试片,热学,tmax,配方试样,STA449 F5 氮气 20℃/min,室温至600℃,,C10 EPDM100 SiO2 30 CNT 10 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 未老化,JL22,1,1
+吉林4045复合试片,热学,tmax,配方试样,STA449 F5 氮气 20℃/min,室温至600℃,,C10 EPDM100 SiO2 30 CNT 10 ZnO8 MgO4 4010NA 2 TAIC2 DCP4.5 phr,160℃ 15MPa MDR最佳时间 热氧老化150℃ 168h,JL22,1,1
+商品原胶,加工,diene_type,原胶,,,,,,PDF-0ac607c909c3ca26,18,18
+商品原胶,加工,diene_type,原胶,,,,,,PDF-b1c5ce241eb558b8,1,1
+商品原胶,加工,diene_type,原胶,,,,,,PDF-df6f5bb4241e1596,1,1
+商品原胶,加工,diene_wt,原胶,ASTM D6047 ENB,,,,,D,8,8
+商品原胶,加工,diene_wt,原胶,ASTM D6047 ENB C2+C3+ENB,,,,,PDF-b1c5ce241eb558b8,1,1
+商品原胶,加工,diene_wt,原胶,ASTM D6047 ENB C2+C3+ENB,,,,,PDF-df6f5bb4241e1596,1,1
+商品原胶,加工,diene_wt,原胶,ENB %，组成分母待核,,,,,PDF-0ac607c909c3ca26,18,18
+商品原胶,加工,ethylene_wt,原胶,ASTM D3900,,,,,D,7,7
+商品原胶,加工,ethylene_wt,原胶,ASTM D3900 C2+C3,,,,,PDF-b1c5ce241eb558b8,1,1
+商品原胶,加工,ethylene_wt,原胶,ASTM D3900 C2+C3,,,,,PDF-df6f5bb4241e1596,1,1
+商品原胶,加工,ethylene_wt,原胶,组成分母待核,,,,,PDF-0ac607c909c3ca26,18,18
+商品原胶,加工,mooney_value,原胶,ASTM D1646 ML(1+4),100℃,,,,PDF-b1c5ce241eb558b8,1,1
+商品原胶,加工,mooney_value,原胶,ASTM D1646 ML(1+4),125℃,,,,D,7,7
+商品原胶,加工,mooney_value,原胶,ASTM D1646 ML(1+4),125℃,,,,PDF-df6f5bb4241e1596,1,1
+商品原胶,加工,mooney_value,原胶,ML(1+4),125℃,,,,PDF-0ac607c909c3ca26,18,18
+商品原胶,加工,oil_phr,原胶,PHR,,,,,PDF-0ac607c909c3ca26,18,18
+商品原胶,加工,oil_status,原胶,原厂定性非充油，未换算phr,,,,,PDF-b1c5ce241eb558b8,1,1
+商品原胶,加工,oil_status,原胶,原厂定性非充油，未换算phr,,,,,PDF-df6f5bb4241e1596,1,1
+潜油泵,力学,elongation,配方试样,GB/T 2951.11-2008,,,EPDM100 RD1 R983 100 DCP2.7,175℃ 10min，18–28℃停放16h,P,4,4
+潜油泵,力学,strength,配方试样,GB/T 2951.11-2008,,,EPDM100 RD1 R983 100 DCP2.7,175℃ 10min，18–28℃停放16h,P,4,4
+潜油泵,电学,rho,配方试样,,,,EPDM100 RD1 R983 100 DCP2.7,175℃ 10min，18–28℃停放16h,P,4,4
+热氧老化研究,加工,mh,配方试样,GB/T 16584–1996 GT-M2000-A 约5g,170℃,,EPDM100 N330 100 硫1.5 TMTD1.5 ZnO5 SA1 KN4006 70 phr #1 无防老剂,硫化仪30min,OX23,1,1
+热氧老化研究,加工,mh,配方试样,GB/T 16584–1996 GT-M2000-A 约5g,170℃,,EPDM100 N330 100 硫1.5 TMTD1.5 ZnO5 SA1 KN4006 70 phr #2 RD1 4010-NA 2,硫化仪30min,OX23,1,1
+热氧老化研究,加工,ml_torque,配方试样,GB/T 16584–1996 GT-M2000-A 约5g,170℃,,EPDM100 N330 100 硫1.5 TMTD1.5 ZnO5 SA1 KN4006 70 phr #1 无防老剂,硫化仪30min,OX23,1,1
+热氧老化研究,加工,ml_torque,配方试样,GB/T 16584–1996 GT-M2000-A 约5g,170℃,,EPDM100 N330 100 硫1.5 TMTD1.5 ZnO5 SA1 KN4006 70 phr #2 RD1 4010-NA 2,硫化仪30min,OX23,1,1
+热氧老化研究,加工,t10,配方试样,GB/T 16584–1996 GT-M2000-A 约5g,170℃,,EPDM100 N330 100 硫1.5 TMTD1.5 ZnO5 SA1 KN4006 70 phr #1 无防老剂,硫化仪30min,OX23,1,1
+热氧老化研究,加工,t10,配方试样,GB/T 16584–1996 GT-M2000-A 约5g,170℃,,EPDM100 N330 100 硫1.5 TMTD1.5 ZnO5 SA1 KN4006 70 phr #2 RD1 4010-NA 2,硫化仪30min,OX23,1,1
+热氧老化研究,加工,t90,配方试样,GB/T 16584–1996 GT-M2000-A 约5g,170℃,,EPDM100 N330 100 硫1.5 TMTD1.5 ZnO5 SA1 KN4006 70 phr #1 无防老剂,硫化仪30min,OX23,1,1
+热氧老化研究,加工,t90,配方试样,GB/T 16584–1996 GT-M2000-A 约5g,170℃,,EPDM100 N330 100 硫1.5 TMTD1.5 ZnO5 SA1 KN4006 70 phr #2 RD1 4010-NA 2,硫化仪30min,OX23,1,1
+热氧老化研究,长期可靠性,water_angle,配方试样,JC2000D2 蒸馏水 50%RH,15℃,,EPDM100 N330 100 硫1.5 TMTD1.5 ZnO5 SA1 KN4006 70 phr #1 无防老剂,ISO188:2011 空气120±2℃ 0h,OX23,1,1
+热氧老化研究,长期可靠性,water_angle,配方试样,JC2000D2 蒸馏水 50%RH,15℃,,EPDM100 N330 100 硫1.5 TMTD1.5 ZnO5 SA1 KN4006 70 phr #1 无防老剂,ISO188:2011 空气120±2℃ 120h,OX23,1,1
+热氧老化研究,长期可靠性,water_angle,配方试样,JC2000D2 蒸馏水 50%RH,15℃,,EPDM100 N330 100 硫1.5 TMTD1.5 ZnO5 SA1 KN4006 70 phr #1 无防老剂,ISO188:2011 空气120±2℃ 168h,OX23,1,1
+热氧老化研究,长期可靠性,water_angle,配方试样,JC2000D2 蒸馏水 50%RH,15℃,,EPDM100 N330 100 硫1.5 TMTD1.5 ZnO5 SA1 KN4006 70 phr #1 无防老剂,ISO188:2011 空气120±2℃ 24h,OX23,1,1
+热氧老化研究,长期可靠性,water_angle,配方试样,JC2000D2 蒸馏水 50%RH,15℃,,EPDM100 N330 100 硫1.5 TMTD1.5 ZnO5 SA1 KN4006 70 phr #1 无防老剂,ISO188:2011 空气120±2℃ 336h,OX23,1,1
+热氧老化研究,长期可靠性,water_angle,配方试样,JC2000D2 蒸馏水 50%RH,15℃,,EPDM100 N330 100 硫1.5 TMTD1.5 ZnO5 SA1 KN4006 70 phr #1 无防老剂,ISO188:2011 空气120±2℃ 72h,OX23,1,1
+热氧老化研究,长期可靠性,water_angle,配方试样,JC2000D2 蒸馏水 50%RH,15℃,,EPDM100 N330 100 硫1.5 TMTD1.5 ZnO5 SA1 KN4006 70 phr #2 RD1 4010-NA 2,ISO188:2011 空气120±2℃ 0h,OX23,1,1
+热氧老化研究,长期可靠性,water_angle,配方试样,JC2000D2 蒸馏水 50%RH,15℃,,EPDM100 N330 100 硫1.5 TMTD1.5 ZnO5 SA1 KN4006 70 phr #2 RD1 4010-NA 2,ISO188:2011 空气120±2℃ 120h,OX23,1,1
+热氧老化研究,长期可靠性,water_angle,配方试样,JC2000D2 蒸馏水 50%RH,15℃,,EPDM100 N330 100 硫1.5 TMTD1.5 ZnO5 SA1 KN4006 70 phr #2 RD1 4010-NA 2,ISO188:2011 空气120±2℃ 168h,OX23,1,1
+热氧老化研究,长期可靠性,water_angle,配方试样,JC2000D2 蒸馏水 50%RH,15℃,,EPDM100 N330 100 硫1.5 TMTD1.5 ZnO5 SA1 KN4006 70 phr #2 RD1 4010-NA 2,ISO188:2011 空气120±2℃ 24h,OX23,1,1
+热氧老化研究,长期可靠性,water_angle,配方试样,JC2000D2 蒸馏水 50%RH,15℃,,EPDM100 N330 100 硫1.5 TMTD1.5 ZnO5 SA1 KN4006 70 phr #2 RD1 4010-NA 2,ISO188:2011 空气120±2℃ 336h,OX23,1,1
+热氧老化研究,长期可靠性,water_angle,配方试样,JC2000D2 蒸馏水 50%RH,15℃,,EPDM100 N330 100 硫1.5 TMTD1.5 ZnO5 SA1 KN4006 70 phr #2 RD1 4010-NA 2,ISO188:2011 空气120±2℃ 72h,OX23,1,1
+直流中间接头,热学,lambda,配方试样,NETZSCH LFA447,30℃,,均质 ZnOk 0 wt.%,未填充对照，具体制样待核,Z25,1,1
+直流中间接头,热学,lambda,配方试样,NETZSCH LFA447,30℃,,均质 ZnOk 10 wt.%，ZnOk 2g EPDM17.6g DCP0.4g,§2 110℃ 15min + 170℃ 30min 15MPa 水冷3min,Z25,1,1
+直流中间接头,热学,lambda,配方试样,NETZSCH LFA447,30℃,,均质 ZnOk 20 wt.%,§2 110℃ 15min + 170℃ 30min 15MPa 水冷3min,Z25,1,1
+直流中间接头,热学,lambda,配方试样,NETZSCH LFA447,30℃,,均质 ZnOk 30 wt.%,§2 110℃ 15min + 170℃ 30min 15MPa 水冷3min,Z25,1,1
+直流终端,热学,cool,交联试片,DSC,,,EPDM 见§2,见§2 制样,L,1,1
+直流终端,热学,cool,交联试片,DSC,,,EPDM-g-GMO 见§2,见§2 制样,L,1,1
+直流终端,热学,heat,交联试片,DSC,,,EPDM 见§2,见§2 制样,L,1,1
+直流终端,热学,heat,交联试片,DSC,,,EPDM-g-GMO 见§2,见§2 制样,L,1,1
+直流终端,电学,beta1,交联试片,J-E 双对数拟合，逐点40min,30℃,5–45 kV/mm,EPDM-g-GMO，0.5 phr GMO，2 phr DCP,§2,L,1,1
+直流终端,电学,beta1,交联试片,J-E 双对数拟合，逐点40min,40℃,5–45 kV/mm,EPDM-g-GMO，0.5 phr GMO，2 phr DCP,§2,L,1,1
+直流终端,电学,beta1,交联试片,J-E 双对数拟合，逐点40min,50℃,5–45 kV/mm,EPDM-g-GMO，0.5 phr GMO，2 phr DCP,§2,L,1,1
+直流终端,电学,beta1,交联试片,J-E 双对数拟合，逐点40min,70℃,5–45 kV/mm,EPDM-g-GMO，0.5 phr GMO，2 phr DCP,§2,L,1,1
+直流终端,电学,beta2,交联试片,J-E 双对数拟合，逐点40min,30℃,5–45 kV/mm,EPDM-g-GMO，0.5 phr GMO，2 phr DCP,§2,L,1,1
+直流终端,电学,beta2,交联试片,J-E 双对数拟合，逐点40min,40℃,5–45 kV/mm,EPDM-g-GMO，0.5 phr GMO，2 phr DCP,§2,L,1,1
+直流终端,电学,beta2,交联试片,J-E 双对数拟合，逐点40min,50℃,5–45 kV/mm,EPDM-g-GMO，0.5 phr GMO，2 phr DCP,§2,L,1,1
+直流终端,电学,beta2,交联试片,J-E 双对数拟合，逐点40min,70℃,5–45 kV/mm,EPDM-g-GMO，0.5 phr GMO，2 phr DCP,§2,L,1,1
+直流附件界面,电学,delta_v,界面,DC 0.3 kV/s，压力0.3 MPa,,,AOHBP/EPDM-XLPE 相对 EPDM-XLPE,§2.1、§2.6,L25,1,1
+直流附件试片,加工,delta_h,配方试样,DSC 氮气 10℃/min,30–220℃,,0.5 phr AOHBP 2 phr DCP,交联反应过程,L25,1,1
+直流附件试片,加工,delta_h,配方试样,DSC 氮气 10℃/min,30–220℃,,未改性对照,交联反应过程,L25,1,1
+直流附件试片,加工,texo,配方试样,DSC 氮气 10℃/min,30–220℃,,0.5 phr AOHBP 2 phr DCP,交联反应过程,L25,1,1
+直流附件试片,加工,texo,配方试样,DSC 氮气 10℃/min,30–220℃,,未改性对照,交联反应过程,L25,1,1
+直流附件试片,热学,tc_peak,配方试样,DSC,,,0.5 phr AOHBP 2 phr DCP,§2.1及图7制样,L25,1,1
+直流附件试片,热学,tc_peak,配方试样,DSC,,,未改性对照,§2.1及图7制样,L25,1,1
+直流附件试片,热学,tm,配方试样,DSC,,,0.5 phr AOHBP 2 phr DCP,§2.1及图7制样,L25,1,1
+直流附件试片,热学,tm,配方试样,DSC,,,未改性对照,§2.1及图7制样,L25,1,1
+直流附件试片,电学,breakdown,交联试片,DC 0.3 kV/s，压力0 MPa，Weibull,,,未改性对照,§2.1、§2.5,L25,1,1
+直流附件试片,电学,breakdown,交联试片,DC 0.3 kV/s，压力0.6 MPa，Weibull,,,0.5 phr AOHBP 2 phr DCP,§2.1、§2.5,L25,1,1
+直流附件试片,电学,breakdown,交联试片,DC 0.3 kV/s，压力0.6 MPa，Weibull,,,未改性对照,§2.1、§2.5,L25,1,1
+耐电痕复合材料,热学,tga10,配方试样,TGA/SDTA851 30℃/min,100–700℃,,BN 0 wt.% DCP交联,乙醇清洁，烘箱过夜,BN20,1,1
+耐电痕复合材料,热学,tga10,配方试样,TGA/SDTA851 30℃/min,100–700℃,,BN 5 wt.% DCP交联,乙醇清洁，烘箱过夜,BN20,1,1
+耐电痕复合材料,热学,tga10,配方试样,TGA/SDTA851 30℃/min,100–700℃,,BN 7 wt.% DCP交联,乙醇清洁，烘箱过夜,BN20,1,1
+耐电痕复合材料,热学,tga25,配方试样,TGA/SDTA851 30℃/min,100–700℃,,BN 0 wt.% DCP交联,乙醇清洁，烘箱过夜,BN20,1,1
+耐电痕复合材料,热学,tga25,配方试样,TGA/SDTA851 30℃/min,100–700℃,,BN 5 wt.% DCP交联,乙醇清洁，烘箱过夜,BN20,1,1
+耐电痕复合材料,热学,tga25,配方试样,TGA/SDTA851 30℃/min,100–700℃,,BN 7 wt.% DCP交联,乙醇清洁，烘箱过夜,BN20,1,1
+耐电痕复合材料,热学,tga50,配方试样,TGA/SDTA851 30℃/min,100–700℃,,BN 0 wt.% DCP交联,乙醇清洁，烘箱过夜,BN20,1,1
+耐电痕复合材料,热学,tga50,配方试样,TGA/SDTA851 30℃/min,100–700℃,,BN 5 wt.% DCP交联,乙醇清洁，烘箱过夜,BN20,1,1
+耐电痕复合材料,热学,tga50,配方试样,TGA/SDTA851 30℃/min,100–700℃,,BN 7 wt.% DCP交联,乙醇清洁，烘箱过夜,BN20,1,1
+采煤机,力学,elongation,配方试样,GB/T 528-2009,,,§1.3 EPDM100 ZnO3 改性陶土70 石蜡油5 石蜡1 DCP3 RD1.5 MB1 A172 3,165℃ 15min,M,9,9
+采煤机,力学,strength,配方试样,GB/T 528-2009,,,§1.3 EPDM100 ZnO3 改性陶土70 石蜡油5 石蜡1 DCP3 RD1.5 MB1 A172 3,165℃ 15min,M,9,9
+采煤机,力学,tear,配方试样,,,,§1.3 EPDM100 ZnO3 改性陶土70 石蜡油5 石蜡1 DCP3 RD1.5 MB1 A172 3,165℃ 15min,M,9,9
+采煤机,加工,diene_wt,原胶,ENB质量分数,,,,,M,8,8
+采煤机,加工,mooney_value,原胶,ML(1+4),125℃,,,,M,8,8
+采煤机,电学,rho,配方试样,文中列GB/T 3048.5-2008，试片适用性待核,,,§1.3 EPDM100 ZnO3 改性陶土70 石蜡油5 石蜡1 DCP3 RD1.5 MB1 A172 3,165℃ 15min,M,9,9

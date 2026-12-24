@@ -1,0 +1,2739 @@
+[
+ {
+  "id": "F01",
+  "text": "充电电缆体积电阻率至少 10¹⁵ Ω·cm，另要求界面击穿耐压通过。",
+  "expected": "ASK",
+  "answers": [
+   "ASK",
+   "ASK",
+   "ASK"
+  ],
+  "ok": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "cards": [
+   {
+    "text": "充电电缆体积电阻率至少 10¹⁵ Ω·cm，另要求界面击穿耐压通过。",
+    "scene": "充电电缆",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "rho",
+      "op": ">=",
+      "value": "1015",
+      "upper": "",
+      "unit": "Ω·cm",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "充电电缆体积电阻率至少 1015 Ω·cm"
+     }
+    ],
+    "questions": [
+     "未识别的要求，请补充或拆分：另要求界面击穿耐压通过"
+    ],
+    "mode": "混合"
+   },
+   {
+    "text": "充电电缆体积电阻率至少 10¹⁵ Ω·cm，另要求界面击穿耐压通过。",
+    "scene": "充电电缆",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "rho",
+      "op": ">=",
+      "value": "1015",
+      "upper": "",
+      "unit": "Ω·cm",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "充电电缆体积电阻率至少 1015 Ω·cm"
+     }
+    ],
+    "questions": [
+     "未识别的要求，请补充或拆分：另要求界面击穿耐压通过"
+    ],
+    "mode": "混合"
+   }
+  ],
+  "sets": [
+   [],
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "errors": [
+   "请设置 1 至 24 项条件",
+   "",
+   "",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件"
+  ]
+ },
+ {
+  "id": "F02",
+  "text": "矿用采煤机配方的抗张下限 8.1 兆帕，上限 9.7 兆帕，均含端点。",
+  "expected": "M S[8.1,9.7]MPa",
+  "answers": [
+   "M S[8.1,9.7]MPa",
+   "M S[8.1,9.7]MPa",
+   "M S[8.1,9.7]MPa"
+  ],
+  "ok": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "cards": [
+   {
+    "text": "矿用采煤机配方的抗张下限 8.1 兆帕，上限 9.7 兆帕，均含端点。",
+    "scene": "采煤机",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": ">=",
+      "value": "8.1",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "矿用采煤机配方的抗张下限 8.1 MPa 上限 9.7 MPa"
+     },
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": "<=",
+      "value": "9.7",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "矿用采煤机配方的抗张下限 8.1 MPa 上限 9.7 MPa"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   },
+   {
+    "text": "矿用采煤机配方的抗张下限 8.1 兆帕，上限 9.7 兆帕，均含端点。",
+    "scene": "采煤机",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": ">=",
+      "value": "8.1",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "矿用采煤机配方的抗张下限 8.1 MPa 上限 9.7 MPa"
+     },
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": "<=",
+      "value": "9.7",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "矿用采煤机配方的抗张下限 8.1 MPa 上限 9.7 MPa"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   }
+  ],
+  "sets": [
+   [
+    "KUMHOPOLYCHEM|KEP210",
+    "文献待定|3112PM",
+    "文献待定|Mitsur 4045"
+   ],
+   [
+    "KUMHOPOLYCHEM|KEP210",
+    "文献待定|3112PM",
+    "文献待定|Mitsur 4045"
+   ],
+   [
+    "KUMHOPOLYCHEM|KEP210",
+    "文献待定|3112PM",
+    "文献待定|Mitsur 4045"
+   ],
+   [
+    "KUMHOPOLYCHEM|KEP210",
+    "文献待定|3112PM",
+    "文献待定|Mitsur 4045"
+   ],
+   [
+    "KUMHOPOLYCHEM|KEP210",
+    "文献待定|3112PM",
+    "文献待定|Mitsur 4045"
+   ],
+   [
+    "KUMHOPOLYCHEM|KEP210",
+    "文献待定|3112PM",
+    "文献待定|Mitsur 4045"
+   ]
+  ],
+  "errors": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "setOK": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "id": "F03",
+  "text": "采煤机拉伸强度至少 10 MPa，另一个人要求低于 10 MPa，两条都必须满足。",
+  "expected": "ASK",
+  "answers": [
+   "ASK",
+   "ASK",
+   "ASK"
+  ],
+  "ok": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "cards": [
+   {
+    "text": "采煤机拉伸强度至少 10 MPa，另一个人要求低于 10 MPa，两条都必须满足。",
+    "scene": "采煤机",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": ">=",
+      "value": "10",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "采煤机拉伸强度至少 10 MPa"
+     }
+    ],
+    "questions": [
+     "未识别的要求，请补充或拆分：另一个人要求低于 10 MPa",
+     "未识别的要求，请补充或拆分：两条都必须满足"
+    ],
+    "mode": "混合"
+   },
+   {
+    "text": "采煤机拉伸强度至少 10 MPa，另一个人要求低于 10 MPa，两条都必须满足。",
+    "scene": "采煤机",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": ">=",
+      "value": "10",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "采煤机拉伸强度至少 10 MPa"
+     }
+    ],
+    "questions": [
+     "未识别的要求，请补充或拆分：另一个人要求低于 10 MPa",
+     "未识别的要求，请补充或拆分：两条都必须满足"
+    ],
+    "mode": "混合"
+   }
+  ],
+  "sets": [
+   [],
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "errors": [
+   "请设置 1 至 24 项条件",
+   "",
+   "",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件"
+  ]
+ },
+ {
+  "id": "F04",
+  "text": "矿缆抗张强度 8 到 12 MPa，两个端点都要，断裂伸长率底线 400%。",
+  "expected": "M S[8,12]MPa L>=400%",
+  "answers": [
+   "ASK",
+   "ASK",
+   "ASK"
+  ],
+  "ok": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "cards": [
+   {
+    "text": "矿缆抗张强度 8 到 12 MPa，两个端点都要，断裂伸长率底线 400%。",
+    "scene": "采煤机",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": "区间",
+      "value": "8",
+      "upper": "12",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "矿缆抗张强度 8 到 12 MPa"
+     },
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "elongation",
+      "op": "查值",
+      "value": "",
+      "upper": "",
+      "unit": "%",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "断裂伸长率底线 400%"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   },
+   {
+    "text": "矿缆抗张强度 8 到 12 MPa，两个端点都要，断裂伸长率底线 400%。",
+    "scene": "采煤机",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": "区间",
+      "value": "8",
+      "upper": "12",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "矿缆抗张强度 8 到 12 MPa"
+     },
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "elongation",
+      "op": "查值",
+      "value": "",
+      "upper": "",
+      "unit": "%",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "断裂伸长率底线 400%"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   }
+  ],
+  "sets": [
+   [
+    "DOW|NORDELIP3722P",
+    "KEP|510",
+    "KUMHOPOLYCHEM|KEP210",
+    "文献待定|3112PM"
+   ],
+   [
+    "DOW|NORDELIP3722P",
+    "KEP|510",
+    "KUMHOPOLYCHEM|KEP210",
+    "文献待定|3112PM",
+    "文献待定|Mitsur 4045"
+   ],
+   [
+    "DOW|NORDELIP3722P",
+    "KEP|510",
+    "KUMHOPOLYCHEM|KEP210",
+    "文献待定|3112PM",
+    "文献待定|Mitsur 4045"
+   ],
+   [],
+   [],
+   []
+  ],
+  "errors": [
+   "",
+   "",
+   "",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件"
+  ],
+  "setOK": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "F05",
+  "text": "直流终端试片的抗张强度最低 10 MPa。",
+  "expected": "ASK",
+  "answers": [
+   "ASK",
+   "ASK",
+   "ASK"
+  ],
+  "ok": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "cards": [
+   {
+    "text": "直流终端试片的抗张强度最低 10 MPa。",
+    "scene": "直流终端",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": "查值",
+      "value": "",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "直流终端试片的抗张强度最低 10 MPa"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   },
+   {
+    "text": "直流终端试片的抗张强度最低 10 MPa。",
+    "scene": "直流终端",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": "查值",
+      "value": "",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "直流终端试片的抗张强度最低 10 MPa"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   }
+  ],
+  "sets": [
+   [],
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "errors": [
+   "请设置 1 至 24 项条件",
+   "",
+   "",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件"
+  ]
+ },
+ {
+  "id": "F06",
+  "text": "充电枪电缆的抗张强度，客户说不是不能低于15 MPa，是否硬性未定。",
+  "expected": "ASK",
+  "answers": [
+   "ASK",
+   "ASK",
+   "ASK"
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "cards": [
+   {
+    "text": "充电枪电缆的抗张强度，客户说不是不能低于15 MPa，是否硬性未定。",
+    "scene": "",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": "查值",
+      "value": "",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "充电枪电缆的抗张强度"
+     }
+    ],
+    "questions": [
+     "未识别的要求，请补充或拆分：客户说不是不低于15 MPa"
+    ],
+    "mode": "混合"
+   },
+   {
+    "text": "充电枪电缆的抗张强度，客户说不是不能低于15 MPa，是否硬性未定。",
+    "scene": "",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": "查值",
+      "value": "",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "充电枪电缆的抗张强度"
+     }
+    ],
+    "questions": [
+     "未识别的要求，请补充或拆分：客户说不是不低于15 MPa"
+    ],
+    "mode": "混合"
+   }
+  ],
+  "sets": [
+   [],
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "errors": [
+   "请设置 1 至 24 项条件",
+   "请拆开或选和多重否定条件后重新解析",
+   "请拆开或选和多重否定条件后重新解析",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件"
+  ]
+ },
+ {
+  "id": "F07",
+  "text": "采煤机原胶的门尼上限 45，试片拉伸至少 9 MPa，都要保证。",
+  "expected": "ASK",
+  "answers": [
+   "ASK",
+   "ASK",
+   "ASK"
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "cards": [
+   {
+    "text": "采煤机原胶的门尼上限 45，试片拉伸至少 9 MPa，都要保证。",
+    "scene": "采煤机",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "mooney_value",
+      "op": "<=",
+      "value": "45",
+      "upper": "",
+      "unit": "MU",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "采煤机原胶的门尼上限 45"
+     },
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": ">=",
+      "value": "9",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "试片拉伸至少 9 MPa"
+     }
+    ],
+    "questions": [
+     "请补齐门尼程序和测试温度"
+    ],
+    "mode": "混合"
+   },
+   {
+    "text": "采煤机原胶的门尼上限 45，试片拉伸至少 9 MPa，都要保证。",
+    "scene": "采煤机",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "mooney_value",
+      "op": "<=",
+      "value": "45",
+      "upper": "",
+      "unit": "MU",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "采煤机原胶的门尼上限 45"
+     },
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": ">=",
+      "value": "9",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "试片拉伸至少 9 MPa"
+     }
+    ],
+    "questions": [
+     "请补齐门尼程序和测试温度"
+    ],
+    "mode": "混合"
+   }
+  ],
+  "sets": [
+   [],
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "errors": [
+   "请设置 1 至 24 项条件",
+   "请补齐门尼程序与测试温度",
+   "请补齐门尼程序与测试温度",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件"
+  ]
+ },
+ {
+  "id": "F08",
+  "text": "充电电缆拉伸强度不小于 16 MPa，断裂伸长率不小于 300%。",
+  "expected": "C S>=16MPa L>=300%",
+  "answers": [
+   "C S>=16MPa L>=300%",
+   "C S>=16MPa L>=300%",
+   "C S>=16MPa L>=300%"
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "cards": [
+   {
+    "text": "充电电缆拉伸强度不小于 16 MPa，断裂伸长率不小于 300%。",
+    "scene": "充电电缆",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": ">=",
+      "value": "16",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "充电电缆拉伸强度不小于 16 MPa"
+     },
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "elongation",
+      "op": ">=",
+      "value": "300",
+      "upper": "",
+      "unit": "%",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "断裂伸长率不小于 300%"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   },
+   {
+    "text": "充电电缆拉伸强度不小于 16 MPa，断裂伸长率不小于 300%。",
+    "scene": "充电电缆",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": ">=",
+      "value": "16",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "充电电缆拉伸强度不小于 16 MPa"
+     },
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "elongation",
+      "op": ">=",
+      "value": "300",
+      "upper": "",
+      "unit": "%",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "断裂伸长率不小于 300%"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   }
+  ],
+  "sets": [
+   [],
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "errors": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "setOK": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "id": "F09",
+  "text": "拉伸强度要大于12 MPa，应用在什么电缆还没定。",
+  "expected": "ASK",
+  "answers": [
+   "ASK",
+   "ASK",
+   "ASK"
+  ],
+  "ok": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "cards": [
+   {
+    "text": "拉伸强度要大于12 MPa，应用在什么电缆还没定。",
+    "scene": "",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": ">",
+      "value": "12",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "拉伸强度要大于12 MPa"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   },
+   {
+    "text": "拉伸强度要大于12 MPa，应用在什么电缆还没定。",
+    "scene": "",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": ">",
+      "value": "12",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "拉伸强度要大于12 MPa"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   }
+  ],
+  "sets": [
+   [],
+   [
+    "DOW|NORDEL4570",
+    "DOW|NORDEL4785HM",
+    "DOW|NORDEL4820P",
+    "DOW|NORDELIP3722P",
+    "DOW|NORDELIP3745P",
+    "DOW|NORDELIP4725P",
+    "DOW|NORDELIP4760P",
+    "DOW|NORDELIP4770P",
+    "DOW|NORDELIP5565",
+    "DUTRAL|TER4044",
+    "JILIN CHEMICAL|4045",
+    "KEP|510",
+    "双力|J4045",
+    "文献待定|2032PM",
+    "文献待定|EPDM 2270E",
+    "文献待定|X-3012P"
+   ],
+   [
+    "DOW|NORDEL4570",
+    "DOW|NORDEL4785HM",
+    "DOW|NORDEL4820P",
+    "DOW|NORDELIP3722P",
+    "DOW|NORDELIP3745P",
+    "DOW|NORDELIP4725P",
+    "DOW|NORDELIP4760P",
+    "DOW|NORDELIP4770P",
+    "DOW|NORDELIP5565",
+    "DUTRAL|TER4044",
+    "JILIN CHEMICAL|4045",
+    "KEP|510",
+    "双力|J4045",
+    "文献待定|2032PM",
+    "文献待定|EPDM 2270E",
+    "文献待定|X-3012P"
+   ],
+   [],
+   [],
+   []
+  ],
+  "errors": [
+   "请设置 1 至 24 项条件",
+   "",
+   "",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件"
+  ]
+ },
+ {
+  "id": "F10",
+  "text": "采煤机伸长率在 420% 左右即可，不知道能差多少。",
+  "expected": "ASK",
+  "answers": [
+   "ASK",
+   "ASK",
+   "ASK"
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "cards": [
+   {
+    "text": "采煤机伸长率在 420% 左右即可，不知道能差多少。",
+    "scene": "采煤机",
+    "grade": "",
+    "rules": [],
+    "questions": [
+     "未提取到明确条件，请添加指标或查阅资料片段"
+    ],
+    "mode": "混合"
+   },
+   {
+    "text": "采煤机伸长率在 420% 左右即可，不知道能差多少。",
+    "scene": "采煤机",
+    "grade": "",
+    "rules": [],
+    "questions": [
+     "未提取到明确条件，请添加指标或查阅资料片段"
+    ],
+    "mode": "混合"
+   }
+  ],
+  "sets": [
+   [],
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "errors": [
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件"
+  ]
+ },
+ {
+  "id": "F11",
+  "text": "给井下潜油泵做绝缘。抗张须高于 13600 千帕，体积电阻率最少 8.5e13 Ω·m。",
+  "expected": "P S>13.6MPa R>=8.5e15Ω·cm",
+  "answers": [
+   "P S>13.6MPa R>=8.5e15Ω·cm",
+   "P S>13.6MPa R>=8.5e15Ω·cm",
+   "P S>13.6MPa R>=8.5e15Ω·cm"
+  ],
+  "ok": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "cards": [
+   {
+    "text": "给井下潜油泵做绝缘。抗张须高于 13600 千帕，体积电阻率最少 8.5e13 Ω·m。",
+    "scene": "潜油泵",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": ">",
+      "value": "13600",
+      "upper": "",
+      "unit": "kPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "抗张须高于 13600 kPa"
+     },
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "rho",
+      "op": "查值",
+      "value": "",
+      "upper": "",
+      "unit": "Ω·cm",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "体积电阻率最少 8.5e13 Ω·m"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   },
+   {
+    "text": "给井下潜油泵做绝缘。抗张须高于 13600 千帕，体积电阻率最少 8.5e13 Ω·m。",
+    "scene": "潜油泵",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": ">",
+      "value": "13600",
+      "upper": "",
+      "unit": "kPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "抗张须高于 13600 kPa"
+     },
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "rho",
+      "op": "查值",
+      "value": "",
+      "upper": "",
+      "unit": "Ω·cm",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "体积电阻率最少 8.5e13 Ω·m"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   }
+  ],
+  "sets": [
+   [
+    "KEP|510",
+    "文献待定|EPDM 2270E"
+   ],
+   [
+    "DOW|NORDELIP3722P",
+    "KEP|510",
+    "文献待定|EPDM 2270E"
+   ],
+   [
+    "DOW|NORDELIP3722P",
+    "KEP|510",
+    "文献待定|EPDM 2270E"
+   ],
+   [
+    "KEP|510",
+    "文献待定|EPDM 2270E"
+   ],
+   [
+    "KEP|510",
+    "文献待定|EPDM 2270E"
+   ],
+   [
+    "KEP|510",
+    "文献待定|EPDM 2270E"
+   ]
+  ],
+  "errors": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "setOK": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "id": "F12",
+  "text": "充电枪电缆的介损卡在 5.9e-4 或以下，体电阻率高于 1e16 欧姆厘米。",
+  "expected": "C T<=0.00059 R>1e16Ω·cm",
+  "answers": [
+   "C T<=5.9e-4 R>1e16Ω·cm",
+   "C T<=0.00059 R>1e16Ω·cm",
+   "C T<=5.9e-4 R>1e16Ω·cm"
+  ],
+  "ok": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "cards": [
+   {
+    "text": "充电枪电缆的介损卡在 5.9e-4 或以下，体电阻率高于 1e16 欧姆厘米。",
+    "scene": "",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "rho",
+      "op": ">",
+      "value": "1e16",
+      "upper": "",
+      "unit": "Ω·cm",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "体电阻率高于 1e16 Ω·cm"
+     }
+    ],
+    "questions": [
+     "请拆开或选条件后分别查询"
+    ],
+    "mode": "混合"
+   },
+   {
+    "text": "充电枪电缆的介损卡在 5.9e-4 或以下，体积电阻率高于 1e16 欧姆厘米。",
+    "scene": "",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "rho",
+      "op": ">",
+      "value": "1e16",
+      "upper": "",
+      "unit": "Ω·cm",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "体积电阻率高于 1e16 Ω·cm"
+     }
+    ],
+    "questions": [
+     "请拆开或选条件后分别查询"
+    ],
+    "mode": "混合"
+   }
+  ],
+  "sets": [
+   [
+    "DOW|NORDELIP4725P",
+    "双力|J4045"
+   ],
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "errors": [
+   "",
+   "请拆开或选和多重否定条件后重新解析",
+   "请拆开或选和多重否定条件后重新解析",
+   "请拆开或选和多重否定条件后重新解析",
+   "请拆开或选和多重否定条件后重新解析",
+   "请拆开或选和多重否定条件后重新解析"
+  ],
+  "setOK": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "F13",
+  "text": "潜油泵的扯断伸长率不能到 320%，抗张强度正好 13.7 MPa 也可以，再低就不行。",
+  "expected": "P L<320% S>=13.7MPa",
+  "answers": [
+   "P L<320% S>=13.7MPa",
+   "P L<320% S>=13.7MPa",
+   "P L<320% S>=13.7MPa"
+  ],
+  "ok": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "cards": [
+   {
+    "text": "潜油泵的扯断伸长率不能到 320%，抗张强度正好 13.7 MPa 也可以，再低就不行。",
+    "scene": "潜油泵",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "elongation",
+      "op": "查值",
+      "value": "",
+      "upper": "",
+      "unit": "%",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "潜油泵的扯断伸长率不能到 320%"
+     },
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": "查值",
+      "value": "",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "抗张强度正好 13.7 MPa 也可以"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   },
+   {
+    "text": "潜油泵的扯断伸长率不能到 320%，抗张强度正好 13.7 MPa 也可以，再低就不行。",
+    "scene": "潜油泵",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "elongation",
+      "op": "查值",
+      "value": "",
+      "upper": "",
+      "unit": "%",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "潜油泵的扯断伸长率不能到 320%"
+     },
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": "查值",
+      "value": "",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "抗张强度正好 13.7 MPa 也可以"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   }
+  ],
+  "sets": [
+   [
+    "DOW|NORDELIP3722P",
+    "KEP|510"
+   ],
+   [
+    "DOW|NORDELIP3722P",
+    "DUTRAL|TER4044",
+    "KEP|510",
+    "文献待定|EPDM 2270E"
+   ],
+   [
+    "DOW|NORDELIP3722P",
+    "DUTRAL|TER4044",
+    "KEP|510",
+    "文献待定|EPDM 2270E"
+   ],
+   [
+    "DOW|NORDELIP3722P",
+    "KEP|510"
+   ],
+   [
+    "DOW|NORDELIP3722P",
+    "KEP|510"
+   ],
+   [
+    "DOW|NORDELIP3722P",
+    "KEP|510"
+   ]
+  ],
+  "errors": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "setOK": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "id": "F14",
+  "text": "煤机电缆要有至少 8.6 MPa 的拉伸强度，伸长率要超过 415%。",
+  "expected": "M S>=8.6MPa L>415%",
+  "answers": [
+   "M S>=8.6MPa L>415%",
+   "M S>=8.6MPa L>415%",
+   "M S>=8.6MPa L>415%"
+  ],
+  "ok": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "cards": [
+   {
+    "text": "煤机电缆要有至少 8.6 MPa 的拉伸强度，伸长率要超过 415%。",
+    "scene": "",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": ">=",
+      "value": "8.6",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "煤机电缆要有至少 8.6 MPa 的拉伸强度"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   },
+   {
+    "text": "煤机电缆要有至少 8.6 MPa 的拉伸强度，伸长率要超过 415%。",
+    "scene": "",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": ">=",
+      "value": "8.6",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "煤机电缆要有至少 8.6 MPa 的拉伸强度"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   }
+  ],
+  "sets": [
+   [
+    "DOW|NORDELIP3722P",
+    "文献待定|3112PM"
+   ],
+   [
+    "DOW|NORDEL4570",
+    "DOW|NORDEL4785HM",
+    "DOW|NORDEL4820P",
+    "DOW|NORDELIP3722P",
+    "DOW|NORDELIP3745P",
+    "DOW|NORDELIP4640",
+    "DOW|NORDELIP4725P",
+    "DOW|NORDELIP4760P",
+    "DOW|NORDELIP4770P",
+    "DOW|NORDELIP5565",
+    "DUTRAL|TER4044",
+    "JILIN CHEMICAL|4045",
+    "KEP|510",
+    "双力|J4045",
+    "文献待定|2032PM",
+    "文献待定|3112PM",
+    "文献待定|EPDM 2270E",
+    "文献待定|X-3012P"
+   ],
+   [
+    "DOW|NORDEL4570",
+    "DOW|NORDEL4785HM",
+    "DOW|NORDEL4820P",
+    "DOW|NORDELIP3722P",
+    "DOW|NORDELIP3745P",
+    "DOW|NORDELIP4640",
+    "DOW|NORDELIP4725P",
+    "DOW|NORDELIP4760P",
+    "DOW|NORDELIP4770P",
+    "DOW|NORDELIP5565",
+    "DUTRAL|TER4044",
+    "JILIN CHEMICAL|4045",
+    "KEP|510",
+    "双力|J4045",
+    "文献待定|2032PM",
+    "文献待定|3112PM",
+    "文献待定|EPDM 2270E",
+    "文献待定|X-3012P"
+   ],
+   [
+    "DOW|NORDELIP3722P",
+    "文献待定|3112PM"
+   ],
+   [
+    "DOW|NORDELIP3722P",
+    "文献待定|3112PM"
+   ],
+   [
+    "DOW|NORDELIP3722P",
+    "文献待定|3112PM"
+   ]
+  ],
+  "errors": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "setOK": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "id": "F15",
+  "text": "潜油泵电阻率至少 8.3e15，单位我忘了。",
+  "expected": "ASK",
+  "answers": [
+   "ASK",
+   "ASK",
+   "ASK"
+  ],
+  "ok": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "cards": [
+   {
+    "text": "潜油泵电阻率至少 8.3e15，单位我忘了。",
+    "scene": "潜油泵",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "rho",
+      "op": ">=",
+      "value": "8.3e15",
+      "upper": "",
+      "unit": "Ω·cm",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "潜油泵电阻率至少 8.3e15"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   },
+   {
+    "text": "潜油泵电阻率至少 8.3e15，单位我忘了。",
+    "scene": "潜油泵",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "rho",
+      "op": ">=",
+      "value": "8.3e15",
+      "upper": "",
+      "unit": "Ω·cm",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "潜油泵电阻率至少 8.3e15"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   }
+  ],
+  "sets": [
+   [],
+   [
+    "KEP|510",
+    "文献待定|EPDM 2270E"
+   ],
+   [
+    "KEP|510",
+    "文献待定|EPDM 2270E"
+   ],
+   [],
+   [],
+   []
+  ],
+  "errors": [
+   "请设置 1 至 24 项条件",
+   "",
+   "",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件"
+  ]
+ },
+ {
+  "id": "F16",
+  "text": "充电电缆，拉伸大于 15000 kPa。tanδ 不能达到 0.0006。",
+  "expected": "C S>15MPa T<0.0006",
+  "answers": [
+   "C S>15MPa T<0.0006",
+   "C S>15MPa T<0.0006",
+   "C S>15MPa T<6e-4"
+  ],
+  "ok": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "cards": [
+   {
+    "text": "充电电缆，拉伸大于 15000 kPa。tanδ 不能达到 0.0006。",
+    "scene": "充电电缆",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": ">",
+      "value": "15000",
+      "upper": "",
+      "unit": "kPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "拉伸大于 15000 kPa"
+     }
+    ],
+    "questions": [
+     "未识别的要求，请补充或拆分：tanδ 不能达到 0.0006"
+    ],
+    "mode": "混合"
+   },
+   {
+    "text": "充电电缆，拉伸大于 15000 kPa。损耗角正切 不能达到 0.0006。",
+    "scene": "充电电缆",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": ">",
+      "value": "15000",
+      "upper": "",
+      "unit": "kPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "拉伸大于 15000 kPa"
+     },
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "tan",
+      "op": "查值",
+      "value": "",
+      "upper": "",
+      "unit": "1",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "损耗角正切 不能达到 0.0006"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   }
+  ],
+  "sets": [
+   [
+    "DOW|NORDELIP4725P",
+    "双力|J4045"
+   ],
+   [],
+   [
+    "DOW|NORDELIP4725P",
+    "双力|J4045"
+   ],
+   [
+    "DOW|NORDELIP4725P",
+    "双力|J4045"
+   ],
+   [
+    "DOW|NORDELIP4725P",
+    "双力|J4045"
+   ],
+   [
+    "DOW|NORDELIP4725P",
+    "双力|J4045"
+   ]
+  ],
+  "errors": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "setOK": [
+   false,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "id": "F17",
+  "text": "潜油泵体积电阻率 1.0e16 Ω·cm，到底当上限还是下限还未决定。",
+  "expected": "ASK",
+  "answers": [
+   "ASK",
+   "ASK",
+   "ASK"
+  ],
+  "ok": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "cards": [
+   {
+    "text": "潜油泵体积电阻率 1.0e16 Ω·cm，到底当上限还是下限还未决定。",
+    "scene": "潜油泵",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "rho",
+      "op": "查值",
+      "value": "",
+      "upper": "",
+      "unit": "Ω·cm",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "潜油泵体积电阻率 1.0e16 Ω·cm"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   },
+   {
+    "text": "潜油泵体积电阻率 1.0e16 Ω·cm，到底当上限还是下限还未决定。",
+    "scene": "潜油泵",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "rho",
+      "op": "查值",
+      "value": "",
+      "upper": "",
+      "unit": "Ω·cm",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "潜油泵体积电阻率 1.0e16 Ω·cm"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   }
+  ],
+  "sets": [
+   [],
+   [
+    "DOW|NORDELIP3722P",
+    "DUTRAL|TER4044",
+    "KEP|510",
+    "文献待定|EPDM 2270E"
+   ],
+   [
+    "DOW|NORDELIP3722P",
+    "DUTRAL|TER4044",
+    "KEP|510",
+    "文献待定|EPDM 2270E"
+   ],
+   [],
+   [],
+   []
+  ],
+  "errors": [
+   "请设置 1 至 24 项条件",
+   "",
+   "",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件"
+  ]
+ },
+ {
+  "id": "F18",
+  "text": "潜油泵绝缘胶电阻率必须达到 6.2e15 Ω·cm；拉伸必须超过 15.6 MPa。",
+  "expected": "P R>=6.2e15Ω·cm S>15.6MPa",
+  "answers": [
+   "P R>=6.2e15Ω·cm S>15.6MPa",
+   "P R>=6.2e15Ω·cm S>15.6MPa",
+   "P R>=6.2e15Ω·cm S>15.6MPa"
+  ],
+  "ok": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "cards": [
+   {
+    "text": "潜油泵绝缘胶电阻率必须达到 6.2e15 Ω·cm；拉伸必须超过 15.6 MPa。",
+    "scene": "潜油泵",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "rho",
+      "op": "查值",
+      "value": "",
+      "upper": "",
+      "unit": "Ω·cm",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "潜油泵绝缘胶电阻率必须达到 6.2e15 Ω·cm"
+     },
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": "查值",
+      "value": "",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "拉伸必须超过 15.6 MPa"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   },
+   {
+    "text": "潜油泵绝缘胶电阻率必须达到 6.2e15 Ω·cm；拉伸必须超过 15.6 MPa。",
+    "scene": "潜油泵",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "rho",
+      "op": "查值",
+      "value": "",
+      "upper": "",
+      "unit": "Ω·cm",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "潜油泵绝缘胶电阻率必须达到 6.2e15 Ω·cm"
+     },
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": "查值",
+      "value": "",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "拉伸必须超过 15.6 MPa"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   }
+  ],
+  "sets": [
+   [],
+   [
+    "DOW|NORDELIP3722P",
+    "DUTRAL|TER4044",
+    "KEP|510",
+    "文献待定|EPDM 2270E"
+   ],
+   [
+    "DOW|NORDELIP3722P",
+    "DUTRAL|TER4044",
+    "KEP|510",
+    "文献待定|EPDM 2270E"
+   ],
+   [],
+   [],
+   []
+  ],
+  "errors": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "setOK": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "id": "F19",
+  "text": "采煤机的体积电阻率至多 4.1×10¹³ Ω·m，不考核抗张。",
+  "expected": "M R<=4.1e15Ω·cm",
+  "answers": [
+   "M R<=4.1e15Ω·cm",
+   "M R<=4.1e15Ω·cm",
+   "M R<=4.1e15Ω·cm"
+  ],
+  "ok": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "cards": [
+   {
+    "text": "采煤机的体积电阻率至多 4.1×10¹³ Ω·m，不考核抗张。",
+    "scene": "采煤机",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "rho",
+      "op": "<=",
+      "value": "4.1e13",
+      "upper": "",
+      "unit": "Ω·m",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "采煤机的体积电阻率至多 4.1×1013 Ω·m"
+     },
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": "查值",
+      "value": "",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "不考核抗张"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   },
+   {
+    "text": "采煤机的体积电阻率至多 4.1×10¹³ Ω·m，不考核抗张。",
+    "scene": "采煤机",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "rho",
+      "op": "<=",
+      "value": "4.1e13",
+      "upper": "",
+      "unit": "Ω·m",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "采煤机的体积电阻率至多 4.1×1013 Ω·m"
+     },
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": "查值",
+      "value": "",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "不考核抗张"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   }
+  ],
+  "sets": [
+   [
+    "DOW|NORDELIP3722P",
+    "KEP|510",
+    "KUMHOPOLYCHEM|KEP210",
+    "文献待定|Mitsur 4045"
+   ],
+   [
+    "DOW|NORDELIP3722P",
+    "KEP|510",
+    "KUMHOPOLYCHEM|KEP210",
+    "文献待定|Mitsur 4045"
+   ],
+   [
+    "DOW|NORDELIP3722P",
+    "KEP|510",
+    "KUMHOPOLYCHEM|KEP210",
+    "文献待定|Mitsur 4045"
+   ],
+   [
+    "DOW|NORDELIP3722P",
+    "KEP|510",
+    "KUMHOPOLYCHEM|KEP210",
+    "文献待定|Mitsur 4045"
+   ],
+   [
+    "DOW|NORDELIP3722P",
+    "KEP|510",
+    "KUMHOPOLYCHEM|KEP210",
+    "文献待定|Mitsur 4045"
+   ],
+   [
+    "DOW|NORDELIP3722P",
+    "KEP|510",
+    "KUMHOPOLYCHEM|KEP210",
+    "文献待定|Mitsur 4045"
+   ]
+  ],
+  "errors": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "setOK": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "id": "F20",
+  "text": "油井潜油泵，伸长率 315% 是不含端点的下限。",
+  "expected": "P L>315%",
+  "answers": [
+   "P L>315%",
+   "P L>315%",
+   "P L>315%"
+  ],
+  "ok": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "cards": [
+   {
+    "text": "油井潜油泵，伸长率 315% 是不含端点的下限。",
+    "scene": "潜油泵",
+    "grade": "",
+    "rules": [],
+    "questions": [
+     "未提取到明确条件，请添加指标或查阅资料片段"
+    ],
+    "mode": "混合"
+   },
+   {
+    "text": "油井潜油泵，伸长率 315% 是不含端点的下限。",
+    "scene": "潜油泵",
+    "grade": "",
+    "rules": [],
+    "questions": [
+     "未提取到明确条件，请添加指标或查阅资料片段"
+    ],
+    "mode": "混合"
+   }
+  ],
+  "sets": [
+   [
+    "DOW|NORDELIP3722P",
+    "DUTRAL|TER4044",
+    "文献待定|EPDM 2270E"
+   ],
+   [],
+   [],
+   [
+    "DOW|NORDELIP3722P",
+    "DUTRAL|TER4044",
+    "文献待定|EPDM 2270E"
+   ],
+   [
+    "DOW|NORDELIP3722P",
+    "DUTRAL|TER4044",
+    "文献待定|EPDM 2270E"
+   ],
+   [
+    "DOW|NORDELIP3722P",
+    "DUTRAL|TER4044",
+    "文献待定|EPDM 2270E"
+   ]
+  ],
+  "errors": [
+   "",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件",
+   "",
+   "",
+   ""
+  ],
+  "setOK": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "id": "F21",
+  "text": "充电缆损耗角正切或拉伸强度任选一项合格，分别不高于0.0005和不低于15 MPa。",
+  "expected": "ASK",
+  "answers": [
+   "ASK",
+   "ASK",
+   "ASK"
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "cards": [
+   {
+    "text": "充电缆损耗角正切或拉伸强度任选一项合格，分别不高于0.0005和不低于15 MPa。",
+    "scene": "充电电缆",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "tan",
+      "op": "查值",
+      "value": "",
+      "upper": "",
+      "unit": "1",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "充电缆损耗角正切或"
+     },
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": "查值",
+      "value": "",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "拉伸强度任选一项合格"
+     }
+    ],
+    "questions": [
+     "未识别的要求，请补充或拆分：分别不高于0.0005和不低于15 MPa",
+     "请拆开或选条件后分别查询"
+    ],
+    "mode": "混合"
+   },
+   {
+    "text": "充电缆损耗角正切或拉伸强度任选一项合格，分别不高于0.0005和不低于15 MPa。",
+    "scene": "充电电缆",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "tan",
+      "op": "查值",
+      "value": "",
+      "upper": "",
+      "unit": "1",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "充电缆损耗角正切或"
+     },
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": "查值",
+      "value": "",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "拉伸强度任选一项合格"
+     }
+    ],
+    "questions": [
+     "未识别的要求，请补充或拆分：分别不高于0.0005和不低于15 MPa",
+     "请拆开或选条件后分别查询"
+    ],
+    "mode": "混合"
+   }
+  ],
+  "sets": [
+   [],
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "errors": [
+   "请设置 1 至 24 项条件",
+   "请拆开或选和多重否定条件后重新解析",
+   "请拆开或选和多重否定条件后重新解析",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件"
+  ]
+ },
+ {
+  "id": "F22",
+  "text": "采煤机试片拉伸强度大于 11 MPa，还必须确认基料是国产的。",
+  "expected": "ASK",
+  "answers": [
+   "ASK",
+   "ASK",
+   "ASK"
+  ],
+  "ok": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "cards": [
+   {
+    "text": "采煤机试片拉伸强度大于 11 MPa，还必须确认基料是国产的。",
+    "scene": "采煤机",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": ">",
+      "value": "11",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "采煤机试片拉伸强度大于 11 MPa"
+     },
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "local",
+      "op": "查值",
+      "value": "",
+      "upper": "",
+      "unit": "类别",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "还必须确认基料是国产的"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   },
+   {
+    "text": "采煤机试片拉伸强度大于 11 MPa，还必须确认基料是国产的。",
+    "scene": "采煤机",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": ">",
+      "value": "11",
+      "upper": "",
+      "unit": "MPa",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "采煤机试片拉伸强度大于 11 MPa"
+     },
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "local",
+      "op": "查值",
+      "value": "",
+      "upper": "",
+      "unit": "类别",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "还必须确认基料是国产的"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   }
+  ],
+  "sets": [
+   [],
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "errors": [
+   "请设置 1 至 24 项条件",
+   "",
+   "",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件"
+  ]
+ },
+ {
+  "id": "F23",
+  "text": "潜油泵拉伸强度不能低于 9 Ω·cm。",
+  "expected": "ASK",
+  "answers": [
+   "ASK",
+   "ASK",
+   "ASK"
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "cards": [
+   {
+    "text": "潜油泵拉伸强度不能低于 9 Ω·cm。",
+    "scene": "潜油泵",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": ">=",
+      "value": "9",
+      "upper": "",
+      "unit": "Ω·cm",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "潜油泵拉伸强度不低于 9 Ω·cm"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   },
+   {
+    "text": "潜油泵拉伸强度不能低于 9 Ω·cm。",
+    "scene": "潜油泵",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "strength",
+      "op": ">=",
+      "value": "9",
+      "upper": "",
+      "unit": "Ω·cm",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "潜油泵拉伸强度不低于 9 Ω·cm"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   }
+  ],
+  "sets": [
+   [],
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "errors": [
+   "请设置 1 至 24 项条件",
+   "单位不匹配，标准单位 MPa",
+   "单位不匹配，标准单位 MPa",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件",
+   "请设置 1 至 24 项条件"
+  ]
+ },
+ {
+  "id": "F24",
+  "text": "充电缆断裂伸长率要大于 280%，体积电阻率不得超过 1.6e14 Ω·m。",
+  "expected": "C L>280% R<=1.6e16Ω·cm",
+  "answers": [
+   "C L>280% R<=1.6e16Ω·cm",
+   "C L>280% R<=1.6e16Ω·cm",
+   "C L>280% R<=1.6e16Ω·cm"
+  ],
+  "ok": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "cards": [
+   {
+    "text": "充电缆断裂伸长率要大于 280%，体积电阻率不得超过 1.6e14 Ω·m。",
+    "scene": "充电电缆",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "elongation",
+      "op": ">",
+      "value": "280",
+      "upper": "",
+      "unit": "%",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "充电缆断裂伸长率要大于 280%"
+     },
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "rho",
+      "op": "<=",
+      "value": "1.6e14",
+      "upper": "",
+      "unit": "Ω·m",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "体积电阻率不超过 1.6e14 Ω·m"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   },
+   {
+    "text": "充电缆断裂伸长率要大于 280%，体积电阻率不得超过 1.6e14 Ω·m。",
+    "scene": "充电电缆",
+    "grade": "",
+    "rules": [
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "elongation",
+      "op": ">",
+      "value": "280",
+      "upper": "",
+      "unit": "%",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "充电缆断裂伸长率要大于 280%"
+     },
+     {
+      "ageC": "",
+      "hours": "",
+      "pressure": "",
+      "metric": "rho",
+      "op": "<=",
+      "value": "1.6e14",
+      "upper": "",
+      "unit": "Ω·m",
+      "temp": "",
+      "ml": "",
+      "layer": "",
+      "condition": "",
+      "kind": "必须",
+      "quote": "体积电阻率不超过 1.6e14 Ω·m"
+     }
+    ],
+    "questions": [],
+    "mode": "混合"
+   }
+  ],
+  "sets": [
+   [
+    "DUTRAL|TER4044",
+    "双力|J4045"
+   ],
+   [
+    "DUTRAL|TER4044",
+    "双力|J4045"
+   ],
+   [
+    "DUTRAL|TER4044",
+    "双力|J4045"
+   ],
+   [
+    "DUTRAL|TER4044",
+    "双力|J4045"
+   ],
+   [
+    "DUTRAL|TER4044",
+    "双力|J4045"
+   ],
+   [
+    "DUTRAL|TER4044",
+    "双力|J4045"
+   ]
+  ],
+  "errors": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "setOK": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ }
+]

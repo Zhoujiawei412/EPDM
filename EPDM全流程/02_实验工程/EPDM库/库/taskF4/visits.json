@@ -1,0 +1,91 @@
+{
+ "wall": 12.339819100001478,
+ "rows": [
+  {
+   "doc": "M",
+   "url": "https://doi.org/10.16105/j.dxdl.1672-6901.202306004",
+   "prior": 0.3333333333333333,
+   "human_seconds": null,
+   "status": 200,
+   "bytes": 1709,
+   "sha": "932e2d0b0b0aba7ee1247e90fbaff364aa42f32dd029af56ce1dae238688bd79",
+   "ok": false,
+   "seconds": 1.464
+  },
+  {
+   "doc": "P",
+   "url": "https://jwc.cwc.net.cn/cn/article/pdf/preview/10.16105/j.dxdl.1672-6901.202306005.pdf",
+   "prior": 0.6666666666666666,
+   "human_seconds": null,
+   "status": 200,
+   "bytes": 5098,
+   "sha": "ffb4a6d6c277a5ef160fd1e244312b2f47023261c4f5393f44bba19313180a10",
+   "ok": false,
+   "seconds": 0.52
+  },
+  {
+   "doc": "C",
+   "url": "https://jwc.cwc.net.cn/cn/article/pdf/preview/10.16105/j.dxdl.1672-6901.202202005.pdf",
+   "prior": 0.6666666666666666,
+   "human_seconds": null,
+   "status": 200,
+   "bytes": 738637,
+   "sha": "1b5209c86d9412d8b3134df0c6a35e00955496c43952347b29f360a45d764d41",
+   "ok": true,
+   "seconds": 0.489
+  },
+  {
+   "doc": "Z",
+   "url": "https://doi.org/10.1049/hve2.12502",
+   "prior": 0.3333333333333333,
+   "human_seconds": null,
+   "error": "HTTP Error 403: Forbidden",
+   "ok": false,
+   "seconds": 5.436
+  },
+  {
+   "doc": "E",
+   "url": "https://www.eneos-materials.com/english/products/s_rubber/pdf/epm_epdm_en.pdf",
+   "prior": 0.6666666666666666,
+   "human_seconds": null,
+   "status": 200,
+   "bytes": 75546,
+   "sha": "13e85972ab98220309545b23b80037de37074167caac828b6e6df0a8df3fb04c",
+   "ok": true,
+   "seconds": 0.924
+  },
+  {
+   "doc": "S1",
+   "url": "https://sumitomo-chem.com.sg/files/505A-20220701.pdf",
+   "prior": 0.6666666666666666,
+   "human_seconds": null,
+   "status": 200,
+   "bytes": 146215,
+   "sha": "86c1f077d947f91e2c2d8dee858bc7642805d46fbc559707352ab1759617d5fa",
+   "ok": true,
+   "seconds": 10.893
+  },
+  {
+   "doc": "S2",
+   "url": "https://sumitomo-chem.com.sg/files/5206-20220701.pdf",
+   "prior": 0.6666666666666666,
+   "human_seconds": null,
+   "status": 200,
+   "bytes": 146128,
+   "sha": "46bb45cfe7c46e89c87d62fae92f70befe3dfd81ccd795ec677f15d737b1d324",
+   "ok": true,
+   "seconds": 6.989
+  },
+  {
+   "doc": "T",
+   "url": "https://html.rhhz.net/dlgcjs/HTML/220330418.html",
+   "prior": null,
+   "human_seconds": null,
+   "status": 200,
+   "bytes": 88934,
+   "sha": "f3b1946a485e64bf5601c679356440af86c47e1b445744362f917bd2384eb897",
+   "ok": true,
+   "seconds": 0.359
+  }
+ ]
+}

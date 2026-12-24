@@ -1,0 +1,101 @@
+﻿牌号键,指标,编号,来源,原值,程序或历史,温度,处理
+DOW|NORDEL3640,aged,A2682,D,6.04,180℃ tc95+3min 空气150℃ 70h,,同网址配方不同，分组保留
+DOW|NORDEL3640,aged,DB5906,20,7.9,175℃ tc95+3min 空气150℃ 70h,,同网址配方不同，分组保留
+DOW|NORDEL3640,elongation,A2680,D,381,180℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDEL3640,elongation,DB5904,20,300,175℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDEL3640,hardness,A2681,D,60,180℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDEL3640,hardness,DB5905,20,53,175℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDEL3640,strength,A2679,D,6.6,180℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDEL3640,strength,DB5903,20,8.1,175℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDEL4570,aged,A2717,D,7.96,180℃ tc95+3min 空气150℃ 70h,,同网址配方不同，分组保留
+DOW|NORDEL4570,aged,DB5990,20,11,175℃ tc95+3min 空气150℃ 70h,,同网址配方不同，分组保留
+DOW|NORDEL4570,elongation,A2715,D,290,180℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDEL4570,elongation,DB5988,20,245,175℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDEL4570,hardness,A2716,D,59,180℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDEL4570,hardness,DB5989,20,57,175℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDEL4570,strength,A2714,D,8.4,180℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDEL4570,strength,DB5987,20,12.5,175℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP3720P,aged,A2689,D,7.60,180℃ tc95+3min 空气150℃ 70h,,同网址配方不同，分组保留
+DOW|NORDELIP3720P,aged,DB5921,20,7.7,175℃ tc95+3min 空气150℃ 70h,,同网址配方不同，分组保留
+DOW|NORDELIP3720P,elongation,A2687,D,296,180℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP3720P,elongation,DB5919,20,324,175℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP3720P,hardness,A2688,D,75,180℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP3720P,hardness,DB5920,20,72,175℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP3720P,strength,A2686,D,7.6,180℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP3720P,strength,DB5918,20,8,175℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP3722P,aged,A2696,D,6.57,180℃ tc95+3min 空气150℃ 70h,,同网址配方不同，分组保留
+DOW|NORDELIP3722P,aged,DB5936,20,8.1,175℃ tc95+3min 空气150℃ 70h,,同网址配方不同，分组保留
+DOW|NORDELIP3722P,density,DB163,表-5ba7ee2256,0.88,,,跨来源差异，先核版本、口径与程序，暂缓
+DOW|NORDELIP3722P,density,DB5120,20,0.88,,,跨来源差异，先核版本、口径与程序，暂缓
+DOW|NORDELIP3722P,density,DB5424,24,0.87,,,跨来源差异，先核版本、口径与程序，暂缓
+DOW|NORDELIP3722P,elongation,A2694,D,257,180℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP3722P,elongation,DB5934,20,275,175℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP3722P,ethylene_wt,A2691,D,71,ASTM D3900,,跨来源差异，先核版本、口径与程序，暂缓
+DOW|NORDELIP3722P,ethylene_wt,DB160,表-5ba7ee2256,71.0,,,跨来源差异，先核版本、口径与程序，暂缓
+DOW|NORDELIP3722P,ethylene_wt,DB5114,20,71,,,跨来源差异，先核版本、口径与程序，暂缓
+DOW|NORDELIP3722P,ethylene_wt,DB5418,24,70.5,,,跨来源差异，先核版本、口径与程序，暂缓
+DOW|NORDELIP3722P,hardness,A2695,D,75,180℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP3722P,hardness,DB5935,20,71,175℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP3722P,mooney_value,A2637,M,20,ML(1+4),125℃,跨来源差异，先核版本、口径与程序，暂缓
+DOW|NORDELIP3722P,mooney_value,A2690,D,18,ASTM D1646 ML(1+4),125℃,跨来源差异，先核版本、口径与程序，暂缓
+DOW|NORDELIP3722P,mooney_value,DB162,表-5ba7ee2256,18.0,ML(1+4),125.0℃,跨来源差异，先核版本、口径与程序，暂缓
+DOW|NORDELIP3722P,mooney_value,DB5117,20,18,ML(1+4),125℃,跨来源差异，先核版本、口径与程序，暂缓
+DOW|NORDELIP3722P,mooney_value,DB5421,24,20,ML(1+4),125℃,跨来源差异，先核版本、口径与程序，暂缓
+DOW|NORDELIP3722P,strength,A2693,D,6.3,180℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP3722P,strength,DB5933,20,8.1,175℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP3745P,aged,A2703,D,8.33,180℃ tc95+3min 空气150℃ 70h,,同网址配方不同，分组保留
+DOW|NORDELIP3745P,aged,DB5951,20,11.4,175℃ tc95+3min 空气150℃ 70h,,同网址配方不同，分组保留
+DOW|NORDELIP3745P,elongation,A2701,D,292,180℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP3745P,elongation,DB5949,20,307,175℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP3745P,hardness,A2702,D,73,180℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP3745P,hardness,DB5950,20,67,175℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP3745P,strength,A2700,D,8.6,180℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP3745P,strength,DB5948,20,12.2,175℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP4520,aged,A2710,D,5.57,180℃ tc95+3min 空气150℃ 70h,,同网址配方不同，分组保留
+DOW|NORDELIP4520,aged,DB5976,20,8.3,175℃ tc95+3min 空气150℃ 70h,,同网址配方不同，分组保留
+DOW|NORDELIP4520,elongation,A2708,D,305,180℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP4520,elongation,DB5974,20,253,175℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP4520,hardness,A2709,D,60,180℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP4520,hardness,DB5975,20,58,175℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP4520,strength,A2707,D,5.8,180℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP4520,strength,DB5973,20,8.5,175℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP4640,aged,A2724,D,7.03,180℃ tc95+3min 空气150℃ 70h,,同网址配方不同，分组保留
+DOW|NORDELIP4640,aged,DB6015,20,11.9,175℃ tc95+3min 空气150℃ 70h,,同网址配方不同，分组保留
+DOW|NORDELIP4640,elongation,A2722,D,290,180℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP4640,elongation,DB6013,20,230,175℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP4640,hardness,A2723,D,59,180℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP4640,hardness,DB6014,20,61,175℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP4640,strength,A2721,D,7.2,180℃ tc95+3min,室温,同网址配方不同，分组保留
+DOW|NORDELIP4640,strength,DB6012,20,11.1,175℃ tc95+3min,室温,同网址配方不同，分组保留
+KUMHOPOLYCHEM|KEP210,diene_wt,A2632,M,2.7,ENB质量分数,,跨来源差异，先核版本、口径与程序，暂缓
+KUMHOPOLYCHEM|KEP210,diene_wt,DB291,表-c071083065,5.7,,,跨来源差异，先核版本、口径与程序，暂缓
+LIONELASTOMERS|ROYALENE525,ethylene_wt,DB215,表-772a4c3263,55.1,,,跨来源差异，先核版本、口径与程序，暂缓
+LIONELASTOMERS|ROYALENE525,ethylene_wt,DB355,2,60.0,,,跨来源差异，先核版本、口径与程序，暂缓
+LIONELASTOMERS|ROYALENE539,ethylene_wt,DB219,表-fd1eb38a67,70.6,,,跨来源差异，先核版本、口径与程序，暂缓
+LIONELASTOMERS|ROYALENE539,ethylene_wt,DB365,2,74.0,,,跨来源差异，先核版本、口径与程序，暂缓
+LIONELASTOMERS|ROYALENE580HT,ethylene_wt,DB223,表-09d689657a,51.6,,,跨来源差异，先核版本、口径与程序，暂缓
+LIONELASTOMERS|ROYALENE580HT,ethylene_wt,DB385,2,53.0,,,跨来源差异，先核版本、口径与程序，暂缓
+MITSUICHEMICALS|3062EM,diene_wt,DB154,表-c6bf99c7be,4.2,,,跨来源差异，先核版本、口径与程序，暂缓
+MITSUICHEMICALS|3062EM,diene_wt,DB877,12,4.5,,,跨来源差异，先核版本、口径与程序，暂缓
+MITSUICHEMICALS|3062EM,ethylene_wt,DB153,表-c6bf99c7be,65.5,,,跨来源差异，先核版本、口径与程序，暂缓
+MITSUICHEMICALS|3062EM,ethylene_wt,DB876,12,65.0,,,跨来源差异，先核版本、口径与程序，暂缓
+MITSUICHEMICALS|3072EM,diene_wt,DB130,表-986bd0714d,4.4,,,跨来源差异，先核版本、口径与程序，暂缓
+MITSUICHEMICALS|3072EM,diene_wt,DB883,12,5.4,,,跨来源差异，先核版本、口径与程序，暂缓
+MITSUICHEMICALS|3072EM,ethylene_wt,DB129,表-986bd0714d,66.0,,,跨来源差异，先核版本、口径与程序，暂缓
+MITSUICHEMICALS|3072EM,ethylene_wt,DB882,12,64.0,,,跨来源差异，先核版本、口径与程序，暂缓
+MITSUICHEMICALS|3072EPM,diene_wt,DB134,表-986bd0714d,4.4,,,跨来源差异，先核版本、口径与程序，暂缓
+MITSUICHEMICALS|3072EPM,diene_wt,DB915,12,5.4,,,跨来源差异，先核版本、口径与程序，暂缓
+MITSUICHEMICALS|3072EPM,ethylene_wt,DB133,表-986bd0714d,66.0,,,跨来源差异，先核版本、口径与程序，暂缓
+MITSUICHEMICALS|3072EPM,ethylene_wt,DB914,12,64.0,,,跨来源差异，先核版本、口径与程序，暂缓
+MITSUICHEMICALS|3090EM,diene_wt,DB122,表-986bd0714d,4.3,,,跨来源差异，先核版本、口径与程序，暂缓
+MITSUICHEMICALS|3090EM,diene_wt,DB889,12,5.2,,,跨来源差异，先核版本、口径与程序，暂缓
+MITSUICHEMICALS|3090EM,ethylene_wt,DB121,表-986bd0714d,49.5,,,跨来源差异，先核版本、口径与程序，暂缓
+MITSUICHEMICALS|3090EM,ethylene_wt,DB888,12,48.0,,,跨来源差异，先核版本、口径与程序，暂缓
+MITSUICHEMICALS|4045M,diene_wt,DB142,表-986bd0714d,5.0,,,跨来源差异，先核版本、口径与程序，暂缓
+MITSUICHEMICALS|4045M,diene_wt,DB234,表-5e1574ef39,7.6,,,跨来源差异，先核版本、口径与程序，暂缓
+MITSUICHEMICALS|4045M,diene_wt,DB5885,13,7.6,,,跨来源差异，先核版本、口径与程序，暂缓
+MITSUICHEMICALS|4045M,ethylene_wt,DB141,表-986bd0714d,47.0,,,跨来源差异，先核版本、口径与程序，暂缓
+MITSUICHEMICALS|4045M,ethylene_wt,DB233,表-5e1574ef39,45.0,,,跨来源差异，先核版本、口径与程序，暂缓
+MITSUICHEMICALS|4045M,ethylene_wt,DB5883,13,45.0,,,跨来源差异，先核版本、口径与程序，暂缓
+PETROCHINAJILIN|J0045,diene_type,DB1006,表-256d1d30a5,NONE,,,跨来源差异，先核版本、口径与程序，暂缓
+PETROCHINAJILIN|J0045,diene_type,DB1920,4,ENB,,,跨来源差异，先核版本、口径与程序，暂缓

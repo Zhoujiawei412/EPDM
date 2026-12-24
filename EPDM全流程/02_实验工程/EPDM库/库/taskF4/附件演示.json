@@ -1,0 +1,206 @@
+{
+ "terminal": [
+  {
+   "name": "EPDM",
+   "sigma": 1.6e-14,
+   "peaks": [
+    12.325251495408898,
+    11.614928997158488,
+    10.98111775627133
+   ],
+   "E40": 11.637883823420406,
+   "mesh": 0.0019763208425582768
+  },
+  {
+   "name": "EPDM-TAIC",
+   "sigma": 2.5e-14,
+   "peaks": [
+    9.405258318288896,
+    8.762126305210325,
+    8.20059070579326
+   ],
+   "E40": 8.777975260940408,
+   "mesh": 0.0018088024730549268
+  },
+  {
+   "name": "EPDM-TMPTMA",
+   "sigma": 3.6e-14,
+   "peaks": [
+    7.284057566929621,
+    6.730485089294192,
+    6.254598705349447
+   ],
+   "E40": 6.7415939306710255,
+   "mesh": 0.001650526110592354
+  },
+  {
+   "name": "EPDM-HAV2",
+   "sigma": 4.4e-14,
+   "peaks": [
+    6.254598705349447,
+    5.757577468596349,
+    5.33462910420037
+   ],
+   "E40": 5.767057857274431,
+   "mesh": 0.0016465933337053151
+  }
+ ],
+ "joint": [
+  {
+   "temp": 30,
+   "name": "未填充",
+   "field": 146,
+   "conductivity": 0.142,
+   "passed": false
+  },
+  {
+   "temp": 30,
+   "name": "均质 10%",
+   "field": 128.7,
+   "conductivity": 0.165,
+   "passed": false
+  },
+  {
+   "temp": 30,
+   "name": "均质 20%",
+   "field": 116.9,
+   "conductivity": 0.173,
+   "passed": true
+  },
+  {
+   "temp": 30,
+   "name": "均质 30%",
+   "field": 107.8,
+   "conductivity": 0.205,
+   "passed": true
+  },
+  {
+   "temp": 30,
+   "name": "FGM 30-20-10",
+   "field": 102.7,
+   "conductivity": 0.187,
+   "passed": true
+  },
+  {
+   "temp": 30,
+   "name": "FGM 10-30-10",
+   "field": 108.4,
+   "conductivity": 0.179,
+   "passed": true
+  },
+  {
+   "temp": 30,
+   "name": "FGM 30-10-30",
+   "field": 109.1,
+   "conductivity": 0.181,
+   "passed": true
+  },
+  {
+   "temp": 50,
+   "name": "未填充",
+   "field": 121.3,
+   "conductivity": 0.146,
+   "passed": false
+  },
+  {
+   "temp": 50,
+   "name": "均质 10%",
+   "field": 109.3,
+   "conductivity": 0.163,
+   "passed": false
+  },
+  {
+   "temp": 50,
+   "name": "均质 20%",
+   "field": 103.3,
+   "conductivity": 0.174,
+   "passed": true
+  },
+  {
+   "temp": 50,
+   "name": "均质 30%",
+   "field": 91.8,
+   "conductivity": 0.219,
+   "passed": false
+  },
+  {
+   "temp": 50,
+   "name": "FGM 30-20-10",
+   "field": 91.34,
+   "conductivity": 0.189,
+   "passed": false
+  },
+  {
+   "temp": 50,
+   "name": "FGM 10-30-10",
+   "field": 93.86,
+   "conductivity": 0.177,
+   "passed": false
+  },
+  {
+   "temp": 50,
+   "name": "FGM 30-10-30",
+   "field": 97.88,
+   "conductivity": 0.182,
+   "passed": false
+  },
+  {
+   "temp": 70,
+   "name": "未填充",
+   "field": 106.1,
+   "conductivity": 0.155,
+   "passed": false
+  },
+  {
+   "temp": 70,
+   "name": "均质 10%",
+   "field": 97.5,
+   "conductivity": 0.17,
+   "passed": false
+  },
+  {
+   "temp": 70,
+   "name": "均质 20%",
+   "field": 91.9,
+   "conductivity": 0.177,
+   "passed": false
+  },
+  {
+   "temp": 70,
+   "name": "均质 30%",
+   "field": 81.5,
+   "conductivity": 0.212,
+   "passed": false
+  },
+  {
+   "temp": 70,
+   "name": "FGM 30-20-10",
+   "field": 80.81,
+   "conductivity": 0.19,
+   "passed": false
+  },
+  {
+   "temp": 70,
+   "name": "FGM 10-30-10",
+   "field": 82.77,
+   "conductivity": 0.187,
+   "passed": false
+  },
+  {
+   "temp": 70,
+   "name": "FGM 30-10-30",
+   "field": 85.61,
+   "conductivity": 0.188,
+   "passed": false
+  }
+ ],
+ "terminalSource": "https://www.mdpi.com/2073-4360/11/12/2083",
+ "jointSource": "https://doi.org/10.1049/hve2.12502",
+ "context": {
+  "source": "https://html.rhhz.net/dlgcjs/HTML/220330418.html",
+  "where": "表2 终端附件绝缘建模参数，不参与跨文献合并",
+  "thermal_W_mK": 0.25,
+  "cp_J_kgK": 1700,
+  "density_kg_m3": 1150
+ }
+}

@@ -1,0 +1,396 @@
+[
+ {
+  "text": "潜油泵，拉伸强度>14.3MPa，断裂伸长率<320%",
+  "style": "标准",
+  "reasons": [],
+  "manual": false,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": true,
+  "routeSet": true
+ },
+ {
+  "text": "煤矿采掘机用的电缆。体电阻率卡在这数上不算过，要超过2.9e+13Ω·m；抗张那项顶多能到8400千帕",
+  "style": "口语",
+  "reasons": [],
+  "manual": false,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": true,
+  "routeSet": true
+ },
+ {
+  "text": "采煤机，体积电阻率≤4.2e+15Ω·cm，断裂伸长率≤518%",
+  "style": "标准",
+  "reasons": [],
+  "manual": false,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": true,
+  "routeSet": true
+ },
+ {
+  "text": "给充电枪电缆选料。体电阻率顶多能到1.5e+14Ω·m；抗张那项顶多能到15200千帕",
+  "style": "口语",
+  "reasons": [],
+  "manual": false,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": true,
+  "routeSet": true
+ },
+ {
+  "text": "煤矿采掘机用的电缆。抗张那项卡在这数上不算过，要超过9900千帕；拉断时的伸长率顶多能到463%",
+  "style": "口语",
+  "reasons": [],
+  "manual": false,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": true,
+  "routeSet": true
+ },
+ {
+  "text": "充电电缆，拉伸强度≤15.2MPa，体积电阻率≤1.5e+16Ω·cm",
+  "style": "标准",
+  "reasons": [],
+  "manual": false,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": true,
+  "routeSet": true
+ },
+ {
+  "text": "煤矿采掘机用的电缆。拉断时的伸长率顶多能到412%；抗张那项顶多能到7500千帕",
+  "style": "口语",
+  "reasons": [],
+  "manual": false,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": true,
+  "routeSet": true
+ },
+ {
+  "text": "采煤机，断裂伸长率≤463%，拉伸强度>9.9MPa",
+  "style": "标准",
+  "reasons": [],
+  "manual": false,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": true,
+  "routeSet": true
+ },
+ {
+  "text": "采煤机，拉伸强度≤7.5MPa，断裂伸长率≤412%",
+  "style": "标准",
+  "reasons": [],
+  "manual": false,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": true,
+  "routeSet": true
+ },
+ {
+  "text": "潜油泵，断裂伸长率<316%，拉伸强度≥14.3MPa",
+  "style": "标准",
+  "reasons": [],
+  "manual": false,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": true,
+  "routeSet": true
+ },
+ {
+  "text": "潜油泵，拉伸强度≥14.3MPa，体积电阻率≤8.1e+15Ω·cm",
+  "style": "标准",
+  "reasons": [],
+  "manual": false,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": true,
+  "routeSet": true
+ },
+ {
+  "text": "充电电缆，拉伸强度<15.2MPa，断裂伸长率≥286%",
+  "style": "标准",
+  "reasons": [],
+  "manual": false,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": true,
+  "routeSet": true
+ },
+ {
+  "text": "给油井里的潜油泵选胶。拉断时的伸长率顶多能到316%；体电阻率顶多能到9.6e+13Ω·m",
+  "style": "口语",
+  "reasons": [],
+  "manual": false,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": true,
+  "routeSet": true
+ },
+ {
+  "text": "充电电缆，体积电阻率≤1.5e+16Ω·cm，断裂伸长率<286%",
+  "style": "标准",
+  "reasons": [],
+  "manual": false,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": true,
+  "routeSet": true
+ },
+ {
+  "text": "给充电枪电缆选料。拉断时的伸长率到这个数就不收，须低于286%；体电阻率顶多能到1.5e+14Ω·m",
+  "style": "口语",
+  "reasons": [],
+  "manual": false,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": true,
+  "routeSet": true
+ },
+ {
+  "text": "潜油泵，体积电阻率≤9.6e+15Ω·cm，断裂伸长率≤316%",
+  "style": "标准",
+  "reasons": [],
+  "manual": false,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": true,
+  "routeSet": true
+ },
+ {
+  "text": "给充电枪电缆选料。拉断时的伸长率怎么也得有286%；抗张那项到这个数就不收，须低于15200千帕",
+  "style": "口语",
+  "reasons": [],
+  "manual": false,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": true,
+  "routeSet": true
+ },
+ {
+  "text": "给油井里的潜油泵选胶。抗张那项怎么也得有14300千帕；拉断时的伸长率到这个数就不收，须低于316%",
+  "style": "口语",
+  "reasons": [],
+  "manual": false,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": true,
+  "routeSet": true
+ },
+ {
+  "text": "采煤机，拉伸强度≤8.4MPa，体积电阻率>2.9e+15Ω·cm",
+  "style": "标准",
+  "reasons": [],
+  "manual": false,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": true,
+  "routeSet": true
+ },
+ {
+  "text": "给油井里的潜油泵选胶。体电阻率顶多能到8.1e+13Ω·m；抗张那项下限是14300千帕",
+  "style": "口语",
+  "reasons": [],
+  "manual": false,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": true,
+  "routeSet": true
+ },
+ {
+  "text": "给油井里的潜油泵选胶。拉断时的伸长率到这个数就不收，须低于320%；抗张那项卡在这数上不算过，要超过14300千帕",
+  "style": "口语",
+  "reasons": [],
+  "manual": false,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": true,
+  "routeSet": true
+ },
+ {
+  "text": "充电电缆，拉伸强度>15.2MPa，损耗角正切>0.00058",
+  "style": "标准",
+  "reasons": [],
+  "manual": false,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": true,
+  "routeSet": true
+ },
+ {
+  "text": "煤矿采掘机用的电缆。拉断时的伸长率顶多能到518%；体电阻率顶多能到4.2e+13Ω·m",
+  "style": "口语",
+  "reasons": [],
+  "manual": false,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": true,
+  "routeSet": true
+ },
+ {
+  "text": "给充电枪电缆选料。tanδ卡在这数上不算过，要超过0.00058；抗张那项卡在这数上不算过，要超过15200千帕",
+  "style": "口语",
+  "reasons": [],
+  "manual": false,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": true,
+  "routeSet": true
+ },
+ {
+  "text": "采煤机绝缘胶，14 MPa 是拉伸强度要跨过的线，等于也算。伸长率不设门槛。",
+  "style": "迁移",
+  "reasons": [
+   "数值未完整映射",
+   "查值与门槛混用",
+   "边界或否定需确认"
+  ],
+  "manual": true,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": false,
+  "routeSet": true
+ },
+ {
+  "text": "井下潜油泵先看抗张，13.7 MPa 本身不合格，必须比它大。",
+  "style": "迁移",
+  "reasons": [
+   "数值未完整映射",
+   "查值与门槛混用",
+   "边界或否定需确认",
+   "存在追问"
+  ],
+  "manual": true,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": false,
+  "routeSet": true
+ },
+ {
+  "text": "充电电缆的断裂伸长率只收 260% 到 300% 之间的，两端也收。",
+  "style": "迁移",
+  "reasons": [
+   "数值未完整映射",
+   "查值与门槛混用"
+  ],
+  "manual": true,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": false,
+  "routeSet": true
+ },
+ {
+  "text": "矿缆的抗张最多 12 兆帕；此外扯断伸长率要过 400%，不能刚好等于。",
+  "style": "迁移",
+  "reasons": [
+   "数值未完整映射",
+   "查值与门槛混用",
+   "边界或否定需确认"
+  ],
+  "manual": true,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": false,
+  "routeSet": true
+ },
+ {
+  "text": "给潜油泵用，8.1×10¹³ Ω·m 是体积电阻率底线，可以压线。",
+  "style": "迁移",
+  "reasons": [
+   "数值未完整映射",
+   "查值与门槛混用"
+  ],
+  "manual": true,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": false,
+  "routeSet": true
+ },
+ {
+  "text": "充电电缆检查 tanδ，0.0006 算不合格，再大也不收。",
+  "style": "迁移",
+  "reasons": [
+   "数值未完整映射",
+   "查值与门槛混用"
+  ],
+  "manual": true,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": false,
+  "routeSet": true
+ },
+ {
+  "text": "煤机电缆拉伸强度不接受低于 8.9 MPa 的。",
+  "style": "迁移",
+  "reasons": [
+   "场景未定位",
+   "边界或否定需确认"
+  ],
+  "manual": true,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": false,
+  "routeSet": true
+ },
+ {
+  "text": "潜油泵扯断伸长率到 320% 就可以，超过当然更好，没有上限。",
+  "style": "迁移",
+  "reasons": [
+   "数值未完整映射",
+   "查值与门槛混用"
+  ],
+  "manual": true,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": false,
+  "routeSet": true
+ },
+ {
+  "text": "充电电缆，拉伸至少 15.2 MPa；电阻率别低于 15000000000000000 Ω·cm。",
+  "style": "迁移",
+  "reasons": [
+   "边界或否定需确认"
+  ],
+  "manual": true,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": false,
+  "routeSet": true
+ },
+ {
+  "text": "矿缆拉伸强度上限是 9900 kPa，电阻率下限 4.2e15 Ω·cm。",
+  "style": "迁移",
+  "reasons": [
+   "数值未完整映射",
+   "查值与门槛混用",
+   "存在追问"
+  ],
+  "manual": true,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": false,
+  "routeSet": true
+ },
+ {
+  "text": "潜油泵拉伸强度≥14.3 MPa，体积电阻率>8.1e15 Ω·cm",
+  "style": "迁移",
+  "reasons": [],
+  "manual": false,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": true,
+  "routeSet": true
+ },
+ {
+  "text": "充电电缆断裂伸长率≤286%，拉伸强度≥14.8 MPa",
+  "style": "迁移",
+  "reasons": [],
+  "manual": false,
+  "wrongAuto": false,
+  "routeExact": true,
+  "unrouted": true,
+  "routeSet": true
+ }
+]

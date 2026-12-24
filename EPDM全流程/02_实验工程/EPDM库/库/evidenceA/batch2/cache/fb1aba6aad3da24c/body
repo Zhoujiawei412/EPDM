@@ -1,0 +1,1681 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>CN105802023A - 辐照型epdm与pp共混电线电缆绝缘料及其制备方法 
+        - Google Patents</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+    <meta name="referrer" content="origin-when-crossorigin">
+    <link rel="canonical" href="https://patents.google.com/patent/CN105802023A/zh">
+    <meta name="description" content="
+     一种辐照型EPDM与PP共混电线电缆绝缘料及其制备方法，属于电线电缆材料及其制备技术领域。其是先将按重量份数称取的煅烧陶土10‑20份与偶联剂0.5‑1.5份投入高速混合机中混匀；再向高速混合机中投入EPDM70‑85份、PP15‑30份、增塑剂2.0‑5.0份、抗氧剂0.3‑1.0份、助交联剂0.5‑1.5份和润滑剂0.1‑0.5份且继续混合，而后将混合料引入双螺杆挤出机熔融挤出，经冷却后切粒，得到成品。由于原料选择及配比合理，因而能体现优异的电性能、高强度、较高硬度、耐热老化性并且具有良好的可加工性能以及价格低廉，既可满足电线电缆的使用要求，又能适合工业化生产；环保；工艺简洁。 
+   
+   ">
+    <meta name="DC.type" content="patent">
+    <meta name="DC.title" content="辐照型epdm与pp共混电线电缆绝缘料及其制备方法 
+       ">
+    <meta name="DC.date" content="2016-03-23" scheme="dateSubmitted">
+    <meta name="DC.description" content="
+     一种辐照型EPDM与PP共混电线电缆绝缘料及其制备方法，属于电线电缆材料及其制备技术领域。其是先将按重量份数称取的煅烧陶土10‑20份与偶联剂0.5‑1.5份投入高速混合机中混匀；再向高速混合机中投入EPDM70‑85份、PP15‑30份、增塑剂2.0‑5.0份、抗氧剂0.3‑1.0份、助交联剂0.5‑1.5份和润滑剂0.1‑0.5份且继续混合，而后将混合料引入双螺杆挤出机熔融挤出，经冷却后切粒，得到成品。由于原料选择及配比合理，因而能体现优异的电性能、高强度、较高硬度、耐热老化性并且具有良好的可加工性能以及价格低廉，既可满足电线电缆的使用要求，又能适合工业化生产；环保；工艺简洁。 
+   
+   ">
+    <meta name="citation_patent_application_number" content="CN:201610168213.4A">
+    <meta name="citation_pdf_url" content="https://patentimages.storage.googleapis.com/df/33/35/25eb6afe7bc861/CN105802023A.pdf">
+    <meta name="citation_patent_publication_number" content="CN:105802023:A">
+    <meta name="DC.date" content="2016-07-27">
+    <meta name="DC.contributor" content="王春丽" scheme="inventor">
+    <meta name="DC.contributor" content="朱俊" scheme="inventor">
+    <meta name="DC.contributor" content="张尔梅" scheme="inventor">
+    <meta name="DC.contributor" content="冯建新" scheme="inventor">
+    <meta name="DC.contributor" content="邵海彬" scheme="inventor">
+    <meta name="DC.contributor" content="CHANGSHU ZHONGLIAN PHOTOELECTRICITY NEW STUFF CO LTD" scheme="assignee">
+    <meta name="DC.relation" content="CN:1640926:A" scheme="references">
+    <meta name="DC.relation" content="CN:103205061:A" scheme="references">
+    <meta name="citation_reference" content="巫松桢等: &#34;《电气绝缘材料科学与工程》&#34;, 31 August 1996, 西安交通大学出版社" scheme="references">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:400,400italic,500,500italic,700">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Product+Sans">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700">
+
+    <style>
+      
+      #gb { position: absolute; top: 6px; left: auto; right: 0; width: auto; min-width: 135px !important; }   
+      body { transition: none; }
+    </style>
+    <script></script>
+
+    <script>
+      window.version = 'patent-search.search_20261106_RC00';
+
+      function sendFeedback() {
+        userfeedback.api.startFeedback({
+          'productId': '713680',
+          'bucket': 'patent-search-web',
+          'productVersion': window.version,
+        });
+      }
+
+      window.experiments = {};
+      window.experiments.patentCountries = "ae,ag,al,am,ao,ap,ar,at,au,aw,az,ba,bb,bd,be,bf,bg,bh,bj,bn,bo,br,bw,bx,by,bz,ca,cf,cg,ch,ci,cl,cm,cn,co,cr,cs,cu,cy,cz,dd,de,dj,dk,dm,do,dz,ea,ec,ee,eg,em,ep,es,fi,fr,ga,gb,gc,gd,ge,gh,gm,gn,gq,gr,gt,gw,hk,hn,hr,hu,ib,id,ie,il,in,ir,is,it,jo,jp,ke,kg,kh,km,kn,kp,kr,kw,kz,la,lc,li,lk,lr,ls,lt,lu,lv,ly,ma,mc,md,me,mg,mk,ml,mn,mo,mr,mt,mw,mx,my,mz,na,ne,ng,ni,nl,no,nz,oa,om,pa,pe,pg,ph,pl,pt,py,qa,ro,rs,ru,rw,sa,sc,sd,se,sg,si,sk,sl,sm,sn,st,su,sv,sy,sz,td,tg,th,tj,tm,tn,tr,tt,tw,tz,ua,ug,us,uy,uz,vc,ve,vn,wo,yu,za,zm,zw";
+      
+      
+      window.experiments.keywordWizard = true;
+      
+      
+      
+      window.experiments.definitions = true;
+      window.experiments.plogs = true;
+
+      window.Polymer = {
+        dom: 'shady',
+        lazyRegister: true,
+      };
+    </script>
+
+    <script src="//www.gstatic.com/patent-search/frontend/patent-search.search_20261106_RC00/scs/compiled_dir/webcomponentsjs/webcomponents-lite.min.js"></script>
+    <link rel="import" href="//www.gstatic.com/patent-search/frontend/patent-search.search_20261106_RC00/scs/compiled_dir/search-app-vulcanized.html">
+  </head>
+  <body unresolved>
+    
+    
+    <script></script>
+    <script src="//www.gstatic.com/patent-search/frontend/patent-search.search_20261106_RC00/scs/compiled_dir/search-app-vulcanized.js"></script>
+    <search-app>
+      
+      
+
+      <article class="result" itemscope itemtype="http://schema.org/ScholarlyArticle">
+  <h1 itemprop="pageTitle">CN105802023A - 辐照型epdm与pp共混电线电缆绝缘料及其制备方法 
+        - Google Patents</h1>
+  <span itemprop="title">辐照型epdm与pp共混电线电缆绝缘料及其制备方法 
+       </span>
+
+  <meta itemprop="type" content="patent">
+  <a href="https://patentimages.storage.googleapis.com/df/33/35/25eb6afe7bc861/CN105802023A.pdf" itemprop="pdfLink">Download PDF</a>
+  <h2>Info</h2>
+
+  <dl>
+    <dt>Publication number</dt>
+    <dd itemprop="publicationNumber">CN105802023A</dd>
+    <meta itemprop="numberWithoutCodes" content="105802023">
+    <meta itemprop="kindCode" content="A">
+    <meta itemprop="publicationDescription" content="Unexaminded application">
+    <span>CN105802023A</span>
+    <span>CN201610168213.4A</span>
+    <span>CN201610168213A</span>
+    <span>CN105802023A</span>
+    <span>CN 105802023 A</span>
+    <span>CN105802023 A</span>
+    <span>CN 105802023A</span>
+    <span>  </span>
+    <span> </span>
+    <span> </span>
+    <span>CN 201610168213 A</span>
+    <span>CN201610168213 A</span>
+    <span>CN 201610168213A</span>
+    <span>CN 105802023 A</span>
+    <span>CN105802023 A</span>
+    <span>CN 105802023A</span>
+
+    <dt>Authority</dt>
+    <dd itemprop="countryCode">CN</dd>
+    <dd itemprop="countryName">China</dd>
+
+    <dt>Prior art keywords</dt>
+    <dd itemprop="priorArtKeywords" repeat>parts</dd>
+    <dd itemprop="priorArtKeywords" repeat>epdm</dd>
+    <dd itemprop="priorArtKeywords" repeat>irradiated</dd>
+    <dd itemprop="priorArtKeywords" repeat>wire</dd>
+    <dd itemprop="priorArtKeywords" repeat>insulating material</dd>
+
+    <dt>Prior art date</dt>
+    <dd><time itemprop="priorArtDate" datetime="2016-03-23">2016-03-23</time></dd>
+
+    <dt>Legal status (The legal status is an assumption and is not a legal conclusion. Google has not performed a legal analysis and makes no representation as to the accuracy of the status listed.)</dt>
+    <dd itemprop="legalStatusIfi" itemscope>
+      <span itemprop="status">Ceased</span>
+    </dd>
+  </dl>
+
+  <dt>Application number</dt>
+  <dd itemprop="applicationNumber">CN201610168213.4A</dd>
+
+  <dt>Other languages</dt>
+  <dd itemprop="otherLanguages" itemscope repeat>
+    <a href="/patent/CN105802023A/en">
+      <span itemprop="name">English</span> (<span itemprop="code">en</span>)
+    </a>
+  </dd>
+
+  
+
+  <dt>Inventor</dt>
+  <dd itemprop="inventor" repeat>王春丽</dd>
+  <dd itemprop="inventor" repeat>朱俊</dd>
+  <dd itemprop="inventor" repeat>张尔梅</dd>
+  <dd itemprop="inventor" repeat>冯建新</dd>
+  <dd itemprop="inventor" repeat>邵海彬</dd>
+
+  <dt>Current Assignee (The listed assignees may be inaccurate. Google has not performed a legal analysis and makes no representation or warranty as to the accuracy of the list.)</dt>
+  <dd itemprop="assigneeCurrent" repeat>
+    CHANGSHU ZHONGLIAN PHOTOELECTRICITY NEW STUFF CO LTD
+  </dd>
+
+  <dt>Original Assignee</dt>
+  <dd itemprop="assigneeOriginal" repeat>CHANGSHU ZHONGLIAN PHOTOELECTRICITY NEW STUFF CO LTD</dd>
+
+  <dt>Priority date (The priority date is an assumption and is not a legal conclusion. Google has not performed a legal analysis and makes no representation as to the accuracy of the date listed.)</dt>
+  <dd><time itemprop="priorityDate" datetime="2016-03-23">2016-03-23</time></dd>
+
+  <dt>Filing date</dt>
+  <dd><time itemprop="filingDate" datetime="2016-03-23">2016-03-23</time></dd>
+
+  <dt>Publication date</dt>
+  <dd><time itemprop="publicationDate" datetime="2016-07-27">2016-07-27</time></dd>
+
+  
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2016-03-23">2016-03-23</time>
+    <span itemprop="title">Application filed by CHANGSHU ZHONGLIAN PHOTOELECTRICITY NEW STUFF CO LTD</span>
+    <span itemprop="type">filed</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    
+    <span itemprop="assigneeSearch">CHANGSHU ZHONGLIAN PHOTOELECTRICITY NEW STUFF CO LTD</span>
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2016-03-23">2016-03-23</time>
+    <span itemprop="title">Priority to CN201610168213.4A</span>
+    <span itemprop="type">priority</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    <span itemprop="documentId">patent/CN105802023A/zh</span>
+    
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2016-07-27">2016-07-27</time>
+    <span itemprop="title">Publication of CN105802023A</span>
+    <span itemprop="type">publication</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    <span itemprop="documentId">patent/CN105802023A/zh</span>
+    
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date">Status</time>
+    <span itemprop="title">Ceased</span>
+    <span itemprop="type">legal-status</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    <span itemprop="current" content="true" bool>Current</span>
+    
+    
+    
+  </dd>
+
+  <h2>Links</h2>
+  <ul>
+    
+
+    <li itemprop="links" itemscope repeat>
+        <meta itemprop="id" content="espacenetLink">
+        <a href="https://worldwide.espacenet.com/publicationDetails/biblio?CC=CN&amp;NR=105802023A&amp;KC=A&amp;FT=D" itemprop="url" target="_blank"><span itemprop="text">Espacenet</span></a>
+      </li>
+      
+
+    
+
+    <li itemprop="links" itemscope repeat>
+      <meta itemprop="id" content="globalDossierLink">
+      <a href="https://globaldossier.uspto.gov/result/application/CN/201610168213/1" itemprop="url" target="_blank"><span itemprop="text">Global Dossier</span></a>
+    </li>
+
+    
+
+      
+
+      
+
+      
+      <li itemprop="links" itemscope repeat>
+        <meta itemprop="id" content="stackexchangeLink">
+        <a href="https://patents.stackexchange.com/questions/tagged/CN105802023A" itemprop="url"><span itemprop="text">Discuss</span></a>
+      </li>
+  </ul>
+
+  
+
+  
+
+  <section>
+    <h2>Classifications</h2>
+    <ul>
+      <li>
+        <ul itemprop="classifications" itemscope repeat>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C</span>&mdash;<span itemprop="Description">CHEMISTRY; METALLURGY</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08</span>&mdash;<span itemprop="Description">ORGANIC MACROMOLECULAR COMPOUNDS; THEIR PREPARATION OR CHEMICAL WORKING-UP; COMPOSITIONS BASED THEREON</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L</span>&mdash;<span itemprop="Description">COMPOSITIONS OF MACROMOLECULAR COMPOUNDS</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L23/00</span>&mdash;<span itemprop="Description">Compositions of homopolymers or copolymers of unsaturated aliphatic hydrocarbons having only one carbon-to-carbon double bond; Compositions of derivatives of such polymers</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L23/02</span>&mdash;<span itemprop="Description">Compositions of homopolymers or copolymers of unsaturated aliphatic hydrocarbons having only one carbon-to-carbon double bond; Compositions of derivatives of such polymers not modified by chemical after-treatment</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L23/16</span>&mdash;<span itemprop="Description">Ethylene-propylene or ethylene-propylene-diene copolymers</span>
+            <meta itemprop="Leaf" content="true"><meta itemprop="FirstCode" content="true"><meta itemprop="IsCPC" content="true">
+          </li>
+        </ul>
+      </li>
+      <li>
+        <ul itemprop="classifications" itemscope repeat>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C</span>&mdash;<span itemprop="Description">CHEMISTRY; METALLURGY</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08</span>&mdash;<span itemprop="Description">ORGANIC MACROMOLECULAR COMPOUNDS; THEIR PREPARATION OR CHEMICAL WORKING-UP; COMPOSITIONS BASED THEREON</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L</span>&mdash;<span itemprop="Description">COMPOSITIONS OF MACROMOLECULAR COMPOUNDS</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L2201/00</span>&mdash;<span itemprop="Description">Properties</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L2201/08</span>&mdash;<span itemprop="Description">Stabilised against heat, light or radiation or oxydation</span>
+            <meta itemprop="Leaf" content="true"><meta itemprop="Additional" content="true"><meta itemprop="IsCPC" content="true">
+          </li>
+        </ul>
+      </li>
+      <li>
+        <ul itemprop="classifications" itemscope repeat>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C</span>&mdash;<span itemprop="Description">CHEMISTRY; METALLURGY</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08</span>&mdash;<span itemprop="Description">ORGANIC MACROMOLECULAR COMPOUNDS; THEIR PREPARATION OR CHEMICAL WORKING-UP; COMPOSITIONS BASED THEREON</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L</span>&mdash;<span itemprop="Description">COMPOSITIONS OF MACROMOLECULAR COMPOUNDS</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L2203/00</span>&mdash;<span itemprop="Description">Applications</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L2203/20</span>&mdash;<span itemprop="Description">Applications use in electrical or conductive gadgets</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L2203/202</span>&mdash;<span itemprop="Description">Applications use in electrical or conductive gadgets use in electrical wires or wirecoating</span>
+            <meta itemprop="Leaf" content="true"><meta itemprop="Additional" content="true"><meta itemprop="IsCPC" content="true">
+          </li>
+        </ul>
+      </li>
+      <li>
+        <ul itemprop="classifications" itemscope repeat>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C</span>&mdash;<span itemprop="Description">CHEMISTRY; METALLURGY</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08</span>&mdash;<span itemprop="Description">ORGANIC MACROMOLECULAR COMPOUNDS; THEIR PREPARATION OR CHEMICAL WORKING-UP; COMPOSITIONS BASED THEREON</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L</span>&mdash;<span itemprop="Description">COMPOSITIONS OF MACROMOLECULAR COMPOUNDS</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L2205/00</span>&mdash;<span itemprop="Description">Polymer mixtures characterised by other features</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L2205/02</span>&mdash;<span itemprop="Description">Polymer mixtures characterised by other features containing two or more polymers of the same C08L -group</span>
+            <meta itemprop="Leaf" content="true"><meta itemprop="Additional" content="true"><meta itemprop="IsCPC" content="true">
+          </li>
+        </ul>
+      </li>
+      <li>
+        <ul itemprop="classifications" itemscope repeat>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C</span>&mdash;<span itemprop="Description">CHEMISTRY; METALLURGY</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08</span>&mdash;<span itemprop="Description">ORGANIC MACROMOLECULAR COMPOUNDS; THEIR PREPARATION OR CHEMICAL WORKING-UP; COMPOSITIONS BASED THEREON</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L</span>&mdash;<span itemprop="Description">COMPOSITIONS OF MACROMOLECULAR COMPOUNDS</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L2205/00</span>&mdash;<span itemprop="Description">Polymer mixtures characterised by other features</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L2205/03</span>&mdash;<span itemprop="Description">Polymer mixtures characterised by other features containing three or more polymers in a blend</span>
+            <meta itemprop="IsCPC" content="true">
+          </li>
+          <li itemprop="classifications" itemscope repeat>
+            <span itemprop="Code">C08L2205/035</span>&mdash;<span itemprop="Description">Polymer mixtures characterised by other features containing three or more polymers in a blend containing four or more polymers in a blend</span>
+            <meta itemprop="Leaf" content="true"><meta itemprop="Additional" content="true"><meta itemprop="IsCPC" content="true">
+          </li>
+        </ul>
+      </li>
+    </ul>
+  </section>
+
+  
+
+  
+
+  
+
+  <section>
+    <h2>Landscapes</h2>
+    <ul>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Chemical &amp; Material Sciences</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Health &amp; Medical Sciences</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Chemical Kinetics &amp; Catalysis</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Medicinal Chemistry</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Polymers &amp; Plastics</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Organic Chemistry</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Compositions Of Macromolecular Compounds</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Organic Insulating Materials</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+    </ul>
+  </section>
+
+
+  <section itemprop="abstract" itemscope>
+    <h2>Abstract</h2>
+    
+    <div itemprop="content" html><abstract lang="ZH" load-source="patent-office" mxw-id="PA324706999">
+    <div class="abstract" num="0001">一种辐照型EPDM与PP共混电线电缆绝缘料及其制备方法，属于电线电缆材料及其制备技术领域。其是先将按重量份数称取的煅烧陶土10‑20份与偶联剂0.5‑1.5份投入高速混合机中混匀；再向高速混合机中投入EPDM70‑85份、PP15‑30份、增塑剂2.0‑5.0份、抗氧剂0.3‑1.0份、助交联剂0.5‑1.5份和润滑剂0.1‑0.5份且继续混合，而后将混合料引入双螺杆挤出机熔融挤出，经冷却后切粒，得到成品。由于原料选择及配比合理，因而能体现优异的电性能、高强度、较高硬度、耐热老化性并且具有良好的可加工性能以及价格低廉，既可满足电线电缆的使用要求，又能适合工业化生产；环保；工艺简洁。</div>
+  </abstract>
+  </div>
+  </section>
+
+  <section itemprop="description" itemscope>
+    <h2>Description</h2>
+    
+    <div itemprop="content" html><div class="description" lang="ZH" load-source="patent-office" mxw-id="PDES372275016">
+    <invention-title id="tilte1" lang="ZH">辐照型EPDM与PP共混电线电缆绝缘料及其制备方法</invention-title>
+    <technical-field>
+      <div class="description-paragraph" id="p0001" num="0001">技术领域</div>
+      <div class="description-paragraph" id="p0002" num="0002">本发明属于电线电缆材料及其制备技术领域，具体涉及一种辐照型EPDM与PP共混电线电缆绝缘料，并且还涉及其制备方法。</div>
+    </technical-field>
+    <background-art>
+      <div class="description-paragraph" id="p0003" num="0003">背景技术</div>
+      <div class="description-paragraph" id="p0004" num="0004">EPDM是英文的缩写，中文名称为“三元乙丙橡胶”，是乙烯、丙烯和少量非共轭二烯烃的三元共聚物，具有优异的耐天候、耐臭氧、耐热、耐酸碱、耐水蒸汽和颜色稳定性。三元乙丙橡胶本质上是非极性的，对极性溶液和化学物具有抗性，吸水率低，具有优异的电绝缘性能和耐电晕性并且电性能优于或接近于丁苯橡胶、聚乙烯和交联聚乙烯。因此，EPDM已成为电线电缆中广泛使用的护套绝缘材料。但是EPDM在20℃时体积电阻率难以达到1.0*10<sup>16</sup>Ω·cm以上。且生产时，由于EPDM线缆非常柔软，抗刮伤能力很差，因而线缆在挤出并收到线盘上后容易因挤压而变形，辐照时极易被刮伤。</div>
+      <div class="description-paragraph" id="p0005" num="0005">PP(聚丙烯)是一种通用塑料，具有质轻，表面较聚乙烯硬，能耐水，耐酸碱，电绝缘性能优良，且价格便宜等特性。将EPDM与适量PP共混，既能延续EPDM的优点又能提高EPDM的强度、硬度和抗刮伤性。</div>
+      <div class="description-paragraph" id="p0006" num="0006">煅烧陶土作为一种重要的无机化工原料，既能作橡胶材料的填充剂降低成本又能作补强剂提高橡胶机械性能。用偶联剂处理的煅烧陶土，不但能提高EPDM的物理机械性能，还能提高其电性能。陶土经高温煅烧后，结构中结晶水去除，形成空穴，该空穴能吸附离子杂质，从而使材料电阻得以提高；用偶联剂处理过后，会进一步封闭粒子表面-OH基团，使亲水性变为疏水性，由此胶料的电绝缘性能可以进一步提高和稳定，而且偶联剂的另一端与橡胶形成化学键，能增加填料与橡胶的结合力，这进一步提高了橡胶的机械性能。</div>
+      <div class="description-paragraph" id="p0007" num="0007">中国专利申请公布号CN103205061A推荐有“高强度高电阻EPDM与LDPE并用型绝缘橡皮及其制备方法”，原料及其配比(按重量份数)为：EPDM70-100份、LDPE0-30份、活性剂(氧化锌)5份、抗氧剂(抗氧剂1010)2份、偶联剂(KH-570)0.5-1份、增塑剂(石蜡油)2-5份、补强剂(煅烧陶土)80-150份、加工助剂(微晶石蜡与离脱剂DC-313的混合物)9-11份和硫化剂(DCP、TAIC和DM的混合物)5-7份。该专利申请方案能使EPDM体现高强度和高电阻，但是由于采用了有机过氧化物交联的方式，因而使交联产品异味大，并且工艺要素的控制较为苛刻，尤其得到的目标产品的机械强度仍不足以达到业界之预期。而采用电子加速器辐照交联，工艺简单、生产成本低，而且节能环保。</div>
+      <div class="description-paragraph" id="p0008" num="0008">公布号CN103146082A提供有“辐照交联EPDM绝缘橡皮及其制备方法”，原料及重量份数可参见其说明书第0008段。该专利申请方案采用了两种不同的三元乙丙橡胶共混并且通过加入防粘剂、离模剂和补强剂等而藉以改善EPDM的抗刮伤力，但是由于原材料以EPDM为主，且辅助原料的种类多，因而不利于体现经济性。</div>
+    </background-art>
+    <disclosure>
+      <div class="description-paragraph" id="p0009" num="0009">发明内容</div>
+      <div class="description-paragraph" id="p0010" num="0010">本发明的任务在于提供一种有助于提高强度和硬度、有利于体现优异的电性能和有益于体现廉价性的辐照型EPDM与PP共混电线电缆绝缘料。</div>
+      <div class="description-paragraph" id="p0011" num="0011">本发明的另一任务在于提供一种辐照型EPDM与PP共混电线电缆绝缘料的制备方法，该方法工艺简单、工艺要素不苛刻、能保障得到的辐照型EPDM与PP共混电线电缆绝缘料得以体现预期的技术效果。</div>
+      <div class="description-paragraph" id="p0012" num="0012">本发明的任务是这样来完成的，一种辐照型EPDM与PP共混电线电缆绝缘料，其是由以下按重量份数配比的原料构成：</div>
+      <div class="description-paragraph" id="p0013" num="0013">
+        <span class="patent-image-not-available"></span>
+      </div>
+      <div class="description-paragraph" id="p0014" num="0014">在本发明的一个具体的实施例中，所述EPDM为乙烯含量为70％、ENB含量为5.0％并且门尼粘度ML(1+4)125℃为25的颗粒状的EPDM。</div>
+      <div class="description-paragraph" id="p0015" num="0015">在本发明的另一个具体的实施例中，所述PP为230℃，2.16kg载荷下测得熔融指数为2～15g/10min的通用塑料PP中的至少一种。</div>
+      <div class="description-paragraph" id="p0016" num="0016">在本发明的又一个具体的实施例中，所述的煅烧陶土为过2000目筛的超细煅烧高岭土。</div>
+      <div class="description-paragraph" id="p0017" num="0017">在本发明的再一个具体的实施例中，所述的偶联剂为钛酸酯偶联剂、硅烷偶联剂、锆酸酯偶联剂和铝酸酯偶联剂中的至少一种。</div>
+      <div class="description-paragraph" id="p0018" num="0018">在本发明的还有一个具体的实施例中，所述的增塑剂为芳香烃油、环烷油、石蜡油、古马隆树脂和松焦油中的至少一种。</div>
+      <div class="description-paragraph" id="p0019" num="0019">在本发明的更而一个具体的实施例中，所述抗氧剂为抗氧剂1010、168、1098、626、RD、AW和抗氧剂124中的至少一种。</div>
+      <div class="description-paragraph" id="p0020" num="0020">在本发明的进而一个具体的实施例中，所述的助交联剂为三烯丙基三聚氰酸酯(TAC)、三烯丙基异三聚氰酸酯(TAIC)、三羟甲基丙烷三甲基丙烯酸酯(TMPTMA)和聚三烯丙基异三聚氰酸酯(P-TAIC)中的至少一种；所述的润滑剂为聚乙烯蜡、硬脂酸、石蜡和甲基硅油中的至少一种。</div>
+      <div class="description-paragraph" id="p0021" num="0021">本发明的另一任务是这样来完成的，一种辐照型EPDM与PP共混电线电缆绝缘料的制备方法，其是先将按重量份数称取的煅烧陶土10-20份与按重量份数称取的偶联剂0.5-1.5份投入高速混合机中混合均匀，混合时间为3-5min；再向高速混合机中投入按重量份数称取EPDM70-85份、PP15-30份、增塑剂2.0-5.0份、抗氧剂0.3-1.0份、助交联剂0.5-1.5份和润滑剂0.1-0.5份并且继续混合，控制继续混合的时间，得到混合料，而后将混合料引入双螺杆挤出机熔融挤出，经冷却后切粒，得到辐照型EPDM与PP共混电线电缆绝缘料。</div>
+      <div class="description-paragraph" id="p0022" num="0022">在本发明的又更而一个具体的实施例中，所述的控制继续混合的时间是将继续混合的时间控制为6-10min；所述双螺杆挤出机熔融挤出的温度为180-210℃。</div>
+      <div class="description-paragraph" id="p0023" num="0023">本发明提供的技术方案由于原料选择及配比合理，因而能体现优异的电性能、高强度、较高硬度、耐热老化性并且具有良好的可加工性能以及价格低廉，既可满足电线电缆的使用要求，又能适合工业化生产；由于配方中不含铅类等重金属，因而具有理想的环保性；提供的制备方法工艺简洁并且工艺要素不苛刻。</div>
+    </disclosure>
+    <mode-for-invention>
+      <div class="description-paragraph" id="p0024" num="0024">具体实施方式</div>
+      <div class="description-paragraph" id="p0025" num="0025">以下通过具体实施例说明本发明，但本发明并不仅仅限定于这些实施例。</div>
+    </mode-for-invention>
+    <mode-for-invention>
+      <div class="description-paragraph" id="p0026" num="0026">实施例1：</div>
+      <div class="description-paragraph" id="p0027" num="0027">先将按重量份数称取的并且过2000目筛的超细煅烧高岭土15份与按重量份数称取的钛酸酯偶联剂1份投入高速混合机中混合均匀，混合时间为5min，再向高速混合机中投入按重量份数称取的EPDM70份、PP30份、芳烃硅油5.0份、抗氧剂1010 0.4份、抗氧剂1680.4份、TAC0.3份、TAIC0.3份、TMPTMA0.4份和聚乙烯蜡0.3份并且继续混合8min，得到混合料，而后将混合料引入温度为210℃双螺杆挤出机熔融挤出，经冷却后切粒，得到辐照型EPDM与PP共混电线电缆绝缘料。本实施例中所述的EPDM为乙烯含量为70％、ENB含量为5.0％并且门尼粘度ML(1+4)125℃为25的颗粒状的EPDM。所述的PP为230℃，2.16kg载荷下测得的熔融指数为2-15g/min的通用塑料PP中的任意一种。</div>
+    </mode-for-invention>
+    <mode-for-invention>
+      <div class="description-paragraph" id="p0028" num="0028">实施例2：</div>
+      <div class="description-paragraph" id="p0029" num="0029">先将按重量份数称取的并且过2000目筛的超细煅烧高岭土10份与同样按重量份数称取的硅烷偶联剂0.25份、锆酸酯偶联剂0.25份投入高速混合机中混合均匀，混合时间为3min，再向高速混合机中投入按重量份数称取的EPDM85份、PP15份、环烷油1份、石蜡油1份、抗氧剂1098 1份、P-TAIC1.5份、硬脂酸0.2份和甲基硅油0.3份并且继续混合6min，得到混合料，而后将混合料引入双螺杆挤出机中熔融挤出，双螺杆挤出机的熔融挤出温度为180℃，经冷却后切粒，得到辐照型EPDM与PP共混电线电缆绝缘料。本实施例中未提及的内容均同对实施例1的描述。</div>
+    </mode-for-invention>
+    <mode-for-invention>
+      <div class="description-paragraph" id="p0030" num="0030">实施例3：</div>
+      <div class="description-paragraph" id="p0031" num="0031">先将按重量份数称取的并且过2000目筛的超细煅烧高岭土20份与同样按重量份数称取的铝酸酯偶联剂1份、钛酸酯偶联剂0.5份投入高速混合机中混合均匀，混合时间为4min，再向高速混合机中投入按重量份数称取的EPDM75份、PP25份、古马隆树脂2份、松焦油1份、环烷油1份、抗氧剂RD0.1份、抗氧剂AW0.1份、抗氧剂124 0.1份、TAC0.5份和聚乙烯蜡0.1份并且继续混合10min，得到混合料，而后将混合料引入双螺杆挤出机中熔融挤出，双螺杆挤出机的熔融挤出温度为195℃，经冷却后切粒，得到辐照型EPDM与PP共混电线电缆绝缘料。本实施例中未提及的内容均同对实施例1的描述。</div>
+      <div class="description-paragraph" id="p0032" num="0032">由上述实施例1至3得到的辐照型EPDM与PP共混电缆绝缘料经测试具有下表所示的技术指标。</div>
+      <div class="description-paragraph" id="p0033" num="0033">
+        <span class="patent-image-not-available"></span>
+      </div>
+    </mode-for-invention>
+  </div>
+  </div>
+  </section>
+
+  <section itemprop="claims" itemscope>
+    <h2>Claims (<span itemprop="count">10</span>)</h2>
+    
+    <div itemprop="content" html><div class="claims" lang="ZH" load-source="patent-office" mxw-id="PCLM367780359">
+    <div class="claim"> <div class="claim" id="zh-cl0001" num="0001">
+      <div class="claim-text">1.一种辐照型EPDM与PP共混电线电缆绝缘料，其特征在于其是由以下按重量份数配比的原料构成：</div>
+      <div class="claim-text">EPDM 70～85份；</div>
+      <div class="claim-text">PP 15～30份；</div>
+      <div class="claim-text">煅烧陶土 10～20份；</div>
+      <div class="claim-text">偶联剂 0.5～1.5份；</div>
+      <div class="claim-text">增塑剂 2.0～5.0份；</div>
+      <div class="claim-text">抗氧剂 0.3～1.0份；</div>
+      <div class="claim-text">助交联剂 0.5～1.5份；</div>
+      <div class="claim-text">润滑剂 0.1～0.5份。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0002" num="0002">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </div>
+      <div class="claim-text">2.根据权利要求1所述的辐照型EPDM与PP共混电线电缆绝缘料，其特征在于所述EPDM为乙烯含量为70%、ENB含量为5.0%并且门尼粘度ML(1+4)125℃为25的颗粒状的EPDM。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0003" num="0003">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </div>
+      <div class="claim-text">3.根据权利要求1所述的辐照型EPDM与PP共混电线电缆绝缘料，其特征在于所述PP为230℃，2.16kg载荷下测得熔融指数为2～15g/10min的通用塑料PP中的至少一种。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0004" num="0004">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </div>
+      <div class="claim-text">4.根据权利要求1所述的辐照型EPDM与PP共混电线电缆绝缘料，其特征在于所述的煅烧陶土为过2000目筛的超细煅烧高岭土。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0005" num="0005">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </div>
+      <div class="claim-text">5.根据权利要求1所述的辐照型EPDM与PP共混电线电缆绝缘料，其特征在于所述的偶联剂为钛酸酯偶联剂、硅烷偶联剂、锆酸酯偶联剂和铝酸酯偶联剂中的至少一种。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0006" num="0006">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </div>
+      <div class="claim-text">6.根据权利要求1所述的辐照型EPDM与PP共混电线电缆绝缘料，其特征在于所述的增塑剂为芳香烃油、环烷油、石蜡油、古马隆树脂和松焦油中的至少一种。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0007" num="0007">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </div>
+      <div class="claim-text">7.根据权利要求1所述的辐照型EPDM与PP共混电线电缆绝缘料，其特征在于所述抗氧剂为抗氧剂1010、168、1098、626、RD、AW和抗氧剂124中的至少一种。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0008" num="0008">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </div>
+      <div class="claim-text">8.根据权利要求1所述的辐照型EPDM与PP共混电线电缆绝缘料，其特征在于所述的助交联剂为三烯丙基三聚氰酸酯、三烯丙基异三聚氰酸酯、三羟甲基丙烷三甲基丙烯酸酯和聚三烯丙基异三聚氰酸酯中的至少一种；所述的润滑剂为聚乙烯蜡、硬脂酸、石蜡和甲基硅油中的至少一种。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0009" num="0009">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </div>
+      <div class="claim-text">9.一种如权利要求1所述的辐照型EPDM与PP共混电线电缆绝缘料的制备方法，其特征在于其是先将按重量份数称取的煅烧陶土10-20份与按重量份数称取的偶联剂0.5-1.5份投入高速混合机中混合均匀，混合时间为3～5min；再向高速混合机中投入按重量份数称取EPDM70～85份、PP15～30份、增塑剂2.0～5.0份、抗氧剂0.3～1.0份、助交联剂0.5～1.5份和润滑剂0.1～0.5份并且继续混合，控制继续混合的时间，得到混合料，而后将混合料引入双螺杆挤出机熔融挤出，经冷却后切粒，得到辐照型EPDM与PP共混电线电缆绝缘料。</div>
+    </div>
+    </div> <div class="claim-dependent"> <div class="claim" id="zh-cl0010" num="0010">
+      <div class="claim-text">
+        <claim-ref idref="zh-cl0009"> </claim-ref>
+      </div>
+      <div class="claim-text">10.根据权利要求9所述辐照型EPDM与PP共混电线电缆绝缘料的制备方法，其特征在于所述的控制继续混合的时间是将继续混合的时间控制为6～10min；所述双螺杆挤出机熔融挤出的温度为180～210℃。</div>
+    </div>
+  </div> </div>
+  </div>
+  </section>
+
+  <section itemprop="application" itemscope>
+
+    <section itemprop="metadata" itemscope>
+      <span itemprop="applicationNumber">CN201610168213.4A</span>
+      <span itemprop="priorityDate">2016-03-23</span>
+      <span itemprop="filingDate">2016-03-23</span>
+      <span itemprop="title">辐照型epdm与pp共混电线电缆绝缘料及其制备方法 
+       </span>
+      <span itemprop="ifiStatus">Ceased</span>
+      
+      <a href="/patent/CN105802023A/zh">
+        <span itemprop="representativePublication">CN105802023A</span>
+        (<span itemprop="primaryLanguage">zh</span>)
+      </a>
+    </section>
+
+    <h2>Priority Applications (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Application Number</th>
+          <th>Priority Date</th>
+          <th>Filing Date</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="priorityApps" itemscope repeat>
+          <td>
+            <span itemprop="applicationNumber">CN201610168213.4A</span>
+            
+            <a href="/patent/CN105802023A/zh">
+              <span itemprop="representativePublication">CN105802023A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="priorityDate">2016-03-23</td>
+          <td itemprop="filingDate">2016-03-23</td>
+          <td itemprop="title">辐照型epdm与pp共混电线电缆绝缘料及其制备方法 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Applications Claiming Priority (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Application Number</th>
+          <th>Priority Date</th>
+          <th>Filing Date</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="appsClaimingPriority" itemscope repeat>
+          <td>
+            <span itemprop="applicationNumber">CN201610168213.4A</span>
+            <a href="/patent/CN105802023A/zh">
+              <span itemprop="representativePublication">CN105802023A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="priorityDate">2016-03-23</td>
+          <td itemprop="filingDate">2016-03-23</td>
+          <td itemprop="title">辐照型epdm与pp共混电线电缆绝缘料及其制备方法 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+
+    
+
+    <h2>Publications (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Publication Number</th>
+          <th>Publication Date</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="pubs" itemscope repeat>
+          <td>
+            <span itemprop="publicationNumber">CN105802023A</span>
+            
+            <span itemprop="thisPatent">true</span>
+            <a href="/patent/CN105802023A/zh">
+              CN105802023A
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="publicationDate">2016-07-27</td>
+        </tr>
+      </tbody>
+    </table>
+
+  </section>
+
+  <section itemprop="family" itemscope>
+    <h1>Family</h1>
+    <h2>ID=56454591</h2>
+
+    <h2>Family Applications (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Application Number</th>
+          <th>Title</th>
+          <th>Priority Date</th>
+          <th>Filing Date</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="applications" itemscope repeat>
+          <td>
+            <span itemprop="applicationNumber">CN201610168213.4A</span>
+            <span itemprop="ifiStatus">Ceased</span>
+            
+            <a href="/patent/CN105802023A/zh">
+              <span itemprop="representativePublication">CN105802023A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+          <td itemprop="priorityDate">2016-03-23</td>
+          <td itemprop="filingDate">2016-03-23</td>
+          <td itemprop="title">辐照型epdm与pp共混电线电缆绝缘料及其制备方法 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+
+    
+
+    <h2>Country Status (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Country</th>
+          <th>Link</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="countryStatus" itemscope repeat>
+          <td>
+            <span itemprop="countryCode">CN</span>
+            (<span itemprop="num">1</span>)
+            <meta itemprop="thisCountry" content="true">
+          </td>
+          <td>
+            <a href="/patent/CN105802023A/zh">
+              <span itemprop="representativePublication">CN105802023A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Cited By (6)</h2>
+    <table>
+      <caption>* Cited by examiner, † Cited by third party</caption>
+      <thead>
+        <tr>
+          <th>Publication number</th>
+          <th>Priority date</th>
+          <th>Publication date</th>
+          <th>Assignee</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN106810760A/zh">
+              <span itemprop="publicationNumber">CN106810760A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2016-12-20</td>
+          <td itemprop="publicationDate">2017-06-09</td>
+          <td><span itemprop="assigneeOriginal">安徽华天电缆有限公司</span></td>
+          <td itemprop="title">一种导热抗压电缆材料 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN109401081A/zh">
+              <span itemprop="publicationNumber">CN109401081A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2018-10-31</td>
+          <td itemprop="publicationDate">2019-03-01</td>
+          <td><span itemprop="assigneeOriginal">江苏达胜高聚物股份有限公司</span></td>
+          <td itemprop="title">一种耐热型电缆料及其制备方法和用途 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN109456542A/zh">
+              <span itemprop="publicationNumber">CN109456542A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2018-09-29</td>
+          <td itemprop="publicationDate">2019-03-12</td>
+          <td><span itemprop="assigneeOriginal">重庆鹏博电器有限公司</span></td>
+          <td itemprop="title">一种橡胶绝缘材料 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN110563975A/zh">
+              <span itemprop="publicationNumber">CN110563975A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2019-09-16</td>
+          <td itemprop="publicationDate">2019-12-13</td>
+          <td><span itemprop="assigneeOriginal">深圳市刚塑科技有限公司</span></td>
+          <td itemprop="title">一种聚合物材料表面用硬化防划伤处理方法 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN110845800A/zh">
+              <span itemprop="publicationNumber">CN110845800A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2018-08-20</td>
+          <td itemprop="publicationDate">2020-02-28</td>
+          <td><span itemprop="assigneeOriginal">南京浩宁达电气有限公司</span></td>
+          <td itemprop="title">一种用于电缆绝缘层的绝缘材料的制备方法 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN112795107A/zh">
+              <span itemprop="publicationNumber">CN112795107A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2020-12-31</td>
+          <td itemprop="publicationDate">2021-05-14</td>
+          <td><span itemprop="assigneeOriginal">苏州希普拉斯新材料有限公司</span></td>
+          <td itemprop="title">力缆用高绝缘性epdm绝缘料及其制备方法 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+
+    <h2>Citations (2)</h2>
+    <table>
+      <caption>* Cited by examiner, † Cited by third party</caption>
+      <thead>
+        <tr>
+          <th>Publication number</th>
+          <th>Priority date</th>
+          <th>Publication date</th>
+          <th>Assignee</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="backwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN1640926A/zh">
+              <span itemprop="publicationNumber">CN1640926A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2004-12-17</td>
+          <td itemprop="publicationDate">2005-07-20</td>
+          <td>
+            <span itemprop="assigneeOriginal">中国科学院长春应用化学研究所</span>
+          </td>
+          <td itemprop="title">一种增韧聚丙烯材料的制备方法 
+       </td>
+        </tr>
+        <tr itemprop="backwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN103205061A/zh">
+              <span itemprop="publicationNumber">CN103205061A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2013-04-25</td>
+          <td itemprop="publicationDate">2013-07-17</td>
+          <td>
+            <span itemprop="assigneeOriginal">远东电缆有限公司</span>
+          </td>
+          <td itemprop="title">高强度高电阻epdm与ldpe并用型绝缘橡皮及其制备方法 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+
+    <ul>
+      <li itemprop="applicationsByYear" itemscope repeat>
+        <span itemprop="year">2016</span>
+        <ul>
+          <li itemprop="application" itemscope repeat>
+            <span itemprop="filingDate">2016-03-23</span>
+            <span itemprop="countryCode">CN</span>
+            <span itemprop="applicationNumber">CN201610168213.4A</span>
+            <a href="/patent/CN105802023A/zh"><span itemprop="documentId">patent/CN105802023A/zh</span></a>
+            <span itemprop="legalStatusCat">not_active</span>
+            <span itemprop="legalStatus">Ceased</span>
+            <span itemprop="thisApp" content="true" bool></span>
+          </li>
+        </ul>
+      </li>
+    </ul>
+
+    </section>
+
+  <section>
+    <h2>Patent Citations (2)</h2>
+    <table>
+      <caption>* Cited by examiner, † Cited by third party</caption>
+      <thead>
+        <tr>
+          <th>Publication number</th>
+          <th>Priority date</th>
+          <th>Publication date</th>
+          <th>Assignee</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="backwardReferences" itemscope repeat>
+          <td>
+            <a href="/patent/CN1640926A/zh">
+              <span itemprop="publicationNumber">CN1640926A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2004-12-17</td>
+          <td itemprop="publicationDate">2005-07-20</td>
+          <td><span itemprop="assigneeOriginal">中国科学院长春应用化学研究所</span></td>
+          <td itemprop="title">一种增韧聚丙烯材料的制备方法 
+       </td>
+        </tr>
+        <tr itemprop="backwardReferences" itemscope repeat>
+          <td>
+            <a href="/patent/CN103205061A/zh">
+              <span itemprop="publicationNumber">CN103205061A</span>
+              (<span itemprop="primaryLanguage">zh</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2013-04-25</td>
+          <td itemprop="publicationDate">2013-07-17</td>
+          <td><span itemprop="assigneeOriginal">远东电缆有限公司</span></td>
+          <td itemprop="title">高强度高电阻epdm与ldpe并用型绝缘橡皮及其制备方法 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Non-Patent Citations (1)</h2>
+    <table>
+      <caption>* Cited by examiner, † Cited by third party</caption>
+      <thead>
+        <tr>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="detailedNonPatentLiterature" itemscope repeat>
+          <td>
+            <span itemprop="title">巫松桢等: "<a href='http://scholar.google.com/scholar?q="%E3%80%8A%E7%94%B5%E6%B0%94%E7%BB%9D%E7%BC%98%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%A6%E4%B8%8E%E5%B7%A5%E7%A8%8B%E3%80%8B"'>《电气绝缘材料科学与工程》</a>", 31 August 1996, 西安交通大学出版社</span>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <h2>Cited By (7)</h2>
+  <table>
+    <caption>* Cited by examiner, † Cited by third party</caption>
+    <thead>
+      <tr>
+        <th>Publication number</th>
+        <th>Priority date</th>
+        <th>Publication date</th>
+        <th>Assignee</th>
+        <th>Title</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN106810760A/zh">
+            <span itemprop="publicationNumber">CN106810760A</span>
+            (<span itemprop="primaryLanguage">zh</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2016-12-20</td>
+        <td itemprop="publicationDate">2017-06-09</td>
+        <td><span itemprop="assigneeOriginal">安徽华天电缆有限公司</span></td>
+        <td itemprop="title">一种导热抗压电缆材料 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN110845800A/zh">
+            <span itemprop="publicationNumber">CN110845800A</span>
+            (<span itemprop="primaryLanguage">zh</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2018-08-20</td>
+        <td itemprop="publicationDate">2020-02-28</td>
+        <td><span itemprop="assigneeOriginal">南京浩宁达电气有限公司</span></td>
+        <td itemprop="title">一种用于电缆绝缘层的绝缘材料的制备方法 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN109456542A/zh">
+            <span itemprop="publicationNumber">CN109456542A</span>
+            (<span itemprop="primaryLanguage">zh</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2018-09-29</td>
+        <td itemprop="publicationDate">2019-03-12</td>
+        <td><span itemprop="assigneeOriginal">重庆鹏博电器有限公司</span></td>
+        <td itemprop="title">一种橡胶绝缘材料 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN109401081A/zh">
+            <span itemprop="publicationNumber">CN109401081A</span>
+            (<span itemprop="primaryLanguage">zh</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2018-10-31</td>
+        <td itemprop="publicationDate">2019-03-01</td>
+        <td><span itemprop="assigneeOriginal">江苏达胜高聚物股份有限公司</span></td>
+        <td itemprop="title">一种耐热型电缆料及其制备方法和用途 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN110563975A/zh">
+            <span itemprop="publicationNumber">CN110563975A</span>
+            (<span itemprop="primaryLanguage">zh</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2019-09-16</td>
+        <td itemprop="publicationDate">2019-12-13</td>
+        <td><span itemprop="assigneeOriginal">深圳市刚塑科技有限公司</span></td>
+        <td itemprop="title">一种聚合物材料表面用硬化防划伤处理方法 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN112795107A/zh">
+            <span itemprop="publicationNumber">CN112795107A</span>
+            (<span itemprop="primaryLanguage">zh</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2020-12-31</td>
+        <td itemprop="publicationDate">2021-05-14</td>
+        <td><span itemprop="assigneeOriginal">苏州希普拉斯新材料有限公司</span></td>
+        <td itemprop="title">力缆用高绝缘性epdm绝缘料及其制备方法 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN112795107B/zh">
+            <span itemprop="publicationNumber">CN112795107B</span>
+            (<span itemprop="primaryLanguage">zh</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2020-12-31</td>
+        <td itemprop="publicationDate">2024-04-16</td>
+        <td><span itemprop="assigneeOriginal">苏州希普拉斯新材料有限公司</span></td>
+        <td itemprop="title">力缆用高绝缘性epdm绝缘料及其制备方法 
+       </td>
+      </tr>
+    </tbody>
+  </table>
+
+  
+
+  <section>
+    <h2>Similar Documents</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Publication</th>
+          <th>Publication Date</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN106977825B/zh">
+                <span itemprop="publicationNumber">CN106977825B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2019-11-12">2019-11-12</time>
+            
+            
+          </td>
+          <td itemprop="title">一种耐寒电缆料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN107406659B/zh">
+                <span itemprop="publicationNumber">CN107406659B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2019-12-10">2019-12-10</time>
+            
+            
+          </td>
+          <td itemprop="title">电线包覆材料组合物、绝缘电线和线束 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN102532726B/zh">
+                <span itemprop="publicationNumber">CN102532726B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2014-04-02">2014-04-02</time>
+            
+            
+          </td>
+          <td itemprop="title">一种无毒无味潜水电动机用乙丙橡胶电缆料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN102516675A/zh">
+                <span itemprop="publicationNumber">CN102516675A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2012-06-27">2012-06-27</time>
+            
+            
+          </td>
+          <td itemprop="title">一种矿用电缆橡皮护套胶 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN105038087A/zh">
+                <span itemprop="publicationNumber">CN105038087A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2015-11-11">2015-11-11</time>
+            
+            
+          </td>
+          <td itemprop="title">高抗撕无卤阻燃电动汽车电线电缆料及电线电缆生产方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN102417663A/zh">
+                <span itemprop="publicationNumber">CN102417663A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2012-04-18">2012-04-18</time>
+            
+            
+          </td>
+          <td itemprop="title">一种矿用电缆橡皮绝缘胶 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/JP6523405B2/ja">
+                <span itemprop="publicationNumber">JP6523405B2</span>
+                (<span itemprop="primaryLanguage">ja</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2019-05-29">2019-05-29</time>
+            
+            
+          </td>
+          <td itemprop="title">耐熱性シラン架橋性樹脂組成物及びその製造方法、耐熱性シラン架橋樹脂成形体及びその製造方法、並びに、耐熱性シラン架橋樹脂成形体を用いた耐熱性製品 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN106065123A/zh">
+                <span itemprop="publicationNumber">CN106065123A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2016-11-02">2016-11-02</time>
+            
+            
+          </td>
+          <td itemprop="title">一种耐寒的绝缘树脂组合物及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN104725733A/zh">
+                <span itemprop="publicationNumber">CN104725733A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2015-06-24">2015-06-24</time>
+            
+            
+          </td>
+          <td itemprop="title">辐照型cpe电缆护套料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN102260392A/zh">
+                <span itemprop="publicationNumber">CN102260392A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2011-11-30">2011-11-30</time>
+            
+            
+          </td>
+          <td itemprop="title">一种低析出热塑性橡胶及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN106519466A/zh">
+                <span itemprop="publicationNumber">CN106519466A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2017-03-22">2017-03-22</time>
+            
+            
+          </td>
+          <td itemprop="title">一种环保型耐热耐油阻燃氯化聚乙烯橡胶护套料及制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN109456542A/zh">
+                <span itemprop="publicationNumber">CN109456542A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2019-03-12">2019-03-12</time>
+            
+            
+          </td>
+          <td itemprop="title">一种橡胶绝缘材料 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN111961274A/zh">
+                <span itemprop="publicationNumber">CN111961274A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2020-11-20">2020-11-20</time>
+            
+            
+          </td>
+          <td itemprop="title">一种光伏电缆用绝缘材料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN105153607A/zh">
+                <span itemprop="publicationNumber">CN105153607A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2015-12-16">2015-12-16</time>
+            
+            
+          </td>
+          <td itemprop="title">一种绝缘电缆护套材料的制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN111040321B/zh">
+                <span itemprop="publicationNumber">CN111040321B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2022-05-13">2022-05-13</time>
+            
+            
+          </td>
+          <td itemprop="title">一种辐照交联cpe电缆材料及其制备方法和应用 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN104277343B/zh">
+                <span itemprop="publicationNumber">CN104277343B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2017-10-17">2017-10-17</time>
+            
+            
+          </td>
+          <td itemprop="title">氯化聚乙烯组合物、电线、电缆和氯化聚乙烯组合物的制造方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN107033523A/zh">
+                <span itemprop="publicationNumber">CN107033523A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2017-08-11">2017-08-11</time>
+            
+            
+          </td>
+          <td itemprop="title">电线电缆用抗uv色变的无卤阻燃热塑性弹性体组合物及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN109111673A/zh">
+                <span itemprop="publicationNumber">CN109111673A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2019-01-01">2019-01-01</time>
+            
+            
+          </td>
+          <td itemprop="title">一种耐低温pvc复合电缆料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN104788826B/zh">
+                <span itemprop="publicationNumber">CN104788826B</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2017-08-11">2017-08-11</time>
+            
+            
+          </td>
+          <td itemprop="title">一种矿用耐老化三元乙丙橡胶电缆护套材料 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN103694540A/zh">
+                <span itemprop="publicationNumber">CN103694540A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2014-04-02">2014-04-02</time>
+            
+            
+          </td>
+          <td itemprop="title">海洋工程电缆用柔软高机械强度中压绝缘料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN104693586A/zh">
+                <span itemprop="publicationNumber">CN104693586A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2015-06-10">2015-06-10</time>
+            
+            
+          </td>
+          <td itemprop="title">10-25kV电压等级电应力控制热缩管及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN103087428A/zh">
+                <span itemprop="publicationNumber">CN103087428A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2013-05-08">2013-05-08</time>
+            
+            
+          </td>
+          <td itemprop="title">辐照交联乙丙弹性体绝缘料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN110283393A/zh">
+                <span itemprop="publicationNumber">CN110283393A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2019-09-27">2019-09-27</time>
+            
+            
+          </td>
+          <td itemprop="title">耐高电压tpv弹性体及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN107337859A/zh">
+                <span itemprop="publicationNumber">CN107337859A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2017-11-10">2017-11-10</time>
+            
+            
+          </td>
+          <td itemprop="title">潜油泵电力用电缆耐油乙丙橡胶护套材料及其制备方法 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN102850669A/zh">
+                <span itemprop="publicationNumber">CN102850669A</span>
+                (<span itemprop="primaryLanguage">zh</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2013-01-02">2013-01-02</time>
+            
+            
+          </td>
+          <td itemprop="title">一种改性三元乙丙橡胶及其制备方法 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Legal Events</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Code</th>
+          <th>Title</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2016-07-27">2016-07-27</time></td>
+          <td itemprop="code">C06</td>
+          <td itemprop="title">Publication</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2016-07-27">2016-07-27</time></td>
+          <td itemprop="code">PB01</td>
+          <td itemprop="title">Publication</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2016-08-24">2016-08-24</time></td>
+          <td itemprop="code">C10</td>
+          <td itemprop="title">Entry into substantive examination</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2016-08-24">2016-08-24</time></td>
+          <td itemprop="code">SE01</td>
+          <td itemprop="title">Entry into force of request for substantive examination</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2019-03-22">2019-03-22</time></td>
+          <td itemprop="code">RJ01</td>
+          <td itemprop="title">Rejection of invention patent application after publication</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2019-03-22">2019-03-22</time></td>
+          <td itemprop="code">RJ01</td>
+          <td itemprop="title">Rejection of invention patent application after publication</td>
+          <td>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Application publication date</strong>:
+              <span itemprop="value">20160727</span>
+            </p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+</article>
+
+    </search-app>
+    
+    <script></script>
+    <script type="text/javascript" src="//www.gstatic.com/feedback/api.js"></script>
+    <script type="text/javascript" src="//www.gstatic.com/feedback/js/help/prod/service/lazy.min.js"></script>
+    <script type="text/javascript">
+      if (window.help && window.help.service) {
+        helpApi = window.help.service.Lazy.create(0, {apiKey: 'AIzaSyDTEI_0tLX4varJ7bwK8aT-eOI5qr3BmyI', locale: 'en-US'});
+        window.requestedSurveys = new Set();
+        window.requestSurvey = function(triggerId) {
+          if (window.requestedSurveys.has(triggerId)) {
+            return;
+          }
+          window.requestedSurveys.add(triggerId);
+          helpApi.requestSurvey({
+            triggerId: triggerId,
+            enableTestingMode: false,
+            callback: (requestSurveyCallbackParam) => {
+              if (!requestSurveyCallbackParam.surveyData) {
+                return;
+              }
+              helpApi.presentSurvey({
+                productData: {
+                  productVersion: window.version,
+                  customData: {
+                    "experiments": "",
+                  },
+                },
+                surveyData: requestSurveyCallbackParam.surveyData,
+                colorScheme: 1,
+                customZIndex: 10000,
+              });
+            }
+          });
+        };
+
+        window.requestSurvey('YXTwAsvoW0kedxbuTdH0RArc9VhT');
+      }
+    </script>
+    <script src="/sw/null_loader.js"></script>
+  </body>
+</html>

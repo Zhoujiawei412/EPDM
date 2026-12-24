@@ -1,0 +1,610 @@
+                                                                                                          www.nature.com/scientificreports
+
+
+
+
+                        OPEN          Understanding Trap Effects on
+                                      Electrical Treeing Phenomena in
+                                      EPDM/POSS Composites
+Received: 12 October 2017             Boxue Du , Jingang Su , Meng Tian, Tao Han & Jin Li
+Accepted: 9 May 2018
+Published: xx xx xxxx                 POSS (polyhedral oligomeric silsesquioxane) provides an interesting alternative nano-silica and has
+                                      the potential of superior dielectric properties to restrain electrical degradation. By incorporating
+                                      POSS into EPDM to suppress electrical tree, one of precursors to dielectric failure, is promising to
+                                      improve the lifetime of insulation materials. This paper focuses on the electrical treeing phenomena
+                                      in EPDM/OVPOSS (ethylene propylene diene monomer/octavinyl-POSS) composites based on their
+                                      physicochemical properties and trap distributions. ATR-IR and SEM characteristics are investigated
+                                      to observe the chemical structure and physical dispersion of EPDM/OVPOSS composites. Electrical
+                                      treeing characteristics are studied by the needle-plane electrode, and the trap level distributions are
+                                      characterized by surface potential decay (SPD) tests. The results show that the 3 wt% EPDM/OVPOSS is
+                                      more effective to restrain the electrical tree growth than the neat EPDM in this paper. It is indicated that
+                                      the EPDM/OVPOSS with a filler content of 3 wt% introduces the largest energy level and trap density
+                                      of deep trapped charges, which suppress the transportation of charge carriers injected from the needle
+                                      tip and further prevent the degradation of polymer molecules. The polarity effects are obvious during
+                                      the electrical treeing process, which is dependent on the trap level differences between positive and
+                                      negative voltage.
+
+
+                                      Electrical tree degradation is a key issue to cause failures of cable accessories at both distribution and transmis-
+                                      sion voltage levels1. EPDM is the main insulation material in joints and terminals of cable accessories2,3. As the
+                                      two-phase interface or electric field concentration exists in the cable accessories, EPDM becomes susceptible
+                                      to degrade in HVDC or HVAC cable transmission system4. The joint failure was occupied for 21% of the cable
+                                      system5. The electrical tree inception voltage with AC voltage was lower than the pulse voltage one, which was
+                                      induced by the alternate injection of carriers to release more energy6. No trees appeared with DC voltage of 70 kV
+                                      or −60 kV, while the electrical tree was observed at 35 kV with pulse voltage. This phenomenon was caused by
+                                      the homo space charges, which were accumulated around the needle electrode to modify the electric field dis-
+                                      tribution with DC voltage7. The pulse voltage with higher frequency accelerated electrical tree to propagate, the
+                                      tree length tended to be longer and the deterioration area became larger8. Different methods were employed to
+                                      enhance the electrical tree resistance in high voltage cables, such as adding treeing inhibitors and modifying the
+                                      insulation material9,10. Results shown that nanofillers were superior in inhibition of electrical treeing in poly-
+                                      meric insulating material11–13. A small quantity of alumina nano-fillers improved the tree inception voltage and
+                                      restrained tree growth of the LDPE polymer material14. The presence of nanoparticles inside the tree channel
+                                      was shown to be the reason for the increased treeing resistance of epoxy nano-composites15. Tanaka et al. gave a
+                                      deep insight into the microscopic interfaces between nanofillers and polymer matrix, electrical treeing resistance
+                                      mechanism was revealed by the multi-core model of the polymer-nanofiller interaction zones16.
+                                          The electrical performance of nano-composites was dependent on the uniform distribution of nanoparticles,
+                                      which affected the trap distribution in the bulk and lead to the change in carrier mobility characteristics17. Some
+                                      results verified that the deep traps were introduced in nanocomposites such as XLPE/SiO2, LDPE/ZnO and PI/
+                                      TiO2 nanocomposites18–20, and it suggested the property of deep traps had a strong relation with the dielectric fail-
+                                      ure. Electrical tree was a mid-term or long-term breakdown phenomenon and it was associated with the trap dis-
+                                      tribution of polymers. During the electron collision and recombination process, hot electrons transported in the
+                                      polymer matrix and collided with the molecular chain to generate new tree channels. Deep traps could capture
+
+
+                                      Key Laboratory of Smart Grid of Education Ministry, School of Electrical and Information Engineering, Tianjin
+                                      University, Tianjin, 300072, China. Correspondence and requests for materials should be addressed to B.D. (email:
+                                      duboxue@tju.edu.cn)
+
+
+        ScIEnTIfIc ReporTs | (2018) 8:8481 | DOI:10.1038/s41598-018-26773-y                                                                              1
+www.nature.com/scientificreports/
+
+
+
+
+                              Figure 1. (a) Dielectric constant as a function of OVPOSS content. (b) ATR-IR of EPDM/OVPOSS composites.
+
+
+
+                              mobile charges or induce them hardly to detrap. In addition, the homocharge accumulation caused by the deep
+                              traps near the electrodes could suppress charge injection. Thus, the mobility and density of charge carriers were
+                              reduced21, which weaken the electrical tree destruction for the insulation materials. It was reported electrical tree
+                              inception was affected by the free volume, where the injected electron was accelerated to collide with free volume
+                              wall, producing free radical and breaking polymer bond22. However, the injected electrons were quickly trapped
+                              due to the large localized states introduced by nanofillers, the electrons were not easy to reach the energy thresh-
+                              old in the free volume23. Consequently, the electrical breakdown performance was improved in nano-composites.
+                                  POSS has recently attracted considerable attention for its special structure. In POSS, the bond length of Si—Si
+                              is 0.5 nm, which features an interesting alternative nano-silica cage-structure in nanometer scale size24. The inor-
+                              ganic cage-structure is rigidity and stability. The organic side-groups can self-assemble to act as “anchor point”, or
+                              react with the polymer matrix to act as a coupling agent, resulting in a reconstruction of the polymer network on
+                              a nanometric scale25 to improve the mechanical stability of the matrix. Adding POSS to polymers brought about
+                              significant improvements in the properties such as increased thermal stability, oxidative resistance and dielectric
+                              properties26,27. The introduction of small fraction of POSS (i.e., 2.5%) resulted in a little homo charges accumu-
+                              lation near the ground electrode28. OVPOSS has eight vinyl double bonds at every corner of the cage-structure,
+                              which can react with the EPDM molecular chain to form a crosslink structure with the help of 2,5-dimethyl-2,5
+                              -di-(tert-butylperoxy)-hexane29. Thus, OVPOSS is superior to octamethyl POSS, octaisobutyl POSS and trisi-
+                              lanolphenyl POSS, which are not easy to chemically bonded to the polymer matrix. Compared with the reac-
+                              tion between the vinyl double bonds of OVPOSS and the polymer matrix to form regular particles, SiO2 is easy
+                              aggregated together without the surface modification. OVPOSS shows the advantages of forming organic–inor-
+                              ganic hybrid nanocomposites with a variety of structures, such as linear, star-shaped as well as network types30.
+                              OVPOSS can play a role of coagent and filler-reinforcing agent for EPDM because of the high Si-O bond energy
+                              and its cage-structure nanometer effect. However, few studies on the electrical treeing phenomena and trap dis-
+                              tribution of EPDM/OVPOSS have been carried out until now, and the electrical tree resistance mechanism is still
+                              unknown considering the traps distribution introduced by OVPOSS.
+                                  In this research, EPDM is employed as polymer matrix, which is widely used as insulating material in cable
+                              accessories. EPDM/OVPOSS with the filler content of 0 wt%, 1 wt%, 3 wt%, 5 wt% and 10 wt% are prepared
+                              by melt blending. To observe the chemical structure and physical dispersion of EPDM/OVPOSS composites,
+                              ATR-IR (attenuated total reflectance infrared spectroscopy) and SEM (scanning electron microscopy) exper-
+                              iments are employed. The electrical treeing properties of EPDM/OVPOSS, including the tree morphologies,
+                              inception probability and growth characteristics are researched. Meanwhile, their trap level distributions are
+                              characterized by surface potential decay (SPD) tests. Based on the results, a schematic model is proposed for illus-
+                              trating the mechanism of traps restraining electrical treeing, thereby further revealing the relationship between
+                              the trap level distributions and the electrical properties.
+
+                              Results and Discussion
+                              ATR-IR and SEM characteristics of EPDM/OVPOSS samples. Fig. 1a presents the dielectric constant
+                              as a function of OVPOSS content at 25 °C. The dielectric constant of the neat EPDM is ~3.14, it is larger than the
+                              EPDM/OVPOSS with a filler content of 1 wt% and 3 wt%, which is respectively ~3.12 and ~3.09. As the OVPOSS
+                              content reaches 5 wt% and 10 wt%, the dielectric constant is respectively ~3.15 and ~3.22, which is even larger
+                              than the neat EPDM one. The slight dielectric constant decrease of EPDM/OVPOSS with a filler content of 1 wt%
+                              and 3 wt% is attributed to the intrinsic low dielectric constant of POSS, which is about 2.1~2.7 for the lower den-
+                              sity and larger pore size of the cage-structure in OVPOSS. Moreover, the OVPOSS is with a symmetric molecular
+                              structure to mainly exhibit electronic polarization, the crosslink between the vinyl double bonds of OVPOSS and
+                              EPDM will restrict the movement of polar groups. The increase dielectric constant of EPDM/OVPOSS with a
+                              filler content of 5 wt% and 10 wt% is resulted from the remaining polar groups during the cross-linking process,
+
+
+ScIEnTIfIc ReporTs | (2018) 8:8481 | DOI:10.1038/s41598-018-26773-y                                                                               2
+www.nature.com/scientificreports/
+
+
+
+
+                              Figure 2. SEM images of EPDM/OVPOSS composites.
+
+
+
+                              or the exposure of the polar Si-O-Si core due to the insufficient shielding from its short -CH=CH2 by the redun-
+                              dant OVPOSS as discussed in the following sections.
+                                  ATR-IR is carried out to demonstrate the chemical structure of EPDM/OVPOSS samples in Fig. 1b. The
+                              ATR-IR peaks at 970 cm−1 and 1005 cm−1 represent the -CH2 and –CH out of plane, while the ATR-IR peaks at
+                              1277 cm−1 and 1409 cm−1 represent the -CH and –CH2 in plane31. The ATR-IR peaks at 1109 cm−1 and 780 cm−1
+                              represent the vibrations of Si-O-Si and Si-C, which are slightly increased with increasing OVPOSS content. The
+                              ATR-IR peak at 1604 cm−1 represents the vinyl group, which is less intensity when the OVPOSS content is lower
+                              than 3 wt%. The result suggests that most vinyl groups of OVPOSS are self-assembled or reacted with EPDM to
+                              endow a strong interaction during the crosslink reaction process. As the OVPOSS content is larger than 5 wt%,
+                              the peaks at 1604 cm−1 is slightly increased, which indicates the OVPOSS raw material can be existed in the
+                              EPDM/OVPOSS composites.
+                                  To observe the dispersion of OVPOSS, the typical images are characterized by SEM analysis as shown in
+                              Fig. 2. In Fig. 2b,c, OVPOSS is self-assembled in quasi-rectangular shape and well dispersed in nanometer scale,
+                              OVPOSS is much more sparsely in Fig. 2b. Even though the OVPOSS is not dispersed in molecular level, the
+                              regular particles can act as “anchor point” to improve the mechanical stability for the chemical bonds between the
+                              polymer matrix and OVPOSS. Moreover, the particles can enhance the electrical stability of EPDM for its nanom-
+                              eter effect and the special cage inorganic core. In Fig. 2d, OVPOSS is dispersed in irregular patterns: strip shapes,
+                              quasi-rectangular or sphere shapes. OVPOSS is aggregated together, which leaves a large space in the center
+                              region. In Fig. 2e, OVPOSS is severely aggregated, the shape is irregular and the size is ~1 μm. By combination the
+                              results of ATR-IR and SEM, the EPDM/OVPOSS physical features are clarified with different OVPOSS content.
+
+                              Electrical tree degradation. With widespread application of high-capacity, high-voltage and high-frequency
+                              power electronic equipment in power systems, the electrical properties of insulation materials are faced new chal-
+                              lenges in HVDC cable system. Lightning intrusion, switching surge or commutation failure can be generated in
+                              HVDC cable system, which induce repetitive pulse voltage to directly trigger failures or indirectly cause failures
+                              by accumulative effect for insulation materials. To investigate the accumulative effect of pulse voltage on EPDM/
+                              OVPOSS, the pulse voltage with frequency of 200 Hz was employed in this paper. The different appearance of
+                              electrical tree morphologies is related to many factors, such as nanofillers and electric field14. As the electrical
+                              tree is rapidly initiated after the pulse voltage of 25 kV is stressed on the samples, the electrical tree structures are
+                              investigated in the same time. Fig. 3a,b show electrical tree morphologies with different filler content of OVPOSS
+                              after 15 minutes, corresponding to +25 kV and −25 kV respectively. From a1 to a5, the electrical tree with dif-
+                              ferent morphologies are observed for the neat EPDM and the filled EPDM composites. In the neat EPDM, the
+                              tree morphologies is bush-branch type, which includes the bush-type pattern around the needle tip and some
+                              branch-type pattern propagating to the plane electrode. The extended longer branch-type channels reduce the
+                              durability and reliability of cable accessories and shorten the lifetime of the cable system. When the OVPOSS
+
+
+ScIEnTIfIc ReporTs | (2018) 8:8481 | DOI:10.1038/s41598-018-26773-y                                                                                  3
+www.nature.com/scientificreports/
+
+
+
+
+                              Figure 3. (a) and (b) are the electrical tree morphologies after 15 minutes, corresponding to +25 kV and −25 kV
+                              respectively. (c) and (d) are the electrical tree morphologies at different time with −25 kV, corresponding to the
+                              neat EPDM and 3 wt% EPDM/POSS respectively.
+
+
+                              content is 3 wt%, there is only bush-type pattern with the shortest tree length. Whereas the filler content exceeds
+                              3 wt%, a more sparsely electrical tree pattern with the longer tree channels are observed, even though the tree
+                              morphologies is kept bush-type. The electrical tree growth trend in Fig. 3b is almost the same with that in Fig. 3a
+                              except a shorter tree length is observed in Fig. 3b. The different electrical tree propagation characteristics are
+                              attributed to different trap distribution and carrier mobility behaviors under positive and negative voltages as
+                              shown in the following sections. To in-depth study the electrical tree growth characteristics at different stages,
+                              the tree morphologies are observed in the neat EPDM and the filled EPDM composites. Fig. 3c,d show tree
+                              morphologies at different time with −25 kV, which are the neat EPDM and 3 wt% EPDM/POSS respectively. The
+                              electrical tree is shorter with less tree channels in unfilled samples than the filled one at the initiation stage, which
+                              means the OVPOSS can restrain the tree propagation at this stage. Compared with unfilled EPDM in Fig. 3c, the
+                              OVPOSS sustains to inhibit electrical treeing after the tree initiation as shown in Fig. 3d.
+                                  The electrical tree inception process is associated with the formation of low-density region32, where the chain
+                              scissions are more easily to occur when charge carriers are accelerated by electric field to gain sufficient kinetic
+                              energies. The charge carriers are either injected from the needle tip or excited via an Auger-type process32 when
+                              non-radiative transition of energy is occurred by trapping and recombination of charge carriers. This process can
+                              be expressed as:
+                                                              AB + e−(hot ) → A⁎ + B ⁎ + e−(cold )
+                                                              or → A⁎ + B ⁎ + e−(trapped ) + energy release                                        (1)
+                                  Charge carriers can be captured by deep traps, thus the charge mobility is decreased . In the filled EPDM, the
+                                                                                                                           33
+
+                              trap distribution and carrier mobility behaviors are different from the unfilled composites21, which can result in
+                              different electrical tree inception characteristics.
+                                  The electrical tree initiation is defined as the tree length of 50 μm is observed. The electrical tree inception
+                              probability is referred to the proportion of samples with electrical tree structure, 20 samples are tested in 5 min-
+                              utes. In the research, there is no observed electrical tree structure as the pulse voltage is less than 15 kV in 60 min-
+                              utes. Almost all the samples are observed electrical tree structure in less than 1 minute with the pulse voltage of
+
+
+ScIEnTIfIc ReporTs | (2018) 8:8481 | DOI:10.1038/s41598-018-26773-y                                                                                  4
+www.nature.com/scientificreports/
+
+
+
+
+                              Figure 4. (a) Electrical tree inception probability as a function of OVPOSS content, (a1) and (a2) is with
+                              +17 kV and −17 kV respectively. (b) Electrical tree length as a function of OVPOSS content, (b1) and (b2) is
+                              with ±20 kV and ±25 kV respectively. (c) Electrical tree length as a function of treeing time at different POSS
+                              content, (c1) and (c2) is with +25 kV and −25 kV respectively.
+
+
+                              20 kV. The electrical trees are quickly gone to breakdown when the pulse voltage reaches 30 kV. Therefore, the
+                              pulse voltage of 17 kV is chosen to investigate tree inception probability, 20 and 25 kV are selected to clarify the
+                              electrical tree propagation tendency. Fig. 4a shows electrical tree inception probability as a function of OVPOSS
+                              content, a1 and a2 are with +17 kV and −17 kV respectively. The electrical tree inception probability of EPDM/
+                              OVPOSS with the content of 0 wt%, 1 wt%, 3 wt%, 5 wt% and 10 wt% is respectively 95%, 85%, 75%, 80% and 90%
+                              when the samples are tested with positive voltage. The tree inception probability tendency tested with negative
+                              voltage is similar to the positive voltage one except a smaller value.
+                                  The electrical tree propagation period consists of tree extension and trunk widening by erosion due to partial
+                              discharge attack in tree channels34. The tree length indicates the tree extension characteristics. When the longest
+                              electrical tree channel reaches the ground electrode, the insulation failure is occurred. Therefore, tree length
+                              can reflect the electrical tree breakdown resistance. Tree length is referred to the distance between the needle
+                              tip and the end of the longest tree branch along the electric field direction, which is indicated in the top right in
+                              Fig. 4b1. Tested for 15 minutes, electrical tree length as a function of POSS content is shown in Fig. 4b, b1 and b2
+                              are with ±20 kV and ±25 kV respectively. After 15 minutes, the bush tree stays in the stagnation stage for a long
+                              period until a quick breakdown occurs. When the filler content increases from 0 wt% to 3 wt%, the tree length
+                              becomes shorter, indicating that the fillers restrain the tree extension along the electric field. As the filler content
+                              continues increasing, the tree length grows a little longer, which is considered to be caused by the agglomeration
+                              of OVPOSS. The aggregation of the nanofillers could weaken the electrical tree resistance, which affected the trap
+                              distribution, conduction current and space charge35. To fully understanding the relation between the tree length
+                              and treeing time, electrical tree length as a function of treeing time at different OVPOSS content is demonstrated
+                              in Fig. 4c, c1 and c2 are with +25 kV and −25 kV respectively. In the initiation stage of the unfilled EPDM, the
+                              tree channel rapidly reaches ~0.8 mm in a few minutes and then keeps a very slow growth speed with positive
+                              voltage. The tree length becomes shorter in the filled EPDM, and the shortest tree length is obtained when the
+                              OVPOSS content is 3 wt%. Even though the tree length growth tendency tested under negative voltage is similar
+                              to the positive voltage one, the tree length is much shorter under negative voltage. The results shown in Fig. 4
+                              indicates that the reasonable OVPOSS content acts as “degradation inhibitor” and suppresses the electrical treeing
+                              in insulating materials to improve the lifetime of polymer dielectrics.
+
+                              Trap distribution and carrier mobility behaviors. The residence time (τ/s) of the charge in traps can be
+                              estimated by using a two-potential model. In the model, the two-well minima are divided by a barrier of height Ei,
+                              which is corresponded to the trap energy. The τ can be expressed as36:
+                                                                                         1
+                                                                                   τ=
+                                                                                        ΓAB                                                       (2)
+
+                                                                           ΓAB = v0exp[ − Eie/kT ]                                                (3)
+
+
+ScIEnTIfIc ReporTs | (2018) 8:8481 | DOI:10.1038/s41598-018-26773-y                                                                                 5
+www.nature.com/scientificreports/
+
+
+
+
+                              Figure 5. Residence time of charges in different trap energy levels.
+
+
+
+                              where ΓAB represents the hopping probability from well A to B, k = 1.38 × 10−23 J/K is the Boltzmann’s constant,
+                              T = 300 K is the temperature, v0 = 1.336 × 1014 s−1 is the attempt frequency. Then the relation between the τ and Ei
+                              is shown in Fig. 5. Though the shallower trap energy levels less than 0.7 eV are not observed by the SPD method
+                              considering the switching off speed of voltage source, the shallow trap energy levels ranged from 0.7 eV ~0.9 eV
+                              are observed. Moreover, the trap energy levels larger than 0.9 eV are all observed, which is regarded as deep traps
+                              to improve the breakdown properties of insulation materials.
+                                   The polymeric materials contain chemical defects, which are introduced by cross linking or bond breaking.
+                              Meanwhile, there are physical defects in polymeric materials, which are imported by impurities or structural
+                              relaxation. The chemical and physical defects can serve as traps to capture charges and reduce the mobility of
+                              charges. The traps energy is ranged from 0 to a few eV. In polymeric materials, the chemical defects originated
+                              from OH, nonconjugated C=C or C=C=C and the physical defects present the shallower energy level. The chem-
+                              ical defects originated from C=O and conjugated C=C constitute the deeper energy level36,37. OVPOSS features
+                              an interesting alternative nano-silica core and organic side-groups, which is not only shown a special electrostatic
+                              potential distribution, but also reacted with the polymer matrix to modify the configuration of EPDM system.
+                              Therefore, the trap distribution behaviors are modified as the OVPOSS is filled into EPDM.
+                                   Fig. 6a shows the relationship between the trap density and the corresponding trap energy level of EPDM/
+                              OVPOSS measured by SPD method. In Fig. 6a1, two peaks are obtained in the computed results, which indicate
+                              that two types of decay processes are simultaneously occurred by controlling two different behaviors of charges.
+                              The peak located at shallow (or lower) trap energy level represents the maximum value of shallow trapped charge
+                              density and the peak located at deep (or higher) trap energy level represents the deep one. It indicates that the
+                              deep trapped charge density generally become larger when OVPOSS is filled into the EPDM. When the OVPOSS
+                              content is increased from 0 wt% to 3wt %, the deep trapped charges are located from 0.9 eV to 0.95 eV. However,
+                              when the OVPOSS content continues increasing to 5 wt%, the deep trapped charges tend to be located at smaller
+                              trap energy level. As it is shown in the SEM, the OVPOSS is aggregated in different patterns. The distance between
+                              two particles becomes larger in some regions, so the carriers can easily pass through this region without falling
+                              into the trap. Furthermore, the aggregation of the OVPOSS can lead to the overlap of electrostatic potential
+                              between the particles to weaken the deep energy level effect on the carrier mobility. When the OVPOSS content
+                              continues increasing to 10 wt%, there is a little increase of trap density and energy level. It is presumed that the
+                              negative electrostatic potential effects become larger as the aggregated particle size reaches ~1 μm. However,
+                              the aggregated particles can also introduce physical defects, which enhance the carrier mobility to facilitate the
+                              electrical tree growth.
+                                   The tendency of the carrier mobility with different OVPOSS content is shown in Fig. 6b1. The captured
+                              charges are more difficult to escape from deep trapped charge level than the shallow ones38. As the OVPOSS is
+                              filled into EPDM, the deep trapped charge level gets higher. Therefore, the charges captured by the deep trapped
+                              charge level are more difficult to escape and transport to the ground electrode, which result in the smaller carrier
+                              mobility in the filled samples. When the OVPOSS content is 3 wt %, the deepest trapped charge level and largest
+                              trapped charge density greatly restrain the destruction of the molecular chain by reducing the carrier mobility to
+                              the smallest during the electrical tree propagation process. As the electrical tree grows, some electrical tree chan-
+                              nels can be carbonized, which transport charges to end section of carbonized channels in the form of conduct
+                              current and enhance the high electric field stress. When the electric field stress reaches the threshold value, partial
+                              discharges are generated to erode or extent the main channels. When OVPOSS is filled into the EPDM, the deep
+                              trapped charge level can capture the transported charges in the carbonized electrical tree channels to reduce the
+                              conduct current, which relieves the electric field stress at end section of carbonized channels.
+                                   The hole and electron carriers are shown different trapping and detrapping characteristics, which have been
+                              verified by both simulation and experiment methods39. The energy level distribution of electron-type traps in
+                              EPDM/OVPOSS is quite different from the hole-type ones. The deep trapped charge level of hole-type traps is
+
+
+
+ScIEnTIfIc ReporTs | (2018) 8:8481 | DOI:10.1038/s41598-018-26773-y                                                                                6
+www.nature.com/scientificreports/
+
+
+
+
+                              Figure 6. (a) Trap distribution behaviors of EPDM/OVPOSS measured by SPD method. (b) Carrier mobility
+                              behaviors of EPDM/OVPOSS measured by SPD method.
+
+
+
+                              located 0.9–0.95 eV and it is 0.93–1.04 eV for electron-type ones. The mean value of deep trapped charge level
+                              for electron-type traps is a little larger than the hole-type ones. Moreover, the deep trapped charge density of
+                              electron-type is higher than the hole type ones, whereas the shallow trapped charge density of electron-type is
+                              much lower compared with the hole-type ones. As the energy level becomes deeper and the trap density turns
+                              to be larger in the filled samples, the injected charges are captured by deeper energy level to form a steady state.
+                              Therefore, less injected charges are fallen into the shallower energy level and the apparent shallower trap density
+                              is decreased with the increase of POSS content. When the electrical tree is propagated under negative pulse
+                              voltage, the injected charges from the needle tip or hot electrons excited via an Auger-type process are captured
+                              by electron-type traps. The energy level and trap density of electron-type deep trapped charges are larger than
+                              the hole-type ones, resulting in a smaller carrier mobility with the negative voltage. Thus, the electrical tree are
+                              more difficult to propagate by collision with the molecular chain when the negative pulse voltage is stressed on
+                              the samples.
+
+                              3D electrostatic potential and DOS behaviors.                 According the above experimental results, the trans-
+                              portation of charge carriers in 3 wt% EPDM/OVPOSS is significantly suppressed by introducing deeper trapped
+                              charge level, resulting in a lower electrical tree inception probability, a shorter tree length and a slower growth
+                              speed than the neat EPDM. It is believed that the trap distribution is closely associated with the electrostatic
+                              potential in polymer. The positive electrostatic potential captures electrons and transforms to electron-type traps,
+                              while the negative electrostatic potential captures holes and transforms to hole-type traps as shown in Fig. 7a.
+                              Fig. 7b shows the 3D electrostatic potential distribution in EPDM and OVPOSS. ENB (Ethylidene Norbornene)
+                              is not included in the EDPM model, considering the less content in unit molecular chain. In the 3D electrostatic
+                              potential distribution, the warm color shows negatively charged and the cold color shows positively charged,
+                              respectively. As the electronegativity between carbon of the main chain and hydrogen of the side chain is dif-
+                              ferent, the orbital electron is biased in EPDM. The carbon of the main chain and the hydrogen of the side chain
+                              are respectively negatively and positively charged in EPDM, as shown in Fig. 7b1. Therefore, hot electrons are
+                              not easier close to the main chain since they are repelled to enter the outside of the hydrogen orbital in the side
+                              chain. It was reported that chemical groups such as conjugated carbon double bonds (C=C) could create a trap
+                              site by inherent (permanent) dipole moments which generated an electric potential well to capture charge car-
+                              riers in polymer film40,41. In OVPOSS, the hydrogen in conjugated carbon double bonds (C=C) of the organic
+                              side-groups is positively charged and the oxygen of the main cage skeleton is negatively charged. It is interesting
+
+
+
+ScIEnTIfIc ReporTs | (2018) 8:8481 | DOI:10.1038/s41598-018-26773-y                                                                             7
+www.nature.com/scientificreports/
+
+
+
+
+                              Figure 7. (a) Relationship between potential and charge trapping. (b) 3D electrostatic potential distribution in
+                              EPDM and OVPOSS. (c) DOS and energy level in EPDM and OVPOSS.
+
+
+
+                              to find that the center of the main cage skeleton is positively charged, which generates electron-type traps to
+                              capture electrons.
+                                  Fig. 7c shows electronic energy level and DOS (Density of States) in EPDM and OVPOSS. In EPDM, the
+                              lowest unoccupied molecular orbital is 2.37 eV, the highest occupied molecular orbital is −7.8 eV, and the energy
+                              gap is 10.17 eV. In OVPOSS, the lowest unoccupied molecular orbital is −0.38 eV, the highest occupied molecu-
+                              lar orbital is −7.34 eV, and the energy gap is 6.96 eV. According to DOS spectrum, OVPOSS generates new hole
+                              traps in sample as the highest occupied molecular orbital is higher than EPDM ones. Also, new electron traps are
+                              imported by OVPOSS as the lowest unoccupied molecular orbital is lower than EPDM ones. It is found that only
+                              one hole trap of OVPOSS is introduced into EPDM, while there are three electron ones. The different behaviors
+                              between hole and electron traps of OVPOSS introduced into EPDM can explain energy level differences between
+                              electron-type and hole-type deep trapped charge characteristics in EPDM/OVPOSS. As the higher energy level of
+                              electron-type deep trapped charges is introduced into the filled samples than the hole-type ones, the hot electrons
+                              or injected charges are easier to be captured during the electrical tree propagation process. Thus, electrical tree is
+                              more difficult to propagate as negative voltage is applied on the sample than the positive voltage ones.
+
+                              Conclusion
+                              In this paper, the effects of OVPOSS on the morphologies, inception probability and propagation process of
+                              electrical tree are investigated in EPDM/OVPOSS composites, and the trap distribution and carrier mobility
+                              behaviors of the samples are analyzed. The EPDM/OVPOSS with a filler content of 3 wt% has a significantly lower
+                              tree inception probability and a shorter tree length than the neat EPDM, which presents that the propagation of
+                              electrical tree is suppressed by the well-distributed OVPOSS. The deep trapped charge level is higher and deep
+                              trapped charge density is larger in 3 wt% EPDM/OVPOSS composites than the neat EPDM ones, which can
+                              reduce the charge transportation during the electrical treeing process. According to the simulation of 3D electro-
+                              static potential and DOS behaviors in OVPOSS, it is proposed that the special electrostatic potential of OVPOSS
+                              can capture charge carriers and introduce deeper trapped charge level into EPDM to suppress the transportation
+                              of charge carriers, thus restraining the degradation of molecular bonds. However, much worse aggregation of
+                              OVPOSS is caused by further increasing of the filler content, which leads to the overlap of electrostatic potential
+                              to weaken the deep trap effect on the carrier mobility, thus electrical tree propagation is accelerated. Compared
+                              with the energy level of hole-type deep trapped charges, the electron-type one is larger, which can effectively
+                              capture charge carriers to reduce the collision with the molecular chain. Thus, electrical tree is more difficult to
+                              propagate when negative pulse voltage is stressed on the samples than the positive voltage one. In conclusion,
+                              the deeper trapped charge level and larger trapped charge density introduced by OVPOSS can modulate charge
+                              carrier transport, which are benefit to restrain electrical tree propagation and improve the lifetime of polymer
+                              dielectrics.
+
+
+
+ScIEnTIfIc ReporTs | (2018) 8:8481 | DOI:10.1038/s41598-018-26773-y                                                                               8
+www.nature.com/scientificreports/
+
+
+
+
+                              Figure 8. Microstructure of the needle electrode.
+
+
+
+                              Methods
+                              Preparation of EPDM/OVPOSS.               EPDM (Nordel 4725) with an ethylene content of 70 wt.%, a propylene
+                              content of 25 wt.% and an ethylidenenorbornene content of 5 wt.% is supplied by Dow Chemical Company
+                              (USA). The OVPOSS with a purity of ≥98% are purchased from Zhengzhou Alfachem Co., LTD (China). The
+                              2,5-dimethyl-2,5-di-(tert-butylperoxy)-hexane is employed as the cross-linking agent. The OVPOSS with dif-
+                              ferent filler content of 0 wt%, 1 wt%, 3 wt%, 5 wt% and 10 wt% are mechanically mixed with EPDM at the pro-
+                              cessing temperature of 458 K before the cross-linking agent is added. The mixed compounds are hot-pressed
+                              in a stainless steel mold at 443 K under a pressure of 15 MPa for 10 minutes. The obtained samples with size of
+                              100 × 25 × 4 mm3 or 100 × 100 × 0.300 mm3 are post-cured at 473 K for 4 h under ambient pressure.
+
+                              Electrical tree degradation tests.          In the test, the sample is stressed on a needle-plane electrode system.
+                              The microstructure of the steel needle electrode is shown in Fig. 8, in which the curvature of the needle electrode
+                              is about 3 μm. The distance between the needle electrode and the ground electrode is 2 mm, which is controlled
+                              by the observation of the electron microscope. The experimental system consists of a power source system to
+                              trigger the electrical tree, an image processing system to capture the image during the electrical treeing process.
+                              Power source system is a high voltage generator, which can provide repetitive pulse voltage with pulse amplitude
+                              ranging from 0 to 30 kV. The pulse frequency is 200 Hz in the experiment. The image processing system is con-
+                              sisted of a digital monitoring system (SDK-2000), a computer and a controlled light source.
+
+                              SPD experiments. A typical needle-grid-ground is employed to charge thin films, which is composed of
+                              a needle electrode, a mesh grid and a ground electrode42. The surface charge characteristic test is carried out at
+                              25 °C with relative humidity of ~30%. In this experiment, the needle electrode with the diameter of 1 mm and tip
+                              radius of ~15 μm is set 5 mm above the mesh grid. The distance between the mesh grid and the sample is 5 mm.
+                              The charging time is set as 5 minutes, and after charged, the sample is quickly moved to the Kelvin probe (TREK-
+                              6000B-5C), which is positioned 3 mm above the sample. An electrostatic voltmeter (TREK MODEL 347–3HCE)
+                              connected to the probe is employed to measure the surface potential.
+                                  The electrical treeing is closely related to the trapping and de-trapping behaviors of carriers, and both the
+                              carrier mobility and space charge accumulation of the polymer materials are determined by trap distribution
+                              characteristics35. Deep traps can reduce the kinetic energy of charge carriers by capturing them to result in a
+                              decrease of charge mobility. Both deep trapped charge level and density are benefit to enhance the breakdown
+                              strength23. The surface potential decay (SPD) technique is employed as a useful method to investigate the charge
+                              transportation and trap distribution behaviors42. The tdV/dt characteristics are associated with the time of the
+                              captured charge to escape from the traps. The relationship between the trap density (Nt) and trap energy level (Et)
+                              can be expressed as43:
+                                                                                    ε0 ⋅ εr    dV
+                                                                             Nt =           ⋅t
+                                                                                    qe ⋅ L     dt                                                (4)
+
+                                                                              E t = kTln(v ⋅ t )                                                 (5)
+                              where ε0, εr are the vacuum dielectric constant and relative dielectric constant, qe is the coulomb’s quantity of
+                              electron, L is the thickness of the sample, V is the surface potential, t is the decay time of the surface potential, K
+                              the Boltzmann’s constant, T is the temperature, υ is the attempt to escape frequency. In this paper, the distribution
+                              of trap energy level and the corresponding trap density are calculated and summarized to analyze the electrical
+                              property behaviors of EPDM/OVPOSS composite.
+                                  The carrier mobility of the polymer dielectric is depended on the trap depth and density, the higher trap
+                              energy level and trap density often result in the lower carrier mobility. During partial discharging process of
+
+
+ScIEnTIfIc ReporTs | (2018) 8:8481 | DOI:10.1038/s41598-018-26773-y                                                                                9
+www.nature.com/scientificreports/
+
+
+                              electrical tree propagation, the hot electrons in lower trap energy level are more easily released and transported
+                              with a higher effective mobility to the ground electrodes, inducing a severer collision with molecular chains or a
+                              larger conduction current. The carrier mobility μ can be obtained by,
+
+                                                                                                   L2
+                                                                                         μ=
+                                                                                               t(T) × V0                                                               (6)
+                              where L is the thickness of the sample, V0 is the initial surface potential and t(T) is the transit time . Through the   38
+
+                              calculation of carrier mobility, the characteristics of charge transportation can be obtained and comprehended.
+
+                              3D electrostatic potential and DOS simulation. The 3D electrostatic potential distribution, electronic
+                              energy level and DOS (Density of States) of EPDM and OVPOSS molecular models are determined by density
+                              functional theory (DFT). DFT is based on the first-principle calculation and the solution of basic Schrodinger’s
+                              equation to determine the wave functions44. Molecular orbitals (MOs), which are constructed by combining the
+                              atomic orbitals and the hybrid orbitals from each atom of the molecular, are obtained by the self-consistent (SCF)
+                              method. In this paper, DFT methods with the B3LYP hybrid functional and the 6–31 G (d) basis function are
+                              selected to obtain 3D electrostatic potential distribution, electronic energy level and DOS45.
+
+                              References
+                               1. Chen, X. R., Xu, Y., Cao, X. L. & Gubanski, S. M. Electrical treeing behavior at high temperature in XLPE cable insulation samples.
+                                  IEEE Trans. Dielectr. Electr. Insul. 22, 2841–2851 (2015).
+                               2. Bouguedad, D. et al. Physico-chemical study of thermally aged EPDM used in power cables insulation. IEEE Trans. Dielectr. Electr.
+                                  Insul. 22, 3207–3215 (2016).
+                               3. Christen, T., Donzel, L. & Greuter, F. Nonlinear resistive electric field grading part 2: materials and applications. IEEE Electr. Insul.
+                                  Mag. 27, 18–29 (2011).
+                               4. Wang, X., Wang, C. C., Wu, K. & Tu, D. M. An improved optimal design scheme for high voltage cable accessories. IEEE Trans.
+                                  Dielectr. Electr. Insul. 21, 5–15 (2014).
+                               5. Zhang, X. & Gockenbach, E. Component reliability modeling of distribution systems based on the evaluation of failure statistics.
+                                  IEEE Trans. Dielectr. Electr. Insul. 14, 1183–1191 (2007).
+                               6. Kosaki, M., Nagao, M., Shimizu, N. & Mizunoi, Y. Solid insulation and its deterioration. Cryogenics. 38, 1095–1104 (1998).
+                               7. Liu, Y. & Cao, X. L. Electrical tree initiation in XLPE cable insulation by application of DC and impulse voltage. IEEE Trans. Dielectr.
+                                  Electr. Insul. 20, 1691–1698 (2013).
+                               8. Du, B. X., Han, T. & Su, J. G. Electrical tree characteristics in silicone rubber under repetitive pulse voltage. IEEE Trans. Dielectr.
+                                  Electr. Insul. 22, 720–727 (2015).
+                               9. Danikas, M. G. & Tanaka, T. Nanocomposites-a review of electrical treeing and breakdown. IEEE Electr. Insul. Mag. 25, 19–25
+                                  (2009).
+                              10. Chen, Y., Imai, T., Ohki, Y. & Tanaka, T. Tree initiation phenomena in nanostructured epoxy composites. IEEE Trans. Dielectr. Electr.
+                                  Insul. 17, 1509–1515 (2010).
+                              11. Lewis, T. J. Interfaces nanometric dielectrics. J. Phys. D: Appl. Phys. 38, 202–212 (2005).
+                              12. Wang, Y. N., Wu, J. D. & Yi, Y. Nanostructures and space charge characteristics of MgO/LDPE nanocomposites. IEEE Trans. Dielectr.
+                                  Electr. Insul. 24, 2390–2399 (2017).
+                              13. Nelson, J. K. & Hu, Y. Nanocomposite dielectrics—properties and implications. J. Phys. D: Appl. Phys. 38, 213–222 (2005).
+                              14. Alapati, S. & Thomas, M. J. Electrical treeing and the associated PD characteristics in LDPE nanocomposites. IEEE Trans. Dielec.
+                                  Electr. Insul. 19, 697–704 (2012).
+                              15. Alapati, S. & Thomas, M. J. Influence of nano-fillers on electrical treeing in epoxy insulation. IET Sci. Meas. Technol. 6, 21–28 (2012).
+                              16. Tanaka, T., Kozako, M., Fuse, N. & Ohki, Y. Proposal of a multi-core model for polymer nanocomposite dielectrics. IEEE Trans.
+                                  Dielectr. Electr. Insul. 12, 669–681 (2005).
+                              17. Li, S. T. et al. Short-term breakdown and long-term failure in nanodielectrics: a review. IEEE Trans. Dielectr. Electr. Insul. 17,
+                                  1523–1535 (2010).
+                              18. Roy, M., Nelson, J. K., Maccrone, R. K. & Schadler, L. S. Candidate mechanisms controlling the electrical characteristics of silica/
+                                  XLPE nanodielectrics. J. Mater. Sci. 42, 3789–3799 (2007).
+                              19. Tian, F. Q., Lei, Q. Q., Wang, X. & Wang, Y. Investigation of electrical properties of LDPE/ZnO nanocomposite dielectrics. IEEE
+                                  Trans. Dielectr. Electr. Insul. 19, 763–769 (2012).
+                              20. Zha, J. W., Chen, G., Dang, Z. M. & Yin, Y. The influence of TiO2, nanoparticle incorporation on surface potential decay of corona-
+                                  resistant polyimide nanocomposite films. J. Electrostat. 69, 255–260 (1997).
+                              21. Li, S. T., Min, D. M., Wang, W. W. & Chen, G. Linking traps to dielectric breakdown through charge dynamics for polymer
+                                  nanocomposites. IEEE Trans. Dielectr. Electr. Insul. 23, 2777–2785 (2016).
+                              22. Shimizu, N. & Sato, H. Process in PE free-volume preceding electrical tree initiation. IEEE Conf. Electr. Insul. Dielect. Phenom. 2,
+                                  787–790 (1996).
+                              23. Wang, W. W., Min, D. M. & Li, S. T. Understanding the conduction and breakdown properties of polyethylene nanodielectrics: effect
+                                  of deep traps. IEEE Trans. Dielectr. Electr. Insul. 23, 564–572 (2016).
+                              24. Liu, L., Tian, M., Zhang, W., Zhang, L. & Mark, J. E. Crystallization and morphology study of polyhedral oligomeric silsesquioxane
+                                  (POSS)/polysiloxane elastomer composites prepared by melt blending. Polymer 48, 3201–3212 (2007).
+                              25. Pracella, M. et al. Polypropylene-POSS nanocomposites: morphology and crystallization behaviour. Macromol. Symp. 234, 59–67
+                                  (2006).
+                              26. Guo, M. & Fréchette, M. Éric David, Demarquette, N. R. & Daigle, J. C. Polyethylene/polyhedral oligomeric silsesquioxanes
+                                  composites: electrical insulation for high voltage power cables. IEEE Trans. Dielectr. Electr. Insul. 24, 798–807 (2017).
+                              27. Heid, T., Fréchette, M. & David, E. Enhanced electrical and thermal performances of nanostructured epoxy/POSS composites. IEEE
+                                  Trans. Dielectr. Electr. Insul. 23, 1732–1742 (2016).
+                              28. Huang, X. Y. et al. Electrical properties of epoxy/POSS composites with homogeneous nanostructure. IEEE Trans. Dielectr. Electr.
+                                  Insul. 21, 1516–1528 (2014).
+                              29. Cong, C. B., Cui, C. C., Meng, X. Y. & Zhou, Q. Structure and property of tetrafluoroethylene-propylene elastomer-OVPOSS
+                                  composites. Journal of Applied Polymer Science. 130, 1281–1288 (2013).
+                              30. Yang, B. H. et al. Poly(vinyl pyrrolidone-co-octavinyl polyhedral oligomeric silsesquioxane) hybrid nanocomposites: preparation,
+                                  thermal properties, and Tg improvement mechanism. Journal of Applied Polymer Science. 111, 2963–2969 (2009).
+
+
+
+
+ScIEnTIfIc ReporTs | (2018) 8:8481 | DOI:10.1038/s41598-018-26773-y                                                                                                    10
+www.nature.com/scientificreports/
+
+
+                              31. Bonhomme, C., Tolédano, P., Maquet, J., Livage, J. & Bonhomme-Coury, L. Studies of octameric vinylsilasesquioxane by carbon-13
+                                  and silicon-29 cross polarization magic angle spinning and inversion recovery cross polarization nuclear magnetic resonance
+                                  spectroscopy. J. Chem. Soc., Dalton Trans. 9, 1617–1626 (1997).
+                              32. Dissado, L. A. & Fothergill, J. C. Electrical Degradation and Breakdown in Polymers. (Peter Peregrinus, 1992).
+                              33. Smith, R. C., Liang, C., Landry, M., Nelson, J. K. & Schadler, L. S. The mechanisms leading to the useful electrical properties of
+                                  polymer nanodielectrics. IEEE Trans. Dielectr. Electr. Insul. 15, 187–196 (2008).
+                              34. Tanaka, T. Dielectric nanocomposites with insulating properties. IEEE Trans. Dielectr. Electr. Insul. 12, 914–928 (2005).
+                              35. Tian, F. Q., Zhang, J. L., Peng, X. & Hou, C. Y. Interface trapping effects on the charge transport characteristics of LDPE/ZnO
+                                  nanocomposites. IEEE Trans. Dielectr. Electr. Insul. 24, 1888–1895 (2017).
+                              36. Meunier, M. & Quirke, N. Molecular modeling of electron trapping in polymer insulators. J. Chem. Phys. 113, 369–376 (2000).
+                              37. Takada, T., Hayase, Y., Tanaka, Y. & Okamoto, T. Space charge trapping in electrical potential well caused by permanent and induced
+                                  dipoles for LDPE/MgO nanocomposite. IEEE Trans. Dielectr. Electr. Insul. 15, 152–160 (2008).
+                              38. Zhou, F. S. et al. Investigation of charge trapping and detrapping dynamics in LDPE, HDPE and XLPE. IEEE Trans. Dielectr. Electr.
+                                  Insul. 23, 3742–3751 (2016).
+                              39. Serra, S., Tosatti, E., Iarlori, S., Scandolo, S. & Santoro, G. Interchain electron states in polyethylene. Phys. Rev. B 62, 4389–4393
+                                  (2000).
+                              40. Meunier, M., Aslanides, A. & Quirke, N. Molecular modeling of electron traps in polymer insulators: chemical defects and
+                                  impurities. J. Chem. Phys. 115, 2867–2881 (2001).
+                              41. Teyssedre, G. & Laurent, C. Charge transport modeling in insulating polymers: from molecular to macroscopic scale. IEEE Trans.
+                                  Dielectr. Electr. Insul. 12, 857–875 (2005).
+                              42. Zhou, F. S. et al. Characterizing traps distribution in LDPE and HDPE through isothermal surface potential decay method. IEEE
+                                  Trans. Dielectr. Electr. Insul. 23, 1174–1182 (2016).
+                              43. Li, J. Y., Zhou, F. S., Min, D. M., Li, S. T. & Xia, R. The energy distribution of trapped charges in polymers based on isothermal surface
+                                  potential decay model. IEEE Trans. Dielectr. Electr. Insul. 22, 1723–1732 (2015).
+                              44. Wang, W. W., Takada, T., Tanaka, Y. & Li, S. T. Space charge mechanism of polyethylene and polytetrafluoroethylene by electrode/
+                                  dielectrics interface study using quantum chemical method. IEEE Trans. Dielectr. Electr. Insul. 24, 2599–2606 (2017).
+                              45. Takada, T. et al. Determination of charge-trapping sites in saturated and aromatic polymers by quantum chemical calculation. IEEE
+                                  Trans. Dielectr. Electr. Insul. 22, 1240–1249 (2015).
+
+                              Acknowledgements
+                              This research is supported by the Chinese National Natural Science Foundation under the Grant 51277131
+                              and 51537008; the National Basic Research Program of China (Program 973, Grant 2014CB239501 and
+                              2014CB239506).
+
+                              Author Contributions
+                              Boxue Du designed the experiments and wrote the paper; Jingang Su prepared the specimens, designed and
+                              conducted the experiments, prepared the figures, analyzed the data and wrote the paper; Meng Tian and Tao Han
+                              prepared the specimens and conducted the experiments; Jin Li analyzed the data, provided analytical theory for
+                              electrical breakdown and wrote the paper. All authors reviewed the manuscript.
+
+                              Additional Information
+                              Competing Interests: The authors declare no competing interests.
+                              Publisher's note: Springer Nature remains neutral with regard to jurisdictional claims in published maps and
+                              institutional affiliations.
+                                            Open Access This article is licensed under a Creative Commons Attribution 4.0 International
+                                            License, which permits use, sharing, adaptation, distribution and reproduction in any medium or
+                              format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Cre-
+                              ative Commons license, and indicate if changes were made. The images or other third party material in this
+                              article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the
+                              material. If material is not included in the article’s Creative Commons license and your intended use is not per-
+                              mitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the
+                              copyright holder. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/.
+
+                              © The Author(s) 2018
+
+
+
+
+ScIEnTIfIc ReporTs | (2018) 8:8481 | DOI:10.1038/s41598-018-26773-y                                                                                                     11
+

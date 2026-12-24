@@ -1,0 +1,2671 @@
+[
+ {
+  "id": "J01",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "请转入直流附件专项页，核实温度、方法及结构",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "J02",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "存在待确认的边界、工况或额外要求，请先澄清并改写原句",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "J03",
+  "auto": [
+   "文献待定|2032PM",
+   "文献待定|3112PM",
+   "文献待定|4110M"
+  ],
+  "grades": [
+   "文献待定|2032PM",
+   "文献待定|3112PM",
+   "文献待定|4110M"
+  ],
+  "card": {
+   "text": "煤矿采掘机用的电缆，体电阻率卡在这数上不算过，要超过 5.5×10¹³ Ω·m。",
+   "scene": "采煤机",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">",
+     "value": "5500000000000000",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 3 项　科研待核 0 项　排除 6 项已确认　体积电阻率>5500000000000000 Ω·cm文献待定|",
+  "ask": false,
+  "strict": true,
+  "agreed": true
+ },
+ {
+  "id": "J04",
+  "auto": [
+   "KEP|510",
+   "文献待定|EPDM 2270E"
+  ],
+  "grades": [
+   "KEP|510",
+   "文献待定|EPDM 2270E"
+  ],
+  "card": {
+   "text": "潜油泵电缆，拉伸强度须大于13 MPa且小于15 MPa，端点均不收。",
+   "scene": "潜油泵",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">",
+     "value": "13",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": "<",
+     "value": "15",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 2 项　科研待核 0 项　排除 2 项已确认　拉伸强度>13 MPa　拉伸强度<15 MPa文献待定|EPDM",
+  "ask": false,
+  "strict": true,
+  "agreed": true
+ },
+ {
+  "id": "J05",
+  "auto": [
+   "DOW|NORDELIP4725P",
+   "双力|J4045"
+  ],
+  "grades": [
+   "DOW|NORDELIP4725P",
+   "双力|J4045"
+  ],
+  "card": {
+   "text": "充电电缆 tanδ 顶多能到 5.8×10⁻⁴，体电阻率下限是 9.8e15 Ω·cm。",
+   "scene": "充电电缆",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "tan",
+     "op": "<=",
+     "value": "0.00058",
+     "upper": "",
+     "unit": "1",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">=",
+     "value": "9800000000000000",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 2 项　科研待核 0 项　排除 1 项已确认　损耗角正切<=0.00058 1　体积电阻率>=98000000",
+  "ask": false,
+  "strict": true,
+  "agreed": true
+ },
+ {
+  "id": "J06",
+  "auto": null,
+  "grades": [
+   "文献待定|2032PM",
+   "文献待定|3110MH",
+   "文献待定|3112PM",
+   "文献待定|4110M"
+  ],
+  "card": {
+   "text": "采煤机电缆，体积电阻率不低于 4.8e13 Ω·m，断裂伸长率要超过 410%。",
+   "scene": "采煤机",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">=",
+     "value": "4800000000000000",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": ">",
+     "value": "410",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 4 项　科研待核 0 项　排除 5 项已确认　体积电阻率>=4800000000000000 Ω·cm　断裂伸",
+  "ask": false,
+  "strict": true,
+  "agreed": false
+ },
+ {
+  "id": "J07",
+  "auto": null,
+  "grades": [
+   "DOW|NORDELIP3722P",
+   "文献待定|EPDM 2270E"
+  ],
+  "card": {
+   "text": "给油井里的潜油泵选胶，抗张那项要求 14.1 MPa及以上，拉断时的伸长率必须超过 300%。",
+   "scene": "潜油泵",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "14.1",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": ">",
+     "value": "300",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 2 项　科研待核 0 项　排除 2 项已确认　拉伸强度>=14.1 MPa　断裂伸长率>300 %文献待定|E",
+  "ask": false,
+  "strict": true,
+  "agreed": false
+ },
+ {
+  "id": "J08",
+  "auto": null,
+  "grades": [
+   "DOW|NORDELIP4725P",
+   "双力|J4045"
+  ],
+  "card": {
+   "text": "充电电缆要求拉伸强度至少 15200 kPa，体积电阻率超过 1.2×10¹⁴ Ω·m。",
+   "scene": "充电电缆",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "15.2",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">",
+     "value": "12000000000000000",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 2 项　科研待核 0 项　排除 1 项已确认　拉伸强度>=15.2 MPa　体积电阻率>12000000000",
+  "ask": false,
+  "strict": true,
+  "agreed": false
+ },
+ {
+  "id": "J09",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "历史模型要求追问，请先澄清后新建需求",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "J10",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "存在待确认的边界、工况或额外要求，请先澄清并改写原句",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "J11",
+  "auto": null,
+  "grades": [
+   "DOW|NORDELIP3722P",
+   "DUTRAL|TER4044",
+   "文献待定|EPDM 2270E"
+  ],
+  "card": {
+   "text": "潜油泵电缆的拉断时的伸长率大于 305% 且不超过 360%。",
+   "scene": "潜油泵",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": ">",
+     "value": "305",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": "<=",
+     "value": "360",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 3 项　科研待核 0 项　排除 1 项已确认　断裂伸长率>305 %　断裂伸长率<=360 %文献待定|EPD",
+  "ask": false,
+  "strict": true,
+  "agreed": false
+ },
+ {
+  "id": "J12",
+  "auto": null,
+  "grades": [
+   "双力|J4045"
+  ],
+  "card": {
+   "text": "充电电缆体电阻率介于 1.1e16 和 1.8e16 Ω·cm，含两端。",
+   "scene": "充电电缆",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": "区间",
+     "value": "11000000000000000",
+     "upper": "18000000000000000",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 1 项　科研待核 0 项　排除 2 项已确认　体积电阻率区间11000000000000000 至 18000",
+  "ask": false,
+  "strict": true,
+  "agreed": false
+ },
+ {
+  "id": "J13",
+  "auto": null,
+  "grades": [
+   "DOW|NORDELIP4725P",
+   "DUTRAL|TER4044",
+   "双力|J4045"
+  ],
+  "card": {
+   "text": "充电电缆拉伸强度低于 17 MPa（不含 17），不考核伸长率。",
+   "scene": "充电电缆",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": "<",
+     "value": "17",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 3 项　科研待核 0 项　排除 0 项已确认　拉伸强度<17 MPaDOW|NORDELIP4725PA267",
+  "ask": false,
+  "strict": true,
+  "agreed": false
+ },
+ {
+  "id": "J14",
+  "auto": null,
+  "grades": [
+   "KEP|510",
+   "文献待定|EPDM 2270E"
+  ],
+  "card": {
+   "text": "给油井里的潜油泵选胶，体电阻率不低于 8.4e15 Ω·cm，旧门槛 7e15 Ω·cm 作废。",
+   "scene": "潜油泵",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">=",
+     "value": "8400000000000000",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 2 项　科研待核 0 项　排除 2 项已确认　体积电阻率>=8400000000000000 Ω·cm文献待定",
+  "ask": false,
+  "strict": true,
+  "agreed": false
+ },
+ {
+  "id": "J15",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "请转入直流附件专项页，核实温度、方法及结构",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "J16",
+  "auto": null,
+  "grades": [
+   "DOW|NORDELIP3722P",
+   "KEP|510",
+   "文献待定|2032PM",
+   "文献待定|X-3012P"
+  ],
+  "card": {
+   "text": "采煤机电缆，抗张那项下限是 0.009 GPa。",
+   "scene": "采煤机",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "9",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 4 项　科研待核 0 项　排除 5 项已确认　拉伸强度>=9 MPa文献待定|2032PMA2597　拉伸强度",
+  "ask": false,
+  "strict": true,
+  "agreed": false
+ },
+ {
+  "id": "J17",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "存在待确认的边界、工况或额外要求，请先澄清并改写原句",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "J18",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "存在待确认的边界、工况或额外要求，请先澄清并改写原句",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "J19",
+  "auto": [
+   "DUTRAL|TER4044",
+   "双力|J4045"
+  ],
+  "grades": [
+   "DUTRAL|TER4044",
+   "双力|J4045"
+  ],
+  "card": {
+   "text": "充电电缆损耗角正切小于 0.65×10⁻³，另要求断裂伸长率至少 285%。",
+   "scene": "充电电缆",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "tan",
+     "op": "<",
+     "value": "0.00065",
+     "upper": "",
+     "unit": "1",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": ">=",
+     "value": "285",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 2 项　科研待核 0 项　排除 1 项已确认　损耗角正切<0.00065 1　断裂伸长率>=285 %双力|J",
+  "ask": false,
+  "strict": true,
+  "agreed": true
+ },
+ {
+  "id": "J20",
+  "auto": null,
+  "grades": [
+   "KEP|510",
+   "KUMHOPOLYCHEM|KEP210",
+   "文献待定|2032PM"
+  ],
+  "card": {
+   "text": "采煤机用线，断裂伸长率 390% 至 460%（包含边界）。",
+   "scene": "采煤机",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": "区间",
+     "value": "390",
+     "upper": "460",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 3 项　科研待核 0 项　排除 6 项已确认　断裂伸长率区间390 至 460 %文献待定|2032PMA25",
+  "ask": false,
+  "strict": true,
+  "agreed": false
+ },
+ {
+  "id": "J21",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "历史模型要求追问，请先澄清后新建需求",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "J22",
+  "auto": null,
+  "grades": [
+   "DOW|NORDELIP3722P",
+   "文献待定|EPDM 2270E"
+  ],
+  "card": {
+   "text": "潜油泵电缆断裂伸长率不少于 315%，拉伸强度大于 13500 kPa。",
+   "scene": "潜油泵",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": ">=",
+     "value": "315",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">",
+     "value": "13.5",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 2 项　科研待核 0 项　排除 2 项已确认　断裂伸长率>=315 %　拉伸强度>13.5 MPa文献待定|E",
+  "ask": false,
+  "strict": true,
+  "agreed": false
+ },
+ {
+  "id": "J23",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "请转入 D2 原胶卡，不能合并原胶与试片要求",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "J24",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "存在待确认的边界、工况或额外要求，请先澄清并改写原句",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "J25",
+  "auto": null,
+  "grades": [
+   "KEP|510",
+   "文献待定|EPDM 2270E"
+  ],
+  "card": {
+   "text": "潜油泵电缆试片体积电阻率最低 0.86×10¹⁶ Ω·cm。",
+   "scene": "潜油泵",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">=",
+     "value": "8600000000000000",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 2 项　科研待核 0 项　排除 2 项已确认　体积电阻率>=8600000000000000 Ω·cm文献待定",
+  "ask": false,
+  "strict": true,
+  "agreed": false
+ },
+ {
+  "id": "J26",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "历史模型要求追问，请先澄清后新建需求",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "J27",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "存在待确认的边界、工况或额外要求，请先澄清并改写原句",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "J28",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "存在待确认的边界、工况或额外要求，请先澄清并改写原句",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "J29",
+  "auto": [
+   "DOW|NORDELIP3722P",
+   "KUMHOPOLYCHEM|KEP210",
+   "文献待定|3110MH",
+   "文献待定|3112PM",
+   "文献待定|4110M",
+   "文献待定|Mitsur 4045"
+  ],
+  "grades": [
+   "DOW|NORDELIP3722P",
+   "KUMHOPOLYCHEM|KEP210",
+   "文献待定|3110MH",
+   "文献待定|3112PM",
+   "文献待定|4110M",
+   "文献待定|Mitsur 4045"
+  ],
+  "card": {
+   "text": "煤矿采掘机用的电缆，抗张那项顶多能到 10.2 MPa，伸长率不考核。",
+   "scene": "采煤机",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": "<=",
+     "value": "10.2",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 6 项　科研待核 0 项　排除 3 项已确认　拉伸强度<=10.2 MPa文献待定|3112PMA2603　拉",
+  "ask": false,
+  "strict": true,
+  "agreed": true
+ },
+ {
+  "id": "J30",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "存在待确认的边界、工况或额外要求，请先澄清并改写原句",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "J31",
+  "auto": [
+   "DOW|NORDELIP3722P",
+   "KUMHOPOLYCHEM|KEP210",
+   "文献待定|3112PM"
+  ],
+  "grades": [
+   "DOW|NORDELIP3722P",
+   "KUMHOPOLYCHEM|KEP210",
+   "文献待定|3112PM"
+  ],
+  "card": {
+   "text": "采煤机电缆试片的拉伸强度下限8.4 MPa，上限10.6 MPa，含两端。",
+   "scene": "采煤机",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": "区间",
+     "value": "8.4",
+     "upper": "10.6",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 3 项　科研待核 0 项　排除 6 项已确认　拉伸强度区间8.4 至 10.6 MPa文献待定|3112PMA",
+  "ask": false,
+  "strict": true,
+  "agreed": true
+ },
+ {
+  "id": "J32",
+  "auto": [
+   "DUTRAL|TER4044",
+   "双力|J4045"
+  ],
+  "grades": [
+   "DUTRAL|TER4044",
+   "双力|J4045"
+  ],
+  "card": {
+   "text": "给充电枪电缆选料，tanδ 保持在 0.00052 到 0.00068 之间，两头都行。",
+   "scene": "充电电缆",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "tan",
+     "op": "区间",
+     "value": "0.00052",
+     "upper": "0.00068",
+     "unit": "1",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 2 项　科研待核 0 项　排除 1 项已确认　损耗角正切区间0.00052 至 0.00068 1双力|J40",
+  "ask": false,
+  "strict": true,
+  "agreed": true
+ },
+ {
+  "id": "J33",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "请转入直流附件专项页，核实温度、方法及结构",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "J34",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "请转入直流附件专项页，核实温度、方法及结构",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "J35",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "存在待确认的边界、工况或额外要求，请先澄清并改写原句",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "J36",
+  "auto": null,
+  "grades": [
+   "DOW|NORDELIP4725P",
+   "双力|J4045"
+  ],
+  "card": {
+   "text": "给充电枪电缆选料，拉伸强度须超过 15.1 MPa，断裂伸长率顶多能到 350%。",
+   "scene": "充电电缆",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">",
+     "value": "15.1",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": "<=",
+     "value": "350",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 2 项　科研待核 0 项　排除 1 项已确认　拉伸强度>15.1 MPa　断裂伸长率<=350 %DOW|NO",
+  "ask": false,
+  "strict": true,
+  "agreed": false
+ },
+ {
+  "id": "J37",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "包含多个场景，请拆分需求",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "J38",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "存在待确认的边界、工况或额外要求，请先澄清并改写原句",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "J39",
+  "auto": null,
+  "grades": [
+   "DOW|NORDELIP3722P",
+   "KEP|510",
+   "文献待定|2032PM",
+   "文献待定|3112PM",
+   "文献待定|X-3012P"
+  ],
+  "card": {
+   "text": "试片编号是 17 号，只查采煤机电缆，拉伸强度不低于 8.8 MPa。",
+   "scene": "采煤机",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "8.8",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 5 项　科研待核 0 项　排除 4 项已确认　拉伸强度>=8.8 MPa文献待定|2032PMA2597　拉伸",
+  "ask": false,
+  "strict": true,
+  "agreed": false
+ },
+ {
+  "id": "J40",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "存在待确认的边界、工况或额外要求，请先澄清并改写原句",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "H01",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "存在待确认的边界、工况或额外要求，请先澄清并改写原句",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "H02",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "历史模型要求追问，请先澄清后新建需求",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "H03",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "历史模型要求追问，请先澄清后新建需求",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "H04",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "历史模型要求追问，请先澄清后新建需求",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "H05",
+  "auto": [
+   "DOW|NORDELIP3722P",
+   "KEP|510",
+   "KUMHOPOLYCHEM|KEP210",
+   "文献待定|2032PM",
+   "文献待定|3110MH",
+   "文献待定|3112PM",
+   "文献待定|4110M"
+  ],
+  "grades": [
+   "DOW|NORDELIP3722P",
+   "KEP|510",
+   "KUMHOPOLYCHEM|KEP210",
+   "文献待定|2032PM",
+   "文献待定|3110MH",
+   "文献待定|3112PM",
+   "文献待定|4110M"
+  ],
+  "card": {
+   "text": "采煤机电缆拉断时的伸长率怎么也得有 405%。",
+   "scene": "采煤机",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": ">=",
+     "value": "405",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 7 项　科研待核 0 项　排除 2 项已确认　断裂伸长率>=405 %文献待定|2032PMA2598　断裂伸",
+  "ask": false,
+  "strict": true,
+  "agreed": true
+ },
+ {
+  "id": "H06",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "存在待确认的边界、工况或额外要求，请先澄清并改写原句",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "H07",
+  "auto": [
+   "DOW|NORDELIP4725P",
+   "双力|J4045"
+  ],
+  "grades": [
+   "DOW|NORDELIP4725P",
+   "双力|J4045"
+  ],
+  "card": {
+   "text": "充电电缆的体电阻率高于 10¹⁶ Ω·cm，tanδ 小于 7e-4",
+   "scene": "充电电缆",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">",
+     "value": "10000000000000000",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "tan",
+     "op": "<",
+     "value": "0.0007",
+     "upper": "",
+     "unit": "1",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 2 项　科研待核 0 项　排除 1 项已确认　体积电阻率>10000000000000000 Ω·cm　损耗角",
+  "ask": false,
+  "strict": true,
+  "agreed": true
+ },
+ {
+  "id": "H08",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "存在待确认的边界、工况或额外要求，请先澄清并改写原句",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "H09",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "存在待确认的边界、工况或额外要求，请先澄清并改写原句",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "H10",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "历史模型要求追问，请先澄清后新建需求",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "H11",
+  "auto": [
+   "DOW|NORDELIP3722P",
+   "KEP|510",
+   "文献待定|EPDM 2270E"
+  ],
+  "grades": [
+   "DOW|NORDELIP3722P",
+   "KEP|510",
+   "文献待定|EPDM 2270E"
+  ],
+  "card": {
+   "text": "潜油泵的拉伸强度要有 13 MPa及以上。",
+   "scene": "潜油泵",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "13",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 3 项　科研待核 0 项　排除 1 项已确认　拉伸强度>=13 MPa文献待定|EPDM 2270EA2658",
+  "ask": false,
+  "strict": true,
+  "agreed": true
+ },
+ {
+  "id": "H12",
+  "auto": [
+   "DOW|NORDELIP4725P"
+  ],
+  "grades": [
+   "DOW|NORDELIP4725P"
+  ],
+  "card": {
+   "text": "给充电枪电缆选料，拉伸强度下限是 15700 kPa",
+   "scene": "充电电缆",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "15.7",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 1 项　科研待核 0 项　排除 2 项已确认　拉伸强度>=15.7 MPaDOW|NORDELIP4725PA",
+  "ask": false,
+  "strict": true,
+  "agreed": true
+ },
+ {
+  "id": "H13",
+  "auto": [
+   "双力|J4045"
+  ],
+  "grades": [
+   "双力|J4045"
+  ],
+  "card": {
+   "text": "充电电缆拉伸强度严格高于 14 MPa，断裂伸长率不低于 310%",
+   "scene": "充电电缆",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">",
+     "value": "14",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": ">=",
+     "value": "310",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 1 项　科研待核 0 项　排除 2 项已确认　拉伸强度>14 MPa　断裂伸长率>=310 %双力|J4045",
+  "ask": false,
+  "strict": true,
+  "agreed": true
+ },
+ {
+  "id": "H14",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "存在待确认的边界、工况或额外要求，请先澄清并改写原句",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "H15",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "历史模型要求追问，请先澄清后新建需求",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "H16",
+  "auto": [
+   "DOW|NORDELIP4725P",
+   "双力|J4045"
+  ],
+  "grades": [
+   "DOW|NORDELIP4725P",
+   "双力|J4045"
+  ],
+  "card": {
+   "text": "充电电缆体积电阻率至少 1.3e14 Ω·m",
+   "scene": "充电电缆",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">=",
+     "value": "13000000000000000",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 2 项　科研待核 0 项　排除 1 项已确认　体积电阻率>=13000000000000000 Ω·cmDOW",
+  "ask": false,
+  "strict": true,
+  "agreed": true
+ },
+ {
+  "id": "H17",
+  "auto": [
+   "DUTRAL|TER4044",
+   "KEP|510",
+   "文献待定|EPDM 2270E"
+  ],
+  "grades": [
+   "DUTRAL|TER4044",
+   "KEP|510",
+   "文献待定|EPDM 2270E"
+  ],
+  "card": {
+   "text": "潜油泵抗张那项须低于 15.2 MPa",
+   "scene": "潜油泵",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": "<",
+     "value": "15.2",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 3 项　科研待核 0 项　排除 1 项已确认　拉伸强度<15.2 MPa文献待定|EPDM 2270EA265",
+  "ask": false,
+  "strict": true,
+  "agreed": true
+ },
+ {
+  "id": "H18",
+  "auto": [
+   "DOW|NORDELIP3722P",
+   "KEP|510",
+   "文献待定|2032PM",
+   "文献待定|X-3012P"
+  ],
+  "grades": [
+   "DOW|NORDELIP3722P",
+   "KEP|510",
+   "文献待定|2032PM",
+   "文献待定|X-3012P"
+  ],
+  "card": {
+   "text": "煤矿采掘机用的电缆，抗张那项怎么也得有 9.1 兆帕。",
+   "scene": "采煤机",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "9.1",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 4 项　科研待核 0 项　排除 5 项已确认　拉伸强度>=9.1 MPa文献待定|2032PMA2597　拉伸",
+  "ask": false,
+  "strict": true,
+  "agreed": true
+ },
+ {
+  "id": "H19",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "请转入 D2 原胶卡，不能合并原胶与试片要求",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "H20",
+  "auto": [
+   "DOW|NORDELIP3722P",
+   "文献待定|3112PM"
+  ],
+  "grades": [
+   "DOW|NORDELIP3722P",
+   "文献待定|3112PM"
+  ],
+  "card": {
+   "text": "采煤机电缆拉伸强度限定在 8500 到 11000 kPa，两端都算",
+   "scene": "采煤机",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": "区间",
+     "value": "8.5",
+     "upper": "11",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 2 项　科研待核 0 项　排除 7 项已确认　拉伸强度区间8.5 至 11 MPa文献待定|3112PMA26",
+  "ask": false,
+  "strict": true,
+  "agreed": true
+ },
+ {
+  "id": "H21",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "存在待确认的边界、工况或额外要求，请先澄清并改写原句",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "H22",
+  "auto": [
+   "DOW|NORDELIP4725P",
+   "双力|J4045"
+  ],
+  "grades": [
+   "DOW|NORDELIP4725P",
+   "双力|J4045"
+  ],
+  "card": {
+   "text": "充电电缆损耗角正切不超过 6×10⁻⁴",
+   "scene": "充电电缆",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "tan",
+     "op": "<=",
+     "value": "0.0006",
+     "upper": "",
+     "unit": "1",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 2 项　科研待核 0 项　排除 1 项已确认　损耗角正切<=0.0006 1DOW|NORDELIP4725P",
+  "ask": false,
+  "strict": true,
+  "agreed": true
+ },
+ {
+  "id": "H23",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "历史模型要求追问，请先澄清后新建需求",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "H24",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "历史模型要求追问，请先澄清后新建需求",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "H25",
+  "auto": [
+   "DOW|NORDELIP3722P",
+   "KEP|510",
+   "KUMHOPOLYCHEM|KEP210",
+   "文献待定|2032PM",
+   "文献待定|3110MH",
+   "文献待定|3112PM",
+   "文献待定|4110M"
+  ],
+  "grades": [
+   "DOW|NORDELIP3722P",
+   "KEP|510",
+   "KUMHOPOLYCHEM|KEP210",
+   "文献待定|2032PM",
+   "文献待定|3110MH",
+   "文献待定|3112PM",
+   "文献待定|4110M"
+  ],
+  "card": {
+   "text": "采煤机电缆断裂伸长率大于 398%",
+   "scene": "采煤机",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": ">",
+     "value": "398",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 7 项　科研待核 0 项　排除 2 项已确认　断裂伸长率>398 %文献待定|2032PMA2598　断裂伸长",
+  "ask": false,
+  "strict": true,
+  "agreed": true
+ },
+ {
+  "id": "H26",
+  "auto": [
+   "DOW|NORDELIP3722P",
+   "KEP|510",
+   "KUMHOPOLYCHEM|KEP210",
+   "文献待定|Mitsur 4045",
+   "文献待定|X-3012P"
+  ],
+  "grades": [
+   "DOW|NORDELIP3722P",
+   "KEP|510",
+   "KUMHOPOLYCHEM|KEP210",
+   "文献待定|Mitsur 4045",
+   "文献待定|X-3012P"
+  ],
+  "card": {
+   "text": "煤矿采掘机用的电缆，体电阻率要 5e15 Ω·cm及以下。",
+   "scene": "采煤机",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": "<=",
+     "value": "5000000000000000",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 5 项　科研待核 0 项　排除 4 项已确认　体积电阻率<=5000000000000000 Ω·cmKEP|",
+  "ask": false,
+  "strict": true,
+  "agreed": true
+ },
+ {
+  "id": "H27",
+  "auto": [
+   "KEP|510",
+   "文献待定|EPDM 2270E"
+  ],
+  "grades": [
+   "KEP|510",
+   "文献待定|EPDM 2270E"
+  ],
+  "card": {
+   "text": "给油井里的潜油泵选胶，体电阻率下限是 9×10¹³ Ω·m。",
+   "scene": "潜油泵",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">=",
+     "value": "9000000000000000",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 2 项　科研待核 0 项　排除 2 项已确认　体积电阻率>=9000000000000000 Ω·cm文献待定",
+  "ask": false,
+  "strict": true,
+  "agreed": true
+ },
+ {
+  "id": "H28",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "历史模型要求追问，请先澄清后新建需求",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "H29",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "历史模型要求追问，请先澄清后新建需求",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "H30",
+  "auto": [
+   "DOW|NORDELIP3722P",
+   "KEP|510",
+   "文献待定|EPDM 2270E"
+  ],
+  "grades": [
+   "DOW|NORDELIP3722P",
+   "KEP|510",
+   "文献待定|EPDM 2270E"
+  ],
+  "card": {
+   "text": "潜油泵电缆体积电阻率高于 8×10¹⁵ Ω·cm",
+   "scene": "潜油泵",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">",
+     "value": "8000000000000000",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 3 项　科研待核 0 项　排除 1 项已确认　体积电阻率>8000000000000000 Ω·cm文献待定|",
+  "ask": false,
+  "strict": true,
+  "agreed": true
+ },
+ {
+  "id": "H31",
+  "auto": [
+   "DOW|NORDELIP4725P",
+   "DUTRAL|TER4044",
+   "双力|J4045"
+  ],
+  "grades": [
+   "DOW|NORDELIP4725P",
+   "DUTRAL|TER4044",
+   "双力|J4045"
+  ],
+  "card": {
+   "text": "给充电枪电缆选料，tanδ 顶多能到 0.00062。",
+   "scene": "充电电缆",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "tan",
+     "op": "<=",
+     "value": "0.00062",
+     "upper": "",
+     "unit": "1",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 3 项　科研待核 0 项　排除 0 项已确认　损耗角正切<=0.00062 1DOW|NORDELIP4725",
+  "ask": false,
+  "strict": true,
+  "agreed": true
+ },
+ {
+  "id": "H32",
+  "auto": [
+   "DOW|NORDELIP3722P",
+   "KEP|510",
+   "文献待定|2032PM",
+   "文献待定|X-3012P"
+  ],
+  "grades": [
+   "DOW|NORDELIP3722P",
+   "KEP|510",
+   "文献待定|2032PM",
+   "文献待定|X-3012P"
+  ],
+  "card": {
+   "text": "采煤机电缆拉伸强度至少 9.3 MPa",
+   "scene": "采煤机",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "9.3",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 4 项　科研待核 0 项　排除 5 项已确认　拉伸强度>=9.3 MPa文献待定|2032PMA2597　拉伸",
+  "ask": false,
+  "strict": true,
+  "agreed": true
+ },
+ {
+  "id": "F01",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "历史模型要求追问，请先澄清后新建需求",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "F02",
+  "auto": [
+   "KUMHOPOLYCHEM|KEP210",
+   "文献待定|3112PM",
+   "文献待定|Mitsur 4045"
+  ],
+  "grades": [
+   "KUMHOPOLYCHEM|KEP210",
+   "文献待定|3112PM",
+   "文献待定|Mitsur 4045"
+  ],
+  "card": {
+   "text": "矿用采煤机配方的抗张下限 8.1 兆帕，上限 9.7 兆帕，均含端点。",
+   "scene": "采煤机",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": "区间",
+     "value": "8.1",
+     "upper": "9.7",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 3 项　科研待核 0 项　排除 6 项已确认　拉伸强度区间8.1 至 9.7 MPa文献待定|3112PMA2",
+  "ask": false,
+  "strict": true,
+  "agreed": true
+ },
+ {
+  "id": "F03",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "历史模型要求追问，请先澄清后新建需求",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "F04",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "历史模型要求追问，请先澄清后新建需求",
+  "ask": false,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "F05",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "请转入直流附件专项页，核实温度、方法及结构",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "F06",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "存在待确认的边界、工况或额外要求，请先澄清并改写原句",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "F07",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "请转入 D2 原胶卡，不能合并原胶与试片要求",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "F08",
+  "auto": [],
+  "grades": [],
+  "card": {
+   "text": "充电电缆拉伸强度不小于 16 MPa，断裂伸长率不小于 300%。",
+   "scene": "充电电缆",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "16",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": ">=",
+     "value": "300",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 0 项　科研待核 0 项　排除 3 项已确认　拉伸强度>=16 MPa　断裂伸长率>=300 %当前条件下没有",
+  "ask": false,
+  "strict": true,
+  "agreed": true
+ },
+ {
+  "id": "F09",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "存在待确认的边界、工况或额外要求，请先澄清并改写原句",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "F10",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "历史模型要求追问，请先澄清后新建需求",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "F11",
+  "auto": null,
+  "grades": [
+   "KEP|510",
+   "文献待定|EPDM 2270E"
+  ],
+  "card": {
+   "text": "给井下潜油泵做绝缘。抗张须高于 13600 千帕，体积电阻率最少 8.5e13 Ω·m。",
+   "scene": "潜油泵",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">",
+     "value": "13.6",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">=",
+     "value": "8500000000000000",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 2 项　科研待核 0 项　排除 2 项已确认　拉伸强度>13.6 MPa　体积电阻率>=85000000000",
+  "ask": false,
+  "strict": true,
+  "agreed": false
+ },
+ {
+  "id": "F12",
+  "auto": [
+   "DOW|NORDELIP4725P",
+   "双力|J4045"
+  ],
+  "grades": [
+   "DOW|NORDELIP4725P",
+   "双力|J4045"
+  ],
+  "card": {
+   "text": "充电枪电缆的介损卡在 5.9e-4及以下，体电阻率高于 1e16 欧姆厘米。",
+   "scene": "充电电缆",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "tan",
+     "op": "<=",
+     "value": "0.00059",
+     "upper": "",
+     "unit": "1",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">",
+     "value": "10000000000000000",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 2 项　科研待核 0 项　排除 1 项已确认　损耗角正切<=0.00059 1　体积电阻率>100000000",
+  "ask": false,
+  "strict": true,
+  "agreed": true
+ },
+ {
+  "id": "F13",
+  "auto": null,
+  "grades": [
+   "DOW|NORDELIP3722P",
+   "KEP|510"
+  ],
+  "card": {
+   "text": "潜油泵的扯断伸长率不能到 320%，抗张强度正好 13.7 MPa 也可以，再低就不行。",
+   "scene": "潜油泵",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": "<",
+     "value": "320",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "13.7",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 2 项　科研待核 0 项　排除 2 项已确认　断裂伸长率<320 %　拉伸强度>=13.7 MPaDOW|NO",
+  "ask": false,
+  "strict": true,
+  "agreed": false
+ },
+ {
+  "id": "F14",
+  "auto": null,
+  "grades": [
+   "DOW|NORDELIP3722P",
+   "文献待定|3112PM"
+  ],
+  "card": {
+   "text": "煤机电缆要有至少 8.6 MPa 的拉伸强度，伸长率要超过 415%。",
+   "scene": "采煤机",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">=",
+     "value": "8.6",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": ">",
+     "value": "415",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 2 项　科研待核 0 项　排除 7 项已确认　拉伸强度>=8.6 MPa　断裂伸长率>415 %文献待定|31",
+  "ask": false,
+  "strict": true,
+  "agreed": false
+ },
+ {
+  "id": "F15",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "存在待确认的边界、工况或额外要求，请先澄清并改写原句",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "F16",
+  "auto": null,
+  "grades": [
+   "DOW|NORDELIP4725P",
+   "双力|J4045"
+  ],
+  "card": {
+   "text": "充电电缆，拉伸大于 15000 kPa。tanδ 不能达到 0.0006。",
+   "scene": "充电电缆",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">",
+     "value": "15",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "tan",
+     "op": "<",
+     "value": "0.0006",
+     "upper": "",
+     "unit": "1",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 2 项　科研待核 0 项　排除 1 项已确认　拉伸强度>15 MPa　损耗角正切<0.0006 1DOW|NO",
+  "ask": false,
+  "strict": true,
+  "agreed": false
+ },
+ {
+  "id": "F17",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "存在待确认的边界、工况或额外要求，请先澄清并改写原句",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "F18",
+  "auto": null,
+  "grades": [],
+  "card": {
+   "text": "潜油泵绝缘胶电阻率必须达到 6.2e15 Ω·cm；拉伸必须超过 15.6 MPa。",
+   "scene": "潜油泵",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": ">=",
+     "value": "6200000000000000",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "strength",
+     "op": ">",
+     "value": "15.6",
+     "upper": "",
+     "unit": "MPa",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 0 项　科研待核 0 项　排除 4 项已确认　体积电阻率>=6200000000000000 Ω·cm　拉伸强",
+  "ask": false,
+  "strict": true,
+  "agreed": false
+ },
+ {
+  "id": "F19",
+  "auto": null,
+  "grades": [
+   "DOW|NORDELIP3722P",
+   "KEP|510",
+   "KUMHOPOLYCHEM|KEP210",
+   "文献待定|Mitsur 4045"
+  ],
+  "card": {
+   "text": "采煤机的体积电阻率至多 4.1×10¹³ Ω·m，不考核抗张。",
+   "scene": "采煤机",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": "<=",
+     "value": "4100000000000000",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 4 项　科研待核 0 项　排除 5 项已确认　体积电阻率<=4100000000000000 Ω·cmKEP|",
+  "ask": false,
+  "strict": true,
+  "agreed": false
+ },
+ {
+  "id": "F20",
+  "auto": null,
+  "grades": [
+   "DOW|NORDELIP3722P",
+   "DUTRAL|TER4044",
+   "文献待定|EPDM 2270E"
+  ],
+  "card": {
+   "text": "油井潜油泵，伸长率 315% 是不含端点的下限。",
+   "scene": "潜油泵",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": ">",
+     "value": "315",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 3 项　科研待核 0 项　排除 1 项已确认　断裂伸长率>315 %文献待定|EPDM 2270EA2659　",
+  "ask": false,
+  "strict": true,
+  "agreed": false
+ },
+ {
+  "id": "F21",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "存在待确认的边界、工况或额外要求，请先澄清并改写原句",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "F22",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "历史模型要求追问，请先澄清后新建需求",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "F23",
+  "auto": null,
+  "grades": null,
+  "card": null,
+  "blocked": "历史模型要求追问，请先澄清后新建需求",
+  "ask": true,
+  "strict": false,
+  "agreed": false
+ },
+ {
+  "id": "F24",
+  "auto": [
+   "DUTRAL|TER4044",
+   "双力|J4045"
+  ],
+  "grades": [
+   "DUTRAL|TER4044",
+   "双力|J4045"
+  ],
+  "card": {
+   "text": "充电缆断裂伸长率要大于 280%，体积电阻率不得超过 1.6e14 Ω·m。",
+   "scene": "充电电缆",
+   "mode": "混合",
+   "grade": "",
+   "questions": [],
+   "rules": [
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "elongation",
+     "op": ">",
+     "value": "280",
+     "upper": "",
+     "unit": "%",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    },
+    {
+     "ageC": "",
+     "hours": "",
+     "pressure": "",
+     "metric": "rho",
+     "op": "<=",
+     "value": "16000000000000000",
+     "upper": "",
+     "unit": "Ω·cm",
+     "temp": "",
+     "ml": "",
+     "layer": "",
+     "condition": "",
+     "kind": "必须",
+     "quote": ""
+    }
+   ]
+  },
+  "blocked": "逐项有据 2 项　科研待核 0 项　排除 1 项已确认　断裂伸长率>280 %　体积电阻率<=1600000000000",
+  "ask": false,
+  "strict": true,
+  "agreed": true
+ }
+]

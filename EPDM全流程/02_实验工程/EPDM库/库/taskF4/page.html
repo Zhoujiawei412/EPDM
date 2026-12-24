@@ -1,0 +1,54 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>EPDM 选型实验室 · F4</title><style>
+*{box-sizing:border-box}body{background:#edf2f3;color:#15364a;font:15px/1.65 "Microsoft YaHei",sans-serif;max-width:1200px;margin:auto;padding:20px 26px;font-variant-numeric:tabular-nums}header,.line,nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}nav{justify-content:flex-start;margin:13px 0}h1,h2,p,h3{margin:0}h1{font-size:26px}h2{font-size:19px}h3{font-size:16px}p,small{font-size:14px;color:#506778}b,a{color:#00695f}section{background:white;border-radius:12px;padding:17px 22px;margin:14px 0}button,select,input{font:inherit;color:#173c50;border:1px solid #cddee3;background:white;border-radius:6px;padding:5px 12px;max-width:100%}button,select{cursor:pointer}button.on,button:enabled:hover{background:#006d66;color:white}button:disabled{color:#8196a1;cursor:default}input{width:95px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}table{width:100%;text-align:right;border-collapse:collapse;margin:9px 0}td,th{padding:5px;border-bottom:1px solid #e1ebee}th{font-size:13px;font-weight:400;color:#496777}td:first-child,th:first-child{text-align:left}aside{padding:12px 16px;background:#eaf7f4;color:#175d59;border-radius:7px;overflow-wrap:anywhere}i{display:inline-block;border-radius:50%;width:10px;height:10px;margin-right:7px}svg{display:block;width:100%}#case{white-space:pre-line}#out{color:#09665a;margin-top:10px;overflow-wrap:anywhere}.metric{font-size:21px;font-weight:bold}footer a{margin-right:20px}main[hidden]{display:none}
+@media(max-width:850px){.pair{display:block}body{padding:8px;font-size:13px}h1{font-size:21px}h2{font-size:16px}button,select{padding:4px 6px}section{padding:10px}th,td{padding:4px 2px;font-size:12px}aside{margin:8px 0}input{width:70px}}
+</style>
+<header><div><b>EPDM　 /　F4　　 2026.12.15</b><h1>电缆附件绝缘基料智能选型系统验证</h1></div><small>离线实验版　·　材料筛选辅助　·　不作工程合格判定</small></header>
+<nav><button onclick="tab(0)">实验总览</button><button onclick="tab(1)">直流附件对比</button><button onclick="tab(2)">需求确认演示</button></nav>
+<main><section><div class=line><h2>01　中文需求解析与候选筛选</h2><select id=g><option>新题</option><option>词表命中</option><option>未命中</option><option>附件</option><option>F2</option><option>F3</option></select></div>
+<div class=pair><table><thead><tr><th>路径</th><th>语义正确</th><th>成功执行</th><th>联合通过</th><th>误放</th></tr></thead><tbody id=lang></tbody></table>
+<div><aside id=head></aside><p>联合通过要求语义等价、成功执行且候选集合一致。误放指应追问却给出候选。新题为内部合成，GPT 按组隔离。</p></div></div></section>
+<section><div class=line><h2>02　复核文献后再选下一份，收益有多大？</h2><div><select id=s><option>主实验</option><option>复访</option></select> <select id=d></select> <select id=k><option value=recall>可行召回</option><option value=cert>首位确认</option><option value=macro>来源等权</option></select> <select id=b></select></div></div>
+<div class=pair><div id=plot></div><div><table><thead><tr><th>策略</th><th>召回</th><th>首位</th><th>等权</th><th>平均用页</th></tr></thead><tbody id=data></tbody></table><aside id=diff></aside></div></div><p id=hint></p></section>
+<section><div class=line><h2>03　直流附件的两类材料证据</h2><button onclick="tab(1)">查看工况与配方 →</button></div><div class=pair><div><b>终端　/　等温有限元</b><div class=metric>11.61 → 5.76 kV/mm</div><p>同一简化几何下，基体与 HAV2 方案的局部峰值。</p></div><div><b>中间接头　/　同温电热筛选</b><div class=metric>30 ℃　5 项　　50 ℃　1 项　　70 ℃　0 项</div><p>演示门槛为特征击穿场强 ≥ 100 kV/mm，导热率 ≥ 0.170 W/(m·K)。</p></div></div></section></main>
+<main hidden><section><h2>终端　｜　电导率变化怎样影响局部场强？</h2><p>沿用项目的等温轴对称模型，200 kV，网格参数 n = 20。各配方电导率单独按比例变化，XLPE 固定。场强为指定区域内的峰值。</p>
+<div class=pair><table><thead><tr><th>方案</th><th>−10%</th><th>原值</th><th>+10%</th></tr></thead><tbody id=term></tbody></table><div><aside>单位为 kV/mm。TMPTMA 的 +10% 与 HAV2 的 −10% 对应相同电导率，场强相同。由此可见两者名次可能并列。</aside><p>以 50 ℃、10 kV/mm 图读值为常数。±10% 为敏感性设定。<a href="https://www.mdpi.com/2073-4360/11/12/2083">原文</a>出现 HVA2 与 HAV2 两种拼写，沿用项目键。</p></div></div></section>
+<section><h2>中间接头　｜　同一配方、同一温度，逐项筛选</h2><div class=line><label>温度 <select id=temp><option>30</option><option selected>50</option><option>70</option></select> ℃</label><label>场强下限 <input type=number min=0 value=100 id=field step=any> kV/mm</label><label>导热率下限 <input type=number min=0 value=0.17 id=lam step=any> W/(m·K)</label><button id=reset>恢复示例</button></div>
+<table><thead><tr><th>方案</th><th>特征场强 kV/mm</th><th>导热率 W/(m·K)</th><th>筛选结果</th></tr></thead><tbody id=joint></tbody></table><aside id=pass></aside><p><a href="https://doi.org/10.1049/hve2.12502">Zhang 等图 8–10</a>的 7 个配方方案共用基材。<a href="https://html.rhhz.net/dlgcjs/HTML/220330418.html">另一篇终端文献表 2</a> 的 0.25 W/(m·K) 为模型输入，未作为接头配方实测值使用。</p></section></main>
+<main hidden><section><div class=line><h2>确认条件后调用 D2 引擎</h2><select id=q></select></div><p>仅回放 40 道冻结题的本地与 GPT 草稿。两路一致且可执行时才能确认，切题立即清空结果。</p><aside id=case></aside><div class=pair><div><h3>加强本地</h3><div id=local></div></div><div><h3>直接 GPT</h3><div id=model></div></div></div><hr><div class=line><b id=state></b><button id=confirm>确认条件并计算候选</button></div><div id=out></div></section><section><h2>建议回看</h2><p>J31 展示闭区间与上下限的等价判断。J16 展示 GPa 单位拦截。J37 展示跨场景分歧。直流附件题需转入专项评估，不能直接套用电缆试片规则。</p></section></main>
+<footer><a href="README.md">F4 审阅报告</a><a href="动态策略.csv">策略数据</a><a href="后续工作.md">后续工作</a></footer>
+<script>
+ENGINE
+const compile=COMPILE
+const [L,D,A,Q,S]=BUNDLE
+const el=id=>document.getElementById(id),val=id=>el(id).value,tr=a=>'<tr>'+a.map(x=>'<td>'+x+'</td>').join('')+'</tr>',pct=x=>x.toFixed(2)+'%',colors=['#6a8092','#ce5a25','#00796d','#395bb1','#974a8e']
+function tab(i){document.querySelectorAll('main').forEach((v,j)=>v.hidden=i!=j);document.querySelectorAll('nav button').forEach((v,j)=>v.className=i==j?'on':'');question()}
+function language(){let a=L[val('g')];el('lang').innerHTML=a.map(x=>tr([x.method,...[x.semantic,x.ok,x.passed].map(n=>x.n?n+'/'+x.n:'—'),x.leak+'/'+x.ask])).join('');el('head').innerText=a[0].n?'可执行 '+a[0].n+' 题，需追问 '+a[0].ask+' 题。直接 GPT + F3 比加强本地多通过 '+(a[3].passed-a[2].passed)+' 题。两条 GPT 路径的联合通过数相同。':'4 道直流附件题均超出通用解析器范围。加强本地有 1 次执行后返回空集，两组 GPT 均明确追问。'}
+el('b').innerHTML=Array.from({length:11},(_,i)=>'<option value="'+i+'">'+i+' 页</option>').join('');el('b').value=5
+el('d').innerHTML=['','M','P','C','Z','E','S1+S2'].map(x=>'<option value="'+x+'">'+(x?'去掉 '+x:'全部来源')+'</option>').join('')
+function draw(){let s=val('s'),b=+val('b'),k=val('k');el('d').disabled=s=='复访';if(s=='复访')el('d').value=''
+let R=D.filter(t=>t.drop==val('d')&&t.scene==s),r=R.filter(t=>t.budget==b),X=x=>45+47*x,Y=y=>211-1.85*y
+el('data').innerHTML=r.map((x,i)=>tr(['<i style="background:'+colors[i]+'"></i>'+x.method,pct(x.recall),pct(x.cert),pct(x.macro),x.used.toFixed(2)])).join('')
+el('diff').innerText='动态竞争相对静态竞争改变了 '+r[2].changed+' / 200 次文献组合。首位确认差 '+r[2].certdelta.toFixed(3)+' 个百分点。'
+let svg='<svg viewBox="0 0 550 250" font-size="13" fill="#42576a">'
+for(let a of [0,25,50,75,100])svg+='<text x="2" y="'+(Y(a)+5)+'">'+a+'%</text><path stroke="#dee7ee" d="M45 '+Y(a)+'H515"/>'
+svg+='<path stroke="#29415a" stroke-dasharray="3 4" d="M'+X(b)+' 23V212"/>'
+r.forEach((m,i)=>{let a=R.filter(x=>x.method==m.method);svg+='<polyline stroke="'+colors[i]+'" fill="none" stroke-width="2.6" '+(i==4?'stroke-dasharray="5 6"':'')+' points="'+a.map(x=>X(x.budget)+','+Y(x[k])).join(' ')+'"/>'
+for(let x of a){if(!i)svg+='<text text-anchor="middle" x="'+X(x.budget)+'" y="234">'+x.budget+'</text>'
+svg+='<circle cx="'+X(x.budget)+'" cy="'+Y(x[k])+'" r="'+(b==x.budget?4:2)+'" fill="'+colors[i]+'"><title>'+m.method+' '+x.budget+'页 '+pct(x[k])+'</title></circle>'}})
+el('plot').innerHTML=svg+'<text x="530" y="234">页</text></svg>'
+el('hint').innerText='遮蔽率 50%，可行组合 '+r[0].valid+' 个，唯一首位 '+r[0].tops+' 问。'+(s=='复访'?'排序参考上次访问，实际恢复用本次返回结果。':'预设 Z 成功率 50%，其余 90%。')+' 曲线重合时请查看表格。'}
+function joint(){let t=+val('temp'),a=+val('field'),b=+val('lam'),n=0
+if(!val('field')||!val('lam')||a<0||b<0){el('joint').innerHTML='';el('pass').innerText='请输入两个非负数';return}
+el('joint').innerHTML=A.joint.filter(x=>x.temp==t).map(x=>{let ok=x.field>=a&&x.conductivity>=b;n+=ok;return tr([x.name,x.field,x.conductivity.toFixed(3),ok?'<b>同时满足</b>':'未满足'])}).join('')
+el('pass').innerText=t+' ℃　同时满足 '+n+' / 7 个方案。未评价其他硬条件。'}
+el('term').innerHTML=A.terminal.map(x=>tr([x.name,...x.peaks.map(y=>y.toFixed(3))])).join('')
+el('reset').onclick=()=>{el('temp').value=50;el('field').value=100;el('lam').value=.17;joint()}
+el('q').innerHTML=Q.map(x=>'<option>'+x.id+'</option>').join('');el('q').value='J31'
+function current(){return Q.find(x=>x.id==val('q'))}
+function question(){let x=current();el('case').innerText=x.original
+for(let [i,key] of ['local','model'].entries()){let c=x[key];el(key).innerText=(c?[c.scene||'场景未定',...c.rules.map(r=>({strength:'拉伸强度',rho:'体积电阻率',tan:'损耗角正切',elongation:'断裂伸长率'}[r.metric]||r.metric)+' '+r.op+' '+r.value+(r.upper?' 至 '+r.upper:'')+' '+(r.unit=='1'?'':r.unit))].join(' · '):'需追问')+' '+x.issues[i].join(' / ')}
+el('state').innerText=/终端|直流接头|中间接头/.test(x.original)?'转入附件专项评估':x.state;el('confirm').disabled=x.state!='待确认';el('out').innerText=''}
+el('confirm').onclick=()=>{let x=current();if(x.state!='待确认')return;let c=compile(S,x.model),a=C2.evaluate({...S,cases:[c]},0,{}).rows;let matches=[...new Set(a.filter(t=>t.group=='逐项有据').map(t=>t.grade))].sort();el('state').innerText='已确认并计算';el('confirm').disabled=true;el('out').innerText='逐项有据 '+matches.length+' 项　'+matches.join('、')}
+el('q').onchange=question;el('g').onchange=language;for(let id of ['s','d','k','b'])el(id).onchange=draw;for(let id of ['temp','field','lam'])el(id).oninput=joint;language();draw();joint();tab(0)
+</script></html>
+

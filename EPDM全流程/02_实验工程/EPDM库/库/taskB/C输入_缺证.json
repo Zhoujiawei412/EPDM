@@ -1,0 +1,79 @@
+{
+  "unknown": false,
+  "handoff": {
+    "schema": "EPDM.B-C/1",
+    "sha256": {
+      "materials.sqlite": "7e3b39def75d59ad1ff3af8acb7e7361fe8ff85ee725d9d2efc9a7c50ae33b94",
+      "bridge.py": "419bec00d40f112171cccb98bb23edbb0134700ebae700d7f503252dcb8d8521",
+      "query.py": "fd2ab4c85864ae95917b4c81a8238381f6990f63c5b9d73db835ad3a38372225",
+      "engine.py": "7a904b8032917f089e4f38680683a13ece88f05d920d7c521992b9745f906652",
+      "service.py": "8734c412d96bf16e8054dac5fb18bb34eab166d454670ddb77a4a76489303d8c"
+    },
+    "matrix": {
+      "DOW|NORDELIP4725P": [
+        {
+          "rule": 0,
+          "state": "证据不足",
+          "hit": [],
+          "miss": []
+        }
+      ],
+      "DuPont|4725P": [
+        {
+          "rule": 0,
+          "state": "证据不足",
+          "hit": [],
+          "miss": []
+        }
+      ]
+    },
+    "records": {},
+    "reviews": [],
+    "unresolved": [],
+    "joint": []
+  },
+  "card": {
+    "text": "中间接头 4725P 50℃ 导热率",
+    "scene": "直流中间接头",
+    "grade": "4725P",
+    "rules": [
+      {
+        "ageC": "",
+        "hours": "",
+        "pressure": "",
+        "metric": "lambda",
+        "op": "查值",
+        "value": "",
+        "upper": "",
+        "unit": "W/(m·K)",
+        "temp": "50",
+        "ml": "",
+        "layer": "",
+        "condition": "",
+        "kind": "必须",
+        "quote": "中间接头 4725P 50°C 导热率"
+      }
+    ],
+    "questions": [],
+    "mode": "混合"
+  },
+  "matches": [],
+  "groups": [
+    []
+  ],
+  "conflicts": [],
+  "notes": [
+    "导热率未找到对应证据，不能判为满足",
+    "没有共同样品满足所列数值条件。可逐项核对，未自动放宽"
+  ],
+  "docs": [
+    {
+      "id": 0,
+      "source": "Z25",
+      "position": "图10a，§3.4",
+      "summary": "均质 ZnOk 填充量变化对应 30℃ 导热率差异，研究面向直流中间接头。",
+      "score": 0.70146,
+      "url": "https://doi.org/10.1049/hve2.12502"
+    }
+  ]
+}

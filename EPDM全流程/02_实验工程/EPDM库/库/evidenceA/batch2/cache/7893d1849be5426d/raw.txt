@@ -1,0 +1,1471 @@
+           polymers
+Article
+Durability and Electrical Conductivity of Carbon
+Fiber Cloth/Ethylene Propylene Diene Monomer
+Rubber Composite for Active Deicing and
+Snow Melting
+Shuanye Han , Haibin Wei *, Leilei Han               and Qinglin Li
+ College of Transportation, Jilin University, Changchun 130025, China; hansy18@mails.jlu.edu.cn (S.H.);
+ hanll18@mails.jlu.edu.cn (L.H.); liql1150142@163.com (Q.L.)
+ * Correspondence: weihb@jlu.edu.cn
+                                                                                                      
+ Received: 8 November 2019; Accepted: 6 December 2019; Published: 10 December 2019                    
+
+
+ Abstract: To reduce the impact of road ice and snow disaster, it is necessary to adopt low energy
+ consumption and efficient active deicing and snow melting methods. In this article, three functional
+ components are combined into a conductive ethylene propylene diene monomer (EPDM) rubber
+ composite material with good interface bonding. Among them, the mechanical and electrical
+ properties of the composite material are enhanced by using carbon fiber cloth as a heating layer.
+ EPDM rubber plays a mainly protective role. Further, aluminum silicate fiber cloth is used as a thermal
+ insulation layer. The mechanical properties of EPDM rubber composites reinforced by carbon fiber
+ cloth and the thermal behaviors of the composite material in high and low temperature environments
+ were studied. The heat generation and heat transfer effect of the composite were analyzed by
+ electrothermal tests. The results show that the conductive EPDM rubber composite material has
+ good temperature durability, outstanding mechanical stability, and excellent heat production capacity.
+ The feasibility of the material for road active deicing and snow melting is verified. It is a kind of
+ electric heating deicing material with broad application prospects.
+
+ Keywords: thermal behavior; multifunctional composites; mechanical properties; electrothermal
+ properties; active deicing and snow melting; temperature durability
+
+
+
+
+1. Introduction
+      In most parts of the world, road ice and snow problems occur in winter, and various methods are
+adopted for snow melting and deicing, but the results are unsatisfactory. Every year, a large number of
+traffic accidents are caused by snow and ice disasters. At present, artificial and mechanical salt spraying
+are the main measures to protect against road icing. Various salt chemicals such as NaCl, MgCl2 [1]
+and potassium acetate [2] are used on the road. The method of salt spraying can melt snow and ice
+at the beginning of use. However, most of the salts used contain chloride ions, which have serious
+corrosive effects on steel [3] and concrete [4,5] in road infrastructure. Simultaneously, salt chemicals
+have a serious impact on the ecological environment around the road and groundwater [6–8]. In view
+of the problems of chemical deicing, to achieve the purpose of rapid and effective road deicing and
+snow melting that will not affect the ecological environment around the road, scholars have developed
+active snow and ice removal technologies.
+      Existing active deicing and snow melting technologies mainly include the conductive asphalt
+mixture method, heat pipe method, geothermal energy deicing method, and the electric heating
+method. The conductive asphalt mixture method mainly adds conductive fillers such as steel fiber [9],
+steel slag [10], graphite and carbon fiber [11,12] to the asphalt mixture. In this way, the purpose
+
+
+Polymers 2019, 11, 2051; doi:10.3390/polym11122051                              www.mdpi.com/journal/polymers
+Polymers 2019, 11, 2051                                                                           2 of 17
+
+
+
+of reducing the electric resistance of the asphalt mixture is achieved. Then, the conductive asphalt
+concrete is heated by electric current or infrared heating [13,14], thereby realizing active deicing of
+the road. However, the mechanical properties of asphalt mixtures decrease due to the addition of
+conductive fillers. In addition, the electrical resistance value of the asphalt mixture with conductive
+filler is greater than that of conductive filler, resulting in low thermal efficiency. A faster heating
+rate can only be achieved when the input power is relatively large. This method takes a long time
+to achieve road snow melting and deicing, resulting in serious energy waste and a high cost of use.
+Heat pipe technology realizes the active snow melting and deicing of the road by embedding pipes in
+the road structure and introducing a heat flow into the pipes. Chen et al. [15] conducted a snowmelt
+test after laying heat pipes on the airport runway. The results proved that the heat pipe technology can
+achieve snow melting and deicing, which provided certain support for the actual construction design.
+Liu et al. [16] studied the effects of various factors such as wind speed, heating power, and buried
+spacing on the melting of electric heating tubes. However, pipeline laying had a certain impact on the
+structural layer of the road. There were high requirements for heat flow control and road construction
+during use. Geothermal energy is a clean energy source. Han et al. [17,18] controlled the geothermal
+heat pump system and the thermoelectric system to study the use of geothermal heat to achieve snow
+melting and the deicing of roads. Due to the limitation of geothermal energy and the low efficiency
+of thermoelectric conversion, it was impossible to melt snow in real time. Because the above active
+deicing methods have some defects, they have not been widely used. Conductive composite materials
+have developed rapidly in recent years, so the application of conductive composite materials on roads
+is considered. Active road deicing and snow removal can be realized by power on.
+      In order to achieve efficient and fast road deicing and snow melting, the effective reduction
+of resistance value has been proven to be one of the key ways to improve electrical heating
+performance [19,20]. Carbon series materials have good electrical conductivity. Therefore, Chu et al.
+applied materials with excellent conductivity such as carbon nanotubes [21] and graphene-paper [22,23]
+to deicing applications. The effect of actual deicing is obvious, but materials such as carbon nanotubes
+and graphene are expensive. Currently, coverage of the large areas occupied by roads is not easy
+to achieve. In comparison, carbon fiber cloth is a material that has developed rapidly in recent
+years. The cost of carbon fiber cloth has been greatly reduced due to the improvement of carbon
+fiber preparation technology. Since carbon fiber cloth has the characteristics of low resistance and
+good durability, it has been studied in the preparation of electrodes [24] and in 3D printing heating
+materials [25]. Furthermore, the mechanical strength of carbon fiber cloth is high. It has been widely
+used in the mechanical properties of reinforced composite materials [26] and the reinforcement of
+bridges [27]. In view of the excellent mechanical and electrothermal properties of carbon fiber cloth,
+Lim et al. [28–31] added carbon fiber cloth directly to the concrete, and then heated concrete by
+electricity. The heat production rate of the carbon fiber cloth and the effect of ambient temperature on
+heat production efficiency were investigated. The results showed that the carbon fiber cloth can quickly
+heat up when the input power is small, and achieve the purpose of rapid deicing and snow melting.
+Previous studies proved that carbon fiber cloth has broad application prospects in road deicing and
+snow removal. However, the protection of carbon fiber cloth and the durability of carbon fiber cloth
+composite material were not considered.
+      In this paper, a conductive ethylene propylene diene monomer (EPDM) rubber composite material
+with a three-layer structure was prepared using carbon fiber cloth as heat producing layer and
+sandwiched between a heat conducting layer of EPDM rubber and heat insulating layer of aluminum
+silicate fiber cloth. The effects of carbon fiber cloth on the mechanical and electrical properties of
+EPDM rubber were investigated. Combined with the environment in which the composite material
+was used on the road, the thermal behaviors of the composite material under a high temperature 60 ◦ C
+environment and the durability of the material after cycling at −20 ◦ C and normal temperature were
+analyzed. The heat generation uniformity and heat production effect of the composite material were
+studied. The results showed that the conductive composite material based on carbon fiber cloth has
+Polymers 2019, 11, 2051                                                                                3 of 17
+
+
+
+the characteristics of high efficiency, reliability, durability, high mechanical strength and low cost in
+deicing and snow melting. It is a potential electric heating deicing material in many fields.
+
+2. Materials and Methods
+
+2.1. Materials
+     Carbon fiber cloth used in this study was purchased from Shanghai Yuezi Industrial Co., LTD
+(Shanghai, China). The carbon fiber cloth is woven from 12 K carbon fiber precursors, with a carbon
+content of more than 98%, a thickness of 0.167 mm and a density of 300 g/cm3 . Because of the good
+electrical conductivity of carbon fiber cloth, it was used as an electrical heating layer. Ethylene propylene
+diene monomer (EPDM) rubber (Sanhe Great Wall Rubber Co., LTD., Sanhe, China) with a density
+of 0.90 g/cm3 was used as a protective and bonding material for carbon fiber cloth. To transfer heat
+rapidly, graphite (Tianjin Dengke Chemical Co., LTD., Tianjin, China) with high thermal conductivity
+was added to EPDM rubber. The carbon content of graphite is more than 99.93% and the particle
+diameter is 6.5 µm. The addition of carbon black with a particle size of 40 nm and auxiliary materials
+(Kaiyin Chemical Co., LTD., Kaiyin, China) such as vulcanizing agent dicumyl peroxide to EPDM
+rubber improve the mechanical properties and durability of the composite material. The obtained
+thermally conductive EPDM rubber composite material was used as a heat transfer layer. The heat
+insulation layer was composed of aluminum silicate fiber cloth (Dacheng North Sealing Products
+Factory, Dacheng, China) with a low thermal conductivity of 0.035 W/(m·K) and EPDM rubber. Finally,
+the three-layer structure was vulcanized at high temperature and high pressure to obtain a conductive
+EPDM rubber composite material.
+
+2.2. Preparations of Conductive EPDM Rubber Composite Material
+      The conductive EPDM rubber composite material is composed of a heat transfer layer, a heat
+generating layer and a heat insulating layer from top to bottom. First, a thermally conductive
+rubber compound was prepared. EPDM rubber, graphite, carbon black and vulcanizing agent were
+mixed at a weight ratio of 10:4:4:0.2, and placed in an open mill (Qingdao Shunfu Rubber Machinery
+Manufacturing Co., LTD., Qingdao, China) at room temperature. Mixed for 30 min to distribute the
+fillers evenly in the rubber. To simplify the process, the obtained rubber compound was used as a binder
+for the carbon fiber cloth and the heat insulating layer aluminum silicate fiber cloth. Second, the mixture
+was left at room temperature for 30 min while the press vulcanizer was preheated and two kinds of
+fiber cloth and steel molds were prepared. Then, an aluminum silicate fiber cloth, a rubber compound,
+a carbon fiber cloth, and a rubber compound were placed in this order from bottom to top in the steel
+mold. The steel mold was placed in the press vulcanizing machine which provided a high temperature
+and high pressure environment of 170 ◦ C and 10 MPa. Finally, the conductive EPDM rubber composite
+material was obtained by vulcanization for about 10 min. The density of conductive EPDM composites
+is 1.25 g/cm3 . The electrothermal sample size was 1000 × 500 × 6.5 mm3 . Mechanical test specimens
+were prepared according to the corresponding test requirements. The sample preparation process is
+shown in Figure 1.
+Polymers 2019, 11, x FOR PEER REVIEW                                                                                 4 of 17
+Polymers 2019, 11, 2051                                                                                              4 of 17
+
+
+
+
+                                        Figure 1. Sample preparation process.
+
+2.3. Measurements                       Figure 1. Sample preparation process.
+
+      In order to determine the feasibility of conductive EPDM rubber composite material for road
+2.3. Measurements
+deicing and long-term use in roads, mechanical properties, and electrothermal properties of the
+      In order
+composite      to determine
+            material         the feasibility of conductive EPDM rubber composite material for road
+                     were measured.
+deicing and long-term use in roads, mechanical properties, and electrothermal properties of the
+composite
+2.3.1.      material
+       Mechanical    were measured.
+                   Properties Tests
+     The influence of carbon fiber cloth on mechanical properties (tensile strength, tear strength and
+2.3.1. Mechanical Properties Tests
+compressive strength) of EPDM rubber composite material was determined by an electronic universal
+      The
+testing     influence
+          machine      of carbon
+                     (Metis        fiber cloth
+                             Test Machine        on mechanical
+                                              Factory,              properties
+                                                         Tianjin, China).    The(tensile  strength,
+                                                                                  effects of carbon tear
+                                                                                                      fiberstrength
+                                                                                                             cloth onand
+                                                                                                                       the
+compressive
+mechanical        strength)
+               properties     of EPDM
+                          of EPDM     rubberrubber    composite
+                                               composite    materialmaterial    was determined
+                                                                      were determined                 by an
+                                                                                          by mechanical         electronic
+                                                                                                            experiments.
+universal
+The          testingproperties
+     mechanical                   of the Test
+                      machine (Metis            Machine
+                                           composite        Factory,
+                                                         were         Tianjin,
+                                                                measured         China). to
+                                                                             according    Thetheeffects
+                                                                                                  methodsof carbon
+                                                                                                              [32–34]fiber
+                                                                                                                        for
+cloth on the
+measuring     themechanical
+                   mechanical properties of         EPDM
+                                                ofhot                  composite
+                                                              rubberrubber
+                                                       vulcanized                    material
+                                                                              composite         were The
+                                                                                           material.    determined       by
+                                                                                                             tensile tests
+mechanical      experiments.    The  mechanical      properties   of the   composite    were  measured
+were performed using dumbbell-shaped tensile test specimens, and the test area of the sample was           according     to
+the  methods     [32–34]
+                    3     for  measuring     the   mechanical    properties    of hot  vulcanized
+20 × 5 × 6.5 mm . The non-experimental zone of the sample was clamped in the chuck of the electronic rubber    composite
+material. The
+universal        tensile
+             testing              andperformed
+                         tests were
+                      machine,         the moving   using
+                                                       speed   was adjusted totensile
+                                                            dumbbell-shaped               test specimens,
+                                                                                   50 mm/min.     The sample  andand
+                                                                                                                   the test
+                                                                                                                       the
+area  of  the  sample  was    20 × 5 ×  6.5 mm³   . The   non-experimental      zone  of the  sample    was
+post-test sample are shown in Figure 2. The tear tests were carried out using trouser samples, the moving     clamped    in
+the chuck
+speed         of chuck
+         of the          was 100 universal
+                  the electronic                 and themachine,
+                                    mm/min, testing                  andtear
+                                                            size of the     thetest
+                                                                                 moving
+                                                                                    sample    was was
+                                                                                           speed         adjusted
+                                                                                                    100 ×15          to 50
+                                                                                                               × 6.5 mm   3.
+
+mm/min.
+The  samples      sample
+             Theused        the the
+                       for and       post-test sample
+                                 compression               are shown
+                                                  tests were               Figure 2.ofThe
+                                                               circularinsamples        Φ 29
+                                                                                           tear tests
+                                                                                              × 6.5    wereThe
+                                                                                                     mm.      carried  out
+                                                                                                                  samples
+using   trouser   samples,   the  moving    speed   of  the chuck  was    100 mm/min,     and
+were compressed at a speed of 10 mm/min. This test was cycled four times, and the result of thethe  size  of the  tear test
+samplecompression
+fourth    was 100 ×15 test      mm³
+                         × 6.5was    . The samples
+                                    recorded.           used for the
+                                                 The thickness        compression
+                                                                   of all              tests were
+                                                                          the tested samples     wascircular
+                                                                                                       6.5 mm, samples   of
+                                                                                                                   and the
+Φ  29  ×  6.5 mm.    The samples    were    compressed      at a speed   of  10 mm/min.     This
+force-displacement curves during the mechanical tests were obtained by the electronic universal   test was   cycled   four
+times, and
+testing        the result of the fourth compression test was recorded. The thickness of all the tested
+         machine.
+samples was 6.5 mm, and the force-displacement curves during the mechanical tests were obtained
+by the electronic universal testing machine.
+Polymers 2019, 11, 2051                                                                                              5 of 17
+Polymers 2019, 11, x FOR PEER REVIEW                                                                                 5 of 17
+
+
+
+
+                              Figure 2. Tensile test specimens and post-test specimens.
+                              Figure 2. Tensile test specimens and post-test specimens.
+2.3.2. High Temperature Durability Tests
+2.3.2. High Temperature Durability Tests
+      Since the conductive EPDM rubber composite material was used in roads, durability studies were
+      Since the
+conducted        conductive
+             based            EPDM
+                    on the most         rubber composite
+                                  unfavorable   conditions ofmaterial  was used inAccording
+                                                                                       roads, durability
+                                                               road temperature.                            studies
+                                                                                                  to data from   the
+were   conducted
+national           based on
+          meteorological                  unfavorable
+                              the most center
+                           information                  conditions
+                                                of China,            of road
+                                                           the highest         temperature.inAccording
+                                                                        road temperature       summer is to    data
+                                                                                                            around
+60 ◦ C,the
+from    andnational   meteorological
+             the average  temperature in information            of China,
+                                                        center −20
+                                            winter is around                 the highest
+                                                                   ◦ C in Northeast        road
+                                                                                       China.     temperature
+                                                                                               Temperature    hasina
+summer    is around  60 °C,  and  the  average temperature    in winter  is around    −20 °C in Northeast
+great impact on the durability and service life of the material. Therefore, the samples were placed a        China.
+Temperature            great impact
+                has a Scientific
+blast oven (Sanshui                     on the Co.,
+                                  Instrument   durability   and service
+                                                    LTD., Tianjin,  China).lifeThe the material.
+                                                                                of high  temperatureTherefore,   the
+                                                                                                        aging tests
+samples   were   placed  in a blast  oven  (Sanshui ◦ Scientific Instrument     Co., LTD.,  Tianjin,
+were carried out at a high temperature of 60 C for 24, 48, 72, 96, and 120 h. The changes of tensile  China).   The
+high  temperature
+strength,            agingand
+           tear strength,         were carriedstrength
+                            testscompressive     out at aof  thetemperature
+                                                           high                  of 60 °C times
+                                                                                           for 24,were
+                                                                  material at different             48, 72, 96, and
+                                                                                                         measured.
+120  h. The   changes  of  tensile  strength, tear  strength,  and  compressive      strength
+Three parallel tests were performed for each test and test errors were indicated by error bars.of  the  material  at
+different times were measured. Three parallel tests were performed for each test and test errors were
+2.3.3. Lowby
+indicated      error bars. Cycle Tests
+             Temperature
+      The samples were placed in a refrigerator at −20 ◦ C for low temperature cycle tests. After
+2.3.3. Low Temperature Cycle Tests
+24 h of freezing, the samples were taken out and thawed at room temperature of 26 ◦ C for 24 h,
+      The was
+and this  samples   were20
+              repeated      times.inPart
+                          placed      refrigerator   at −20
+                                         of the samples      °C for
+                                                           were     lowout
+                                                                 taken   temperature          tests.every
+                                                                                        cycletests
+                                                                            for mechanical           After524 h of
+                                                                                                            cycles.
+freezing,
+The       thetear
+     tensile, samples   were taken out
+                  and compressive         and thawed
+                                     properties            room temperature
+                                                  of theatconductive             of 26 °C
+                                                                       EPDM rubber        for 24 h,material
+                                                                                                     and thisafter
+                                                                                       composite              was
+repeated  20 times.cyclic
+low temperature     Part of          werewere
+                             the samples
+                          treatment              taken by
+                                            evaluated    outthe
+                                                              forelectronic
+                                                                  mechanical   tests every
+                                                                            universal      5 cycles.
+                                                                                       testing        The tensile,
+                                                                                                machine.
+tear and compressive properties of the conductive EPDM rubber composite material after low
+2.3.4. Heat Production
+temperature                      were Tests
+                          Uniformity
+              cyclic treatment         evaluated by the electronic universal testing machine.
+      As shown in Figure 3b, copper electrodes (Figure 3a) with the size of 500 × 10 × 1.5 mm3 and the
+2.3.4.
+carbon Heat
+        fiberProduction    Uniformity
+               cloth are fixed            Tests The addition of the copper electrodes can effectively reduce
+                                 using clips.
+the contact
+     As shownresistance   and3b,
+                  in Figure    achieve
+                                  copper a electrodes   (Figure 3a)ofwith
+                                            uniform distribution          voltage.   In order
+                                                                               the size            10 ×the
+                                                                                         of 500to× test  1.5 uniform
+                                                                                                             mm³ andheat the
+carbon fiberofcloth
+production      carbon    fixedcloth
+                      arefiber   using    circuit.
+                                       inclips. The    shown inofFigure
+                                                   Asaddition                         temperature
+                                                                             3c, thelectrodes
+                                                                     the copper                  can sensors    (Changsha
+                                                                                                      effectively   reduce
+Sanzhi
+the     Electronic
+    contact           Technology
+             resistance   and achieve       LTD., Changsha,
+                                     Co.,a uniform    distributionChina)     1, 2 and
+                                                                      of voltage.       3 weretoplaced
+                                                                                    In order       test theinuniform
+                                                                                                              the middle,
+                                                                                                                       heat
+the middle   of the  edge   and  the  corner   portion  of the  sample,     respectively.    The
+production carbon fiber cloth in circuit. As shown in Figure 3c, the temperature sensors (Changshatemperature     changes
+of the three
+Sanzhi        temperature
+        Electronic                  Co.,were
+                              sensors
+                     Technology           LTD.,measured.
+                                                  Changsha,  The    connection
+                                                                China)    1, 2 andof3the  circuit
+                                                                                       were  placedis shown    in Figure
+                                                                                                       in the middle,      4.
+                                                                                                                         the
+The  power   supply    was  converted    from   AC   220  V  to low   voltage    by  means    of
+middle of the edge and the corner portion of the sample, respectively. The temperature changes ofa transformer,    and   the
+sample                                        × 500 × 6.5        3 . Electrothermal tests were carried out at room
+the threesize
+           temperature      tests was
+              used in thesensors    were1000
+                                           measured.    Themm connection      of the circuit is shown in Figure 4. The
+temperature
+power   supply without  thermal insulation
+                  was converted                  220 V toand
+                                     from ACmeasures         lowthe   effects by
+                                                                               of wind.
+                                                                    voltage        meansByofinputting     differentand
+                                                                                               a transformer,        power,
+                                                                                                                         the
+the change   of temperature     with   the  time  of electrification   is recorded.     Thereby,   the
+sample size used in the tests was 1000 × 500 × 6.5 mm³. Electrothermal tests were carried out at room   uniformity    of the
+conductive EPDM
+temperature    withoutrubber   composite
+                          thermal            material
+                                    insulation          was determined.
+                                                   measures    and the effects of wind. By inputting different
+power, the change of temperature with the time of electrification is recorded. Thereby, the uniformity
+of the conductive EPDM rubber composite material was determined.
+         2019, 11,
+Polymers 2019,
+Polymers           x FOR PEER REVIEW
+               11, 2051                                                                                                of 17
+                                                                                                                    66 of 17
+Polymers 2019, 11, x FOR PEER REVIEW                                                                                6 of 17
+
+
+
+
+     Figure 3. (a) Copper electrodes; (b) installation position of copper electrode; (c) distribution position
+                   Copperelectrodes;
+     Figure 3. (a) Copper             (b)installation
+                          electrodes;(b)              position
+                                           installation        of of
+                                                        position  copper electrode;
+                                                                     copper             (c) and
+                                                                                    (c) 1,2
+                                                                            electrode;          3 are temperature
+                                                                                            distribution position
+     of temperature sensors.
+     sensors
+     of      and their
+        temperature    distribution positions.
+                     sensors.
+
+
+
+
+                              Figure 4.
+                              Figure            connection and
+                                        Circuit connection
+                                     4. Circuit                electrical components.
+                                                           and electrical components.
+                              Figure 4. Circuit connection and electrical components.
+2.3.5. Resistance Stability and Thermal Efficiency Tests
+2.3.5. Resistance Stability and Thermal Efficiency Tests
+2.3.5. Resistance Stability and Thermal Efficiency Tests
+      Through electrothermal tests, the change of current and voltage in the circuit is measured.
+      Through electrothermal tests, the change of current and voltage in the circuit is measured. The
+      Through electrothermal
+The resistance                      tests, thematerial
+                  value of the composite        change of    current
+                                                         after         andinput
+                                                                multiple    voltage    in the circuit
+                                                                                   of different  power is measured.    The
+                                                                                                          was calculated
+resistance value of the composite material after multiple input of different power was calculated to
+resistance   value  of the composite      material   after  multiple   input   of  different  power
+to analyze the resistance stability of the composite material. Temperature sensors were placed on      was  calculated   to
+analyze the resistance stability of the composite material. Temperature sensors were placed on the
+analyze
+the upper the  resistance
+             and           stability
+                  lower layers         of material
+                                  of the  the composite      material.
+                                                     to measure           Temperature
+                                                                   the change     rate of sensors   wereafter
+                                                                                           temperature     placed   on the
+                                                                                                                 inputting
+upper and lower layers of the material to measure the change rate of temperature after inputting
+upper   and
+different     lowerThus,
+           power.    layersthe    the material
+                              ofthermal           to measure
+                                           efficiency            the change
+                                                        of the composite     and   theoffunction
+                                                                                rate      temperature     after insulation
+                                                                                                  of thermal     inputting
+different power. Thus, the thermal efficiency of the composite and the function of thermal insulation
+different
+layer were  power.  Thus, the thermal efficiency of the composite and the function of thermal insulation
+              analyzed.
+layer were analyzed.
+layer were analyzed.
+3. Results and Discussion
+3. Results and Discussion
+3. Results and Discussion
+3.1. Effect of Carbon Fiber Cloth on Mechanical Properties of EPDM Rubber Composite
+3.1. Effect of Carbon Fiber Cloth on Mechanical Properties of EPDM Rubber Composite
+3.1. Effect
+      Figureof Carbon         Cloth
+                       Fibertwo
+               5 combines            on Mechanical
+                                   typical            Properties ofcurves
+                                            force-displacement        EPDMof   Rubber
+                                                                                 EPDM   Composite
+                                                                                           rubber composite materials
+      Figure
+      and without
+with Figure    5 combines    two
+                     carbontwo     typical
+                              fibertypical
+                                     cloth inforce-displacement
+                                               one coordinate system.curves   of EPDM      rubber  composite     materials
+               5 combines                   force-displacement                   EPDMinrubber
+                                                                     curvesAsofshown                5, the EPDM
+                                                                                            Figurecomposite         rubber
+                                                                                                                 materials
+with  and
+composite   without  carbon
+             materials  have  fiber  cloth
+                               typically    in one
+                                           three    coordinate
+                                                  stages  of      system.
+                                                              elasticity,   As
+                                                                          yield,shown
+                                                                                 and     in Figure
+                                                                                       strain       5,
+                                                                                              hardeningthe EPDM
+                                                                                                           in the   rubber
+                                                                                                                   process
+with and without carbon fiber cloth in one coordinate system. As shown in Figure 5, the EPDM rubber
+composite
+of           materials
+   stretching.          have
+                  Further,     typically
+                                 influence
+                            thetypically   three  stages of
+                                              of carbon      elasticity,
+                                                           fiber cloth on yield, and
+                                                                             the and
+                                                                                  threestrain hardening
+                                                                                         stages            in the
+                                                                                                 is different.     process
+                                                                                                                  After the
+composite    materials  have               three  stages of  elasticity,  yield,       strain hardening    in the  process
+of stretching. Further, the influence of carbon fiber cloth on the three stages is different. After the
+of stretching. Further, the influence of carbon fiber cloth on the three stages is different. After the
+addition of the carbon fiber cloth, the corresponding maximum value of the composite material in
+addition of the carbon fiber cloth, the corresponding maximum value of the composite material in
+the elastic phase increases. According to the formula:
+the elastic phase increases. According to the formula:
+       The Fm increases after the carbon fiber cloth is added, so the tensile strength is remarkably
+improved. However, carbon fiber cloth breaks when the tensile force reaches the maximum value, so
+the force falls quickly and it has less influence in subsequent stages. After that, the conductive EPDM
+rubber composite material shows a yielding phenomenon. The yield force of the composite material
+with carbon fiber cloth is slightly higher than the composite material without carbon fiber cloth. In
+Polymers 2019, 11, 2051                                                                                       7 of 17
+the strain hardening stage, the carbon fiber cloth in the composite material breaks. Therefore, the
+composite material with carbon fiber cloth overlaps with the tensile curve of the composite material
+addition carbon
+without              fiber cloth.
+           of the carbon           According
+                            fiber cloth,        to Figure 6, maximum
+                                         the corresponding                  trendofofthe
+                                                               the changevalue         the           test curves
+                                                                                           two tearmaterial
+                                                                                         composite           in theis
+similar,  but the
+elastic phase       maximum
+                 increases.      values oftothe
+                              According      thetear process force are different. The tearing force value of the
+                                                  formula:
+added carbon fiber cloth is larger than that of the composite material without the carbon fiber cloth.
+Because the tear sample size is the same, it can              Fm
+                                                       TSbe= concluded that the addition of carbon fiber cloth    (1)
+                                                             Wd
+can increase the tear strength of the composite material. According to Table 1, it can be concluded
+that theTSaddition
+where                  of carbon
+            is the tensile               cloth increases
+                                   fiber(MPa),
+                             strength                      the tensile force
+                                                Fm is the maximum      strength  of the(N),
+                                                                             recorded        W is thebywidth
+                                                                                         composite      78.3%ofand
+                                                                                                                 the
+test tear
+the   areastrength
+           (mm), and       is the but
+                      by d23.1%,       the addition
+                                  thickness           of carbon
+                                              of the test        fiber cloth increases the compressive strength
+                                                          area (mm).
+of the EPDM rubber composite by only 0.5%.
+
+
+
+
+            Figure 5.
+            Figure    Force-displacement curves
+                   5. Force-displacement        (left) and
+                                         curves (left) and Stress-strain curves of
+                                                           Stress-strain curves of tensile
+                                                                                   tensile tests
+                                                                                           tests (right).
+                                                                                                 (right).
+
+     The Fm increases after the carbon fiber cloth is added, so the tensile strength is remarkably
+improved. However, carbon fiber cloth breaks when the tensile force reaches the maximum value,
+so the force falls quickly and it has less influence in subsequent stages. After that, the conductive
+EPDM rubber composite material shows a yielding phenomenon. The yield force of the composite
+material with carbon fiber cloth is slightly higher than the composite material without carbon fiber
+cloth. In the strain hardening stage, the carbon fiber cloth in the composite material breaks. Therefore,
+the composite material with carbon fiber cloth overlaps with the tensile curve of the composite material
+without carbon fiber cloth. According to Figure 6, the change trend of the two tear test curves is similar,
+but the maximum values of the tear process force are different. The tearing force value of the added
+carbon fiber cloth is larger than that of the composite material without the carbon fiber cloth. Because
+the tear sample size is the same, it can be concluded that the addition of carbon fiber cloth can increase
+the tear strength of the composite material. According to Table 1, it can be concluded that the addition
+of carbon fiber cloth increases the tensile strength of the composite by 78.3% and the tear strength
+by 23.1%, but the addition of carbon fiber cloth increases the compressive strength of the EPDM rubber
+composite by only 0.5%.
+
+              Table 1. Effect of carbon fiber cloth on mechanical properties of composite material.
+
+                                                        Tensile                     Tear               Compressive
+                                Figure 6. Force-displacement           tear tests.
+                                                             curves ofStrength/(KN/m)
+                                                Strength/(MPa)                                        Strength/(MPa)
+   Without Carbon          Experiment          3.70      3.52        3.63   13.43   13.57   13.26   3.87      3.84        3.84
+    Fiber Cloth         Average ± Standard
+                                                      3.61 ± 0.075              13.42 ± 0.127              3.85 ± 0.014
+                            Deviation
+   Existing Carbon         Experiment          6.30      6.58        6.44   17.04   16.61   15.91   3.88      3.85        3.89
+     Fiber Cloth        Average ± Standard
+                                                      6.44 ± 0.114              16.52 ± 0.466              3.87 ± 0.017
+                            Deviation
+Polymers 2019, 11, 2051                                                                                     8 of 17
+            Figure 5. Force-displacement curves (left) and Stress-strain curves of tensile tests (right).
+
+
+
+
+                                Figure 6. Force-displacement curves of tear tests.
+                                Figure 6. Force-displacement curves of tear tests.
+      Since the mechanical strength of the carbon fiber cloth in the fiber direction is high, the tensile
+strength and the tear strength of the composite material are relatively large. However, the compression
+tests were perpendicular to the plane in which the carbon fiber cloth was laid, and the fibers were only
+subjected to the compressive force during the compression process. And the thickness of carbon fiber
+cloth is only 0.167 mm. As a result, the compressive strength of the composite material was mainly
+provided by the EPDM rubber. The carbon fiber cloth had substantially no effect on the compressive
+strength of the EPDM rubber composite material. In summary, the addition of carbon fiber cloth has
+greatly improved the tensile strength and tear strength of the conductive EPDM composite material.
+The application of the conductive EPDM rubber composite material on the road is guaranteed.
+
+3.2. Durability of Conductive EPDM Rubber Composite Material at 60 ◦ C
+     It can be clearly seen from Figure 7 that after the high temperature treatment, the maximum value
+of the force during the stretching process increases, thus the tensile strength of the composite material
+increases. However, the yield point of the composite treated at 48 h is lower than that of the composite
+material without high temperature treatment. The strain hardening stage is also lower than that of
+untreated samples. Figure 8 is the effect of high temperature duration on the tensile strength of the
+composite material. Curve fitting was performed on the data obtained from the tensile tests, and the
+exponential function was obtained by fitting:
+                                                             x
+                                            y = −2.596e− 42.364 + 9.279                                        (2)
+
+where x is the heating time (h) and y is the tensile strength (MPa). The correlation coefficient is 0.9858.
+According to the characteristics of the exponential function, the mechanical properties of the material
+under long-term high temperature environment can be predicted appropriately. Further, the tensile
+strength of the composite material tends to stabilize gradually. With respect to Table 2 and Figure 9,
+the tensile strength, tear strength and compressive strength of the composite material are significantly
+improved after high temperature treatment for 72 h, which increase by 38.04%, 8.78%, and 33.85%,
+respectively. The tensile strength, tear strength and compressive strength after 120 h high temperature
+treatment increase by 2.70%, 0.11% and 1.95%, respectively, compared with 72 h. The mechanical
+properties do not change substantially, and tend to be stable.
+ Polymers 2019, 11, x FOR PEER REVIEW                                                                     9 of 17
+ Polymers 2019, 11, 2051                                                                                  9 of 17
+Polymers 2019, 11, x FOR PEER REVIEW                                                                     9 of 17
+
+
+
+
+      Figure 7. Effect of high temperature on tensile curves of conductive ethylene propylene diene
+      Figure
+      monomer7. Effect
+                 (EPDM)of high temperature on tensile curves of conductive ethylene propylene diene monomer
+     Figure  7. Effect  of rubber composite.
+                            high temperature   on tensile curves of conductive ethylene propylene diene
+      (EPDM) rubber composite.
+     monomer (EPDM) rubber composite.
+
+
+
+
+      Figure 8. Effect of high temperature duration on tensile strength of conductive EPDM rubber composite
+      Figure 8. Effect of high temperature duration on tensile strength of conductive EPDM rubber
+      and curve fitting.
+      composite
+     Figure      and curve
+             8. Effect        fitting.
+                        of high    temperature duration on tensile strength of conductive EPDM rubber
+             Table  2.  Effect of high temperature heating time on mechanical properties of material.
+     composite and curve fitting.
+
+                      Heating Time/h               0       24       48      72       96      120
+                 Tensile Strength/(MPa)           6.44   7.91      8.44    8.89      9.07   9.13
+                  Tear Strength/(KN/m)           16.52   17.04    17.62    17.97    17.99   17.99
+               Compressive Strength/(MPa)         3.84   4.61      4.85    5.14      5.22   5.24
+Polymers 2019, 11, 2051                                                                                                   10 of 17
+Polymers 2019, 11, x FOR PEER REVIEW                                                                                      10 of 17
+
+
+
+
+              Figure 9.
+              Figure        effect of
+                        The effect
+                     9. The           high temperature
+                                   of high             on (a)
+                                           temperature on (a) tear strength; (b)
+                                                              tear strength; (b) compressive
+                                                                                 compressive strength.
+                                                                                             strength.
+
+       After 120 h of continuous high temperature treatment, the mechanical properties of the conductive
+               Table 2. Effect of high temperature heating time on mechanical properties of material.
+EPDM rubber composite material have been improved. The reason why the composite material was
+greatly improved  Heating
+                        beforeTime/h
+                                72 h was that no secondary 0       high24 temperature
+                                                                                    48            72
+                                                                                             vulcanization   96was performed
+                                                                                                                       120
+during theTensile       Strength/(MPa)
+               preparation     of the samples. The6.44    residual 7.91
+                                                                      vulcanizing  8.44agent 8.89and other  9.07
+                                                                                                              materials9.13in the
+composite Teardid notStrength/(KN/m)
+                        react adequately [35]. The 16.52            17.04
+                                                        reaction rate     of the 17.62          17.97 was
+                                                                                  residual material        17.99      17.99 in a
+                                                                                                               accelerated
+60 ◦ C environment,         Strength/(MPa)
+          Compressiveresulting        in a rapid increase3.84in mechanical
+                                                                     4.61          4.85
+                                                                                  properties.      But the 5.22
+                                                                                                 5.14       breaking 5.24
+                                                                                                                       strength
+of the composite material decreased. After 72 h, the residual material was substantially completely
+       AfterThe
+reacted.       120   h of continuous
+                  subsequent               high temperature
+                                 high temperature       treatmenttreatment,          the mechanical
+                                                                      had little effect                     properties
+                                                                                             on the mechanical            of the
+                                                                                                                     properties
+conductive
+of  conductive  EPDM
+                   EPDM   rubber  composite
+                             rubber  composite material    have
+                                                   material.      been improved.
+                                                                Because     the heating    The   reason why
+                                                                                              temperature     is the composite
+                                                                                                                 relatively   low
+material
+and               greatly improved
+            was temperature
+      the high                    aging before    72 hofwas
+                                         resistance       EPDM thatrubber     is good high
+                                                                    no secondary                 temperature
+                                                                                          [36], there             vulcanization
+                                                                                                       is no phenomenon         in
+was    performed     during    the  preparation    of  the   samples.     The    residual     vulcanizing
+which the performance of the rubber composite material is degraded. It is less likely that special high       agent  and    other
+materials in the
+temperatures      willcomposite    did not
+                        occur on roads,   andreact  adequately
+                                               the duration     will[35].
+                                                                     not beThe    reaction
+                                                                               long.           rate ofthat
+                                                                                                        the conductive
+                                                                                       It is proven          residual material
+                                                                                                                          EPDM
+was accelerated
+rubber    compositeinmaterial      environment,
+                          a 60 °C has               resulting
+                                       good durability      and in
+                                                                 can a be
+                                                                        rapid
+                                                                           used increase
+                                                                                   in roadinformechanical
+                                                                                                   a long time.properties. But
+the breaking strength of the composite material decreased. After 72 h, the residual material was
+3.3. Mechanical
+substantially       Properties After
+                  completely           LowThe
+                                reacted.    Temperature
+                                                subsequent Cycling
+                                                                high temperature treatment had little effect on the
+mechanical       properties    of   conductive     EPDM       rubber
+       According to Figure 10, as the number of low temperature          composite cycles material.
+                                                                                             increases,Because     the strength,
+                                                                                                          the tensile   heating
+temperature
+tear  strength,isand
+                   relatively   low and
+                         compressive                 temperature
+                                          the highcurves
+                                        strength                       aging resistance
+                                                             of the conductive        EPDM        EPDM composite
+                                                                                               ofrubber   rubber is good     [36],
+                                                                                                                       material
+there   is no  phenomenon       in  which   the  performance      of  the  rubber     composite      material
+change little, and there is no significant downward or upward trend. The test data in Table 3 show that         is degraded.     It
+is less  likely  that  special  high  temperatures     will  occur   on   roads,    and   the   duration
+the tensile strength, the tear strength and the compressive strength fluctuate around the average of       will  not be  long.   It
+is proven
+6.42  MPa, that      KN/m andEPDM
+              16.51conductive             rubber
+                                   3.70 MPa,                      material has
+                                                   compositeCompared
+                                                respectively.                    withgoodthedurability
+                                                                                               mean values,and the
+                                                                                                                canfluctuation
+                                                                                                                     be used in
+road   for  a long  time.
+values are 0.47%, 0.61% and 3.78%, respectively. The range of curve fluctuations is between the test
+error bars of the parallel tests. The small fluctuations can prove that the mechanical properties of the
+3.3. Mechanical
+composite        Properties
+            material                    Temperature
+                            After Lowstable,
+                      are relatively                  Cycling
+                                              and there  is no large performance degradation phenomenon
+      multiple low
+with According        temperature
+                  to Figure          cycles.
+                             10, as the number       lowdata
+                                              Theoftest       and curve
+                                                          temperature     showincreases,
+                                                                       cycles    that the the
+                                                                                          composite    material
+                                                                                              tensile strength,
+tear strength, and compressive strength curves of the conductive EPDM rubber composite with
+has  good  low-temperature      durability, and  the mechanical   properties do   not change  greatly       the
+                                                                                                       material
+increase of theand
+change little,  number
+                    thereofislow  temperature
+                              no significant    cycles times.
+                                              downward         This proves
+                                                            or upward      thatThe
+                                                                       trend.       conductive
+                                                                                the test data in EPDM
+                                                                                                 Table 3rubber
+                                                                                                          show
+composite   material
+that the tensile       has good
+                 strength,            temperature
+                                  lowstrength
+                            the tear           and thedurability and can
+                                                        compressive       be used
+                                                                      strength     for long
+                                                                                fluctuate     timethe
+                                                                                          around    in the road
+                                                                                                        average
+environment          a largeand
+               with KN/m
+of 6.42 MPa, 16.51               3.70 MPa,difference.
+                              temperature    respectively. Compared with the mean values, the fluctuation
+values are 0.47%, 0.61% and 3.78%, respectively. The range of curve fluctuations is between the test
+error bars of the parallel tests. The small fluctuations can prove that the mechanical properties of the
+composite material are relatively stable, and there is no large performance degradation phenomenon
+with multiple low temperature cycles. The test data and curve show that the composite material has
+good low-temperature durability, and the mechanical properties do not change greatly with the
+increase of the number of low temperature cycles times. This proves that the conductive EPDM
+rubber composite material has good low temperature durability and can be used for a long time in
+the road environment with a large temperature difference.
+Polymers 2019, 11, 2051                                                                                                  11 of 17
+Polymers 2019, 11, x FOR PEER REVIEW                                                                                     11 of 17
+
+
+
+
+      Figure 10. Effect of low temperature cycle times on (a) tensile strength; (b) tear strength; (c) compressive
+      Figure 10. Effect of low temperature cycle times on (a) tensile strength; (b) tear strength; (c)
+      strength of conductive EPDM rubber composite.
+      compressive strength of conductive EPDM rubber composite.
+               Table 3. Effect of low temperature cycling on mechanical properties of the material.
+               Table 3. Effect of low temperature cycling on mechanical properties of the material.
+             Number of Cryogenic Cycles              0            5           10            15           20
+             Number     of Cryogenic Cycles
+                 Tensile Strength/(MPa)                 6.44
+                                                                 0 6.43 5 6.39 10 6.37 15 6.45 20
+                 Tensile  Strength/(MPa)
+                  Tear Strength/(KN/m)                  16.52 6.44 16.48 6.43 16.35 6.39 16.61 6.37 16.59 6.45
+                 Tear Strength/(KN/m)
+              Compressive    Strength/(MPa)             3.84 16.52 3.60 16.48 3.82 16.35 3.52 16.61 3.73 16.59
+             Compressive Strength/(MPa)                        3.84         3.60          3.82         3.52         3.73
+3.4. Heat Production Uniformity of Conductive EPDM Rubber Composite Material
+3.4. Heat Production Uniformity of Conductive EPDM Rubber Composite Material
+      Conductive EPDM rubber composite material is designed to quickly solve road ice and snow
+      Conductive
+disasters.   The heat EPDM               compositeresistance
+                               rubberuniformity,
+                        generation                     material is    designed
+                                                                   stability,         quickly
+                                                                              andtoheat          solve road
+                                                                                            generation          iceofand
+                                                                                                          effects          snow
+                                                                                                                       different
+disasters.
+input   powerTheneed    generation
+                  heat to  be analyzeduniformity,
+                                           before the resistance   stability,
+                                                          actual snow          and heat
+                                                                          melting    test.generation
+                                                                                             In this way, effects  of different
+                                                                                                             it is possible    to
+input power
+ensure   the safeneed
+                   and to  be analyzed
+                        efficient operation before   theconductive
+                                                of the    actual snow  EPDMmelting
+                                                                                rubbertest.  In this way,
+                                                                                          composite          it is in
+                                                                                                        material    possible
+                                                                                                                       the road.to
+ensure         safe
+          the 11
+      Figure        and efficient
+                  shows               operation
+                          the temperature          of the
+                                               change    of conductive
+                                                            the upper layerEPDM      rubber
+                                                                                of the   samplecomposite      material
+                                                                                                   at different           in the
+                                                                                                                  input power
+road.
+for the temperature sensors at three locations. Meanwhile, a control temperature sensor was placed at
+roomFigure      11 shows
+       temperature          the temperature
+                       to determine               change
+                                        the variation                 upper layer Due
+                                                             of thetemperature.
+                                                         of room                       of theto sample    at different
+                                                                                                instrumental      errors ininput
+                                                                                                                              the
+power for the
+temperature       temperature
+                sensors,          sensors
+                          there are          at three
+                                      differences       the initial Meanwhile,
+                                                    in locations.    temperaturesa of   control   temperature
+                                                                                           the three   temperature sensor    was
+                                                                                                                        sensors.
+placed
+As  can beat seen
+             roomintemperature
+                      Figure 11, the     determine
+                                     to three          the variation
+                                               temperature                  room
+                                                                sensorsofhave    thetemperature.
+                                                                                       same rising Due speed,to and
+                                                                                                                 instrumental
+                                                                                                                      the three
+         in the
+errors are
+curves            temperature
+              parallel.  Accordingsensors,    there
+                                       to Table        are 30
+                                                 4, after   differences    in the initial
+                                                               min of energization,       thetemperatures
+                                                                                               three temperature  of the   three
+                                                                                                                        sensors
+       that thesensors.
+temperature
+show                       As can
+                 temperature        be seen
+                                 changes    inin Figure
+                                               the  upper11,   the of
+                                                            layer      the temperature
+                                                                    three                    sensors have
+                                                                           sample are consistent.        Theretheissame   rising
+                                                                                                                    no change
+   roomand
+speed,
+in             the three curves
+           temperature,            are of
+                          so the rise   parallel.  According
+                                           the sample             to Table
+                                                          temperature        4, after 30
+                                                                          is entirely   duemin   of energization,
+                                                                                              to the  heat generated   thebythree
+                                                                                                                              the
+temperature
+conductive       sensors
+              EPDM         show
+                       rubber      that thematerial
+                                composite       temperature      changes in The
+                                                         after energization.     the temperature
+                                                                                       upper layerchange           sample
+                                                                                                         of thevalues         are
+                                                                                                                           at the
+consistent.
+three         There
+       locations      is no
+                   after    changetests
+                         multiple      in room   temperature,
+                                           are the                 so thethat
+                                                    same, indicating       risethe   heatsample
+                                                                                 of the             temperature
+                                                                                            production               is entirely
+                                                                                                           of the conductive
+due to the heat generated by the conductive EPDM rubber composite material after energization. The
+temperature change values at the three locations after multiple tests are the same, indicating that the
+Polymers 2019, 11,
+Polymers 2019, 11, 2051
+                   x FOR PEER REVIEW                                                                                  12 of 17
+
+
+heat production of the conductive EPDM rubber composite material is uniform. This ensures that the
+EPDM   rubber
+materials     composite
+          produce         material
+                   consistent heat is uniform. This
+                                   throughout            andthat
+                                                    ensures
+                                               the road,      canthe materials
+                                                                  achieve      produce consistent
+                                                                                          deicing heat
+                                                                          comprehensive           and
+throughout  the
+snow melting.   road, and can achieve  comprehensive   deicing and  snow melting.
+
+
+
+
+      Figure 11. Different input power (a) 80 W/m2 ; (b) 160 W/m2 ; (c)320 W/m2 , the temperature of the three
+                 Different
+      Figure 11.with
+      positions                    time.(a) 80 W/m²; (b) 160 W/m²; (c)320 W/m², the temperature of the three
+                           input power
+                     the power-on
+      positions with the power-on time.
+                  Table 4. Upper layer temperature of the sample after 30 min of energization.
+                   Table 4. Upper layer temperature of the sample after 30 min of energization.
+             Input Power/(W/m2 )               80                    160                    320
+          Input   Power/(W/m²
+             Temperature    Sensor  )         1       280     3        1        2160 3          1        2 320 3
+          Temperature      Sensor◦ C
+           Initial Temperature/               1
+                                           23.2        2
+                                                    22.7        3
+                                                             23.0    23.51 24.22 24.03 22.51 23.5 2 23.7 3
+         Initial Temperature/°C
+           Power on for 30 min/ C   ◦      23.2
+                                           26.0      22.7
+                                                    25.5      23.0
+                                                             25.8      23.5
+                                                                     27.7       24.2 28.2
+                                                                              28.4       24.0 28.7
+                                                                                                 22.5 29.723.5 29.923.7
+                                   ◦C       2.8      2.8     2.8      4.2      4.2      4.2    6.2
+             Difference   Value/
+        Power on for 30 min/°C             26.0 25.5 25.8 27.7 28.4 28.2                                6.2
+                                                                                                   8.7 29.7 6.229.9
+          Difference Value/°C               2.8       2.8      2.8      4.2      4.2      4.2     6.2      6.2      6.2
+3.5. Electric Resistance Stability
+3.5. Electric Resistance Stability
+      According to Figure 12 and Table 5, it can be concluded that the conductive EPDM rubber
+      According
+composite           to Figure
+              material   has good     and Table
+                                   12 electric      5, it can
+                                                resistance      be concluded
+                                                            stability              thatinput
+                                                                        at different     the conductive
+                                                                                              power. During EPDM      rubber
+                                                                                                                 the 30   min
+composite
+of power-on,  material   has good
+                 the electric         electricfluctuates
+                                resistance      resistanceonly
+                                                            stability   at different
+                                                                 in a small   range. input    the areaDuring
+                                                                                        Since power.             the 30 min
+                                                                                                         of the sample     for
+of power-on,     the
+electrothermal test is larger than that of other active snowmelt deicing studies [21,29], the size effectfor
+                     electric    resistance   fluctuates   only  in a small   range.    Since the  area  of the  sample     of
+electrothermal
+the composite in   test is larger
+                     practical      than that ofcan
+                                  applications     other   active snowmelt
+                                                       be effectively   reduced.    Whenstudies
+                                                                                 deicing            [21,29],
+                                                                                            the input  power theissize  effect
+                                                                                                                   80 W/m    2,
+
+of the
+160  W/m   2 and 320in
+         composite            2 , the corresponding
+                          practical
+                        W/m           applications can      be effectively
+                                                          average   values of reduced.      When are
+                                                                                 the resistance        input
+                                                                                                   the 0.60     0.61 Ωisand
+                                                                                                             Ω,power        80
+0.61 Ω, respectively. The fluctuations are 2.9%, 2.4% and 1.1%, respectively, compared with the average.
+W/m²   , 160  W/m²   and   320   W/m²,   the  corresponding      average    values  of  the resistance   are 0.60  Ω,  0.61 Ω
+and 0.61 Ω, respectively. The fluctuations are 2.9%, 2.4% and 1.1%, respectively, compared with the
+average.
+Polymers 2019, 11, 2051                                                                                                   13 of 17
+Polymers 2019, 11, x FOR PEER REVIEW                                                                                      13 of 17
+
+
+
+
+                 Figure 12. The variation of resistance with power-on time at different input power.
+                 Figure 12. The variation of resistance with power-on time at different input power.
+                     Table 5. Resistance change with energization time at different input power.
+                     Table 5. Resistance change with energization time at different input power.
+                      Time/min                   0        5        10       15        20     25                     30
+                   Time/min                   0        5        10        15       20       25       30
+                        Input 80W/m2   0.618    0.607    0.596     0.593     0.591    0.596    0.602
+         Resistance
+                       InputInput 80W/m²
+                             160W/m 2  0.6280.618        0.6070.596
+                                                0.6090.607         0.6090.5930.612        0.5960.614
+                                                                                 0.5910.615        0.602
+          Value/Ω
+     Resistance Value/ΩInput
+                           Input 160W/m²
+                             320W/m 2  0.6170.628
+                                                0.6090.609
+                                                         0.6130.6070.6080.609    0.612
+                                                                             0.607        0.615
+                                                                                      0.604        0.614
+                                                                                               0.610
+                           Input 320W/m² 0.617 0.609 0.613 0.608 0.607 0.604 0.610
+     Since the sample is directly connected to the alternating current, there is a certain voltage
+      Since the sample is directly connected to the alternating current, there is a certain voltage
+fluctuation. As a result, the corresponding voltage value and the current value have small fluctuations.
+fluctuation. As a result, the corresponding voltage value and the current value have small
+But the electric resistance is about 0.61 Ω, which has little effect on the heat generation stability of the
+fluctuations. But the electric resistance is about 0.61 Ω, which has little effect on the heat generation
+circuit. According to the results of the resistance stability tests, it can be proven that the conductive
+stability of the circuit. According to the results of the resistance stability tests, it can be proven that
+EPDM rubber composite material has excellent resistance stability and it can ensure the stable heat
+the conductive EPDM rubber composite material has excellent resistance stability and it can ensure
+generation during use.
+the stable heat generation during use.
+3.6. Joule Heating Performance of Conductive EPDM Rubber Composite Material
+3.6. Joule Heating Performance of Conductive EPDM Rubber Composite Material
+       It can be seen from Figure 13 that the joule heating performance of the conductive EPDM rubber
+       It can material
+composite       be seen from                13 that
+                                  Figureafter
+                            is different              the joule
+                                                   inputting    heatingpower.
+                                                              different  performance        of the conductive
+                                                                                    The temperature                EPDM
+                                                                                                           rises faster    rubber
+                                                                                                                        when   the
+composite       material    is different   after    inputting
+input power is larger. And there is no change at room temperature. As can be seen from Tablethe
+                                                               different power.      The  temperature      rises faster when     6,
+input the
+when     powerinput     larger.isAnd
+                    is power           there
+                                  80 W/m         is noW/m
+                                             2 , 160    change
+                                                           2 andat  room
+                                                                  320  W/mtemperature.         As can be
+                                                                             2 , the corresponding           seen fromrise
+                                                                                                                         Table
+                                                                                                         temperature             6,
+                                                                                                                             rates
+when
+are  5.6 the
+         ◦ C/h,input
+                  8.4 ◦power       80 W/m²
+                        C/h andis12.4  ◦ C/h, ,respectively.
+                                                 160 W/m²and      320 W/m²
+                                                               Compared        , theother
+                                                                                      corresponding
+                                                                            with           active deicingtemperature    rise rates
+                                                                                                             methods [10,37,38],
+are   5.6   °C/h,    8.4  °C/h   and   12.4    °C/h,   respectively.  Compared         with
+the input power is lower and the temperature rises faster. It shows that the conductive EPDM other     active  deicing  methods
+                                                                                                                           rubber
+[10,37,38],     the   input   power    is  lower     and  the temperature      rises   faster.  It
+composite material can more effectively realize road deicing and snow removal. Due to the low inputshows    that  the conductive
+EPDM the
+power,     rubber     composite
+                conductive     EPDM     rubbercan
+                                    material          more effectively
+                                                   composite   material isrealize    road deicing andfriendly
+                                                                            more environmentally            snow removal.     Due
+                                                                                                                    as an electric
+to  the   low    input    power,   the  conductive      EPDM     rubber  composite
+heating material, and has a better effect on road deicing and snow melting.              material    is more    environmentally
+friendly     as an electric
+       According       to Tableheating
+                                 6, due material,      and has
+                                          to the presence        a better
+                                                              of the       effect
+                                                                     thermal        on road layer,
+                                                                                 insulation    deicingtheand   snow melting.
+                                                                                                           temperature   rise rate
+of the composite surface varies greatly. When the input power is larger, the difference in temperature
+rise rate between the upper and lower layers is larger. The input power is 80 W/m2 , 160 W/m2 and
+320 W/m2 , and the temperature increase rate is about 3.6 ◦ C/h, 5.2 ◦ C/h and 7 ◦ C/h, respectively.
+It shows that the thermal insulation layer of conductive EPDM rubber composite material has a good
+effect. The structural layer design proposed in this study has a good effect. The heat insulation layer
+can effectively block the downward transfer of heat, so that the heat can be transferred to the upper
+layer more, and the temperature of the upper layer rises faster. The transfer of heat has a certain
+directionality, which is beneficial to achieve rapid road deicing and snow melting.
+Polymers 2019, 11, 2051                                                                                             14 of 17
+ Polymers 2019, 11, x FOR PEER REVIEW                                                                                14 of 17
+
+
+
+
+              Figure 13. Temperature changes with energization time under different input power.
+              Figure 13. Temperature changes with energization time under different input power.
+                         Table 6. Temperature rise rate under different input power.
+                         Table 6. Temperature rise rate under different input power.
+                          Heat Flux Density/(W/m2 )                   80      160    320
+                            Heat Flux Density/(W/m²)                              80   160                   320
+                                         ◦
+                                                  Upper layer        5.6       8.4   12.4
+                  Temperature Rise Rate/( C/h)              Upper   layer        5.6   8.4                   12.4
+                 Temperature Rise Rate/(°C/h)     Lower layer        2.0       3.2    5.4
+                                                            Lower layer          2.0   3.2                    5.4
+
+       According to Table 6, due to the presence of the thermal insulation layer, the temperature rise
+4. Conclusions
+ rate of the composite surface varies greatly. When the input power is larger, the difference in
+      In this paper, carbon fiber cloth is sandwiched in ethylene propylene diene monomer (EPDM)
+ temperature rise rate between the upper and lower layers is larger. The input power is 80 W/m², 160
+rubber composite to obtain a conductive EPDM rubber composite material. It has been verified by
+ W/m² and 320 W/m², and the temperature increase rate is about 3.6 °C/h, 5.2 °C/h and 7 °C/h,
+experiments that the conductive EPDM rubber composite material has excellent durability and heat
+ respectively. It shows that the thermal insulation layer of conductive EPDM rubber composite
+production efficiency as a road active deicing and snow melting material. This study resulted in the
+ material has a good effect. The structural layer design proposed in this study has a good effect. The
+following conclusions:
+ heat insulation layer can effectively block the downward transfer of heat, so that the heat can be
+      (1) The addition of the carbon fiber cloth not only makes EPDM rubber have good electrical
+ transferred to the upper layer more, and the temperature of the upper layer rises faster. The transfer
+conductivity, but also effectively improves the mechanical properties of the EPDM rubber. The addition
+ of heat has a certain directionality, which is beneficial to achieve rapid road deicing and snow
+of carbon fiber cloth increases the tensile strength by 78.3% and the tear strength by 23.1%. There is
+ melting.
+no substantial influence on the compressive strength. The addition of carbon fiber cloth ensures the
+mechanical
+ 4. Conclusions properties of conductive EPDM rubber composite material in road use.
+      (2) Conductive EPDM rubber composite material has excellent high temperature durability. After
+       In this
+72 h high        paper, carbon
+             temperature          fiber cloth
+                             treatment,         is sandwiched
+                                           the tensile                ethylene
+                                                         strength,intear        propylene
+                                                                         strength             diene monomer
+                                                                                   and compressive        strength(EPDM)
+                                                                                                                     of the
+ rubber   composite     to obtain   a  conductive     EPDM     rubber   composite   material.
+conductive EPDM rubber composite material increases by 38.04%, 8.78%, and 33.85%, respectively. It has   been  verified   by
+ experiments
+After   subsequentthat high
+                       the conductive
+                             temperature  EPDM      rubberthe
+                                              treatment,     composite    material
+                                                                 mechanical         has excellent
+                                                                               properties            durability and
+                                                                                            of the composites      tendheat
+                                                                                                                          to
+ production     efficiency  as  a road   active  deicing    and  snow   melting  material.   This
+be stable. The test results show that the composite material does not exhibit any degradation of   study   resulted   in the
+ following conclusions:
+mechanical      properties at high temperature and has good high temperature durability. This ensures
+       (1) The
+long-term     useaddition   of the carbon
+                   of the composite            fiber
+                                        material   in cloth   not only makes
+                                                      high temperature           EPDM rubber have good electrical
+                                                                            environment.
+ conductivity,     but  also   effectively   improves      the  mechanical
+      (3) Conductive EPDM rubber composite material has low temperature       properties  of stability.
+                                                                                               the EPDM       rubber.
+                                                                                                          After         The
+                                                                                                                20 cycles
+ addition    of carbon   fiber  cloth  increases   the  tensile  strength  by 78.3%   and  the
+of low temperature cycling, the mechanical properties of the composite material show only minor tear  strength  by   23.1%.
+ There is noand
+fluctuations     substantial    influence
+                     no significant         on the
+                                       increase       compressive
+                                                 or decrease.     Thisstrength.  The
+                                                                       proves that  theaddition
+                                                                                        composite  of material
+                                                                                                      carbon fiber     cloth
+                                                                                                                can meet
+ ensures    the  mechanical    properties   of  conductive     EPDM
+the requirements of long-term use under low temperature circulation.   rubber  composite    material    in road  use.
+       (2) Through
+      (4)   Conductive the EPDM      rubber composite
+                            heat production       uniformity     tests, has
+                                                             material        excellent
+                                                                        a large  area ofhigh   temperature
+                                                                                          conductive      EPDM durability.
+                                                                                                                    rubber
+ After   72  h high  temperature      treatment,    the  tensile  strength, tear strength   and
+composite material was electrified, and the temperature variation of the sample was consistent.   compressive     strength
+ of the conductive EPDM rubber composite material increases by 38.04%, 8.78%, and 33.85%,
+ respectively. After subsequent high temperature treatment, the mechanical properties of the
+Polymers 2019, 11, 2051                                                                                             15 of 17
+
+
+
+This proves that the composite material can produce heat uniformly. The feasibility of achieving
+effective uniform deicing and snow melting is verified.
+     (5) The composite material developed in this paper has good electrical resistance stability and do
+not change with heating time and different input power. The material has a low resistance value and
+achieves rapid temperature rise at low input power. Owing to the presence of the insulation layer,
+the directional transmission of heat is achieved. This provides an experimental basis for the efficient
+and environmentally friendly road deicing and snow melting. Subsequent experiments and theoretical
+studies on the actual deicing and snow melting will be carried out.
+     In summary, the mechanical and electrothermal tests prove the feasibility and long-term
+performance of conductive EPDM rubber composite material. At the same time, due to the use
+of low-cost materials, conductive EPDM rubber composite material can be widely used in snow melting
+and deicing in road and other fields. The conductive EPDM rubber composite material has broad
+application prospects.
+
+Author Contributions: Conceptualization, S.H. and H.W.; Data curation, S.H. and L.H.; Formal analysis, Q.L.;
+Funding acquisition, H.W.; Investigation, L.H.; Methodology, S.H., L.H. and Q.L.; Project administration, H.W.;
+Resources, Q.L.; Supervision, H.W.; Writing—original draft, S.H.
+Funding: This research was supported by the National Natural Science Foundation of China [grant
+number 51578263].
+Conflicts of Interest: The authors declare no conflict of interest.
+
+References
+1.    Menzies, T.R. Overview of national research council study on the comparative costs of using rock salt and
+      cma for highway deicing. Resour. Conserv. Recycl. 1992, 7, 43–50. [CrossRef]
+2.    French, H.; van der Zee, S.; Leijnse, A. Transport and degradation of propyleneglycol and potassium acetate
+      in the unsaturated zone. J. Contam. Hydrol. 2001, 49, 23–48. [CrossRef]
+3.    Poursaee, A.; Laurent, A.; Hansson, C.M. Corrosion of steel bars in opc mortar exposed to nacl, mgcl2 and
+      cacl2: Macro-and micro-cell corrosion perspective. Cem. Concr. Res. 2010, 40, 426–430. [CrossRef]
+4.    Pruckner, F.; Gjørv, O.E. Effect of cacl2 and nacl additions on concrete corrosivity. Cem. Concr. Res. 2004, 34,
+      1209–1217. [CrossRef]
+5.    Laffray, X.; Alaoui-Sehmer, L.; Bourioug, M.; Bourgeade, P.; Alaoui-Sosse, B.; Aleya, L. Effects of sodium
+      chloride salinity on ecophysiological and biochemical parameters of oak seedlings (Quercus robur L.) from
+      use of de-icing salts for winter road maintenance. Environ. Monitor. Assess. 2018, 190, 266. [CrossRef]
+6.    Zýval, V.; Křenová, Z.; Raus, M.; Štrupl, V.; Zýval, V., Jr.; Zývalová, J. Effects of deicing salt in protected areas:
+      Water quality monitoring in the river basin with the occurrence of a rare pearl mussel. Inz. Miner. 2018, 19,
+      99–102.
+7.    Rivett, M.O.; Cuthbert, M.O.; Gamble, R.; Connon, L.E.; Pearson, A.; Shepley, M.G.; Davis, J. Highway
+      deicing salt dynamic runoff to surface water and subsequent infiltration to groundwater during severe uk
+      winters. Sci. Total Environ. 2016, 565, 324–338. [CrossRef]
+8.    Marques, J.E.; Marques, J.M.; Carvalho, A.; Carreira, P.M.; Moura, R.; Mansilha, C. Groundwater resources in
+      a mediterranean mountainous region: Environmental impact of road de-icing. Sustain. Water Res. Manag.
+      2017, 5, 305–317. [CrossRef]
+9.    Gao, J.; Guo, H.; Wang, X.; Wang, P.; Wei, Y.; Wang, Z.; Huang, Y.; Yang, B. Microwave deicing for asphalt
+      mixture containing steel wool fibers. J. Clean. Prod. 2019, 206, 1110–1122. [CrossRef]
+10.   Li, C.; Wu, S.; Chen, Z.; Tao, G.; Xiao, Y. Enhanced heat release and self-healing properties of steel slag filler
+      based asphalt materials under microwave irradiation. Constr. Build. Mater. 2018, 193, 32–41. [CrossRef]
+11.   Vo, H.V.; Park, D.-W.; Seo, W.-J.; Yoo, B.-S. Evaluation of asphalt mixture modified with graphite and carbon
+      fibers for winter adaptation: Thermal conductivity improvement. J. Mater. Civ. Eng. 2017, 29, 04016176.
+      [CrossRef]
+12.   Notani, M.A.; Arabzadeh, A.; Ceylan, H.; Kim, S.; Gopalakrishnan, K. Effect of carbon-fiber properties
+      on volumetrics and ohmic heating of electrically conductive asphalt concrete. J. Mater. Civ. Eng. 2019,
+      31, 04019200. [CrossRef]
+Polymers 2019, 11, 2051                                                                                       16 of 17
+
+
+
+13.   Koenig, G.G.; Ryerson, C.C. An investigation of infrared deicing through experimentation. Cold Reg.
+      Sci. Technol. 2011, 65, 79–87. [CrossRef]
+14.   Arabzadeh, A.; Ceylan, H.; Kim, S.; Sassani, A.; Gopalakrishnan, K.; Mina, M. Electrically-conductive asphalt
+      mastic: Temperature dependence and heating efficiency. Mater. Des. 2018, 157, 303–313. [CrossRef]
+15.   Chen, F.; Su, X.; Ye, Q.; Fu, J. Experimental investigation of concrete runway snow melting utilizing heat pipe
+      technology. Sci. World J. 2018, 2018, 4343167. [CrossRef] [PubMed]
+16.   Liu, K.; Huang, S.; Xie, H.; Wang, F. Multi-objective optimization of the design and operation for snow-melting
+      pavement with electric heating pipes. Appl. Ther. Eng. 2017, 122, 359–367. [CrossRef]
+17.   Han, C.; Wu, G.; Yu, X.B. Performance analyses of geothermal and geothermoelectric pavement snow melting
+      system. J. Energy Eng. 2018, 144, 04018067. [CrossRef]
+18.   Liu, H.; Maghoul, P.; Bahari, A.; Kavgic, M. Feasibility study of snow melting system for bridge decks
+      using geothermal energy piles integrated with heat pump in canada. Renew. Energy 2019, 136, 1266–1280.
+      [CrossRef]
+19.   Zhang, Q.; Xu, X.; Li, H.; Xiong, G.; Hu, H.; Fisher, T.S. Mechanically robust honeycomb graphene aerogel
+      multifunctional polymer composites. Carbon 2015, 93, 659–670. [CrossRef]
+20.   Ge, J.; Shi, L.A.; Wang, Y.C.; Zhao, H.Y.; Yao, H.B.; Zhu, Y.B.; Zhang, Y.; Zhu, H.W.; Wu, H.A.; Yu, S.H.
+      Joule-heated graphene-wrapped sponge enables fast clean-up of viscous crude-oil spill. Nat. Nanotechnol.
+      2017, 12, 434–440. [CrossRef]
+21.   Chu, H.; Zhang, Z.; Liu, Y.; Leng, J. Self-heating fiber reinforced polymer composite using meso/macropore
+      carbon nanotube paper and its application in deicing. Carbon 2014, 66, 154–163. [CrossRef]
+22.   Zhang, Q.; Yu, Y.; Chen, W.; Chen, T.; Zhou, Y.; Li, H. Outdoor experiment of flexible sandwiched graphite-pet
+      sheets based self-snow-thawing pavement. Cold Reg. Sci. Technol. 2016, 122, 10–17. [CrossRef]
+23.   Zhang, Q.; Yu, Y.; Yang, K.; Zhang, B.; Zhao, K.; Xiong, G.; Zhang, X. Mechanically robust and electrically
+      conductive graphene-paper/glass-fibers/epoxy composites for stimuli-responsive sensors and joule heating
+      deicers. Carbon 2017, 124, 296–307. [CrossRef]
+24.   Yang, L.; Zhou, W.; Jia, J.; Xiong, T.; Zhou, K.; Feng, C.; Zhou, J.; Tang, Z.; Chen, S. Nickel nanoparticles
+      partially embedded into carbon fiber cloth via metal-mediated pitting process as flexible and efficient
+      electrodes for hydrogen evolution reactions. Carbon 2017, 122, 710–717. [CrossRef]
+25.   Yao, Y.; Fu, K.K.; Yan, C.; Dai, J.; Chen, Y.; Wang, Y.; Zhang, B.; Hitz, E.; Hu, L. Three-dimensional printable
+      high-temperature and high-rate heaters. ACS Nano 2016, 10, 5272–5279. [CrossRef]
+26.   Kim, S.Y.; Baek, S.J.; Youn, J.R. New hybrid method for simultaneous improvement of tensile and impact
+      properties of carbon fiber reinforced composites. Carbon 2011, 49, 5329–5338. [CrossRef]
+27.   Goldfeld, Y.; Ben-Aarosh, S.; Rabinovitch, O.; Quadflieg, T.; Gries, T. Integrated self-monitoring of carbon
+      based textile reinforced concrete beams under repeated loading in the un-cracked region. Carbon 2016, 98,
+      238–249. [CrossRef]
+28.   Lim, C.; Park, K.; Lee, J.; Lee, B. Fundamental study for development of an anti-icing pavement system using
+      carbon-fiber sheet. Int. J. Highw. Eng. 2016, 18, 59–65. [CrossRef]
+29.   Mohammed, A.G.; Ozgur, G.; Sevkat, E. Electrical resistance heating for deicing and snow melting applications:
+      Experimental study. Cold Reg. Sci. Technol. 2019, 160, 128–138. [CrossRef]
+30.   Yang, J.; Zhu, X.; Li, L.; Ling, H.; Zhou, P.; Cheng, Z.; Su, A.; Du, Y. Prefabricated flexible conductive
+      composite overlay for active deicing and snow melting. J. Mater. Civ. Eng. 2018, 30, 04018283. [CrossRef]
+31.   Yang, T.; Yang, Z.J.; Singla, M.; Song, G.; Li, Q. Experimental study on carbon fiber tape–based deicing
+      technology. J. Cold Reg. Eng. 2011, 26, 55–70. [CrossRef]
+32.   Standardization Administration of China. Rubber, Vulcanized or Thermoplastic-Determination of Tensile
+      Stress-Strain Properties, 528-2009; General Administration of Quality Supervision, Inspection and Quarantine
+      of the People’s Republic of China: Beijing, China, 2009.
+33.   Standardization Administration of China. Rubber, Vulcanized or Thermoplastic-Determination of Tear Strength
+      (Trouser, Angle and Crescent Test Pieces) 529-2008; General Administration of Quality Supervision, Inspection
+      and Quarantine of the People’s Republic of China: Beijing, China, 2008.
+34.   Standardization Administration of China. Rubber, Vulcanized or Thermoplastic Determination of Compression
+      Stress-Strain Properties, 7757-2009; Inspection and Quarantine of the People’s Republic of China: Beijing,
+      China, 2009.
+Polymers 2019, 11, 2051                                                                                       17 of 17
+
+
+
+35.   Posadas, P.; Fernández-Torres, A.; Chamorro, C.; Mora-Barrantes, I.; Rodríguez, A.; González, L.; Valentín, J.L.
+      Study on peroxide vulcanization thermodynamics of ethylene–vinyl acetate copolymer rubber using
+      2,2,6,6,-tetramethylpiperidinyloxyl nitroxide. Polym. Int. 2013, 62, 909–918. [CrossRef]
+36.   Sharma, B.K.; Chowdhury, S.R.; Mahanwar, P.A.; Sarma, K.S.S. Structure-property relationship in terms
+      of dynamic mechanical properties of high energy radiation treated industrially important thermoplastic
+      elastomer blend. Adv. Mater. Phys. Chem. 2015, 5, 383–398. [CrossRef]
+37.   Sun, Y.; Wu, S.; Liu, Q.; Hu, J.; Yuan, Y.; Ye, Q. Snow and ice melting properties of self-healing asphalt
+      mixtures with induction heating and microwave heating. Appl. Therm. Eng. 2018, 129, 871–883. [CrossRef]
+38.   Sassani, A.; Arabzadeh, A.; Ceylan, H.; Kim, S.; Sadati, S.M.S.; Gopalakrishnan, K.; Taylor, P.C.; Abdualla, H.
+      Carbon fiber-based electrically conductive concrete for salt-free deicing of pavements. J. Clean. Prod. 2018,
+      203, 799–809. [CrossRef]
+
+                          © 2019 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access
+                          article distributed under the terms and conditions of the Creative Commons Attribution
+                          (CC BY) license (http://creativecommons.org/licenses/by/4.0/).
+

@@ -1,0 +1,8 @@
+﻿场景,硬门槛,依据,同条件排序参考,待确认或限制
+采煤机,strength >= 9 MPa 且 rho >= 1e16 Ω·cm,M 表8 客户要求,strength rho tear elongation,表8要求用于表2仅为回顾性假设，不能推断成缆合格
+潜油泵,无预设,未核定,strength rho elongation swell,耐油及井下热寿命需独立验证
+充电电缆,无预设,未核定,strength elongation rho eps tan,低温曲挠和并用胶结果不可外推
+直流终端,无预设,未核定,sigma breakdown lambda aged cone peak,场强匹配依赖几何与温度，单基体改性不支持跨牌号排序
+直流中间接头,无预设,未核定,interface sigma lambda life,接触压力、润滑和热循环需确认，终端数据不移用
+Dow参考配方,无预设,未核定,strength hardness elongation aged,仅同版配方典型值，不外推到电缆
+商品原胶,无预设,未核定,mooney_value oil_phr ethylene_wt diene_wt,加工窗口与充油要求由用户确认

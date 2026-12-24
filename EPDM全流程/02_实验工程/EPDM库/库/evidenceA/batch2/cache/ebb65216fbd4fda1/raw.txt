@@ -1,0 +1,703 @@
+               polymers
+Article
+Enhancing Thermal Insulation of EPDM Ablators via
+Constructing Alternating Planar Architectures
+Hongjian Qu, Le Wang, Kun Hui, Cheng Bian, Hongyan Li *, Yiwen Guan, Tao Luan and Ning Yan *
+
+
+                                          Xi’an Modern Chemistry Research Institute, Xi’an 710065, China; hjq2042021@163.com (H.Q.);
+                                          wangle_204@163.com (L.W.); hk_0327@163.com (K.H.); biancheng159@126.com (C.B.);
+                                          gyw@mail.nwpu.edu.cn (Y.G.); yimubath@163.com (T.L.)
+                                          * Correspondence: chipsme@126.com (H.L.); yanning_204@163.com (N.Y.)
+
+                                          Abstract: Ethylene–propylene–diene monomer (EPDM) composites were usually enhanced with
+                                          ablative additives to protect solid rocket motor (SRMs) casings. However, the poor thermal insulation
+                                          caused by the high thermal conductive ablative fillers can lead to rocket motor failure. Herein, the
+                                          novel EPDM composites containing alternating layers of ablative EPDM (AM) and heat-insulated
+                                          EPDM (HM) were prepared through layer-multiplying extrusion. Compared with conventional
+                                          EPDM ablative material, the multilayer composites showed enhanced thermal insulation and me-
+                                          chanical properties that could be further improved by tuning the number of layers. The ablation
+                                          and thermal insulation properties possessing in AM and HM layers could be combined by forced
+                                          assembly during co-extrusion, and the alternating multilayer composite was capable of showing
+                                          the effect of each component. In particular, compared with AM, the maximum back-face tempera-
+                                          ture with 40 alternating layers of AM/HM decreased from 96.2 ◦ C to 75.6 ◦ C during oxyacetylene
+                                          test, while the good ablation properties were preserved in the AM component. This significant
+         
+                                   improvement was attributed to the planar orientation and densification of ablative additives, and the
+Citation: Qu, H.; Wang, L.; Hui, K.;      interruption of conductive pathways in the through-plane direction of AM/HM alternating laminate.
+Bian, C.; Li, H.; Guan, Y.; Luan, T.;     The anisotropic EPDM composites featuring mechanical robustness, good ablative resistance and
+Yan, N. Enhancing Thermal                 thermal insulation suggest considerable potential application in the aerospace industry.
+Insulation of EPDM Ablators via
+Constructing Alternating Planar           Keywords: ablation; thermal insulation; multilayer; EPDM; porous
+Architectures. Polymers 2022, 14, 1570.
+https://doi.org/10.3390/
+polym14081570
+
+Academic Editors: Tao-Hsing Chen          1. Introduction
+and Shih-Chen Shi                              Polymeric ablation materials (PAMs) represent one of the most important parts of
+Received: 20 March 2022
+                                          thermal protection system used in solid rocket motors (SRMs) [1]. Compared with con-
+Accepted: 8 April 2022
+                                          ventional ablation materials such as C/C composites, C/phenolic composites and ceramic
+Published: 12 April 2022
+                                          composites [2,3], PAMs have more inborn benefits, such as corrosion resistance, low density,
+                                          good mechanical properties and thermal insulation capabilities. SRMs generate severe heat
+Publisher’s Note: MDPI stays neutral
+                                          during operation. The existence of PAMs ensures reliable bonding and flexible adaptability
+with regard to jurisdictional claims in
+                                          between the propellant and motor case [4], and protects the structural integrity of the SRMs
+published maps and institutional affil-
+                                          in severe heating flow. Among various PAMs, EPDM is one of the most ideal substrates
+iations.
+                                          due to better anti-aging performance and lower density (0.80–0.87 g/cm3 ) [5–9].
+                                               EPDM-based ablation materials are a type of carbonized composite that can gener-
+                                          ate a char layer during ablation [10,11], endowing the virgin EPDM composites with a
+Copyright: © 2022 by the authors.
+                                          dense and integral shield. As the char layer resists the chemical erosion and mechanical
+Licensee MDPI, Basel, Switzerland.        denudation of the products of combustion gases, the thermal stability and strength of
+This article is an open access article    the char layer are key factors affecting the ablative performance [12,13]. Hence, various
+distributed under the terms and           ablative additives, such as fibers [14–17] and ceramic fillers [18–20], have been extensively
+conditions of the Creative Commons        used in PAMs to increase the integrity and strength, and decrease the oxidation rate of the
+Attribution (CC BY) license (https://     char layer. Among these reinforcements, the addition of fibers facilitates the formation of
+creativecommons.org/licenses/by/          an embedded skeleton structure, which allows the enhancement of polymeric matrices,
+4.0/).                                    and improves the dimensional and thermal stability once the polymeric matrix is charred,
+
+
+
+Polymers 2022, 14, 1570. https://doi.org/10.3390/polym14081570                                            https://www.mdpi.com/journal/polymers
+Polymers 2022, 14, 1570                                                                                             2 of 16
+
+
+
+
+                          resulting in a decrease in the erosion rate and an increase in the char adhesion on the virgin
+                          substrate [21–23]. In addition, the presence of ceramic fillers is beneficial for densifying the
+                          char layer, because the ceramic additives can melt and convert into a viscous liquid in a hy-
+                          perthermal atmosphere. The impregnation of viscous liquid can promote the sintering and
+                          ceramization of the char layer under the carbothermal reaction, allowing an enhancement
+                          of the hardness and strength of the char layer [24,25].
+                                Regardless of these benefits, the addition of large amounts of fillers usually causes an
+                          increase in both material density and thermal conductivity, and worsens the robustness
+                          of PAMs [26]. Moreover, the ceramic products generated during ablation show a very
+                          high density and thermal conductivity, which tend to accelerate the pyrolysis of the inner
+                          matrix, and are harmful for the practical use of PAMs as a liner in SRMs [27]. In particular,
+                          the addition of hybrid fibers in the ablation materials form fibrous conductive networks,
+                          which facilitate the formation of numerous hot spots and accelerate heat diffusion. The
+                          temperature rise weakens the shell strength and imposes an adverse effect on the security
+                          of SRMs during the operation.
+                                Typically, ideal PAMs should have a low density and be mechanically robust to ensure
+                          a high payload of the rocket, and should have a low thermal conductivity to achieve ex-
+                          cellent thermal insulation. More importantly, the char layer originating from the ablation
+                          of PAMs should have low thermal conductivity and high strength to resist the heat diffu-
+                          sion and physicochemical erosion of combustion gases [28]. However, endowing EPDM
+                          composites with versatility was very challenging because functional additives were mixed
+                          randomly through conventional compounding methods, and only isotropic dispersion
+                          in the matrix can be achieved, leading to limited reinforcement of the comprehensive
+                          properties. Therefore, tailoring the morphologies of each component provides a potential
+                          route to achieve desired multifunctional properties.
+                                The multilayer structure combining the properties of each component was considered
+                          to be a good choice for achieving balanced ablation and thermal insulation performances
+                          for the EPDM composites. Ahmed et al. [29] prepared the multilayered PAMs consisting
+                          of alternating layers of EPDM/carbon fiber and EPDM/Kevlar fiber components through
+                          a conventional compression process. Compared with the randomly mixing counterpart,
+                          the thermal conductivity decreased by 20%, while the ablation property was preserved,
+                          indicating that each component of the multilayer composite is capable of endowing benefits
+                          to the ablation and thermal insulation.
+                                Compared to the routine method, the emerging co-extrusion technology makes the
+                          preparation of multilayer structures more controllable and efficient by layer multiplying
+                          elements (LMEs) [30,31]. Especially, the use of LME offered an attractive approach to
+                          orient the anisotropic fillers with high aspect ratio, such as fibers and nanoplatelets, in the
+                          layer plane, which provided a potential route to achieve unique dispersion of high-volume
+                          fraction and in-plane alignment of anisotropic additives [32]. Therefore, the morphologies
+                          of each component could be tailored, which affords optimum functional properties. In
+                          this work, the EPDM composites consisting of alternating layers of ablative EPDM (AM)
+                          and heat-insulated EPDM (HM) were fabricated through layer-multiplying extrusion. The
+                          layer morphologies, anisotropic thermal conductivity and mechanical properties were
+                          systematically investigated, and the influence of the multilayer structure on the ablation
+                          and heat-insulation performances was studied to offer guidance for the preparation of
+                          high-performance PAMs.
+
+                          2. Experimental
+                          2.1. Materials
+                              EPDM (Type 4045M of Mitsui, Tokyo, Japan) with 44.5 wt% ethylene content and
+                          7.5% ethylidene 2-norbornene content was purchased as matrix material. Liquid EPDM
+                          was provided by Shaanxi Hengzhi Fine Chemicals Co., Ltd. (Xi’an, China). Aramid fiber
+                          (AF) with diameter about 20 µm and length of 6–8 mm was purchased from Mongolia
+                          Hexi Aerospace Technology Development Co., Ltd. (Inner Mongolia, China) Carbon
+Polymers 2022, 14, 1570                                                                                             3 of 16
+
+
+
+
+                          fiber(CF) with diameter about 7 µm and length of 1 mm was purchased from Shanghai
+                          Dongfang Technology Development Co., Ltd. (Shanghai, China) Borosilicate microspheres
+                          and boron phenolic were provided by Shaanxi Taihang Fire Resistant Polymer Co., Ltd.
+                          (Xi’an, China) Zinc oxide and stearic acid were provided by Chengdu Kelong Chemical
+                          Co., Ltd. (Chengdu, China) Diphenylguanidine (D) and dibenzothiazole disulfide (DM)
+                          were purchased from Sanmen Haichuan Chemical Co., Ltd. (Taizhou, China), and zinc
+                          diethyldithiocarbamate (EZ) was purchased from Weilin New Material Technology Co.,
+                          Ltd. (Puyang, China) Silicon dioxide and sulfur were supplied by Xilong Science Co.,
+                          Ltd. (Xi’an, China) and Shanghai Yuejiang Titanium White Chemical Products Co., Ltd.
+                          (Shanghai, China), respectively. All chemicals were used without further purification.
+
+                          2.2. Preparation of Alternating Multilayer Composites
+                          2.2.1. Preparation of Ablative and Heat—Insulation Components
+                                To prepare the ablative EPDM composite, first, EPDM was blended with aramid fiber
+                          in a twin-roll mill with a nip gap of 0.5 mm at room temperature, and the compound was
+                          extruded several times to ensure a good distribution of fibers. Then, other ingredients
+                          such as silica and vulcanizing agents were sequentially added until uniform mixing was
+                          achieved. After that, brittle CFs were added at a larger nip gap to mitigate their fracture. The
+                          obtained ablative compound was abbreviated as AM. The heat-insulated EPDM composite
+                          was prepared by following the same procedure without the addition of fibers. In brief, glass
+                          microspheres were firstly mixed with liquid EPDM to prevent them from breaking. Then,
+                          the resulting compound was blended with EPDM matrix, silica and vulcanizing agents.
+                          The resultant was designated as HM, where the presence of porous medium can reduce
+                          thermal conductivity. The formulations of AM and HM are shown in Table S1.
+
+                          2.2.2. Preparation of the Multilayer EPDM Composites
+                                The multilayer EPDM composites were prepared using a co-extrusion system, as
+                          schematically illustrated in Figure 1. The screw of the rubber extruder (SJ-40 × 12) with a
+                          length/diameter ratio (L/d) of 12:1 was produced by Zhangjiagang Lianjiang Machinery
+                          Co., Ltd. (Zhangjiagang, China) The temperature of all extrusion zones was maintained at
+                          80 ◦ C, and the AM and HM components were extruded from two extruders, respectively,
+                          merging into two-layer melt. Then, the melt passed through a group of layer multiply-
+                          ing elements (LMEs), where the melt was averagely divided into two sections, and the
+                          recombination led to the doubling of layer numbers. Typically, the assembly of n LMEs
+                          enables the fabrication of materials with 2n+1 layers. In this work, 0, 1, 2, and 3 LMEs were
+                          used to fabricate EPDM composites with 2, 4, 8, and 16 layers, respectively. The thickness
+                          of all extruded sheets was maintained at 2 mm, and the extrusion ratio of AM and HM
+                          was kept at 1:1. The compounds were molded at 150 ◦ C, and the multilayered EPDM
+                          composites with different layers were abbreviated as (AM/HM)2 , (AM/HM)4 , (AM/HM)8
+                          and (AM/HM)16 , respectively. Considering that the thickness of the specimen in ablation
+                          and compression tests is 10 mm, five sheets were piled up and molded, and the resultants
+                          were designated as (AM/HM)10 , (AM/HM)20 , (AM/HM)40 and (AM/HM)80 , respectively.
+                          For comparison, the AM and HM composites were also prepared by compressive molding
+                          at 150 ◦ C, respectively. The schematic diagram of the multilayer composite is shown in
+                          Figure 2, where AM is represented in blue and HM with the porous medium is represented
+                          in orange.
+Polymers 2022, 14, 1570                                                                                           4 of 16
+
+
+
+
+                          Figure 1. Schematic illustration of layer multiplying co-extrusion.
+
+
+
+
+                          Figure 2. Schematic diagram of the multilayer EPDM composite.
+
+                          2.3. Characterization
+                          2.3.1. Thermal Stability and Thermal Conductivity Test
+                               Thermogravimetric analysis (TGA) of AM, HM and AM/HM composites was per-
+                          formed in the NETZSCH STA 449F3(NETZSCH-Gerätebau GmbH, Selb, Germany) instru-
+                          ment. The test sample is consistent with the structure of the alternating multilayer structure
+                          material. The sample was tested from 30 ◦ C to 800 ◦ C at a heating rate of 5 ◦ C/min in the
+                          atmosphere of nitrogen.
+                               The thermal conductivity of the sample at room temperature was tested by the tran-
+                          sient flat heat source method instrument (Hot Disk TPS2500S, Hot Disk AB, Gothenburg,
+                          Sweden). Thermal conductivity of the EPDM composites in both in-plane and through-
+                          plane directions was measured.
+
+                          2.3.2. Mechanical Properties Test
+                               The mechanical properties of the EPDM composites were measured according to the
+                          China standard GB T528. The tensile properties are the average value of five specimens.
+                          The compressive properties of the material are tested on a cylindrical-shaped specimen with
+                          a diameter of 29.5 mm and a thickness of 12.5 mm. The samples were compressed to 40%
+                          deformation at room temperature, the strain rate was 10 mm/min and four compression
+                          cycles were repeated. The compressive modulus was calculated based on the fourth
+                          compression curve, and the average values of the three specimens were considered as the
+                          compressive properties.
+
+                          2.3.3. Ablation Test
+                                In this work, the ablation performance of the EPDM composites was evaluated using
+                          the oxyacetylene ablation instrument (Figure 3). The oxygen-acetylene gas flow rate was
+                          set at the range of 1512 L/h to 1116 L/h. The distance of the nozzle tip to the specimen was
+                          set as 10 mm, and the heat flux was tuned at 4475 kW/m2 . The dimension of the specimen
+                          used for the ablation test was Φ30 × 10 mm. The oxyacetylene flame burnt vertically on
+                          the center of the specimen, with the ablation process lasting for 20 s. The linear ablation
+                          rate (Rl ), charring rate (Rc ) and mass ablation rate (Rm ) were calculated by the following
+                          formulas [13,28]:
+                                                                         L − L2
+                                                                   Rl = 1                                            (1)
+                                                                             t
+Polymers 2022, 14, 1570                                                                                                 5 of 16
+
+
+
+                                                                       L1 − L2
+                                                                    Rc =                                             (2)
+                                                                          t
+                                                                       m − m2
+                                                                Rm = 1                                               (3)
+                                                                          t
+                          where L1 and L2 are the thicknesses of the specimen before and after ablation, respectively;
+                          L2 is the thickness of the specimen without char layer; m1 and m2 are the masses of the
+                          specimen before and after ablation, respectively; and t is the ablating time (s). In addition,
+                          a K-type thermocouple was fixed on the back face of the specimen to record the maximum
+                          back-face temperature (Tb ).
+
+
+
+
+                          Figure 3. Schematic diagram (a) and realistic picture (b) of the oxyacetylene ablation instrument.
+
+                          2.3.4. Morphology Observation
+                               An optical microscope (GP-304K (Kunshan Gaopin Precision Instrument Co., Ltd.,
+                          Kunshan, China)) was used to observe the macroscopic morphology of the multilayer
+                          structure. The scanning electron microscope (SEM, Quanta 600F, FEI, Hillsboro, OR, USA)
+                          was used to observe the cross-sectional structure and filler distribution. In particular, the
+                          fiber distribution in the multilayered specimen along and vertical to the extrusion plane
+                          was observed.
+                               The macroscopic morphologies of the specimen after ablation were observed by optical
+                          microscopy. Moreover, the surface and cross-sectional morphologies of the char layer after
+                          ablation were observed by SEM. Energy-Dispersive X-ray Spectroscopy (EDS) was used to
+                          identify the elements at different positions of char layers.
+
+                          3. Results and Discussion
+                          3.1. Morphological Characterization
+                                Figure 4 shows optical images of the multilayer EPDM composites with different layer
+                          numbers. The cross-sectional morphologies parallel to the extrusion direction shows a
+                          well-defined laminating structure, wherein the AM and HM components were alternatively
+                          distributed. Notably, the existence of strong multistage shear force during co-extrusion
+                          oriented the fibers in AM parallel to the extrusion direction (Figure 5a), whereas the filler
+                          dispersion perpendicular to the extrusion direction showed significant difference, as shown
+                          in Figure 5b. The size of microspheres calculated using the Nano Measure software showed
+                          a uniform dispersion at about 18 µm (the inset of Figure S1b), which is smaller than the
+                          initial size. The fibers and microspheres were confined in their parent matrices without
+                          penetrating into the adjacent layers.
+Polymers 2022, 14, 1570                                                                                                  6 of 16
+
+
+
+
+                          Figure 4. Optical microscopy image of the multilayer EPDM composites with different layers
+                          ((AM/HM)6 : (a); (AM/HM)10 : (b); (AM/HM)20 : (c); (AM/HM)40 : (d); (AM/HM)80 : (e)).
+
+
+
+
+                          Figure 5. SEM images of the section of (AM/HM)20 : parallel to the extrusion direction (a); perpendic-
+                          ular to the extrusion direction (b).
+
+                               The cross-sectional SEM images the multilayer EPDM composites with different layer
+                          numbers are shown Figure 6. The ablative EPDM (AM) and heat-insulated EPDM (HM)
+                          showed alternative distribution, the HM has a porous structure formed by microspheres,
+                          and the layered structure of the two components can be identified from the two different
+                          colors shown in Figure 4, wherein the AM layer and the HM layer exhibited a partially
+                          interpenetrative structure. This is because AM and HM have the same EPDM matrix, which
+                          allows them to coalesce with each other in the hot-pressing process. Such interpenetrative
+                          structure enabled the formation of strong interfaces and was beneficial for the resistance of
+                          hot gas erosion. Moreover, Figure S2 shows the layer thickness of the multilayer EPDM
+                          composites measured using the Image J software. Notably, all the multilayer EPDM
+                          composites exhibited uniform layer thickness except for (AM/HM)80 . This might be due
+                          to the fact that the decrease in layer thickness led to a weakened layer strength, which
+                          tends to reduce the stability of layered flow during co-extrusion, and hence decreases
+                          layer regularity.
+Polymers 2022, 14, 1570                                                                                            7 of 16
+
+
+
+
+                          Figure 6. Cross-sectional SEM images of the multilayer EPDM composites: (a) (AM/HM)10 ,
+                          (c) (AM/HM)40 , (e) (AM/HM)80 ; (b,d,f) are the partial magnification of (a,c,e), respectively.
+
+                          3.2. Mechanical Properties
+                                The mechanical properties of EPDM composites are of great significance for their
+                          practical use. In particular, the layered EPDM composite was composed of alternating AM
+                          and HM, wherein mechanical breakage often occurs at the interfaces under the action of
+                          external stress, which significantly affects the tensile properties. Compared with HM, AM
+                          showed a higher tensile modulus because the addition of hybrid fibers was beneficial for
+                          resisting the external stress in the low strain region. Moreover, AM showed poorer fracture
+                          strength and elongation at break than HM, because the poor adhesion of inert fibers with
+                          EPDM matrix resulted in weak interfaces, thus leading to inferior stress transfer. Figure 7a
+                          shows the influence of the layer numbers on the tensile properties of the multilayer EPDM
+                          composites. Notably, the multilayer EPDM composites showed combined properties of
+                          AM and HM. Especially, the fracture tensile strength of the multilayer EPDM composites
+                          was stronger than that of both AM and HM. The strength increased with the increase in
+                          the number of layers, indicating that the laminating structures enabled the enhancement
+                          of both robustness and toughness of EPDM composites. The reason for the higher tensile
+                          strength of EPDM laminates than the molded samples is that a high orientation occurs for
+                          the interspersed fibers due to the effects of shear flow and volumetric confinement during
+                          co-extrusion. Such anisotropic behavior became more efficient with the decrease in the
+                          layer thickness, which was beneficial for stress transfer of the EPDM composites.
+Polymers 2022, 14, 1570                                                                                         8 of 16
+
+
+
+
+                          Figure 7. Tensile (a) and compressive (b) curves for the multilayer EPDM composite.
+
+                                Compression strength is another key factor, which influences the use of EPDM com-
+                          posites. The EPDM composites were compressed to 40% strain and repeated four times,
+                          and the last compressive stress–strain curves shown in Figure 7b were used to evaluate
+                          the compressive properties. The ablative EPDM showed a noticeable stress hysteresis
+                          compared with others, indicating that a greater permanent deformation occurs after cyclic
+                          compression. The increased hysteresis of AM was associated with the debonding between
+                          the fibers and the polymer chains, which hindered the strain recovery of the EPDM com-
+                          posites. Moreover, AM exhibited the highest compressive modulus because the robust
+                          fibrous skeleton after cyclic compressive loading was retained which facilitated the en-
+                          hancement of the compression resistance. In contrast, HM showed the lowest compressive
+                          modulus which was attributed to the absence of rigid fibers. The compressive strength
+                          of the multilayer composites (AM/HM)n was intermediate between the ablative EPDM
+                          and heat-insulated EPDM, and the increase in the layer number increased the compressive
+                          strength, which was due to the homogenization of the two different EPDM composites.
+
+                          3.3. Thermal Stability of the Multilayer EPDM Composites
+                               The thermal stability of the multilayer EPDM composites was studied by means of
+                          the thermogravimetry (TG)/derivative TG (DTG) methods. The thermal decomposition
+                          behavior of the compression molded EPDM and their alternating laminate composites
+                          under nitrogen conditions are shown in Figure 8, and the detailed data in the TG and
+                          DTG plots are tubulated in Table S2. Regardless of the compression molded heat-insulated
+                          EPDM, all the samples exhibit a three-stage degradation process. The mass loss below
+                          300 ◦ C was attributed to the removal of volatiles arising from the moisture loss, and
+                          the thermal degradation of the sulfamic moieties, accelerators and activators. The sharp
+                          main DTG peaks centered at approximately 455 ◦ C are associated with the degradation of
+                          the EPDM matrix. Several indistinctive humps were observed at the temperature range
+                          of 500–800 ◦ C, which are associated with the degradation process of AF. Notably, the
+                          multilayer EPDM composites showed lower decomposition temperatures than those of the
+                          compression molded samples because laminating structures enabled the planar orientation
+                          and densification of fillers, which was beneficial for forming heat conductive networks,
+                          thus promoting the decomposition of the EPDM matrix. The compression molded ablative
+                          EPDM showed the highest decomposition temperature and the largest equilibrium residual
+                          mass, which can be attributed to the presence of the largest proportion of CFs endowing
+                          the composites with superior thermal stability.
+Polymers 2022, 14, 1570                                                                                              9 of 16
+
+
+
+
+                          Figure 8. TGA (a) and DTG (b) plots of the multilayer EPDM composites under nitrogen atmosphere.
+
+                          3.4. Thermal Conductivity of EPDM Composites
+                               The thermal conductivity plays an important role in the heat transfer rate from the
+                          external environment to the interior matrix, which reflects the efficiency of thermal insu-
+                          lation of materials. Herein, the in-plane and through-plane thermal conductivities of the
+                          laminate (AM/HM)n were tested at room temperature to assess their heat transfer rates.
+                          The ablative EPDM and heat-insulated EPDM in the laminate composite showed significant
+                          anisotropic thermal conductivities in the through-plane and in-plane directions, as shown
+                          in Figure 9. Specifically, the thermal conductivity of the ablative EPDM in the laminate com-
+                          posites showed much lower in-plane thermal conductivity than that in the through-plane
+                          direction. Additionally, the in-plane thermal conductivity of ablative EPDM was lower
+                          than the compression molded counterpart. This is because AFs with a very low thermal
+                          conductivity showed planar orientation along the extrusion direction, which was beneficial
+                          for decreasing the heat flux in the in-plane direction. The thermal conductivity increased
+                          with the decrease in the layer thickness, which could be attributed to the competition
+                          between the orientation of AFs and the densification of the high thermal conductive CFs.
+
+
+
+
+                          Figure 9. The in-plane and through-plane thermal conductivity of AH layer (a) and HM layer (b).
+
+                                The thermal conductivity in the through-plane direction showed slightly higher values
+                          compared with the compression molded AM, which was attributed to the densification of
+                          CFs networks, resulting in a high thermal conductivity. Oppositely, the HM in the laminate
+                          composite showed significantly higher in-plane thermal conductivity compared with that
+                          in the through-plane direction, and higher than that of the molded HM. This anisotropic
+                          behavior might be due to the fact that the multistage shear forces during co-extrusion
+                          initiated planar orientation and densification of fillers, and the connection of the adjacent
+                          fillers in-plane enabled the formation of conductive pathways, thus enhancing the planar
+                          heat diffusion. In contrast, the concentration of thermal conductive fillers perpendicular to
+Polymers 2022, 14, 1570                                                                                           10 of 16
+
+
+
+
+                          the extrusion direction was diluted, and the heat conductive pathway cannot be formed,
+                          which hindered the heat diffusion in the through-plane direction.
+                               The comprehensive thermal conductivity of the multilayer EPDM composites influ-
+                          enced by the in plane and through plane was measured through a hot-disk method, as
+                          shown in Table 1, which allowed us to investigate the thermal insulation of the multilayer
+                          composite. Results showed that the thermal conductivities of the multilayer EPDM compos-
+                          ites were in the range of the molded heat-insulated EPDM and ablative EPDM. Specifically,
+                          the laminate composite (AM/HM)40 showed the lowest thermal conductivity, which was
+                          even lower than the molded HM. This is because the molded HM has a porous medium
+                          and its thermal conductivity (0.19 W/(m·k)) is much lower than that of the molded AM
+                          (0.28 W/(m·k)). Hence, the alternating distribution of HM acted as barrier to the heat
+                          flow, and the effect was more effective with the increase in the layer number. Owing to
+                          the alternating layered structure, the fiber networks formed in the ablative EPDM were
+                          interrupted and cannot be established throughout the laminating composite, which resulted
+                          in tortuous conductive pathways. Moreover, the in-plane thermal conductivity in HM was
+                          very effective, which facilitated the in-plane heat dissipation, with a consequent decrease in
+                          the heat diffusion in the through-plane direction. However, the barrier effect was decreased
+                          in the composite (AM/HM)80 , which was attributed to the partial penetration of the high
+                          conductive fibers from the adjacent ablative EPDM. Overall, such anisotropic multilayer
+                          EPDM composites suggested great potential in the fabrication of multifunctional EPDM
+                          composites featuring both excellent ablation resistance and thermal insulation.
+
+                          Table 1. Layer thickness and thermal conductivity of the (AM/HM)n .
+
+                                  Samples            Layer Thickness (mm)           Thermal Conductivity (W/(m·k))
+                                    HM                          10                               0.19
+                                    AM                          10                               0.28
+                                 (AM/HM)6                     1.667                              0.25
+                                (AM/HM)10                     1.000                             0.2239
+                                (AM/HM)20                     0.500                             0.2089
+                                (AM/HM)40                     0.250                             0.1825
+                                (AM/HM)80                     0.125                             0.2193
+
+
+                          3.5. Ablative Resistance of Multilayer EPDM Composites
+                                The excellent ablation resistance and thermal insulation are two important factors
+                          affecting the practical use of EPDM composites in the aerospace sectors. Herein, the ablative
+                          properties of EPDM composites were measured using the oxyacetylene torch, the ablation
+                          results, such as linear ablation rate and mass ablation rate, were calculated to evaluate
+                          the ablation properties. Additionally, the maximum back-face temperature (Tb ) in the
+                          oxyacetylene tests was monitored to assess the thermal insulation.
+                                The molded HM was burnt through without the existence of the char layer (see
+                          Figure 10), which indicated a very poor resistance to the heat flux erosion. In contrast, the
+                          compression molded AM showed an intact char layer (see Figure 11), suggesting that the
+                          addition of fibers was beneficial for improving the char adhesion on the virgin materials.
+                          Moreover, the strengthening effect of fibers endowed AM with good resistance to heat
+                          erosion, resulting in the lowest linear ablation rate and mass ablation rate. Since the conven-
+                          tional compression molded AM and HM exhibited very different properties in terms of the
+                          ablation and thermal conductivity, the combination of them represents potential synergetic
+                          efficiencies, ensuring simultaneous satisfied ablation and insulation performances.
+Polymers 2022, 14, 1570                                                                                                         11 of 16
+
+
+
+
+                          Figure 10. Macroscopic appearance of ablated EPDM composites. (Molded AM (a); Molded HM (b);
+                          (AM/HM)6 (c); (AM/HM)10 (d); (AM/HM)20 (e); (AM/HM)40 (f); (AM/HM)80 (g)).
+
+
+
+
+                          Figure 11. Variation in linear ablation rate (Rl ) and mass ablation rate (Rc ) as functions of layer numbers.
+
+                               The macroscopic appearance of ablated (AM/HM)6 showed alternating char layers
+                          corresponding to the carbonized products of AM and HM, respectively. Notably, the char
+                          layers were partially peeled off and the EPDM matrix was exposed, this is because the
+                          HM composite having very poor ablation resistance underwent a fast decomposition and
+                          burnt off during ablation. The removal of the adjacent layers allowed the acceleration of the
+                          transference of oxyacetylene flame, thus strengthening the hot gas erosion to the ablative
+                          EPDM, resulting in the increase in the ablation rates. However, the integrity of the char
+                          residues was improved with the increase in the layer number, which was beneficial for the
+                          enhancement of ablation resistance. In particular, compared with (AM/HM)6 , the linear
+                          ablation rate of (AM/HM)40 was reduced by more than 50%, which was attributed to the
+                          planar orientation and densification of fibers at a high layer number. Such anisotropic
+                          behavior enabled the formation of denser ablative networks in the ablation surface, which
+                          was conducive to enhance the ablative resistance. Moreover, (AM/HM)40 showed the
+                          lowest maximum back-face temperature as shown in Figure 12, this is because the alter-
+                          nating lamination of AM and HM leads to an interruption of the fibrous networks, which
+                          contributes to the decrease in heat diffusion in the through-plane direction. However,
+                          it should be noted that (AM/HM)80 showed increased ablation rates and the back-face
+                          temperature than that of (AM/HM)40 . This might be due to the fact that (AM/HM)80 with
+                          a lower char layer thickness had a poor strength, which made the char layers become small
+                          debris and burn off in the oxyacetylene flame.
+Polymers 2022, 14, 1570                                                                                          12 of 16
+
+
+
+
+                          Figure 12. The Rc and back-temperature of the (AM/HM)n .
+
+                                A partial penetration of the adjacent layers occurs under the action of multistage
+                          stretching during co-extrusion. Especially, when the layer thickness is lower than the length
+                          of the CFs, the CFs can penetrate efficiently through the adjacent two layers, resulting in
+                          the formation of conductive pathways, thus facilitating the decomposition of the pyrolysis
+                          of the inner matrix, consequently increasing the both of the ablation rates and back-face
+                          temperature. Hence, a proper laminating structure allows a combination of varied func-
+                          tional layers, which enabled the simultaneous enhancement of ablation resistance and
+                          thermal insulation.
+
+                          3.6. Morphological Analysis of the Char Layer
+                                The ablative resistance and thermal insulation are associated with the structure of the
+                          char layer. Herein, the morphological analysis of the char layer after oxyacetylene ablation
+                          was performed by SEM to study the influence of laminate structure on the ablative and
+                          thermal insulative properties. The microstructures of the surface char layers are shown
+                          in Figure 13. The char layer of the EPDM laminate composite displayed a heterogeneous
+                          ablation surface, composed of loose carbonized fibrous skeleton and compact planar sectors.
+                          Such fragmental structure was unfavorable for resisting the long-time erosion of oxyacety-
+                          lene flame, resulting in a high ablation and charring rate. The ablation surface became
+                          more intact and showed denser char residues with the increase in the number of layers, as
+                          shown in Figure 13b,c. This is because further multiplying the layer enabled simultaneous
+                          planar orientation and densification of the fibers in the ablation surface. Such anisotropic
+                          distribution was beneficial for strengthening the material’s mechanical properties, which
+                          endows the ablated char layer with improved compactness and strength. The compact char
+                          layer can restrict the diffusion of oxygen-rich gas and inhibits the thermal-chemical ablation
+                          of the interior matrix, resulting in decreasing ablation rates. Additionally, the compact char
+                          layer plays an important role to restrict the convective heat transfer and thermal radiation
+                          from the high temperature environment, which was responsible for the decrease in the
+                          back-face temperature. However, further increasing the layer number resulted in a loose
+                          and fragmented ablation surface as shown in Figure 13d, which indicated that the strength
+                          of the char layer was weakened with a further decrease in layer thickness. Additionally,
+                          this result can also explain the noticeable increase in the ablation rates and the back-face
+                          temperature of the laminate EPDM composites with a layer thickness of 0.125 mm.
+Polymers 2022, 14, 1570                                                                                                         13 of 16
+
+
+
+
+                          Figure 13. The SEM images of char layer ablation surface. ((AM/HM)10 : (a); (AM/HM)20 : (b);
+                          (AM/HM)40 : (c); (AM/HM)80 : (d)). (a0 ,b0 ,c0 ,d0 ) are the partial magnification of (a,b,c,d), respectively.
+
+                                The cross-sectional morphologies of the char layer yielded after ablation were also
+                          observed by SEM, as shown in Figures 14 and 15. The char layer showed evidently alternat-
+                          ing compact and loose structures, arising from the carbonization of the ablative EPDM and
+                          heat-insulated EPDM, respectively. The loose char layers displayed fragmented residual
+                          chars separated with numerous cavities because the strength of the char residues is very
+                          poor due to the absence of fibers in the heat-insulated EPDM, which facilitates the broken
+                          and debonding of chars during ablation. The results of the EDS analysis of the char residues
+                          highlighted in Figure 13 indicate that carbon-rich areas were formed in the upper parts of
+                          cavities. This is because the compact char layers can prevent pyrolysis gas from dissipat-
+                          ing through plane. Especially, the ablative EPDM layers became denser after multistage
+                          co-extrusion, endowing EPDM composites with alternating barriers, which facilitated the
+                          deposition of pyrolysis products and densification of the char layers. The alternating com-
+                          pact and loose char layers play an important role for simultaneously improving the ablation
+                          resistance and thermal insulation. This is because the compact char layers featuring higher
+                          structural strength can resist the erosion of high-speed gas. In addition, the loose structure
+                          resulted in thermal barriers inside the char layer, which restrict the heat-transfer from the
+                          high temperature gas into the interior, thus benefiting the ablation resistance and thermal
+                          insulation of EPDM composites.
+
+
+
+
+                          Figure 14. The SEM micrographs of the cross-section of the char layer of (AM/HM)10 (a). (upper
+                          (b,b1 ,b2 ), middle (d) and bottom (c) of char layer).
+Polymers 2022, 14, 1570                                                                                                   14 of 16
+
+
+
+
+                          Figure 15. The SEM micrographs of the cross-section of the char layer. (AM/HM)20 : (a); (AM/HM)40 :
+                          (b); (AM/HM)80 : (c). (a1 ,a2 ,b1 ,b2 ,c1 ,c2 ) are the partial magnification of (a,b,c), respectively.
+
+                          4. Conclusions
+                               EPDM multilayer composites consisting of an alternating ablative EPDM (AM) layer
+                          and heat-insulated EPDM (HM) layer were prepared by layer multiplying co-extrusion
+                          with the following conclusions.
+                          1.    Compared to conventional prepared ablative EPDM composites, the multilayer com-
+                                posites (AM/HM)n showed improved thermal insulation and mechanical properties.
+                                The appearance of HM layers could separate the continuous conductive network
+                                in the through-plane direction resulting in the increase in the propagation path of
+                                heat diffusion.
+                          2.    The multilayer EPDM composites showed greater tensile strength and elongation at
+                                break compared to those of conventionally prepared AM and HM. The shear force
+                                in co-extrusion could improve the dispersion and induce the orientation of fibrous
+                                reinforcements along the flow direction, contributing to bearing the external stress.
+                          3.    EPDM composites with 40 alternating layers (AM/HM)40 demonstrated the most balanced
+                                properties in terms of the ablation, thermal insulation and mechanical strength.
+                               Hence, tailoring the optimal multilayer architecture provides a great potential pathway
+                          to fabricate polymeric ablative materials with more outstanding comprehensive performance.
+
+                          Supplementary Materials: The following supporting information can be downloaded at: https://
+                          www.mdpi.com/article/10.3390/polym14081570/s1, Figure S1: The SEM images of (a) microspheres,
+                          and (b) heat-insulated EPDM; Figure S2: The thickness of the multilayer EPDM composites with
+                          different layers, (a,a0 ) (AM/HM)10 ; (b,b0 ) (AM/HM)20 ; (c,c0 ) (AM/HM)40 ; (d,d0 ) (AM/HM)80 ; the AM
+                          component represented by brown, and HM component represented by blue.; Table S1: Formulation
+                          of EPDM materials; Table S2: Data of TG/DTG of the EPDM composites.
+Polymers 2022, 14, 1570                                                                                                           15 of 16
+
+
+
+
+                                  Author Contributions: Conceptualization, N.Y.; Data curation, H.Q.; Funding acquisition, N.Y.;
+                                  Investigation, H.Q. and K.H.; Methodology, H.Q. and L.W.; Resources, H.L.; Software, L.W.; Super-
+                                  vision, H.L.; Validation, Y.G.; Visualization, C.B. and T.L.; Writing—original draft, H.Q. and N.Y.;
+                                  Writing—review and editing, K.H. and N.Y. All authors have read and agreed to the published
+                                  version of the manuscript.
+                                  Funding: This work is financially supported by the National Science Foundation of China (21703167)
+                                  and (52006175).
+                                  Institutional Review Board Statement: Not applicable.
+                                  Informed Consent Statement: Not applicable.
+                                  Data Availability Statement: Data from this study are available upon request from the correspond-
+                                  ing authors.
+                                  Conflicts of Interest: The authors declare no conflict of interest.
+
+                                  Abbreviations
+
+                                  EPDM            Ethylene–propylene–diene monomer
+                                  SRM             Solid rocket motor
+                                  AM              Ablative EPDM
+                                  HM              Heat-insulated EPDM
+                                  PAMs            Polymeric ablation materials
+                                  LMEs            Layer multiplying elements
+                                  AF              Aramid fiber
+                                  CF              Carbon fiber
+                                  D               Diphenylguanidine
+                                  DM              Dibenzothiazole disulfide
+                                  EZ              Zinc diethyldithiocarbamate
+                                  (AM/HM)n        Multilayered EPDM composites with n layers
+                                  TGA             Thermogravimetric analysis
+                                  Rl              Linear ablation rate
+                                  Rc              Charring rate
+                                  Rm              Mass ablation rate
+                                  Tb              Back-face temperature
+                                  TG              Thermogravimetry
+                                  DTG             Derivative TG
+
+References
+1.    Ji, Y.; Han, S.; Chen, Z.; Wu, H.; Guo, S. Understanding the role of carbon fiber skeletons in silicone rubber-based ablative
+      composites. Polymers 2022, 14, 268. [CrossRef] [PubMed]
+2.    Natali, M.; Kenny, J.M.; Torre, L. Science and technology of polymeric ablative materials for thermal protection systems and
+      propulsion devices: A review. Prog. Mater. Sci. 2016, 84, 192–275. [CrossRef]
+3.    Natali, M.; Rallini, M.; Puglia, D.; Kenny, J.; Torre, L. EPDM based heat shielding materials for Solid Rocket Motors: A comparative
+      study of different fibrous reinforcements. Polym. Degrad. Stab. 2013, 98, 2131–2139. [CrossRef]
+4.    George, K.; Panda, B.P.; Mohanty, S.; Sanjay, K.N. Recent developments in elastomeric heat shielding materials for solid rocket
+      motor casing application for future perspective. Polym. Adv. Technol. 2019, 29, 8–21. [CrossRef]
+5.    Natali, M.; Rallini, M.; Kenny, J.; Torre, L. Effect of Wollastonite on the ablation resistance of EPDM based elastomeric heat
+      shielding materials for solid rocket motors. Polym. Degrad. Stabil. 2016, 130, 47–57. [CrossRef]
+6.    Rallini, M.; Puri, I.; Torre, L.; Natali, M. Thermal and ablation properties of EPDM based heat shielding materials modified with
+      density reducer fillers. Compos. Part A 2018, 112, 71–80. [CrossRef]
+7.    Natali, M.; Puri, I.; Rallini, M.; Kenny, J.; Torre, L. Ablation modeling of state of the art EPDM based elastomeric heat shielding
+      materials for solid rocket motors. Comput. Mater. Sci. 2016, 111, 460–480. [CrossRef]
+8.    Kumar, S.; Panda, B.P.; Mohanty, S.; Nayak, S.K. Effect of silicon carbide on the mechanical and thermal properties of ethylene
+      propylene diene monomer-based carbon fiber composite material for heat shield application. J. Appl. Polym. Sci. 2020, 137, 49097.
+      [CrossRef]
+9.    Saleem, M.Z.; Akbar, M. Review of the performance of high-voltage composite insulators. Polymers 2022, 14, 431. [CrossRef]
+Polymers 2022, 14, 1570                                                                                                             16 of 16
+
+
+
+
+10.   Iqbal, S.S.; Ahmad, T.S.; Bashir, A.; Bahadar, A.; Siddique, F. Tuning the ablation, thermal and mechanical characteristics of
+      phenolic resin reinforced EPDM ultra-high temperature insulation. Key Eng. Mater. 2021, 875, 88–95. [CrossRef]
+11.   Arshad, N.; Qasim, G.; Beagan, A. Investigations on the morphological, mechanical, ablative, physical, thermal, and electrical
+      properties enhanced thermal insulation potential. Polymers 2022, 14, 836. [CrossRef] [PubMed]
+12.   Li, J.; Liu, K.; Guo, M.; Liu, Y.; Wang, J.; Lv, X. Ablation and erosion characteristics of EPDM composites under SRM operating
+      conditions. Compos. Part A Appl. Sci. Manuf. 2018, 109, 392–401. [CrossRef]
+13.   Xi, K.; Li, J.; Guo, M.; Liu, Y. Redeposition and densification of pyrolysis products of polymer composites in char layer. Polym.
+      Degrad. Stab. 2019, 166, 238–247. [CrossRef]
+14.   Sun, H.; Yang, Y.; Ge, X. Effect of various fibers on the ablation resistance of poly(diaryloxyphosphazene) elastomer. J. Appl.
+      Polym. Sci. 2020, 137, 48534. [CrossRef]
+15.   Gao, G.; Zhang, Z.; Li, X.; Meng, Q.; Zheng, Y. An excellent ablative composite based on PBO reinforced EPDM. Polym. Bull. 2010,
+      4, 607–622. [CrossRef]
+16.   Asghar, M.; Iqbal, N.; Iqbal, S.S.; Farooq, M.; Jamil, T. Ablation and thermo-mechanical tailoring of EPDM rubber using carbon
+      fibers. J. Polym. Eng. 2016, 36, 713–722. [CrossRef]
+17.   El-Dakhakhny, A.M.; Ahmed, A.F.; Rutkevičius, M.; El-Marsafy, S.; Abadeer, E. Effects of aramid fibers and colloidal particle
+      fillers in composite ethylene propylene diene monomer rubber thermal insulators for rocket motor insulation. J. Compos. Mater.
+      2018, 52, 1989–1995. [CrossRef]
+18.   Torre, L.; Kenny, J.M.; Boghetich, G.; Maffezzoli, A. Degradation behaviour of a composite material for thermal protection systems.
+      Part III e char characterization. J. Mater. Sci. 2000, 35, 4563–4566. [CrossRef]
+19.   Farajpour, T.; Bayat, Y.; Abdollahi, M.; Keshavarz, M.H. Effect of borax on the thermal and mechanical properties of ethylene-
+      propylene-diene terpolymer rubber-based heat insulator. J. Appl. Polym. Sci. 2015, 132, 41936. [CrossRef]
+20.   Dan, Z.; Zhang, C.; Hu, H.; Zhang, Y. Ablation behavior and mechanism of 3D C/ZrC composite in oxyacetylene torch
+      environment. Compos. Sci. Technol. 2011, 71, 1392–1396.
+21.   Jaramillo, M.; Koo, J.H.; Natali, M. Compressive char strength of thermoplastic polyurethane elastomer nanocomposites. Polym.
+      Adv. Technol. 2014, 25, 742–751. [CrossRef]
+22.   Natali, M.; Koo, J.H.; Allcorn, E.; Ezekoye, O.A. An in-situ ablation recession rate sensor for carbon/carbon ablatives based on
+      commercial ultra-miniature thermocouples. Sens. Actuators B Chem. 2014, 196, 46–56. [CrossRef]
+23.   Ren, J.; Qin, Y.; Peng, Z.; Li, Z. Influence of composite structure design on the ablation performance of ethylene propylene diene
+      monomer composites. e-Polymers 2021, 21, 151–159. [CrossRef]
+24.   Yang, D.; Zhang, W.; Jiang, B.; Guo, Y. Silicone rubber ablative composites improved with zirconium carbide or zirconia. Compos.
+      Part A Appl. Sci. Manuf. 2013, 44, 70–77. [CrossRef]
+25.   Liu, Y.; Ma, C.; Li, Y.; Yin, Z.; Zhi, Y.; Gao, J. Ablative properties and mechanisms of hot vulcanised silicone rubber (HVSR)
+      composites containing different fillers. Plast. Rubber Compos. 2016, 45, 430–435. [CrossRef]
+26.   Liwei, Y.; Hao, Z.; Shengtai, Z.; Huawei, Z.; Yang, C.; Mei, L. Improving ablation properties of liquid silicone rubber composites
+      by in situ construction of rich-porous char layer. J. Appl. Polym. Sci. 2021, 138, 50030.
+27.   Martin, H.T.; Cortopassi, A.C.; Kuo, K.K. Assessment of the performance of ablative insulators under realistic solid rocket motor
+      operating conditions. Int. J. Energetic Mater. Chem. Propuls. 2017, 16, 1–22. [CrossRef]
+28.   Ji, Y.; Han, S.; Xia, L.; Li, C.; Wu, H.; Guo, S. Synergetic effect of aramid fiber and carbon fiber to enhance ablative resistance of
+      EPDM-based insulators via constructing high-strength char layer. Compos. Sci. Technol. 2021, 201, 108494. [CrossRef]
+29.   Ahmed, A.F.; Hoa, S.V. Thermal insulation by heat resistant polymers for solid rocket motor insulation. J. Compos. Mater. 2012, 46,
+      1549–1559. [CrossRef]
+30.   Padawer, G.E.; Beecher, N. On the strength and stiffness of planar reinforced plastic resins. Compos. Polym. Eng. Sci. 1970, 10,
+      185–192. [CrossRef]
+31.   Jackson, A.P.; Vincent, J.F.V.; Turner, R.M. A physical model of nacre. Compos. Sci. Technol. 1989, 36, 255–266. [CrossRef]
+32.   Li, X.; McKenna, G.B.; Miquelard-Garnier, G.; Guinault, A.; Sollogoub, C.; Regnier, G.; Rozanski, A. Forced assembly by multilayer
+      coextrusion to create oriented graphene reinforced polymer nanocomposites. Polymer 2013, 55, 248–257. [CrossRef]
+
