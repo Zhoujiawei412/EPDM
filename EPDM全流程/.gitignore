@@ -1,0 +1,8 @@
+/论文式实验报告/
+/04_复现记录/*
+!/04_复现记录/README.md
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz

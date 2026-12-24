@@ -1,0 +1,1759 @@
+               polymers
+Article
+Dielectric, Thermal and Water Absorption Properties of Some
+EPDM/Flax Fiber Composites
+Anton Airinei 1, *, Mihai Asandulesa 1, * , Maria Daniela Stelescu 2 , Niţǎ Tudorachi 1 , Nicusor Fifere 1 ,
+Adrian Bele 1 and Valentina Musteata 1
+
+                                          1   Petru Poni Institute of Macromolecular Chemistry, 41A Grigore Ghica Voda Alley, 700487 Iasi, Romania;
+                                              ntudor@icmpp.ro (N.T.); fifere.nicusor@icmpp.ro (N.F.); bele.adrian@icmpp.ro (A.B.);
+                                              valentina.musteata@icmpp.ro (V.M.)
+                                          2   National Research and Development Institute for Textile and Leather, Leather and Footwear Institute,
+                                              93 Ion Minulescu Street, 031215 Bucharest, Romania; maria.stelescu@icpi.ro
+                                          *   Correspondence: airineia@icmpp.ro (A.A.); asandulesa.mihai@icmpp.ro (M.A.)
+
+
+                                          Abstract: This paper deals with the dielectric and sorption properties of some flax fiber-reinforced
+                                          ethylene-propylene-diene monomer (EPDM) composites containing different fiber loadings as well
+                                          as their behavior after exposure to different doses of electron beam irradiation. Three relaxation
+                                          processes were evinced, a weak relaxation β at sub-Tg temperatures and two α-type relaxations
+                                          above the Tg . The EPDM/flax composites exhibited higher values of dielectric constant, dielectric
+                                          loss and conductivity as compared to a pristine EPDM sample. Using thermogravimetric analysis
+                                          (TG) coupled with Fourier transform infrared spectroscopy (FTIR) and mass spectrometry (MS)
+         
+                                   (TG/FTIR/MS system), the degradation products can be identified. The water uptake increased as
+                                          the flax fiber level increased in composites. The water uptake tests of irradiated composites showed
+Citation: Airinei, A.; Asandulesa, M.;
+Stelescu, M.D.; Tudorachi, N.; Fifere,
+                                          that the highest water content was obtained for a flax fiber level of 20 phr.
+N.; Bele, A.; Musteata, V. Dielectric,
+Thermal and Water Absorption              Keywords: EPDM rubber; dielectric properties; water uptake; relaxation; thermal stability; IR/TG/MS
+Properties of Some EPDM/Flax Fiber
+Composites. Polymers 2021, 13, 2555.
+https://doi.org/10.3390/
+polym13152555                             1. Introduction
+                                                Ethylene propylene diene terpolymer (EPDM) is a widely investigated commercially
+Academic Editor: Francisco
+                                          available elastomer. EPDM consists of ethylene and propylene units which provide a
+Javier Espinach Orús
+                                          chemically saturated and stable backbone and the third monomer is a unconjugated diene.
+                                          The polymerization reaction can be performed in a controlled way in order to keep the
+Received: 14 July 2021
+                                          saturated backbone and to place the reactive unsaturation in a side chain where it is
+Accepted: 30 July 2021
+                                          available for chemical modifications or vulcanization [1,2]. Due to the presence of the
+Published: 31 July 2021
+                                          propylene unit, EPDM exhibits high resistance to heat, ozone, weather and high energy
+                                          radiation. EPDM rubber also possesses flexibility at low temperatures due to the presence
+Publisher’s Note: MDPI stays neutral
+                                          of the double bonds, good chemical stability, mainly to polar media, and excellent electrical
+with regard to jurisdictional claims in
+published maps and institutional affil-
+                                          insulation properties [2–6].
+iations.
+                                                EPDM rubber has several uses in the automotive industry (profiles, hoses, seals),
+                                          electrical and construction industries, aerospace or nuclear technology. EPDM is also
+                                          utilized as a dielectric material for cable and wire insulation, especially cables in nuclear
+                                          power plants which are subjected to thermal and radiation attacks during their utilization,
+                                          and as an insulator matrix in rocket combustion chambers due to its excellent mechanical,
+Copyright: © 2021 by the authors.
+                                          chemical and electrical characteristics [7–10].
+Licensee MDPI, Basel, Switzerland.
+                                                EPDM rubber can be vulcanized by peroxides or using a sulfur-accelerated system,
+This article is an open access article
+distributed under the terms and
+                                          which it is the most often used method for this material [3,4]. In comparison with the
+conditions of the Creative Commons
+                                          abovementioned conventional procedures used for vulcanization, radiation crosslinking
+Attribution (CC BY) license (https://
+                                          under accelerated electron beams or γ-irradiation, affords some advantages because this
+creativecommons.org/licenses/by/          process takes place at room temperature with different degrees of crosslinking, being a
+4.0/).
+
+
+
+
+Polymers 2021, 13, 2555. https://doi.org/10.3390/polym13152555                                             https://www.mdpi.com/journal/polymers
+Polymers 2021, 13, 2555                                                                                             2 of 19
+
+
+
+
+                          clean and fast process, which requires less energy and allows greater processing through-
+                          put [5,11–13]. Furthermore, the use of radiation crosslinking results in an improvement
+                          of the mechanical and electrical characteristics of the EPDM based-materials developed
+                          for specific requirements. The incorporation of various additives in the EPDM insulating
+                          formulations including reinforcing inorganic fillers, fibrous reinforcement, flame retardants,
+                          plasticizers also lead to an improvement of the electrical and mechanical properties of the
+                          resulting EPDM composites [2,3,14]. The enhancement in the properties of the reinforced
+                          composites can be determined by the higher interfacial interaction between filler and poly-
+                          mer matrix. Adding different levels of reinforcement materials matrix such as carbon fiber,
+                          aramid fiber, (nano)silica, PET fibers, carbon black, clay [6,15–20] to the EPDM can assure
+                          appropriate electrical properties of the composites and these materials can be profitably for
+                          applications in wires and cables subjected to various voltages.
+                                Natural fibers can represent an alternative reinforcement for EPDM composites due to
+                          their advantages over carbon and glass fibers such as low production costs, less health risks,
+                          biodegradability, etc. [21,22]. From a literature survey, it can be found that few studies
+                          on the electrical properties of EPDM/natural fiber composites are reported, as well as the
+                          effect of irradiation on their properties. Thus, carrot foliage and corn gluten were used as
+                          reinforcing agents for EPDM and the dielectric and mechanical properties of these compos-
+                          ites were discussed [23]. An enhancement of the mechanical and dielectric properties of
+                          some EPDM/rice husk composites designed as electrical insulators was reported [22]. The
+                          dielectric properties of some polypropylene and unsaturated polyester hybrid composites
+                          reinforced with bamboo/jute natural fibers were also analyzed taking into account various
+                          fiber loadings and ratios. According to the results, the type of polymer used appears to
+                          have little influence on the dielectric characteristics of the resulting composites [24].
+                                The present work focused on the dielectric properties of some EPDM/flax composites
+                          in terms of dielectric constant, dielectric loss and conductivity. The effect of electron beam
+                          irradiation on the dielectric characteristics was analyzed with the respect to different flax
+                          loadings. The dielectric relaxation of the EPDM/flax composites was also discussed. The
+                          thermal stability of EPDM composites determined using the TG/FTIR/MS techniques and
+                          the water absorption properties were reported.
+
+                          2. Materials and Methods
+                          2.1. Materials
+                               Ethylene propylene diene monomer (Nordel 4760), with Mooney viscosity of 70 ML1+4
+                          at 120 ◦ C, with an ethylene content of 70% and a density of 0.88 g/cm3 was supplied by Dow
+                          Chemical (Midland, MI, USA). The flax fibers were cut to a length of 3 mm. The features of
+                          the working materials presented in Table 1 were detailed in previous publications [4,14].
+                          The EPDM/flax fiber composites were obtained by melt mixing on an electrically heated
+                          laboratory roll mill machine with a cooling system as described previously [4,14] using the
+                          following loadings of flax fibers: 0, 5, 10, 15 and 20 phr. The samples were labeled as E0,
+                          EF5, EF10, EF15 and EF20, respectively (Table 1).
+
+                          Table 1. Formulation of EPDM composites.
+
+                                                                            Loading (phr *)
+                              Material/Code
+                                                        E0           EF5         EF10          EF15           EF20
+                                  EPDM                  100          100          100           100           100
+                                   Flax                  0            5            10            15            20
+                                 PEG 400                 3            3             3            3              3
+                               Irganox 1010              1            1             1            1              1
+                             Perkadox 14-40B             8            8             8             8             8
+                          * parts per hundred rubber.
+Polymers 2021, 13, 2555                                                                                          3 of 19
+
+
+
+
+                          2.2. Methods
+                                Thermogravimetric analysis of EPDM composites was conducted in dynamic condi-
+                          tions on a STA 449F1 Jupiter instrument (Netzsch, Selb, Germany) in nitrogen atmosphere,
+                          at a heating rate of 10◦ /min in the temperature range of 30–700 ◦ C. Samples of 10–15 mg
+                          were placed in Al2 O3 crucibles, Al2 O3 being the reference material. The released gases
+                          from the TGA instrument were analyzed using an online connected FTIR spectrometer
+                          (Vertex 70, Bruker, Ettlingen, Germany) equipped with an external module TGA-IR and an
+                          Aeolos QMS 403C mass spectrometer (Netzsch). The IR absorption spectra were obtained
+                          over the wavenumber range of 600–4000 cm−1 at a resolution of 4 cm−1 . The FTIR transfer
+                          line of the evolved gases was made from polytetrafluoroethylene heated at 190 ◦ C. The
+                          acquisition of FTIR spectra in 3D format was performed with the OPUS 6.5 software. The
+                          gas transfer line to mass spectrometer was made from a quartz capillary heated at 240 ◦ C.
+                          QMS 403C spectrometer works at 10−5 mbar vacuum and electron impact ionization energy
+                          of 70 eV. The data acquisition was achieved in the range m/z of 1-300, measurement time
+                          of 0.5 s.
+                                All sorption measurements were realized with an IGAsorp dynamic sorption analyzer
+                          (Hiden Analytical, Warrington, UK) equipped with an ultrasensitive microbalance taking
+                          into account the modifications in the sample mass against the temperature and relative hu-
+                          midity. Before sorption experiment, each sample was dried in nitrogen flow (250 mL/min)
+                          until the weight was in equilibrium at relative humidity (RH) < 1%. The measurements
+                          were made at 25 ◦ C in a RH range of 0–90%, using humidity steps of 10%, each step having
+                          a pre-established equilibrium time between 5 and 10 min.
+                                The measurement of dielectric properties of the EPDM/flax composites was carried
+                          out with a broadband dielectric spectrometer (BDS40 system, Novocontrol GmbH, Hund-
+                          sangen, Germany). The spectrometer was equipped with an Alpha–A high frequency
+                          analyzer. The determinations were done over a frequency window of 1–106 Hz in the
+                          temperature range from −120 ◦ C to 120 ◦ C. The measured geometry was a plate-capacitor
+                          formed by a disc shaped sample having 1 mm thickness and placed between two round
+                          gold-plated flat electrodes of 20 mm diameter of the test capacitor. All the samples were
+                          gold-coated on their both surfaces, in order to assure a good electrical contact between the
+                          sample surfaces and the electrodes used to carry the dielectric measurements.
+                                Irradiation of the EPDM/flax composites was achieved on an ALIN10 electron beam
+                          accelerator at room temperature as described in [4]. Specimens of rectangular shape
+                          (100 mm × 100 mm × 2 mm) were exposed to electron beam irradiation at dosages of 75,
+                          150, 300 and 600 kGy, respectively.
+
+                          3. Results and Discussion
+                          3.1. Dielectric Behavior
+                                In the present study, two main aspects were followed by the dielectric technique:
+                          the modification of molecular mobility and the variation of the electrical resistivity for
+                          nonirradiated and electron beam irradiated EPDM composites as compared to the initial
+                          EPDM sample. The mobility in composites can be firstly affected by the physical immobi-
+                          lization of polymer chains imposed by the flax fibers and then, by the crosslinking process
+                          derived from the electron beam irradiation. It is known, that in the EPDM/carbon black
+                          composites, NMR relaxation experiments proved unambiguously the immobilization of
+                          EPDM chain fragments on the surface of carbon black filler [25]. In this case, physical
+                          junctions forming a semi-permanent network in the vicinity of carbon aggregates were
+                          evinced. The electrical properties of the composites consisting of two or more phases can
+                          also be different depending on the properties of phases. In addition, the presence of fillers
+                          in the host polymers creates the conditions for Maxwell-Wagner-Sillars (MWS) polarization
+                          due to the difference between the intrinsic electrical properties of the media [26–28].
+ Polymers2021,
+Polymers        13,2555
+          2021,13,  2555                                                                                                                      4 4ofof1919
+
+
+
+
+                                     3.1.1. Evolution of Dielectric Parameters with Frequency and Temperature
+                                       3.1.1. Evolution of Dielectric Parameters with Frequency and Temperature
+                                            The frequency dependences of the dielectric constant, ε’, 0dielectric loss, ε” 00and con-
+                                             The frequency dependences of the dielectric constant, ε , dielectric loss, ε and con-
+                                     ductivity, σ, at room temperature for EPDM sample without flax (E0) and EPDM/flax
+                                       ductivity, σ, at room temperature for EPDM sample without flax (E0) and EPDM/flax
+                                     composites are given in Figure 1. It can be seen that ε’ decreases            as the frequency increases
+                                       composites are given in Figure 1. It can be seen that ε0 decreases as the frequency increases
+                                     and at higher frequencies it reaches a constant plateau (Figure 1a). At these frequencies
+                                       and at higher frequencies it reaches a constant plateau (Figure 1a). At these frequencies the
+                                     the dipoles cannot orient sufficiently rapidly with the oscillations of the electrical field.
+                                       dipoles cannot orient sufficiently rapidly with the oscillations of the electrical field. Also,
+                                     Also,   the orientation
+                                       the orientation            polarization
+                                                           polarization           decreases
+                                                                          decreases  because because      of the mobility
+                                                                                               of the restricted  restrictedofmobility     of the
+                                                                                                                                 the charges.  The
+                                     charges.    The   numerical    values   of dielectric constant    (Figure  1a  inset)  were
+                                       numerical values of dielectric constant (Figure 1a inset) were derived from the plateau     derived  from
+                                     the  plateau
+                                       region,   at aregion,        of 1 kHz. of
+                                                              at a frequency
+                                                       frequency                The1 kHz.  The E0exhibits
+                                                                                                     sample the
+                                                                                     E0 sample               exhibits
+                                                                                                                 lowest themagnitude
+                                                                                                                             lowest magnitude
+                                                                                                                                         of ε0 due
+                                            due
+                                     oftoε’the   to  the  low  polarity   of the neat  polymer   backbone     [29]. Besides,    the
+                                               low polarity of the neat polymer backbone [29]. Besides, the low value of dielectric low  value  of
+                                     dielectric   constant    for neat  EPDM     was   observed    by  other  authors   [28,29].
+                                       constant for neat EPDM was observed by other authors [28,29]. The values of dielectric      The  values  of
+                                       constantconstant
+                                     dielectric              for EPDM/flax
+                                                   for EPDM/flax                     increaseincrease
+                                                                                composites
+                                                                       composites               graduallygradually
+                                                                                                            with the    flaxthe
+                                                                                                                      with       flax loading.
+                                                                                                                              loading.          A
+                                                                                                                                         A similar
+                                     similar   conclusion    was   reported   by  Marin-Genesca      and  coworkers    for
+                                       conclusion was reported by Marin-Genesca and coworkers for ethylene propylene diene  ethylene   propylene
+                                     diene   monomer
+                                       monomer                  withwith
+                                                           blended
+                                                     blended                 grinding
+                                                                       grinding        recycled
+                                                                                  recycled   tire tire microparticles
+                                                                                                  microparticles            WeWe
+                                                                                                                     [28].[28].      believe
+                                                                                                                                  believe thatthat
+                                                                                                                                                the
+                                     the   reactive   polar  groups    of  the flax fibers cause    an  intense  dipolar    activity
+                                       reactive polar groups of the flax fibers cause an intense dipolar activity and consequently    and  conse-
+                                     quently
+                                       boost theboost   the dielectric
+                                                    dielectric  constantconstant   of EPDM/flax
+                                                                           of EPDM/flax             composites.
+                                                                                            composites.
+
+
+
+
+                    Comparativeevolution
+        Figure1.1.Comparative
+      Figure                      evolution of                constant(a),
+                                            of the dielectric constant      dielectricloss
+                                                                       (a),dielectric  loss(b)  andconductivity
+                                                                                            (b)and   conductivity(c)(c)
+                                                                                                                     as as
+                                                                                                                        a function
+                                                                                                                           a functionof applied
+                                                                                                                                        of ap-
+        field field
+      plied          frequency
+              frequency         for EPDM
+                          for EPDM         composites.
+                                     composites.         The numerical
+                                                  The numerical          values
+                                                                  values of       of dielectric
+                                                                            dielectric parametersparameters   are retrieved
+                                                                                                    are retrieved in the insetinofthe inset at
+                                                                                                                                            of a
+                                                                                                                                   figures,
+      figures,
+        frequency     frequency
+                 at aof 1 kHz. of 1 kHz.
+
+                                          As    followsfrom
+                                            Asfollows            Figure1b,c,
+                                                         fromFigures          thevalues
+                                                                        1b,c,the  valuesof  ε00and
+                                                                                         ofε”          arerelatively
+                                                                                                andσσare               low(at
+                                                                                                            relativelylow                kHz,
+                                                                                                                             (atf f==1 1kHz,
+                                      below0.1    and10
+                                              0.1and     −  11
+                                                      10 S/cm, S/cm, respectively), revealing      insulatingcharacter
+                                                                                              theinsulating                 thesecompo-
+                                                                                                              characterofofthese     compos-
+                                     below              −11        respectively), revealing the
+                                      ites. In the low frequency range, the dielectric constant and dielectric loss have the highest
+Polymers 2021, 13, 2555                                                                                                                         5 of 19
+
+ Polymers 2021, 13, 2555                                                                                                                         5 of 19
+
+
+                                     sites. In the low frequency range, the dielectric constant and dielectric loss have the high-
+                                     est values taking into account the free charges in composites [30]. This effect may be at-
+                                      values taking into account the free charges in composites [30]. This effect may be attributed
+                                     tributed to the interfacial polarization between the EPDM matrix and the flax fibers
+                                      to the interfacial polarization between the EPDM matrix and the flax fibers [31,32]. It is
+                                     [31,32]. It is clear that the losses and the conductivity of composites increase slightly with
+                                      clear that the losses and the conductivity of composites increase slightly with an increasing
+                                     an increasing amount of flax fibers.
+                                      amount of flax fibers.
+                                           Figures 2 and 3 show the frequency dependencies of ε’(a),0 ε” (b)00 and σ (c) for E0 and
+                                             Figures 2 and 3 show the frequency dependencies of ε (a), ε (b) and σ (c) for E0
+                                     EF10 samples, respectively, at different e-beam irradiation doses. Overall, we may notice
+                                      and EF10 samples, respectively, at different e-beam irradiation doses. Overall, we may
+                                     that the dielectric constant of irradiated samples is enhanced as compared to non-irradi-
+                                      notice that the dielectric constant of irradiated samples is enhanced as compared to non-
+                                     ated sample (Figures 2a and 3a). The effect of e-beam irradiation is remarkable for the
+                                      irradiated sample (Figures 2a and 3a). The effect of e-beam irradiation is remarkable for the
+                                     pristine EPDM sample (E0), since ε’0 increases from 2.9 (non-irradiated E0) up to 3.6 (E0-
+                                      pristine EPDM sample (E0), since ε increases from 2.9 (non-irradiated E0) up to 3.6 (E0-75
+                                     75 irradiated sample), providing, thus, an improvement of about 25%. However, for EF10
+                                      irradiated sample), providing, thus, an improvement of about 25%. However, for EF10
+                                      composite,only
+                                     composite,             slightimprovement
+                                                     onlyaaslight  improvementofofdielectric
+                                                                                         dielectricconstant
+                                                                                                     constantwas       observed(about
+                                                                                                                  wasobserved     (about6–8%).
+                                                                                                                                           6–8%).
+                                     On  the   other  hand, considering    the  Figures  2b,c, the  effect of   e-beam  irradiation
+                                      On the other hand, considering the Figure 2b,c, the effect of e-beam irradiation on             onεε”  andσ
+                                                                                                                                         00 and
+                                        parametersofofE0E0sample
+                                     σparameters            sample    is not clear.  However,    the  dielectric   loss and  conductivity
+                                                                   is not clear. However, the dielectric loss and conductivity decrease       de-
+                                     crease   for irradiated
+                                      for irradiated          EF10 samples.
+                                                        EF10 samples.              our previous
+                                                                         In ourInprevious   workwork
+                                                                                                   [4], we      we reported
+                                                                                                          [4],reported        thatelectron
+                                                                                                                        that the   the electron
+                                                                                                                                            beam
+                                     beam    irradiation  increased  the  crosslink   density  and   reduced     the crystallization
+                                      irradiation increased the crosslink density and reduced the crystallization degree              degree   of
+                                                                                                                                            of the
+                                     the samples.    Following   this  premise,   we  may   estimate   that the   improved
+                                      samples. Following this premise, we may estimate that the improved crosslinking degree  crosslinking    de-
+                                     gree      the irradiated
+                                           of irradiated
+                                      of the                   samples
+                                                           samples        restricts
+                                                                     restricts   the the transport
+                                                                                     transport        of charge
+                                                                                                 of charge         carriers
+                                                                                                               carriers     through
+                                                                                                                         through   thethe   sam-
+                                                                                                                                        sample’s
+                                     ple’s  backbone    and, consequently,     the  conductivity   of  the irradiated
+                                      backbone and, consequently, the conductivity of the irradiated samples decreases.  samples   decreases.
+
+
+
+
+                    Evolution
+       Figure2.2.Evolution
+      Figure                  ofof
+                                 thethe  dielectric
+                                      dielectric    constant
+                                                 constant  (a),(a), dielectric
+                                                                dielectric lossloss andand
+                                                                                (b) (b)     conductivity
+                                                                                        conductivity         (c)a as
+                                                                                                        (c) as       a function
+                                                                                                                  function       of applied
+                                                                                                                            of applied field field
+                                                                                                                                             fre-
+      quency   for E0
+       frequency    forsample   at different
+                        E0 sample             irradiation
+                                      at different        doses.
+                                                   irradiation     The numerical
+                                                                doses.             values
+                                                                        The numerical     of dielectric
+                                                                                        values           parameters
+                                                                                                of dielectric          are retrieved
+                                                                                                                parameters           in the inset
+                                                                                                                             are retrieved     the
+          figures,
+      ofinset      at a frequency    of 1 kHz.
+              of figures, at a frequency of 1 kHz.
+ Polymers2021,
+Polymers        13,2555
+          2021,13,  2555                                                                                                                          66ofof19
+                                                                                                                                                         19
+
+
+
+
+                   Evolutionofof
+       Figure3.3.Evolution
+      Figure                      the
+                                the   dielectric
+                                    dielectric   constant
+                                               constant  (a),(a), dielectric
+                                                              dielectric       (b) (b)
+                                                                         lossloss  andand   conductivity
+                                                                                        conductivity       (c)a as
+                                                                                                      (c) as       a function
+                                                                                                                function       of applied
+                                                                                                                                      field field
+                                                                                                                         of applied          fre-
+       frequency
+      quency   for for
+                   EF10EF10  sample
+                         sample      at different
+                                  at different    irradiation
+                                               irradiation      doses.
+                                                             doses.    The
+                                                                     The     numerical
+                                                                          numerical      values
+                                                                                       values ofof dielectricparameters
+                                                                                                 dielectric    parametersare    retrievedininthe
+                                                                                                                           areretrieved        the
+       insetof
+      inset     figures,at
+             offigures,       frequencyof
+                         ataafrequency   of11kHz.
+                                              kHz.
+
+                                             Figure44illustrates
+                                            Figure      illustratesaacomparison
+                                                                       comparisonbetweenbetweenthe    thevalues
+                                                                                                           valuesofofvolume       resistivitymeasured
+                                                                                                                       volumeresistivity       measured
+                                      at  1  Hz  for  E0 sample    and  EPDM/flax        composites.        The  incorporation
+                                     at 1 Hz for E0 sample and EPDM/flax composites. The incorporation of the flax fibers           of the  flax fibersinin
+                                      the   composites     determines    a decrease    of   the  resistivity   even  with   two
+                                     the composites determines a decrease of the resistivity even with two orders of magnitude    orders   of magnitude
+                                      forcomposites
+                                     for   composites(Figure        4a).The
+                                                           (Figure4a).        electronbeam
+                                                                         Theelectron       beamirradiation        appliedto
+                                                                                                   irradiationapplied           pristineEPDM
+                                                                                                                             topristine             causes
+                                                                                                                                           EPDMcauses
+                                      theincrease
+                                     the    increase of    thevolume
+                                                       of the  volumeresistivity
+                                                                          resistivityforforirradiated
+                                                                                              irradiated  samples   (Figure
+                                                                                                              samples          4b). 4b).
+                                                                                                                         (Figure    On the           hand,
+                                                                                                                                          Onotherother
+                                      the irradiated
+                                     hand,               composite
+                                              the irradiated          EF10 reveals
+                                                                composite              a slight
+                                                                             EF10 reveals          improvement
+                                                                                                a slight   improvement        insulating
+                                                                                                                      of the of             properties
+                                                                                                                                 the insulating     prop-as
+                                      a result   of  irradiation   (Figure   4c). High      volume     resistivity   values    were
+                                     erties as a result of irradiation (Figure 4c). High volume resistivity values were also ob-      also  obtained    for
+                                      other EPDM-based
+                                     tained                     composites
+                                               for other EPDM-based            [30].
+                                                                            composites       [30].
+                                                                                          0        00
+                                             In Figure   5, the isothermal    plots
+                                            In Figure 5, the isothermal plots of      ofεε’and
+                                                                                             andεε”as        functionofoffrequency
+                                                                                                       asaafunction         frequency       presented
+                                                                                                                                       areare presented for
+                                      EF15    composite     at selected  temperatures.        The   other   examined      samples
+                                     for EF15 composite at selected temperatures. The other examined samples revealed a sim-         revealed    a similar
+                                      behavior.
+                                     ilar  behavior.According
+                                                        According to this  figure,
+                                                                      to this        the magnitude
+                                                                                figure,     the magnitude  of theofdielectric   parameters
+                                                                                                                     the dielectric             increases
+                                                                                                                                        parameters     in-
+                                      gradually      together   with   the  increase    of   the  temperature,       revealing
+                                     creases gradually together with the increase of the temperature, revealing some charac-       some    characteristic
+                                                 relaxation
+                                      dipolardipolar
+                                     teristic                  processes.
+                                                         relaxation         The dielectric
+                                                                      processes.                relaxations
+                                                                                    The dielectric              will bewill
+                                                                                                         relaxations     further   presented.
+                                                                                                                              be further    presented.
+                                             Figure 6 represents the dielectric behavior of the E0 sample in a temperature domain at
+                                      fixed frequencies. The dielectric constant and dielectric loss reveal three dipolar relaxations
+                                      as the temperature increases, noted as β, α and α0 , respectively. They are observed like
+                                      small step increase of ε0 and dielectric peaks or shoulders in ε00 , shifting to higher tempera-
+                                      tures with increasing frequency. The secondary β-relaxation peak can be associated with
+                                      local motions appearing at lower temperatures than the primary-type α-relaxation [13].
+                                      Considering the EPDM structure and polarity, two scenarios for the secondary relaxations
+Polymers 2021, 13, 2555                                                                                                                         7 of 19
+
+
+
+
+                                    centered at −110 ◦ C and up to −60 ◦ C with increasing frequency can be taken into account.
+                                    One possibility is given by the local movement of the diene side units. The second implies
+Polymers 2021, 13, 2555             that this relaxation occurs by “crankshaft” type motion of the CH2 groups which may7 have
+                                                                                                                           of 19
+ Polymers 2021, 13, 2555                                                                                                 7 of 19
+                                    attached some more polar impurities, similar to the low temperature γ-relaxation observed
+                                    around −100 ◦ C in polyurethanes [20,33].
+
+
+
+
+                                    Figure4.4.Volume
+                                   Figure       Volume resistivity
+                                                          resistivity of            compositesversus
+                                                                          EPDMcomposites
+                                                                      of EPDM
+                                                                          EPDM      composites    versusflax
+                                                                                                  versus        loading(a),
+                                                                                                          flaxloading    (a),and
+                                                                                                                             andirradiation
+                                                                                                                                  irradiationdose:
+                                                                                                                                              dose:E0E0
+                                    (b),and
+                                   (b),       EF10(c).
+                                          andEF10
+                                              EF10  (c).The
+                                                    (c). Thenumerical
+                                                         The  numericalvalues
+                                                             numerical      valuesof
+                                                                          values     ofvolume
+                                                                                    of  volumeresistivity
+                                                                                       volume    resistivityfor
+                                                                                                resistivity      allconsidered
+                                                                                                             forall  consideredsamples    areretrieved
+                                                                                                                                 samplesare   retrieved
+                                   atat the
+                                        thetop
+                                     atthe  top of the
+                                                   thebar
+                                                ofthe
+                                            topof      bar  chart,
+                                                        barchart,
+                                                            chart,and
+                                                                   and
+                                                                    andatat
+                                                                         ataaafrequency
+                                                                               frequency
+                                                                                frequencyofof111Hz.
+                                                                                           of   Hz.
+                                                                                                 Hz.
+
+
+
+
+       Figure5.5.
+       Figure
+      Figure   5.Exemplary  evolutionof
+                  Exemplaryevolution      dielectric
+                                       ofdielectric  constant
+                                                     constant(a)
+                                          dielectricconstant  (a) and
+                                                              (a)and  dielectric
+                                                                      dielectricloss
+                                                                  anddielectric  loss
+                                                                                  loss(b)
+                                                                                      (b) with
+                                                                                       (b)with
+                                                                                          withfrequency
+                                                                                               frequency  at
+                                                                                                frequencyat  various
+                                                                                                           atvarious temperatures,
+                                                                                                                       temperatures,for
+                                                                                                              varioustemperatures,   for
+                                                                                                                                    for
+       EF15 sample,
+            sample,as
+       EF15sample,
+      EF15           as representative
+                     asrepresentative
+                        representativeexample.
+                                       example.
+                                       example.TheThe  legend
+                                                  Thelegend
+                                                       legendprovided
+                                                              provided
+                                                               providedinin (a)
+                                                                         in(a)
+                                                                            (a)should
+                                                                                should  be considered
+                                                                                           considered for
+                                                                                        be considered
+                                                                                should be             for  (b)
+                                                                                                       for (b) as
+                                                                                                           (b) as well.
+                                                                                                                  well.
+                                                                                                               as well.
+
+                                          Figure66represents
+                                         Figure      representsthe   dielectric behavior
+                                                                the dielectric  behavior of   the E0
+                                                                                           of the E0 sample
+                                                                                                      sample in     temperature domain
+                                                                                                              in aa temperature    domain
+                                    at fixed frequencies.   The  dielectric constant   and  dielectric  loss reveal
+                                   at fixed frequencies. The dielectric constant and dielectric loss reveal three           dipolar relax-
+                                                                                                                     three dipolar   relax-
+                                    ationsas
+                                   ations   asthe   temperature increases,
+                                               thetemperature     increases, noted   as β,
+                                                                                        β, α
+                                                                              noted as        and α’,
+                                                                                           α and   α’, respectively.  They are
+                                                                                                       respectively. They    are observed
+                                                                                                                                 observed
+                                    like small
+                                   like   small step   increase of
+                                                 step increase      ε’ and
+                                                                of ε’       dielectric peaks
+                                                                       and dielectric  peaks or or shoulders
+                                                                                                   shoulders in    ε”, shifting
+                                                                                                               in ε”,            to higher
+                                                                                                                       shifting to  higher
+                                  ated with local motions appearing at lower temperatures than the primary-type α-relaxa-
+                                 relaxations centered at −110 °C and up to −60 °C with increasing frequency can be taken
+                                  tion [13]. Considering the EPDM structure and polarity, two scenarios for the secondary
+                                 into account. One possibility is given by the local movement of the diene side units. The
+                                  relaxations centered at −110 °C and up to −60 °C with increasing frequency can be taken
+                                 second implies that this relaxation occurs by “crankshaft” type motion of the CH2 groups
+                                  into account. One possibility is given by the local movement of the diene side units. The
+                                 which may have attached some more polar impurities, similar to the low temperature γ-
+                                  second implies that this relaxation occurs by “crankshaft” type motion of the CH2 groups
+Polymers 2021, 13, 2555          relaxation observed around −100 °C in polyurethanes [20,33].                         8 of 19
+                                  which may have attached some more polar impurities, similar to the low temperature γ-
+                                  relaxation observed around −100 °C in polyurethanes [20,33].
+
+
+
+
+     Figure 6. Evolution of dielectric constant (a) and dielectric loss (b) as a function of temperature at different frequencies for
+     E0 sample. The arrows indicate the dielectric peaks of dipolar relaxations.
+      Figure 6.
+     Figure               of dielectric
+                Evolution of
+             6. Evolution    dielectric constant      and dielectric
+                                        constant (a)
+                                                  (a) and             loss (b)
+                                                          dielectric loss       asaafunction
+                                                                            (b) as   functionof
+                                                                                             oftemperature  atdifferent
+                                                                                                temperature at different frequencies  for
+                                                                                                                          frequencies for
+      E0 sample.
+     E0           The arrows
+         sample. The          indicate the
+                      arrows indicate   the dielectric peaks of dipolar relaxations.
+                                        The variation of dielectric constant and dielectric loss against temperature with re-
+                                 spect to frequency is shown in Figure 7 for nonirradiated EF10 composite and in Figure 8
+                                          The variation of
+                                         The               of dielectric  constantand
+                                                               dielectricconstant     anddielectric
+                                                                                            dielectricloss   against
+                                                                                                          loss        temperature
+                                                                                                                against  temperature withwith
+                                                                                                                                           respect
+                                                                                                                                               re-
+                                   to irradiated
+                                 for  frequency     is 600
+                                                       shownkGyin EPDM/flax
+                                                                    Figure      composite
+                                                                             7 for            EF10. For     thecomposite
+                                                                                                                compositeand EF10,
+                                                                                                                                 in the  β-relax-
+                                  spect   to frequency    is shown    in Figure   7nonirradiated
+                                                                                     for nonirradiated EF10  EF10 composite    and   Figure  8 for
+                                                                                                                                      in Figure  8
+                                 ation   remains
+                                   irradiated       practically
+                                                at 600  kGykGy    unchanged
+                                                              EPDM/flax          (FiguresEF10.
+                                                                             composite      7a,b),Forwhereas    for the electron
+                                                                                                        the composite    EF10, thebeam    irradi-
+                                                                                                                                     β-relaxation
+                                  for  irradiated   at 600        EPDM/flax     composite      EF10. For     the composite   EF10,   the β-relax-
+                                 ated    composites
+                                   remains              thisunchanged
+                                              practically                  is widened
+                                                              relaxation(Figure     7a,b), and
+                                                                                           whereasslightly   shifted
+                                                                                                       for the        to higher
+                                                                                                                electron          temperatures
+                                                                                                                          beam irradiated     com-
+                                  ation   remains    practically   unchanged (Figures        7a,b), whereas      for the electron   beam irradi-
+                                 (Figures
+                                   posites   8a,b).
+                                            this     This
+                                                 relaxationmeans
+                                                               is   that
+                                                                  widenedthe  relaxation
+                                                                             and   slightly is  slower
+                                                                                               hifted  to and  it
+                                                                                                           higher has  a wider
+                                                                                                                    temperaturesdistribution
+                                                                                                                                    (Figure     of
+                                                                                                                                             8a,b).
+                                  ated composites this relaxation is widened and slightly shifted to higher temperatures
+                                 the   relaxation
+                                   This means       times
+                                                  that      because
+                                                        themeans
+                                                             relaxationthe  crosslinks
+                                                                          is slower      restrict
+                                                                                       and it       the  mobility    associated with    this pro-
+                                  (Figures    8a,b). This            that the  relaxation    is has  a wider
+                                                                                                 slower   and distribution
+                                                                                                                it has a widerofdistribution
+                                                                                                                                  the relaxationof
+                                 cess.
+                                   times   because   the  crosslinks   restrict the   mobility    associated    with  this process.
+                                  the relaxation times because the crosslinks restrict the mobility associated with this pro-
+                                  cess.
+
+
+
+
+     Figure                 dielectricconstant
+                  Plotsofofdielectric
+      Figure7.7. Plots                              anddielectric
+                                       constant(a)
+                                                (a)and  dielectricloss  (b)as
+                                                                   loss(b)  asaafunction
+                                                                                 functionof
+                                                                                          oftemperature
+                                                                                             temperatureatatdifferent  frequenciesfor
+                                                                                                             differentfrequencies  for
+     nonirradiated   EF10   composite.
+      nonirradiated EF10 composite.
+     Figure 7. Plots of dielectric constant (a) and dielectric loss (b) as a function of temperature at different frequencies for
+     nonirradiated EF10 composite. With further increasing temperature, two dielectric relaxations were observed. They
+                                  are correlated with the glass transition of EPDM chains located in the amorphous phase and
+                                  among the crystallites, being designed as α and α0 , respectively. For EF10 composite and
+                                  the irradiated EF10-600 sample, the α and α0 dipolar relaxations are strongly overlapped in
+                                  both the ε0 and ε00 representations. In addition, for composite-type materials, a frequency
+                                  independent process due to the melting of crystallites is visible with further increases in
+                                  temperature. This physical process is detected between 40 and 45 ◦ C for the nonirradiated
+                                  EF10 composite and 45–50 ◦ C for the irradiated composite EF10-600. The melting process
+                                  was previously observed by DSC thermograms between 34 and 46 ◦ C for EF10 and 40–56 ◦ C
+                                  for irradiated samples, respectively, [4,14] confirming the dielectric data.
+ Polymers2021,
+Polymers        13,2555
+          2021,13,  2555                                                                                                                               19
+                                                                                                                                                99ofof19
+
+
+
+
+      Figure                 dielectricconstant
+                   Plotsofofdielectric
+       Figure8.8. Plots                              anddielectric
+                                        constant(a)
+                                                 (a)and  dielectricloss  (b)as
+                                                                    loss(b)  asaafunction
+                                                                                  functionof
+                                                                                           oftemperature
+                                                                                              temperatureatatdifferent  frequenciesfor
+                                                                                                              differentfrequencies  for
+       irradiatedEF10-600
+      irradiated   EF10-600composite.
+                              composite.
+
+                                          The 3D
+                                         With            increasing of
+                                                   representations
+                                               further                    the dielectric
+                                                                       temperature,        lossdielectric
+                                                                                         two      as a function     of frequency
+                                                                                                              relaxations    were and   temperature
+                                                                                                                                    observed.   They
+                                    are rpresented    in Figure  9 for  simple    E0  sample,    nonirradiated      EF10
+                                   are correlated with the glass transition of EPDM chains located in the amorphous phase  and  irradiated  EF10-600
+                                    composites.
+                                   and  among the        diagrams allow
+                                                   Thecrystallites,  beingthe     identification
+                                                                              designed     as α and of dielectric    α-, α0 - and
+                                                                                                        α’, respectively.      For MWS-relaxations
+                                                                                                                                    EF10 composite
+                                    as well  as the  physical   melting
+                                   and the irradiated EF10-600 sample, the α and α’ dipolar relaxations areofstrongly
+                                                                           transition    of crystallites.     The   broad    band     the secondary
+                                                                                                                                                over-
+                                            in bothis the
+                                    β-relaxation
+                                   lapped                  clearly
+                                                       notε’  and ε”identified     due to high
+                                                                       representations.            noise presented
+                                                                                             In addition,                 at low temperatures.
+                                                                                                               for composite-type       materials, a
+                                   frequency independent process due to the melting of crystallites is visible with further
+                                    3.1.2. Segmental Relaxation
+                                   increases in temperature. This physical process is detected between 40 and 45 °C for the
+                                          In this section,
+                                   nonirradiated             the detailed
+                                                     EF10 composite       and analyses
+                                                                                45−50 °C  of the   segmental
+                                                                                              for the    irradiatedrelaxation
+                                                                                                                        compositewillEF10-600.
+                                                                                                                                      be performed,
+                                                                                                                                                  The
+                                    following   the  interaction   between     polymer     chains    and   flax  fibers.  For  this reason,  the   00 (f)
+                                   melting process was previously observed by DSC thermograms between 34 and 46                                °Cε for
+                                    dependencies
+                                   EF10   and 40−56were     processed
+                                                        °C for  irradiatedbased    on the respectively,
+                                                                               samples,     Havriliak-Negami   [4,14](HN)     relation:
+                                                                                                                        confirming    the dielectric
+                                   data.                                                                   ∆ε
+                                         The 3D representations ε∗ = ofε0 −    00
+                                                                                   = ε∞ + loss as a function
+                                                                          theiεdielectric                        αHN of  frequency and tempera-
+                                                                                                                       βHN
+                                                                                                                                                     (1)
+                                                                                             [ 1 +  ( iωτ  HN  )     ]
+                                   ture are rpresented in Figure 9 for simple E0 sample, nonirradiated EF10 and irradiated
+                                    where ∆εcomposites.
+                                   EF10-600                          strength allow
+                                                              The diagrams
+                                                is the relaxation                 of the the  identification
+                                                                                          dipolar    process, ω   of=dielectric  α-, α’- the
+                                                                                                                                         andangular
+                                                                                                                       2πf represents          MWS-
+                                   relaxations   as well  as  the physical    melting    transition     of  crystallites.   The
+                                    frequency, f is the alternating field frequency, τHN is the HN relaxation time of the dipolarbroad  band   of the
+                                   secondary    β-relaxation    is not   clearly   identified     due   to  high   noise   presented
+                                    process, αHN and βHN are the shape-related parameters of the dielectric peak [34]. Further-         at low   tem-
+                                   peratures.
+                                    more, the specific relaxation time attributed to the peak maxima, τmax , was evaluated with
+                                    the following expression:
+                                                                                             "               #1
+                                                                                                 sin 2πab
+                                                                                                      +2b
+                                                                                                              a
+
+                                                                              τmax = τHN              πa                                             (2)
+                                                                                                 sin 2+ 2b
+
+                                          The main relaxation peaks, α and α0 , are related to the cooperative reorientation
+                                    motions of the main segments. As previously noticed, the α-relaxation exhibits as a
+                                    dielectric peak with reduced intensity. It is strongly overlapped by the α0 -relaxation and,
+                                    consequently, its curvature cannot be exactly identified and processed. On the other hand,
+                                    α0 -relaxation appears as a well-shaped dielectric peak with high intensity. This signal will
+                                    be further processed for simple E0 polymer, EF5, EF10 and EF15 nonirradiated composites
+                                    and also for E0-75 and E0-300 irradiated composite samples. For other samples, we believe
+                                    that the dielectric peak specific to α0 -relaxation is suppressed by the crosslinking process.
+                                    The activation energy of the segmental α0 -relaxation, B, was finally determined with the
+                                    Vogel-Fulcher-Tammann (VFT) expression:
+                                                                                                 
+                                                                                             B
+                                                                   τmax (T) = τ0 exp                                           (3)
+                                                                                         k(T − TV
+                                nonirradiated EF10 composite and 45−50 °C for the irradiated composite EF10-600. The
+                                melting process was previously observed by DSC thermograms between 34 and 46 °C for
+                                EF10 and 40−56 °C for irradiated samples, respectively, [4,14] confirming the dielectric
+                                data.
+Polymers 2021, 13, 2555              The 3D representations of the dielectric loss as a function of frequency and tempera-10 of 19
+                                ture are rpresented in Figure 9 for simple E0 sample, nonirradiated EF10 and irradiated
+                                EF10-600 composites. The diagrams allow the identification of dielectric α-, α’- and MWS-
+                                relaxations as well as the physical melting transition of crystallites. The broad band of the
+                                where, τ0 isβ-relaxation
+                                secondary    a prefactor, kisisnot  Boltzmann’s
+                                                                theclearly       constant,
+                                                                           identified      T is
+                                                                                      due to    the noise
+                                                                                             high   absolute temperature
+                                                                                                          presented      and
+                                                                                                                    at low     Tv
+                                                                                                                            tem-
+                                is the so-called Vogel temperature.
+                                peratures.
+
+
+
+
+Polymers 2021, 13, 2555                                                                                                            10 of 19
+
+
+
+
+      Figure 9. Variation of the dielectric loss with frequency and temperature for E0 (a), nonirradiated EF10 (b) and irradiated
+      EF10-600 composites (c).
+      Figure 9. Variation of the dielectric loss with frequency and temperature for E0 (a), nonirradiated EF10 (b) and irradiated
+      EF10-600 composites (c).           Figure 10a shows the isothermal plots of dielectric loss as a function of frequency
+                                for an E0 sample at selected temperatures between −30 ◦ C and 30 ◦ C. The well-shaped
+                                3.1.2.        peak isRelaxation
+                                       Segmental
+                                relaxation              shifted to higher frequencies as temperature increases, suggesting that
+                                       0  this section,
+                                the αIndipolar            the detailed
+                                                   transition               analyses
+                                                                 is a thermally       of the segmental
+                                                                                   activated             relaxation the
+                                                                                                                     willFigure
+                                                                                              process. Following          be performed,
+                                                                                                                                 10a, it is
+                                following
+                                revealed thatthe each   ε00 (f) dependency
+                                                  interaction     between polymer       chains
+                                                                                was fitted withand   HNfibers.
+                                                                                                 twoflax  terms:For   firstreason,
+                                                                                                                  thethis          the ε”
+                                                                                                                            one retrieved
+                                (f) dependencies
+                                at low   frequencies  were    processed
+                                                        (maximum            based15onHz)
+                                                                        around         thedescribes
+                                                                                           Havriliak-Negami    (HN)
+                                                                                                    the dielectric    relation:
+                                                                                                                   peak  of α0 relaxation
+                                and the second one observed at higher frequencies∆ε             (maximum around 105 Hz) related to
+                                                              ∗
+                                                             ε  =  ε  −  iε  =  ε  +
+                                the peak of α-relaxation. A supplementary term for the MWS process is limited at low                    (1)
+                                                                              0       [1 + (iωτ )      ]
+                                frequencies. The dielectric peak of α relaxation was found asymmetric (βHN ~0.7–0.8) and
+                                narrowΔε
+                                where      (αis
+                                             HN the  relaxation Closed
+                                                  ~0.55–0.65).     strengthvalues
+                                                                              of the of
+                                                                                     dipolar  process,
+                                                                                        βHN and   αHN ω   = 2πf
+                                                                                                        were     represents
+                                                                                                              also found forthe   angular
+                                                                                                                               EF5,  EF10
+                                frequency,    f is the alternating
+                                and EF15 nonirradiated                 field frequency, τHN is the HN relaxation time of the dipolar
+                                                                composites.
+                                process, αHN and βHN are the shape-related parameters of the dielectric peak [34]. Further-
+                                more, the specific relaxation time attributed to the peak maxima, τmax, was evaluated with
+                                the following expression:
+
+                                                                                            πab
+                                                                                       sin
+                                                                         τ     =τ          2 + 2b                                      (2)
+                                                                                             πa
+                                                                                       sin
+                                                                                           2 + 2b
+                                   vealed that each ε”(f) dependency was fitted with two HN terms: the first one retrieved
+                                   at low frequencies (maximum around 15 Hz) describes the dielectric peak of α’relaxation
+                                   and the second one observed at higher frequencies (maximum around 105 Hz) related to
+                                   the peak of α-relaxation. A supplementary term for the MWS process is limited at low
+                                   frequencies. The dielectric peak of α’ relaxation was found asymmetric (βHN ~0.7–0.8) and
+Polymers 2021, 13, 2555                                                                                               11 of 19
+                                   narrow (αHN ~0.55–0.65). Closed values of βHN and αHN were also found for EF5, EF10 and
+                                   EF15 nonirradiated composites.
+
+
+
+
+                   Representative separation      0 -relaxation for E0 sample (a) and Arrhenius plots for nonirradiated composites (b).
+      Figure 10. Representative    separationofofαα’-relaxation  for E0 sample (a) and Arrhenius plots for nonirradiated composites
+      (b).    (b), lines
+           In lines
+      In (b),            are used
+                     are used     to guide
+                              to guide     the eyes.
+                                       the eyes.
+
+                                               activation energy
+                                         The activation
+                                         The                   energy of E0 polymers and the corresponding composites are quite
+                                          (Figure 10b
+                                   close (Figure       10binset),
+                                                             inset),suggesting
+                                                                      suggestingthatthat      content
+                                                                                         thethe  contentof flax  fibers
+                                                                                                           of flax              not affect
+                                                                                                                         doesdoes
+                                                                                                                      fibers                 excessively
+                                                                                                                                     not affect    exces-
+                                   the segmental
+                                   sively  the segmental  molecular    dynamics
+                                                                 molecular          of the of
+                                                                              dynamics        polymer.    However,
+                                                                                                 the polymer.            B values
+                                                                                                                   However,          of nonirradiated
+                                                                                                                                B values     of nonirra-
+                                   composites
+                                   diated            are slightly
+                                            composites                       than that
+                                                                     lower lower
+                                                              are slightly                    E0 polymer
+                                                                                     thanofthat                meaning
+                                                                                                   of E0 polymer            that the
+                                                                                                                       meaning     thatflax
+                                                                                                                                         thefibers   may
+                                                                                                                                              flax fibers
+                                   reduce    the  rotational     potential   energy     barrier   for segmental      motions
+                                   may reduce the rotational potential energy barrier for segmental motions of the polymer      of  the polymer     back-
+                                   bone. The results
+                                   backbone.                        agreement
+                                                            are in are
+                                                  The results                     with the
+                                                                         in agreement          thermal
+                                                                                            with         investigations
+                                                                                                    the thermal              of composites
+                                                                                                                     investigations             based on
+                                                                                                                                        of composites
+                                   ethylene    propylene        diene   rubber   reinforced      with  flax  fibers.
+                                   based on ethylene propylene diene rubber reinforced with flax fibers. In a previous In a  previous    work    [14] we
+                                                                                                                                                    work
+                                   noticed
+                                   [14]       that the that
+                                        we noticed         Tg values
+                                                               the Tg of   E0 and
+                                                                        values  of composites
+                                                                                    E0 and compositesare comparable.
+                                                                                                              are comparable.
+                                         The   ε 00 (f) dependencies of E0-300 sample at temperatures between 10 and 40 ◦ C are
+                                         The ε”(f) dependencies of E0-300 sample at temperatures between 10 and 40 °C are
+                                   displayed in
+                                   displayed      in Figure
+                                                       Figure 11a.
+                                                                11a. We     notice that
+                                                                       We notice            α0 -relaxation of
+                                                                                    that α’-relaxation        of irradiated     composites is
+                                                                                                                  irradiated composites            also a
+                                                                                                                                                is also a
+                                   thermally    activated      process,
+                                   thermally activated process, following following     the
+                                                                                        the  VFT
+                                                                                             VFT   equation
+                                                                                                   equation    (3).
+                                                                                                               (3).  The
+                                                                                                                     The  deconvolution
+                                                                                                                          deconvolution       procedure
+                                                                                                                                              procedure
+                                   is depicted
+                                   is depictedininFigure                  thethe
+                                                          Figure11a
+                                                                  11aforfor       ε00 (f)
+                                                                               ε”(f)      dependency
+                                                                                      dependency            presented
+                                                                                                       presented      at420at°C.
+                                                                                                                                  ◦ C. Here, the HN
+                                                                                                                              20Here,     the HN func-
+                                   functions            0                                                      3×
+                                   tions             α (depicted
+                                          of α’of(depicted       at 80atHz),
+                                                                          80 Hz),  α (depicted
+                                                                              α (depicted            around
+                                                                                                around    3 × 10      10 Hz)
+                                                                                                                   4 Hz)  and and     a small
+                                                                                                                                a small    termterm   for
+                                                                                                                                                  for the
+                                   the dielectric signal of MWS are enclosed. The HN shape parameters for α0 -relaxation of
+                                   dielectric signal of MWS are enclosed. The HN shape parameters for α’-relaxation of E0-
+                                   E0-300 sample were obtained as βHN ~0.75 and αHN ~0.65 (on average over temperature),
+                                   300 sample were obtained as βHN ~0.75               and αHN ~0.65 (on average over temperature), being
+                                   being similar with that of nonirradiated composites. However, according to Figure 11b,
+                                   similar with that of nonirradiated composites. However, according to Figure 11b, the val-
+                                   the values of activation energy of irradiated samples are higher than B value of sample
+                                   ues of activation energy of irradiated samples are higher than B value of sample E0 and,
+                                   E0 and, thus, of nonirradiated composites. It is clear that the crosslinking of composites
+                                   thus, of nonirradiated composites. It is clear that the crosslinking of composites due to e-
+                                   due to e-beam irradiation restricted the segmental motions of the polymer backbone. The
+                                   beam irradiation restricted the segmental motions of the polymer backbone. The effect is
+                                   effect is in agreement with the previous findings by DSC, where the values of Tg for e-beam
+                                   in agreement with the previous findings by DSC, where the values of Tg for e-beam irra-
+                                   irradiated composites increased with the irradiation dose due to the reduced molecular
+                                   diated composites increased with the irradiation dose due to the reduced molecular mo-
+                                   mobility provided by crosslinking [4].
+                                   bility provided by crosslinking [4].
+                                   3.2. Thermal Behavior
+                                        Figure 12 presents the TG and the corresponding derivative (DTG) curves of E0
+                                   and of 300 kGy irradiated composites E0 and EF20 in nitrogen atmosphere at a heating
+                                   rate of 10 ◦ C/min. The TGA of the EPDM/flax fiber formulations showed practically a
+                                   similar behavior, the incorporation of the flax fibers in the EPDM matrix did not change
+                                   significantly the thermal degradation parameters of the composites due to the uniform
+                                   dispersion of the flax fibers in polymer composite which permits adding a higher fiber
+                                   level. The thermal stability of the irradiated composites was slightly higher as compared to
+                                   non-irradiated sample due to the crosslinking of the polymer chains. It can be seen that
+                                   the EPDM samples exhibited one main step of thermal degradation that can be due to
+                                   the decomposition of the rubber organic materials [4,14]. The maximum decomposition
+                                   temperatures of EPDM samples were as follows: 468, 471 and 471 ◦ C for E0, E0 and EF20
+                                   irradiated at 300 kGy, respectively. Also, the temperature at which the maximum amounts
+Polymers 2021, 13, 2555                                                                                                               12 of 19
+
+
+
+Polymers 2021, 13, 2555                                                                                                               12 of 19
+                                   of gases were evolved (from Gram-Schmidt curve) corresponds to 475 ◦ C (E0), 472 ◦ C (E0,
+                                   300 kGy) and 480 ◦ C (EF20, 300 kGy).
+      Figure 11. Representative separation of α’-relaxation for E0-300 sample (a) and Arrhenius plots for irradiated E0, E0-75
+      and E0-300 composites (b). In (b), lines are used to guide the eyes.
+
+                                   3.2. Thermal Behavior
+                                          Figure 12 presents the TG and the corresponding derivative (DTG) curves of E0 and
+                                   of 300 kGy irradiated composites E0 and EF20 in nitrogen atmosphere at a heating rate of
+                                   10 °C/min. The TGA of the EPDM/flax fiber formulations showed practically a similar
+                                   behavior, the incorporation of the flax fibers in the EPDM matrix did not change signifi-
+                                   cantly the thermal degradation parameters of the composites due to the uniform disper-
+                                   sion of the flax fibers in polymer composite which permits adding a higher fiber level. The
+                                   thermal stability of the irradiated composites was slightly higher as compared to non-
+                                   irradiated sample due to the crosslinking of the polymer chains. It can be seen that the
+                                   EPDM samples exhibited one main step of thermal degradation that can be due to the
+                                   decomposition of the rubber organic materials [4,14]. The maximum decomposition tem-
+                                   peratures of EPDM samples were as follows: 468, 471 and 471 °C for E0, E0 and EF20
+                                   irradiated at 300 kGy, respectively. Also, the temperature at which the maximum amounts
+      Figure 11. Representative    of gases of
+                 Representative separation
+                                  separation  were    evolved (from
+                                                  0 -relaxation
+                                               ofαα’-relaxation  for     Gram-Schmidt
+                                                                   forE0-300
+                                                                       E0-300sample (a)(a)
+                                                                               sample   andcurve)
+                                                                                           and    corresponds
+                                                                                             Arrhenius plots
+                                                                                               Arrhenius         irradiated
+                                                                                                             for for
+                                                                                                          plots   to irradiated
+                                                                                                                     475 °CE0,
+                                                                                                                             (E0),
+                                                                                                                                E0,472
+                                                                                                                                E0-75  °C (E0,
+                                                                                                                                      and
+                                                                                                                                    E0-75
+      and E0-300
+      E0-300      composites
+             composites (b). In    300
+                                   In
+                             (b).(b),    kGy)
+                                      (b),
+                                      lines      are 480
+                                            areand
+                                           linesused  used °C
+                                                            to (EF20,
+                                                       to guideguide    300eyes.
+                                                                       the
+                                                                 the eyes.   kGy).
+
+                                   3.2. Thermal Behavior
+                                          Figure 12 presents the TG and the corresponding derivative (DTG) curves of E0 and
+                                   of 300 kGy irradiated composites E0 and EF20 in nitrogen atmosphere at a heating rate of
+                                   10 °C/min. The TGA of the EPDM/flax fiber formulations showed practically a similar
+                                   behavior, the incorporation of the flax fibers in the EPDM matrix did not change signifi-
+                                   cantly the thermal degradation parameters of the composites due to the uniform disper-
+                                   sion of the flax fibers in polymer composite which permits adding a higher fiber level. The
+                                   thermal stability of the irradiated composites was slightly higher as compared to non-
+                                   irradiated sample due to the crosslinking of the polymer chains. It can be seen that the
+                                   EPDM samples exhibited one main step of thermal degradation that can be due to the
+                                   decomposition of the rubber organic materials [4,14]. The maximum decomposition tem-
+                                   peratures of EPDM samples were as follows: 468, 471 and 471 °C for E0, E0 and EF20
+                                   irradiated at 300 kGy, respectively. Also, the temperature at which the maximum amounts
+                                   of gases were evolved (from Gram-Schmidt curve) corresponds to 475 °C (E0), 472 °C (E0,
+                          Figure
+                             Figure  (a)
+                                 12. 12.        (b) DTG  curves  for EPDM  samples under  nitrogen atmosphere.
+                                   300 TG   and DTG
+                                         kGy) and 480 curves for EPDM
+                                                        °C (EF20,       samples
+                                                                   300 kGy).    under nitrogen  atmosphere.
+
+                                        In order
+                                        In order to study the
+                                                 to study       thermal stability
+                                                           the thermal  stability and  the degradation
+                                                                                           degradation mechanism
+                                                                                  and the                mechanism of   the EPDM
+                                                                                                                     of the EPDM
+                                  and   corresponding   composites,  TG-FTIR    analysis was  applied.  The low  molecular
+                                  and corresponding composites, TG-FTIR analysis was applied. The low molecular weight      weight
+                                            compounds arising
+                                  volatile compounds
+                                  volatile                        during thermal
+                                                         arising during            degradationwere
+                                                                          thermal degradation    wereidentified
+                                                                                                       identifiedby
+                                                                                                                  byTG/FTIR/MS
+                                                                                                                     TG/FTIR/MS
+                                  simultaneous analysis.
+                                  simultaneous    analysis. The   3D FTIR
+                                                             The 3D  FTIR diagrams    resulting from
+                                                                           diagrams resulting   from the
+                                                                                                      the thermal
+                                                                                                          thermal decomposition
+                                                                                                                   decomposition
+                                  of the EPDM samples are presented in Figure 13. The presence of evolved gases was
+                                  observed after 400 ◦ C when the decomposition process occurs according to TG/DTG
+                                  data. From the FTIR staked plot diagrams, the bidimensional FTIR spectra were extracted
+                                  corresponding to the temperatures at which the degradation rate is maximum: 475 ◦ C for
+                                  E0 and 480 ◦ C for EF20 (Figure 14). The main absorption bands are located in the proximity
+                                  of the following values: 3749–2400, 3078–3010, 2925–2853, 2300–2400, 1778, 1705, 1646,
+                                  1520, 1455, 1300–1200, 1118–1064, 883–612 cm−1 , respectively. The absorption band around
+                                  3200 cm−1 (ice band) is characteristic of the MCT detector (cooled with liquid nitrogen) of
+                                  the TG-IR external module. The absorption bands located at 3749–3566 and 1295–1375 cm−1
+                                  (ν OH) can be assigned to water vapors and the bands around 2360–2300 and 668 cm−1
+                                  to carbon dioxide. The specific signals of the CH, CH2 and CH3 groups (νCH stretching
+                                   12. TG and DTG
+                            Figurevibrations)       curves for
+                                               of aliphatic    EPDM samples
+                                                            saturated               nitrogen atmosphere.
+                                                                              undercorrespond
+                                                                       derivatives               to the absorption bands around
+                                  2925–2853, 1375–1294, 712–720 cm−1 and aliphatic unsaturated derivatives (νC=C) show
+                                        In order to study the thermal stability and the degradation mechanism of the EPDM
+                                  and corresponding composites, TG-FTIR analysis was applied. The low molecular weight
+                                  volatile compounds arising during thermal degradation were identified by TG/FTIR/MS
+                                  simultaneous analysis. The 3D FTIR diagrams resulting from the thermal decomposition
+                                      of the following values: 3749–2400, 3078–3010, 2925–2853, 2300–2400, 1778, 1705, 1646,
+                                      1520, 1455, 1300–1200, 1118–1064, 883–612 cm−1, respectively. The absorption band around
+                                      1520, 1455, 1300–1200, 1118–1064, 883–612 cm−1, respectively. The absorption band around
+                                      3200 cm−1 (ice band) is characteristic of the MCT detector (cooled with liquid nitrogen) of
+                                      3200 cm−1 (ice band) is characteristic of the MCT detector (cooled with liquid nitrogen) of
+                                      the TG-IR external module. The absorption bands located at 3749–3566 and 1295–1375
+                                      the TG-IR external module. The absorption bands located at 3749–3566 and 1295–1375
+                                      cm−1 (ν OH) can be assigned to water vapors and the bands around 2360–2300 and 668
+                                      cm−1 (ν OH) can be assigned to water vapors and the bands around 2360–2300 and 668
+Polymers 2021, 13, 2555               cm−1 to carbon dioxide. The specific signals of the CH, CH2 and CH3 groups (νCH stretch-            13 of 19
+                                      cm−1 to carbon dioxide. The specific signals of the CH, CH2 and CH3 groups (νCH stretch-
+                                      ing vibrations) of aliphatic saturated derivatives correspond to the absorption bands
+                                      ing vibrations) of aliphatic saturated derivatives correspond to the absorption bands
+                                      around 2925–2853, 1375–1294, 712–720 cm−1 and aliphatic unsaturated derivatives (νC=C)
+                                      around 2925–2853, 1375–1294, 712–720 cm−1 and aliphatic unsaturated derivatives (νC=C)
+                                      show absorption bands in the range of 1646–1688             cm−1−1 [35,36]. Furans and furan deriva-
+                                      show   absorption
+                                      absorption     bandsbands
+                                                              in thein the range
+                                                                     range         of 1646–1688
+                                                                            of 1646–1688    cm−1 cm      [35,36].
+                                                                                                   [35,36].         Furans
+                                                                                                                Furans  and and
+                                                                                                                             furanfuran  deriva-
+                                                                                                                                    derivatives
+                                      tives (furan aldehyde, furanone) present stretching vibrations, νC=C, at 1570–1517                −  cm−1 −1,
+                                      tives (furan   aldehyde,
+                                      (furan aldehyde,             furanone)  present   stretching  vibrations,
+                                                            furanone) present stretching vibrations, νC=C, at 1570–1517 cm 1 , cm
+                                                                                                                     νC=C,  at 1570–1517   νCH    ,
+                                      νCH at 899 −   cm −1 and νC=O groups specifically of furan ring at 1124–1067 cm−1. The aro-
+                                                                                                                              −
+                                      at 899atcm
+                                      νCH      899 cm
+                                                   1    −1  and νC=O
+                                                      and νC=O          groups
+                                                                    groups       specifically
+                                                                           specifically        of furan
+                                                                                         of furan  ring atring    at 1124–1067
+                                                                                                               1124–1067   cm .cm
+                                                                                                                                1 The. aromatic
+                                                                                                                                    −1 The aro-
+                                      matic derivatives show absorption bands at 3078–3010             cm−1
+                                                                                                     −1cm
+                                                                                                            −1 (ν CH), ring vibrations, νC=C,
+                                      matic  derivatives
+                                      derivatives    show    show   absorption
+                                                             absorption   bands bands
+                                                                                 at    at 3078–3010
+                                                                                     3078–3010   cm      (ν     (ν CH),
+                                                                                                               CH),     ring
+                                                                                                                     ring    vibrations,
+                                                                                                                          vibrations,     νC=C,
+                                                                                                                                       νC=C,    at
+                                      at 1456 cm  −1 and substitution bands, γCH, at 952, 821 cm−1.
+                                               −1 −1and                                                 −−1
+                                                                                                          1 ..
+                                      at 1456
+                                      1456  cmcm           substitutionbands,
+                                                      andsubstitution    bands,γCH,         952,821
+                                                                                  γCH,atat952,       cm
+                                                                                                 821cm
+
+
+
+
+                    Figure 13. 3D FTIR spectra of the evolved gases during thermal degradation for (a) E0; (b) EF20.
+                    Figure 13. 3D FTIR spectra of the evolved gases during thermal degradation for (a) E0; (b) EF20.
+
+
+
+
+                                                                                            ◦                      ◦
+                          Figure     FTIR spectra
+                                 14. FTIR
+                          Figure 14.      spectra of the evolved
+                                                  of the         products for
+                                                         evolved products for (a) E0 at
+                                                                              (a) E0 at 475
+                                                                                        475 °C and
+                                                                                               and (b) EF20 at
+                                                                                                   (b) EF20 at 480
+                                                                                                               480 °C.
+                          Figure 14. FTIR spectra of the evolved products for (a) E0 at 475 °C and (b) EF20 at 480 °C.
+                                            MS signals
+                                           MS             representedby
+                                                 signals represented        m/zvalues
+                                                                         bym/z   valuesatathethe temperature
+                                                                                               temperature      (Tmax
+                                                                                                             (Tmax     ) corresponding
+                                                                                                                   ) corresponding         to
+                                                                                                                                       to the
+                                      the                represented
+                                           MS signalsamount
+                                           maximum                of    by m/z values
+                                                                     released   gases   at the
+                                                                                       are     temperature
+                                                                                            given  in Figures   max) corresponding to the
+                                                                                                             (T15  and   16.  The  chemical
+                                      maximum amount of released gases are given in Figures 15 and 16. The chemical compo-
+                                      maximum
+                                      composition  amount       releasedgases
+                                                      of theofevolved            are given in Figures
+                                                                          gasesduring                   15 and 16.  The   chemical compo-
+                                      sition of the evolved    gases during    thermalthermal     degradation
+                                                                                         degradation             was
+                                                                                                        was determined determined    on the
+                                                                                                                             on the basis  of
+                                      basis of FTIR and mass spectra (MS) available in the NIST spectral librarieson
+                                      sition of  the evolved   gases   during  thermal   degradation    was  determined             basis
+                                                                                                                                theThe
+                                                                                                                             [37].         of
+                                                                                                                                        main
+                                      pyrolysis products detected by MS spectra, at a heating rate of 10 ◦ C/min, confirmed the
+                                      data obtained by the FTIR technique. The m/z signals given in Figure 15 can be associated
+                                      with destruction of the EPDM polymer chains. The main ionic fragments obtained at high
+                                      temperatures (475 ◦ C) correspond to water (H2 O+ ) m/z = 18, 17, 16; carbon dioxide (CO2 + )
+                                      m/z = 44, 28, 16, 12, 45; alkane and alkene derivatives such as propylene (C3 H6 + ) m/z = 42,
+                                      41, 39, 27, 40, 38, 37, 26, 15); propane (C3 H8 + ) m/z = 44, 29, 27,43, 39, 41, 26, 15, 42; butane
+                                      (C4 H10 + ) m/z = 58, 43, 29, 27, 28, 41, 39, 42, 15, 26; hexene (C6 H12 + ) m/z = 84, 56, 41, 42, 55,
+                                      43, 27, 39, 69, 29; heptene (C7 H14 + ) m/z = 98, 56, 41, 55, 29, 42, 70, 69, 57, 39, 27; norbornene
+                                      (C7 H10 + ) m/z = 94, 66, 39, 79, 67, 77, 65, 27, 40, 41; 5-ethylidene 2-norbornene (C9 H12 + )
+                                      m/z = 120, 66, 91,105, 78, 39, 77, 79, 65, 92; trimethylcyclohexane (C9 H18 + ) m/z = 126, 69,
+                                      111, 55, 41, 39, 56, 70, 42, 112; aromatic derivatives such as, benzene (C6 H6 + ) m/z 78, 77, 51,
+                                      50, 52, 39, 70, 76, 38 and toluene (C7 H8 + ) m/z = 92, 91, 65, 39, 63, 51, 93, 50, 89, 62.
+                                   44,27,
+                                 =39,    28,40,    12, 37,
+                                               16,38,  45; 26,
+                                                            alkane
+                                                                15); and  alkene
+                                                                     propane    (Cderivatives    such as propylene (C3H6 ) m/z = 42, 41,
+                                                                                    3H8+) m/z = 44, 29, 27,43, 39, 41, 26, 15, 42; butane
+                                 39,   27,
+                                  (C4H10 ) m/z = 58, 43, 29, 27, 28, 41, 39, 42, 15, 26; hexene (C6H12 ) m/z=84, 56, 41, 42, 55, 43,
+                                           +40,  38,  37,  26, 15);  propane   (C  3H8+) m/z = 44, 29, 27,43,+ 39, 41, 26, 15, 42; butane
+
+                                  27,4H39,
+                                 (C     10+) m/z = 58, 43, 29, 27, 28,+ 41, 39, 42, 15, 26; hexene (C6H12+) m/z=84, 56, 41, 42, 55, 43,
+                                             69, 29; heptene (C7H14 ) m/z = 98, 56, 41, 55, 29, 42, 70, 69, 57, 39, 27; norbornene
+                                  (C7H10+69,
+                                 27,  39,        29;= heptene
+                                             ) m/z    94, 66, 39,(C79,
+                                                                   7H14+) m/z = 98, 56, 41, 55, 29, 42, 70, 69, 57, 39, 27; norbornene
+                                                                       67, 77, 65, 27, 40, 41; 5-ethylidene 2-norbornene (C9H12+) m/z =
+                                 (C 7H10 ) m/z = 94, 66, 39, 79, 67, 77, 65, 27, 40, 41; 5-ethylidene 2-norbornene
+                                          +
+                                  120, 66, 91,105, 78, 39, 77, 79, 65, 92; trimethylcyclohexane (C9H18+) m/z = 126,          (C9H     +) m/z =
+                                                                                                                                 69,12 111,
+Polymers 2021, 13, 2555                                                                                                                 14 of55,
+                                                                                                                                              19
+                                 120,   66,56,
+                                  41, 39,     91,105,       39, aromatic
+                                                       78,112;
+                                                 70, 42,        77, 79, 65,derivatives
+                                                                             92; trimethylcyclohexane
+                                                                                          such as, benzene (C(C
+                                                                                                              9H18 )+m/z = 126, 69, 111, 55,
+                                                                                                                  +
+                                                                                                                6H6 ) m/z 78, 77, 51, 50, 52,
+
+                                  39,39,
+                                 41,        76, 70,
+                                       70, 56,       42, 112;
+                                                 38 and        aromatic
+                                                          toluene   (C7H8derivatives        65,as,
+                                                                                         such
+                                                                           +) m/z = 92, 91,     39,benzene   (C650,
+                                                                                                    63, 51, 93, H6+89,
+                                                                                                                    ) m/z
+                                                                                                                       62.78, 77, 51, 50, 52,
+                                 39, 70, 76, 38 and toluene (C7H8+) m/z = 92, 91, 65, 39, 63, 51, 93, 50, 89, 62.
+
+
+
+
+                                  Figure 15.
+                                 Figure  15. Mass spectrum of
+                                             Mass spectrum    the evolved
+                                                           of the         gases by
+                                                                  evolved gases by thermal
+                                                                                   thermal degradation    E0 sample,
+                                                                                                       of E0
+                                                                                           degradation of    sample, at 475 ◦°C.
+                                                                                                                     at 475   C.
+                                 Figure 15. Mass spectrum of the evolved gases by thermal degradation of E0 sample, at 475 °C.
+
+
+
+
+             Figure 16. Mass spectra of the evolved gases by thermal degradation of EF20 sample at (a) 405◦°C, (b) 470 ◦°C.
+            Figure 16.
+            Figure           spectra of
+                        Mass spectra
+                   16. Mass          of the         gases by
+                                        the evolved
+                                            evolved gases    thermal degradation
+                                                          by thermal degradation of EF20 sample
+                                                                                 of EF20 sample at
+                                                                                                at (a)
+                                                                                                   (a) 405  C, (b)
+                                                                                                       405 °C,     470 °C.
+                                                                                                               (b) 470   C.
+
+                                        In the
+                                        In the MS    spectra of
+                                                MS spectra    of EPDM/flax        composite (EF20)
+                                                                  EPDM/flax composite             (EF20) an an additional
+                                                                                                                additional process
+                                                                                                                             process of     thermal
+                                                                                                                                        of thermal
+                                       In the MS
+                                  degradation       spectra of
+                                                 occurring   up  EPDM/flax
+                                                                  to 400   °C◦   composite
+                                                                               was  found.     In(EF20)
+                                                                                                   this    an additional
+                                                                                                         range   water,      process
+                                                                                                                         carbon        of thermal
+                                                                                                                                   dioxide    as well
+                                  degradation occurring up to 400 C was found. In this range water, carbon dioxide                                as
+                                 degradation
+                                  as ionic       occurring
+                                             fragments      up
+                                                         of some to 400   °C
+                                                                     aliphatic was found.
+                                                                                  (C4H8(C
+                                                                                        +     In
+                                                                                          ) 4or   this
+                                                                                                  +     range
+                                                                                                 aromatic     (Cwater,
+                                                                                                                 6H7 (C
+                                                                                                                     +) carbon
+                                                                                                                        derivatives
+                                                                                                                              +   dioxide
+                                                                                                                                       can   as well
+                                                                                                                                             appear
+                                  well  as ionic  fragments    of some      aliphatic         H 8   ) or  aromatic        H
+                                                                                                                         6 7    ) derivatives    can
+                                 as         fragments
+                                     ionic 16a).
+                                  (Figure               of some
+                                                  Besides,          aliphatic    (C4H 8+) or aromatic (C6H7+) derivatives can appear
+                                  appear   (Figure   16a). the  majority
+                                                            Besides,    the of  MS   signals
+                                                                              majority   of MS   evidenced      for samplefor
+                                                                                                     signals evidenced       E0 sample
+                                                                                                                                  was alsoE0  identi-
+                                                                                                                                                 was
+                                 (Figure
+                                  fied for 16a). Besides,
+                                            sample   EF20  the majority
+                                                           excepting     theofsignals
+                                                                                MS signals
+                                                                                       with     evidenced
+                                                                                                m/z   = 120    for sample
+                                                                                                             (Figure   16b). E0
+                                                                                                                             On   was
+                                                                                                                                   the also
+                                                                                                                                       other identi-
+                                                                                                                                               hand,
+                                  also identified for sample EF20 excepting the signals with m/z = 120 (Figure 16b). On the
+                                 fied for sample EF20 excepting the signals with m/z = 120 (Figure 16b). On the ◦other hand,
+                                  other hand, during thermal decomposition of EPDM/flax composite at 475 C different
+                                  ionic fragments provided by flax fibers containing waxes, greases, lignin, hemicellulose
+                                  and pectic compounds can appear. These products can generate by pyrolysis processes
+                                  different ionic fragments, such as furan (C4 H4 O+ ) m/z = 68, 39, 38, 40, 29, 37, 42, 60; furan
+                                  aldehyde (C5 H4 O2 + ) m/z = 96, 95, 39, 38, 29, 37, 67, 40, 97, 42; 2(5H)-furanone (C4 44 O2 + )
+                                  m/z = 84, 55, 27, 26, 54, 29, 39, 38, 27; 5-methyl-2-furaldehyde (C6 H6 O2 + ) m/z = 110, 109,
+                                  53, 27, 39, 51, 81, 43, 51, 111 [35].
+
+                                  3.3. Water Sorption
+                                      The sorption/desorption isotherms are illustrated in Figure 17. According to the
+                                  IUPAC classification, these isotherms can be considered as type IV with H2 hysteresis
+                                  loops characteristic of pores with an irregular array of shapes and sizes, illustrating the
+                                  adsorption behavior of mesoporous materials [38,39].
+                              43, 51, 111 [35].
+
+                              3.3. Water Sorption
+                                   The sorption/desorption isotherms are illustrated in Figure 17. According to the IU-
+                              PAC classification, these isotherms can be considered as type IV with H2 hysteresis loops
+Polymers 2021, 13, 2555                                                                                               15 of 19
+                              characteristic of pores with an irregular array of shapes and sizes, illustrating the adsorp-
+                              tion behavior of mesoporous materials [38,39].
+
+
+
+
+      Figure 17. Sorption/desorption isotherms of EPDM composites (a) E0; (b) EF5; (c) EF15; (d) EF20 (S—sorption,
+      D—desorption).
+
+                                   Different methods have been developed to estimate the diffusion coefficients by
+                              solving the second Fick’s equations [40,41]:
+                                                                     0.5               ∞
+                                                    Mt   4       Dt           8                            nh
+                                                       =                     + ( Dt)0.5 ∑ (−1)n ier f c                    (4)
+                                                    M∞   h       π            h         n =1            2( Dt)0.5
+
+                                                         Mt      8 ∞      1       −(2n+1)2 π 2 Dt
+                                                            = 1− 2 ∑            e      h                                   (5)
+                                                         M∞     π n=0 (2n + 1)2
+                              where t is the time measured when the concentration was changed, h represents thickness
+                              of the materials, Mo is the initial equilibrium mass, Mt = Mo – Mto . . . t∞ denotes the change
+                              in mass from Mo to the new equilibrium mass Mt , ierfc represents the integral of the error
+                              function complement.
+Polymers 2021, 13, 2555                                                                                                           16 of 19
+
+
+
+
+                                         Taking into account the approximation of the first terms in Equations (4) and (5), at
+                                    sufficiently short times, Mt /M∞ < 0.5 and sufficiently long times, Mt /M∞ > 0.5, one can
+                                    write that:
+                                                                      Mt 2
+                                                                          
+                                                                                16D1
+                                                                             =         t = K1 t                            (6)
+                                                                      M∞         πh2
+                                    where:
+                                                                         16D1           K πh2
+                                                                    K1 = −   2
+                                                                               ⇒ D1 = − 1                                             (7)
+                                                                          πh             16
+
+                                                                                     D π2
+                                                                         
+                                                                       Mt        8
+                                                                ln 1 −      = ln 2 − 2 2 t = K2 t                                     (8)
+                                                                       M∞       π      h
+                                    where:
+                                                                           D2 π 2           K2 h 2
+                                                                    K2 = −        ⇒  D2 = −                               (9)
+                                                                            h2               π2
+                                         Using the above diffusion models the results regarding the water uptake for EPDM/flax
+                                    fiber composites are presented in Table 2. The Brunauer-Emmet-Teller (BET) model was
+                                    chosen to fit the water sorption isotherms [42]:
+
+                                                                                   Wm ·C · p/p0
+                                                                W=                                                                   (10)
+                                                                      ( 1 − p/p 0 )·(1 − p/p0 + C · p/p0 )
+
+                                    where W is the weight of adsorbed water, Wm is the weight of water forming a monolayer,
+                                    C represents the sorption constant and p/po is the relative humidity. The BET model allows
+                                    one to calculate the surface area in a range of activities from 0.00 to 0.35. The BET data are
+                                    summarized in Table 2.
+
+                             Table 2. Main data evaluated from sorption isotherms and diffusion coefficients.
+
+                      Sorption                                            BET Data
+                                      Average Pore Size,                                             D1 , cm2 s−1       D2 , cm2 s−1
+     Sample           Capacity,                                  Area,          Monolayer,
+                                            nm                                                      (Mt /M∞ )2 < 0.5   (Mt /M∞ )2 > 0.5
+                       % d.b.                                   m2 g−1            g g−1
+       E0                 0.28               3.07                 1.827              0.00052         1.68 × 10−8        5.32 × 10−8
+      E0-75               0.29               3.83                 1.519              0.00320         5.30 × 10−8        1.24 × 10−7
+     E0-300               0.35               5.12                 1.370              0.00390         5.67 × 10−8        1.64 × 10−7
+     EP0-600              0.52               1.19                 8.782              0.00250         5.28 × 10−8        1.26 × 10−7
+       EF5                0.88               2.10                 8.416              0.00234         4.92 × 10−8        1.27 × 10−7
+     EF5-75               0.63               2.14                5.900               0.00168         4.59 × 10−8        1.40 × 10−7
+     EF5-300              0.92               1.72                10.700              0.00305         4.59 × 10−8        1.35 × 10−7
+     EF5-600              0.48               1.11                8.680               0.00240         6.80 × 10−8        1.32 × 10−7
+      EF15                1.48               1.56                19.050              0.00540         4.60 × 10−8        1.30 × 10−7
+    EF15-75               1.12               1.36                16.554              0.00471         4.29 × 10−8        1.56 × 10−7
+    EF15-300              0.82               2.05                8.039               0.00229         4.32 × 10−8        1.42 × 10−7
+    EF15-600              0.96               2.08                9.280               0.00264         4.69 × 10−8        1.59 × 10−7
+      EF20                1.51               0.72                42.090              0.00110         4.84 × 10−8        1.05 × 10−7
+    EF20-75               3.19               2.54                25.180              0.00730         4.54 × 10−8        1.72 × 10−7
+    EF20-300              2.31               1.47                31.617              0.00900         4.96 × 10−8        1.43 × 10−7
+    EF20-600              1.47               1.60                18.430              0.00520         4.91 × 10−8        1.47 × 10−7
+
+
+                                          Assuming cylindrical pore geometry, the average pore size was estimated using the
+                                    relation (6) [43] (Table 2):
+                                                                                         2n
+                                                                             r pm =                                                  (11)
+                                                                                      100·ρ a · A
+Polymers 2021, 13, 2555                                                                                                17 of 19
+
+
+
+
+                          where rpm is the average pore size, A denotes the BET surface area, n is the percentage
+                          uptake, ρa is the solvent phase density.
+                                As was expected, the water absorption in nonirradiated EPDM composites increases
+                          as the level of flax fiber increased (Table 2) attaining the highest water uptake of 1.51%
+                          for sample EF20. The increased water uptake could be due to the hydrophilic nature of
+                          the flax fibers. As a result, the increase of the OH groups in samples determines more
+                          hydrogen bonds between water molecules and flax fibers leading to a net weight gain
+                          of the EPDM/flax composites [44]. Also, for the EPDM composite without flax fiber the
+                          sorption capacity increases as the irradiation dose increases (Figure 17a). It was observed
+                          for electron beam-treated EPDM/flax composites EF5 and EF 15 that the sorption capacity
+                          was lower as compared to the nonirradiated sample (Table 2). The effect of electron beam
+                          irradiation was very significant for sample EF5 at 600 kGy, when the sorption capacity was
+                          found to be 0.48%. The decrease in water uptake with increasing irradiation dose can be
+                          determined by the increase of the crosslinking density during irradiation leading to the
+                          reduction of the volume required for water molecule diffusion. However, for EPDM/flax
+                          composite EF20 the water uptake and the specific surface area are accompanied with an
+                          increase of their values regardless of the irradiation dose (Table 2). Generally, the values of
+                          diffusion coefficients remain at the same order of magnitude, indicating that irradiation
+                          dose does not drastically affect the inner morphology. As expected D2 is one order of
+                          magnitude higher that D1 due to long time exposure to water vapor sorption.
+
+                          4. Conclusions
+                                The dielectric parameters such as dielectric constant and dielectric loss monotonically
+                          decreased with the increase of frequency, but they become independent as the frequency
+                          increased above 103 Hz. The dielectric constant and dielectric loss increased with increasing
+                          flax fiber loading due to the increase of the number of polar groups in the composites
+                          leading to a higher orientation polarization. Overall, the EPDM/flax composites revealed
+                          higher values of dielectric parameters as compared to a pristine sample. The dielectric
+                          relaxation behavior of EPDM/flax composites exhibits several relaxation processes as the
+                          temperature increases, namely β-relaxation which corresponds to local motions occurring
+                          at lower temperatures and α, α0 -relaxations associated to the cooperative reorientation
+                          motions of the polymer segments. The activation energy of the α0 -relaxation was estimated
+                          using Vogel-Fulcher-Tammann relation having higher values for electron beam-irradiated
+                          samples. The water uptake of EPDM composites was influenced by the flax level and the
+                          irradiation dose. The simultaneous analysis of the thermal degradation of the EPDM/flax
+                          composites by TG/FTIR/MS technique showed details about the polymer decomposition
+                          process. The main gaseous products evolved during the composite degradation were deter-
+                          mined. By tuning composition and crosslink density the desired properties of EPDM/flax
+                          fiber composites can be achieved in order to be used as polymeric insulators.
+
+                          Author Contributions: Conceptualization, A.A., M.A. and M.D.S.; formal analysis, investigation,
+                          M.D.S., A.B., N.T., N.F., V.M.; methodology, M.A., A.A. and M.D.S.; writing—review and editing,
+                          A.A., M.A. and N.F. All authors have read and agreed to the published version of the manuscript.
+                          Funding: This research was funded by the LIFE program in the frame of the LIFE-GREENSHOES 4
+                          ALL, LIFE17ENV/PT/000337 project and by the Romanian Ministry of Research, Innovation and
+                          Digitalization through Nucleu Program, PN 19 17 01 03/2019 project (M.D.S.) The APC was funded
+                          by LIFE17ENV/PT/00037 project (M.D.S.).
+                          Institutional Review Board Statement: Not applicable.
+                          Informed Consent Statement: Not applicable.
+                          Data Availability Statement: The data that support the findings of this study are available from the
+                          corresponding author upon reasonable request.
+                          Acknowledgments: The authors thank to Elena Manaila and Gabriela Craciun for irradiating the
+                          EPDM/flax fiber samples with electron beams.
+Polymers 2021, 13, 2555                                                                                                             18 of 19
+
+
+
+
+                                   Conflicts of Interest: The authors declare no conflict of interest.
+
+References
+1.    Kim, K.J. Ethylene-propylene-diene terpolymers/silica compound modification with organosilane [bis(triethoxysilylpropyldisulfide]
+      and improved processability and mechanical properties. J. Appl. Polym. Sci. 2010, 116, 237–244. [CrossRef]
+2.    George, K.; Panda, B.P.; Mohanty, S.; Nayak, S.K. Recent developments in elastomeric heat shielding materials for solid rocket
+      motor casing application for future perspective. Polym. Adv. Technol. 2018, 29, 8–21. [CrossRef]
+3.    Das, A.; Naskar, N.; Debnath, S.C.; Pal, S.; Dalta, R.N. Effect of vulcanization technique on physical and dielectric properties of
+      black filled EPDM. Kauts. Gummi Kunst. 2005, 58, 304–311.
+4.    Stelescu, M.D.; Airinei, A.; Manaila, E.; Fifere, N.; Craciun, G.; Varganici, C.; Doroftei, F. Exploring the effect of electron beam
+      irradiation on the properties of some EPDM-flax fiber composites. Polym. Compos. 2019, 40, 315–327. [CrossRef]
+5.    Stelescu, M.D.; Manaila, E.; Craciun, C. Vulcanization of ethylene-propylene-terpolymer-based rubber mixtures by radiation
+      processing. J. Appl. Polym. Sci. 2013, 128, 2325–2336. [CrossRef]
+6.    Nihmath, A.; Ramesan, M.T. Preparation, characterization, thermal and electrical properties of chlorinated ethylene propylene
+      diene monomer/hydroxyapatite nanocomposites. Polym. Compos. 2018, 39, 2093–2100. [CrossRef]
+7.    Colom, X.; Canavate, J.; Formela, K.; Shadman, A.; Saeb, M.R. Assessment of the devulcanization process of EPDM waste from
+      roofing systems by combined thermomechanical/microwave procedures. Polym. Degrad. Stab. 2021, 183, 109450. [CrossRef]
+8.    Salem, M.A.; Khaled, M.A.; Hussein, A.M. Effect of chromium chloride on the mechanical and dielectric properties of EPDM
+      rubber. Macromol. Res. 2003, 11, 256–259. [CrossRef]
+9.    Homocianu, M.; Airinei, A.; Stelescu, D.M.; Timpu, D.; Ioanid, A. Morphological structure and surface properties of maleated
+      ethylene propylene diene monomer/organoclay nanocomposites. Polym. Compos. 2012, 33, 379–387. [CrossRef]
+10.   Natali, M.; Rallini, M.; Puglia, D.; Kenny, J.; Torre, L. EPDM based heat shielding materials for solid rocket motors: A comparative
+      study of different fibrous reinforcements. Polym. Degrad. Stab. 2013, 98, 2131–2139. [CrossRef]
+11.   Fuke, C.S.; Mahanwar, P.A.; Chowdhury, S.R. Modified ethylene-propylene-diene elastomer (EPDM)—containing silicone
+      rubber/ethylene-propylene-diene elastomer (EPDM blends): Effect composition and electron beam crosslinking on mechanical,
+      heat shrinkability, electrical and morphological properties. J. Appl. Polym. Sci. 2019, 136, 47787. [CrossRef]
+12.   Manaila, E.; Airinei, A.; Stelescu, M.D.; Sonmez, M.; Alexandrescu, L.; Craciun, G.; Pamfil, D.; Fifere, N.; Varganici, C.D.; Doroftei,
+      F.; et al. Radiation processing and characterization of some ethylene-propylene terpolymer/butyl (halobutyl) rubber/nanosilica
+      composites. Polymers 2020, 12, 2431. [CrossRef]
+13.   Celette, N.; Stevenson, I.; Davids, L.; Davenas, J.; Seytre, G. Irradiation effects on the relaxation behavior of EPDM elastomers.
+      Polym. Int. 2004, 53, 495–505. [CrossRef]
+14.   Stelescu, M.D.; Airinei, A.; Mihaila, E.; Craciun, G.; Fifere, N.; Varganici, C. Property correlations for composites based on
+      ethylene propylene diene rubber reinforced with flax fibers. Polym. Test. 2017, 59, 75–83. [CrossRef]
+15.   Hintze, C.; Shirazi, M.; Wiessner, S.; Talma, A.G.; Heinrich, G.; Noordermeer, J.W.N. Influence of fiber type and coating on
+      the composite properties of EPDM compounds reinforced with short aramid fibers. Rubber Chem. Technol. 2013, 86, 579–590.
+      [CrossRef]
+16.   Guillot, D.G.; Harvey, A.R. EPDM Rocket Motor Insulation. U.S. Patent 6566420, 20 May 2003.
+17.   Wang, X.; Zhang, G. PTC effect of carbon fiber filled EPDM rubber composite. J. Mater. Sci. Mater. Electr. 2008, 19, 1105–1108.
+      [CrossRef]
+18.   Shokr, F.S. Dielectric properties of carbon black loaded EPDM rubber based conductive composites: Effect of curing method. J.
+      Amer. Sci. 2012, 7, 387–397.
+19.   Khalil, A.M.; El-Nemr, K.F.; Khalaf, A.I. Effect of short polyethylene terephthalate fibers on properties of ethylene-propylene
+      diene rubber composites. J. Polym. Res. 2012, 19, 9883. [CrossRef]
+20.   Psarras, G.C.; Gatos, K.G.; Karahaliou, P.K.; Georga, S.N.; Krontas, C.A.; Karger-Kocsis, J. Relaxation phenomena in rub-
+      ber/layered silicate nanocomposites. Express. Polym. Lett. 2007, 1, 837–845. [CrossRef]
+21.   Khalili, S.M.R.; Farsani, E.E.; Rafiezadih, S. An experimental study on the behavior of PP/EPDM/jute composites in impact
+      tensile and bending loadings. J. Reinf. Plast. Compos. 2011, 30, 1341–1347. [CrossRef]
+22.   Amin, A.; Kandil, H.; Rabia, A.M.; El-Nashar, D.E.; Ismail, M.N. Enhancing the mechanical and dielectric properties A.M. of
+      EPDM filled with nanosized rice husk powder. Polym. Plast. Technol. Eng. 2018, 57, 1733–1742. [CrossRef]
+23.   Rozik, N.N.; Abd-El Messieh, S.L.; Yaseen, A.A.; Abd-El-Hafiz, A.S. Dielectric and mechanical properties of natural nanofibers-
+      reinforced ethylene propylene diene rubber: Carrot foliage and corn gluten. Polym. Eng. Sci. 2013, 58, 874–881. [CrossRef]
+24.   Jayamani, E.; Hamdan, S.; Rahman, M.R.; Bakri, M.K.B. Comparative study of dielectric properties of hybrid natural fiber
+      composites. Procedia Eng. 2014, 97, 536–544. [CrossRef]
+25.   Litvinov, V.M.; Orza, R.A.; Kluppel, M.; Van Duin, M.; Magusin, P.C.M.M. Rubber-filler interactions and network structure in
+      relation to stress-strain behavior of vulcanized carbon black filled EPDM. Macromolecules 2011, 44, 4887–4900. [CrossRef]
+26.   Mijovic, J. Dielectric spectroscopy of reactive networking-forming polymers. In Broadband Dielectric Spectroscopy; Kremer, F.,
+      Schonhals, A., Eds.; Springer: Berlin, Germany, 2003; pp. 349–384.
+27.   Runt, J.P. Dielectric studies of polymer blends. In Dielectric Spectroscopy of Polymeric Materials. Fundamentals and Applications; Runt,
+      J.P., Fitzgerald, J.J., Eds.; ACS: Washington, DC, USA, 1997; pp. 283–302.
+Polymers 2021, 13, 2555                                                                                                              19 of 19
+
+
+
+
+28.   Marin-Genesca, M.; Mujal-Rosas, R.; Garcia-Amoros, J.; Mudarra, M.; Juan, X.R.; Colom Fajula, X. Study of thermal, dielectric,
+      and functional characteristics of an ethylene polyethylene diene monomer blended with end-of-life tire microparticles amounts.
+      Polymers 2021, 13, 509. [CrossRef] [PubMed]
+29.   Azizi, S.; Momen, G.; Ouellet-Plamondon, C.; David, E. Performance improvement of EPDM and EPDM/silicone rubber
+      composites using modified fumed silica, titanium dioxide and graphene additives. Polym. Test. 2020, 84, 106281. [CrossRef]
+30.   Abdel-Aziz, M.M.; Atia, M.K.; Amer, H.A.; Rabie, A.M. Physico-mechanical properties of gamma irradiated EPDM rubber
+      nanocomposites loaded with fumed silica and zirconium silicate. Egypt. J. Rad. Sci. Appl. 2015, 28, 169–185.
+31.   Li, H.; Liu, F.; Tian, H.; Wang, C.; Guo, Z.; Liu, P.; Peng, Z.; Wang, Q. Synergetic enhancement of mechanical and electrical
+      strength in epoxy/silica nanocomposites via chemically-bonded interface. Compos. Sci. Technol. 2018, 167, 539–546. [CrossRef]
+32.   Wang, C.; Li, H.; Zhang, H.; Wang, H.; Liu, L.; Xu, Z.; Liu, P.; Peng, Z. Influence of addition of hydroxyl-terminated liquid nitrile
+      rubber on dielectric properties and relaxation behavior of epoxy resin. IEEE Trans. Dielectr. Electr. Insul. 2016, 23, 2258–2269.
+      [CrossRef]
+33.   Pissis, P.; Apekis, L.; Christodoulides, C.; Niaonakis, M.; Kyritsis, A.; Nedbal, J. Water effects in polyurethane block copolymers. J.
+      Polym. Sci. Part B Polym. Phys. 1996, 34, 1529–1539. [CrossRef]
+34.   Havriliak, S.; Negami, S. A complex plane representation of dielectric and mechanical relaxation processes in some polymers.
+      Polymer 1967, 8, 161–210. [CrossRef]
+35.   Gunasekaran, G.S.; Natarajan, R.K.; Kalu, A. FTIR spectra and mechanical strength analysis of some selected rubber derivatives.
+      Spectrochim. Acta Part A Mol. Biomol. Spectrosc. 2007, 68, 323–330. [CrossRef] [PubMed]
+36.   Litvinov, V.M.; De, P.P. Spectroscopy of Rubbers and Rubbery Materials; RAPRA Technol. Ltd.: Shawbury, UK, 2002.
+37.   Mustata, F.S.C.; Tudorachi, N.; Mustata, A.; Mustata, F. Physical and thermal characterization of some cellulose fabrics as
+      reinforced materials for composites. J. Thermal. Anal. Calorim. 2015, 120, 1703–1714. [CrossRef]
+38.   Sing, K.S.W.; Everett, D.H.; Haul, R.A.W.; Moscou, L.; Pierotti, R.A.; Rouquerol, J.; Siemieniewska, T. Reporting physisorption
+      data for gas/solid systems—with special reference to the determination of surface area and porosity. Pure Appl. Chem. 1985, 57,
+      603–619. [CrossRef]
+39.   Gujel, A.A.; Bandeira, M.; Menti, C.; Perondi, D.; Guegan, R.; Roesch-Ely, M.; Giovanela, M.; Crespo, J.S. Evaluation of
+      vulcanization nanoactivators with low zinc content: Characterization of zinc oxides, cure, physico-mechanical properties, Zn2+
+      release in water and cytotoxic effect of EPDM compositions. Polym. Eng. Sci. 2018, 58, 1800–1809. [CrossRef]
+40.   Crank, J. The Mathematics of Diffusion, 2nd ed.; Clarendon Press: Oxford, UK, 1975.
+41.   Balik, C.M. On the extraction of diffusion coefficients from gravimetric data for sorption of small molecules by polymer thin films.
+      Macromolecules 1996, 29, 3025–3029. [CrossRef]
+42.   Brunauer, S.; Deming, L.S.; Deming, W.E.; Teller, E. On a theory of the van der Waals adsorption of gases. J. Am. Chem. Soc. 1940,
+      62, 1723–1732. [CrossRef]
+43.   Murray, K.L.; Seaton, N.A.; Day, M.A. An adsorption-based method for the characterization of pore networks containing both
+      mesopores and macropores. Langmuir 1999, 15, 6728–6737. [CrossRef]
+44.   Chigondo, F.; Shoko, P.; Nyamunda, B.C.; Guyo, U.; Moyo, M. Maize stalk as reinforcement in natural rubber composites. Int. J.
+      Sci. Technol. Res. 2013, 2, 263–271.
+

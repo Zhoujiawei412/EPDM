@@ -1,0 +1,1369 @@
+              polymers
+Article
+Performance of Thermal-Oxidative Aging on the Structure and
+Properties of Ethylene Propylene Diene Monomer
+(EPDM) Vulcanizates
+Quanchao Hu 1,2 , Qiang Chen 1 , Peiru Song 1 , Xingyu Gong 2 , Junyi Chen 1, * and Yongxian Zhao 1, *
+
+                                         1   Key Laboratory of Rubber-Plastics, Ministry of Education, Shandong Provincial Key Laboratory of
+                                             Rubber-Plastics, School of Polymer Science and Engineering, Qingdao University of Science and Technology,
+                                             Qingdao 266042, China
+                                         2   Keshun Waterproof Technology Co., Ltd., Foshan 528303, China
+                                         *   Correspondence: chenjunyi@qust.edu.cn (J.C.); zhaoyongxian@qust.edu.cn (Y.Z.)
+
+
+                                         Abstract: A thermal-oxidative aging test at 120 ◦ C was conducted on ethylene propylene diene
+                                         monomer (EPDM) vulcanizates of the semi-efficient vulcanization system. The effect of thermal-
+                                         oxidative aging on EPDM vulcanizates was systematically studied by curing kinetics, aging coefficient,
+                                         crosslinking density, macroscopic physical properties, contact angle, Fourier Transform Infrared
+                                         Spectrometer (FTIR), Thermogravimetric analysis (TGA) and thermal decomposition kinetics. The
+                                         results show that the content of hydroxyl and carbonyl groups as well as the carbonyl index increased
+                                         with increasing aging time, indicating that EPDM vulcanizates were gradually oxidized and degraded.
+                                         As a result, the EPDM vulcanized rubber chains were crosslinked with limited conformational
+                                         transformation and weakened flexibility. The thermogravimetric analysis demonstrates that the
+                                         thermal degradation of EPDM vulcanizates had competitive reactions of crosslinking and degradation,
+                                         and the thermal decomposition curve can be divided into three stages; meanwhile, the thermal
+                                         stability of EPDM vulcanizates gradually decreased with increasing aging time. The introduction of
+                                         antioxidants in the system can promote the crosslinking speed and reduce the crosslinking density
+Citation: Hu, Q.; Chen, Q.; Song, P.;    of EPDM vulcanizates while inhibiting the surface thermal and oxygen aging reaction. This was
+Gong, X.; Chen, J.; Zhao, Y.             attributed to the fact that the antioxidant can reduce the thermal degradation reaction level, but it is
+Performance of Thermal-Oxidative
+                                         not conducive to the formation of a perfect crosslinking network structure and reduces the activation
+Aging on the Structure and
+                                         energy of thermal degradation of the main chain.
+Properties of Ethylene Propylene
+Diene Monomer (EPDM)
+                                         Keywords: EPDM vulcanizates; thermal-oxidative aging; thermal decomposition kinetics; antioxidant
+Vulcanizates. Polymers 2023, 15, 2329.
+https://doi.org/10.3390/polym15102329
+
+Academic Editors: Ivana Salopek
+Čubrić, Goran Čubrić and             1. Introduction
+Abhijit Majumdar
+                                               Ethylene propylene diene copolymer rubber (EPDM) not only shows excellent flex-
+Received: 12 April 2023                  ion resistance, resilience, and low-temperature resistance but also has suitable chemical
+Revised: 6 May 2023                      structure stability. It is widely used in the automotive industry, wire and cable, sealing
+Accepted: 11 May 2023                    materials and waterproof coiled materials, and other fields. Although EPDM possesses
+Published: 16 May 2023                   excellent stability in chemical structure, it will still age to a certain extent under the action
+                                         of external factors such as light, oxygen, heat, and chemical media in the actual service and
+                                         life process, which will degrade its performance and shorten the service life of products.
+                                         Therefore, it is important to study the aging law of EPDM.
+Copyright: © 2023 by the authors.
+                                               The degradation process of EPDM is a complex and multi-stage mechanism that can
+Licensee MDPI, Basel, Switzerland.
+                                         be separated into several different steps [1]. It can lead to changes in material properties,
+This article is an open access article
+                                         which are caused by physical and irreversible chemical processes, such as polymer chain
+distributed under the terms and
+conditions of the Creative Commons
+                                         breaking and crosslinking [2,3]. These processes substantially affect the technically relevant
+Attribution (CC BY) license (https://
+                                         properties of polymer materials, such as strength, stiffness, toughness, and modulus [4].
+creativecommons.org/licenses/by/         Generally, the extent of aging-related changes is dependent on temperature and other aging
+4.0/).
+
+
+
+
+Polymers 2023, 15, 2329. https://doi.org/10.3390/polym15102329                                            https://www.mdpi.com/journal/polymers
+                          breaking and crosslinking [2,3]. These processes substantially aﬀect the technically rele
+                          vant properties of polymer materials, such as strength, stiﬀness, toughness, and modulus
+                          [4]. Generally, the extent of aging-related changes is dependent on temperature and other
+                          aging conditions [5]. For example, the crosslinking density depends mainly on the mate
+Polymers 2023, 15, 2329                                                                                                       2 of 16
+                          rial-dependent oxygen absorption capacity, rate of diﬀusion, and oxygen permeability [6]
+                          as well as the vulcanization temperature, pressure, and time. The aging of vulcanized rub
+                          ber was shown to be related to a conversion of poly-sulfidic sulfur bridges to mono- and
+                          conditions [5]. For example, the crosslinking density depends mainly on the material-
+                                        sulfur bridges
+                          di-sulfidic oxygen
+                          dependent                         [7].capacity, rate of diffusion, and oxygen permeability [6],
+                                                   absorption
+                                EPDM      rubber     has  been  studied in pressure,
+                          as well as the vulcanization temperature,            thermal oxygen
+                                                                                           and time.    The [8–11],
+                                                                                                     aging   aging ofphoto-oxygen
+                                                                                                                       vulcanized aging
+                          [12,13],was
+                          rubber    artificial    to be relatedaging
+                                        shownweathering                 [14], radiation
+                                                                  to a conversion           aging [15,16],
+                                                                                       of poly-sulfidic      and
+                                                                                                         sulfur    medium
+                                                                                                                 bridges      aging [17,18]
+                                                                                                                          to mono-
+                          Its research
+                          and  di-sulfidicmethods      and characterization
+                                            sulfur bridges    [7].                  methods are diverse, such as dynamic mechan
+                                EPDM rubber
+                          ical property           has been
+                                             analysis,        studied
+                                                         spectral       in thermal
+                                                                     analysis          oxygen
+                                                                                 (Fourier        aging spectroscopy,
+                                                                                                        [8–11], photo-oxygen
+                                                                                             infrared                     Raman  ag-spectros
+                          ing  [12,13],  artificial  weathering     aging   [14],   radiation   aging  [15,16],
+                          copy), energy spectrum analysis (X-ray electron spectroscopy, nuclear magnetic reso    and  medium     ag-
+                          ing [17,18]. Its research methods and characterization methods are diverse, such as dynamic
+                          nance), and thermal analysis (diﬀerential scanning calorimetry, thermogravimetric anal
+                          mechanical property analysis, spectral analysis (Fourier infrared spectroscopy, Raman
+                          ysis), etc. However, most of them are limited to the research of EPM and EPDM rubber
+                          spectroscopy), energy spectrum analysis (X-ray electron spectroscopy, nuclear magnetic
+                          The research
+                          resonance),   and     the thermal
+                                           onthermal            oxygen
+                                                         analysis         aging of
+                                                                    (differential      EPDM vulcanizates
+                                                                                     scanning                   with antioxidant conten
+                                                                                                calorimetry, thermogravimetric
+                          and semi-eﬃcient
+                          analysis), etc. However,     most of themsystem
+                                                   vulcanization                 is few.
+                                                                       are limited    to the research of EPM and EPDM rubber.
+                                The most
+                          The research            thermalaging
+                                              common
+                                         on the             oxygen type
+                                                                      agingwas    thermal
+                                                                              of EPDM        oxygen, which
+                                                                                          vulcanizates           has a great
+                                                                                                         with antioxidant      eﬀect on the
+                                                                                                                            content
+                          performance
+                          and               of EPDM
+                               semi-efficient                      Therefore,
+                                                         rubber.system
+                                                vulcanization              is few.the antioxidants that could delay aging and pro
+                          longThethemost
+                                     servicecommon
+                                                life ofaging
+                                                         rubbertype   was thermal
+                                                                   products            oxygen, which
+                                                                                by inhibiting            has a and
+                                                                                                   oxidation    greatheat
+                                                                                                                      effect on the
+                                                                                                                           play  a vital role
+                          performance     of EPDM     rubber.  Therefore,    the  antioxidants   that could
+                          in maintaining the property of rubber. The commonly used antioxidants include N-isodelay  aging  and  pro-
+                          long the service life of rubber products by inhibiting oxidation and heat play a vital role in
+                          propyl-N′-phenyl-p-phenylene diamine (4010-NA) [19,20], 2-sulfur-benzimidazole (MB
+                          maintaining the property of rubber. The commonly used antioxidants include N-isopropyl-
+                          [21], N-4(phenylephenyl)-maleimide (MC)[22] and 2,2,4-thrimethyl-1,2-dihydroquinoline
+                          N0 -phenyl-p-phenylene diamine (4010-NA) [19,20], 2-sulfur-benzimidazole (MB) [21], N-
+                          polymer (RD) [23,24]. Here,
+                          4(phenylephenyl)-maleimide            EPDM
+                                                             (MC)         vulcanized
+                                                                    [22] and              rubber with a semi-eﬀective
+                                                                               2,2,4-thrimethyl-1,2-dihydroquinoline          vulcanization
+                                                                                                                           polymer
+                          system
+                          (RD)      was Here,
+                                [23,24].  subjected
+                                                 EPDM   tovulcanized
+                                                           thermal and       oxygen
+                                                                         rubber    withaging    tests at 120
+                                                                                         a semi-effective     °C (Schemesystem
+                                                                                                                             1). The eﬀects
+                                                                                                            vulcanization
+                          of thermal    oxygen      aging  on  the  structure     and   properties◦  of  EPDM
+                          was subjected to thermal and oxygen aging tests at 120 C (Scheme 1). The effects were   vulcanizates     of  stud
+                          ied in detail
+                          thermal  oxygen     aging onphysical
+                                           through                 properties,
+                                                         the structure              aging coeﬃcient,
+                                                                         and properties                   surface properties,
+                                                                                            of EPDM vulcanizates      were studied crosslink
+                          ingdetail
+                          in        through
+                               density,         physical properties,
+                                           microstructure,               aging coefficient,
+                                                                 thermodynamic                  surface
+                                                                                        property,    andproperties,   crosslinking
+                                                                                                           vulcanization     characteristics
+                          density,
+                          of EPDM     vulcanizates.thermodynamic property, and vulcanization characteristics of
+                                    microstructure,
+                          EPDM vulcanizates.
+
+
+
+
+                          Scheme1.1.The
+                          Scheme     Thecrosslinking andand
+                                          crosslinking                     agingaging
+                                                            thermal-oxidative
+                                                         thermal-oxidative             process
+                                                                                 process       of EPDM
+                                                                                         of EPDM         vulcanizates.
+                                                                                                  vulcanizates.
+
+                          2. Experimental
+                          2. Experimental
+                          2.1. Materials
+                          2.1. Materials
+                               EPDM rubber (3760P) was purchased from Dow Chemical of the United States; carbon
+                          black EPDM    rubber
+                                (N330) was      (3760P)from
+                                            purchased          purchased
+                                                          wasCabot        from Dow
+                                                                     Corporation;       Chemical
+                                                                                  naphthenic        of the United
+                                                                                               oil (KN4006)         States; car
+                                                                                                              was pur-
+                          chased       China National
+                                  from(N330)
+                          bon black                     Petroleum
+                                               was purchased       Corporation.
+                                                                 from           Sulfur, zinc oxide
+                                                                       Cabot Corporation;           (ZnO), stearic
+                                                                                              naphthenic           acid
+                                                                                                            oil (KN4006)    was
+                          (SA), tetramethylthiuram    disulfide (TMTD),  Poly(1,2-dihydro-2,2,4-trimethylquinoline)
+                          purchased from China National Petroleum Corporation. Sulfur, zinc oxide (ZnO), stearic
+                          (RD), and N-Isopropyl-N   0 -phenyl-p-phenylenediamine (4010-NA) were all commercial
+                          acid (SA),  tetramethylthiuram      disulfide (TMTD), Poly(1,2-dihydro-2,2,4-trimethylquino
+                          industrial products.
+                          line) (RD), and N-Isopropyl-N′-phenyl-p-phenylenediamine (4010-NA) were all commer
+                          cial industrial products.
+Polymers 2023, 15, 2329                                                                                            3 of 16
+
+
+
+
+                           2.2. Method
+                           2.2.1. Preparation of EPDM Vulcanizates
+                                 A two-stage mixing process was applied to EPDM vulcanizates by a Haake torque
+                           rheometer (Thermo Fisher Scientific, Poly Lab OS, Waltham, MA, USA) in this experi-
+                           ment. The speed of the internal mixer was set at 60 r/min, and the initial temperature
+                           was 90 ◦ C. EPDM, ZnO, SA, carbon black (N330), and naphthenic oil were added in se-
+                           quence. After dumping and pouring into the mixing mill, the two-stage mixing process
+                           was carried out. Later, sulfur and accelerator were added while the second temperature
+                           was 50 ◦ C. After storage for more than 16 hours, the EPDM compound was vulcanized to
+                           the required samples with a plate vulcanizer (Huzhou Dong-fang Rubber Machinery Co.,
+                           Ltd., XLB-400 × 400, Huzhou, China) under the pressure of 15–20 MPa and temperature of
+                           170 ◦ C. The formulation of EPDM vulcanizates is listed in Table 1.
+
+                           Table 1. Formulation of EPDM vulcanizates.
+
+                  EPDM    N330      Sulfur      TMTD          ZnO              SA      KN4006     RD       4010-NA
+  Samples
+                   phr    phr        phr         phr          phr              phr      phr       phr        phr
+      #1            100   100         1.5         1.5             5             1        70        -           -
+      #2            100   100         1.5         1.5             5             1        70        1           2
+
+
+                           2.2.2. Thermal-Oxidative Aging
+                                 According to ISO 188:2011 standard, the thermal-oxidative aging test was carried out
+                           on samples in the thermal oxygen aging test chamber (GOTECH TESTING MACHINES
+                           Inc., GT-7017-E, Taipei, Taiwan, China). The settings of the apparatus were as follows:
+                           temperature of 120 ◦ C, temperature deviation of ±2 ◦ C, air flow rate of 0.5–1.5 m/s, and
+                           air exchange rate of 3–10 times/h. The aging times were 0 h, 24 h, 72 h, 120 h, 168 h, and
+                           336 h, respectively.
+
+                           2.3. Measurements
+                           2.3.1. Vulcanization Characteristics
+                                The vulcanization characteristics are tested using a vulcanizer (GOTECH TESTING
+                           MACHINES Inc., GT-M2000-A, Taipei, Taiwan, China) according to GB/T 16584–1996 with
+                           a specimen weight of approximately 5 g in 170 ◦ C for 30 min.
+
+                           2.3.2. The Crosslinking Density
+                                The rubber only swells and does not dissolve in the solvent, the mixing entropy
+                           increases and the swelling equilibrium is reached when the Gibbs free energy ∆Gs is zero
+                           (Formula (1)).
+                                                            ∆Gs = ∆Gm + ∆Gel = 0                                 (1)
+                           where ∆Gm , ∆Gel are mixing free energy and elastic free energy change, respectively. In
+                           this experiment, the equilibrium swelling method was used to determine the crosslink
+                           density of EPDM vulcanized rubber. Assuming uniform deformation of the rubber in the
+                           solvent, the Flory–Rehner equation yields Equation (2). Cyclohexane was chosen as the
+                           solvent to determine the mass and density of EPDM before swelling, then put into the
+                           cyclohexane solvent, fully swelling, and test the mass after swelling every 24 h until the
+                           difference between the two measurements was less than 0.01 g, and calculate the crosslink
+                           density according to the following Equation (2).
+                                                               "                         #
+                                                              1 ln(1 − v2 ) + v2 + Xv2 2
+                                                      υe = −                  1
+                                                                                                                   (2)
+                                                             V             v2 3
+                                                                                v1
+                                                                      v2 =                                            (3)
+                                                                             v1 + v3
+Polymers 2023, 15, 2329                                                                                              4 of 16
+
+
+
+
+                                                                          m2 − m1
+                                                                   v3 =                                                 (4)
+                                                                             ρ3
+                                                                             m3
+                                                                      v1 =                                              (5)
+                                                                             ρ1
+                          where ve is the crosslink density (mol/kg); V is the molar volume of solvent (L/mol);
+                          v1 is the volume of the rubber phase (m3 ); v2 is the volume fraction of the rubber phase
+                          in vulcanizate (%); v3 is the volume of solvent in the rubber phase after swelling (m3 );
+                          Xcyclohexane is the interaction parameter between rubber and solvent: (Xcyclohexane : 0.35144524);
+                          ρ is the density of rubber (g/cm3 ); ρ1 is the density of reagent for swelling (g/cm3 ); m1 is
+                          the mass of vulcanized rubber before swelling (g); m2 is the mass of vulcanized rubber after
+                          swelling (g); m3 is the mass of the rubber phase (g).
+
+                          2.3.3. Physical Property
+                               Tensile properties and hardness are measured using an AI-7000S electronic tension
+                          machine (GOTECH TESTING MACHINES Inc., Taipei, Taiwan, China) and shore A hard-
+                          ness tester (GOTECH TESTING MACHINES Inc., Taipei, Taiwan, China) according to ISO
+                          37: 2005 and ISO 7619-2: 2004, respectively. The rate of change of performance is calculated
+                          according to the following Equation (6).
+
+                                                                        X a − X0
+                                                              P (%) =            × 100                                  (6)
+                                                                           X0
+
+                          where P is the rate of change of performance, %; Xa is the measured value of the perfor-
+                          mance of the specimen after aging; X0 is the measured value of the performance of the
+                          specimen before aging.
+
+                          2.3.4. Water Contact Angle Test
+                                The water contact angle is measured with contact angle meter (Shanghai Zhongchen
+                          Digital Technology Equipment Co., Ltd., JC2000D2, Shanghai, China). The measured liquid
+                          is distilled water, and the test temperature and humidity are 15 ◦ C and 50%, respectively.
+
+                          2.3.5. Aging Coefficient
+                             The aging coefficient (AC) [25] is the standard for evaluating the thermal aging perfor-
+                          mance of rubber and can be expressed as:
+
+                                                                           σ2 × ε 2
+                                                                   AC =                                                 (7)
+                                                                           σ1 × ε 1
+
+                               In Equation (7), AC refers to the aging coefficient of rubber; σ1 and σ2 refer to the
+                          tensile strength (MPa) before and after aging; ε1 and ε2 represent the elongation at break
+                          (%) before and after aging, respectively.
+
+                          2.3.6. Attenuated Total Reflection Fourier Transform Infrared Spectrometer (ATR-FTIR)
+                          Analysis
+                              The FTIR spectra of samples were obtained by using a Nicolet IS 10 FTIR spectrometer
+                          (Thermo Fisher Scientific, Waltham, MA, USA) with an ATR accessory. The measurements
+                          were made with a signal average of 10 co-added scans with the resolution of 4 cm−1 and a
+                          range of 600~4000 cm−1 .
+
+                          2.3.7. Thermogravimetric Analysis
+                               The thermogravimetric test was carried out in a N2 atmosphere. The samples were
+                          heated from 30 ◦ C to 600 ◦ C at the rate of 20 ◦ C/min, and the samples were kept at 600 ◦ C
+                          for 10 min. Then, the atmosphere was switched to air with the same rate and a 10 min
+                          constant temperature after heating to 800 ◦ C.
+Polymers 2023, 15, 2329                                                                                             5 of 16
+
+
+
+
+                          2.3.8. Thermal Degradation Kinetics
+                               The thermogravimetric analysis plays an important role in the structure and thermal
+                          stability of polymers. The relationship between quality and temperature or time is tested
+                          under a certain flow rate atmosphere, so as to analyze the thermal stability and thermal
+                          decomposition of samples.
+                               The degradation reaction equation is usually used to describe its kinetics.
+
+                                                                    dα
+                                                                       = k f (α)                                       (8)
+                                                                    dt
+
+                                                                     G (α) = kt                                        (9)
+                          where α refers to the conversion rate, k refers to the rate constant, and f (α) depends on
+                          the reaction mechanism. The relationship between the rate constant k and the reaction
+                          temperature T can be expressed by the Arrhenius equation:
+
+                                                                           −E
+                                                                              
+                                                             k = Aexp                                           (10)
+                                                                           RT
+
+                          where A is pre-factor (min−1 ); β is heating rate (◦ C/min); T is temperature (K); E is the acti-
+                          vation energy (kJ/mol); n is reaction order; and R is molar gas constant (8.314472 J/(mol.k)).
+                          For the simple reaction equation f (α).
+
+                                                                  f ( α ) = (1 − α ) n                                (11)
+
+                               Equation (12) can be obtained by substituting Equations (10) and (11) into Equation (8):
+
+                                                               dα       −E
+                                                                  = Ae( RT ) (1 − α)n                                 (12)
+                                                               dt
+
+                               The Freeman–Carroll method [26] is a method to calculate the activation energy by
+                          obtaining the difference between two points according to the reciprocal of the weight-loss
+                          rate and temperature at several points on a thermogravimetric curve (TG curve). Assuming
+                          the heating rate at a constant β = ddTt , Equation (13) can be obtained from the dynamic
+                          equation and Arrhenius equation:
+
+                                                               dα  A −E
+                                                                  = e( RT ) (1 − α)n                                  (13)
+                                                               dT  β
+
+                              By taking logarithms on both sides of Equation (13) and dividing them by ∆lg(1 − α),
+                          Equation (14) can be obtained:
+                                                                               
+                                                   ∆lg ddα          E         ∆  T
+                                                                                  1
+                                                         T
+                                                             =−         ×              +n                     (14)
+                                                  ∆lg(1 − α)     2.303R ∆lg(1 − α)
+
+                              Adopting a temperature range of 450–480 ◦ C and a temperature interval of 2 ◦ C, this
+                          paper performed the Freeman–Carroll operation. The activation energy E and the reaction
+                          order n were obtained respectively according to the slope and intercept of the fitting line of
+                          ∆lg(da/dT )/∆lg(1 − α) for ∆(1/T )/∆lg(1 − α ).
+
+                          3. Results and Discussion
+                          3.1. Vulcanization Characteristics
+                               The vulcanization characteristics curve of EPDM is shown in Figure 1. The formulation
+                          of a semi-effective vulcanization system was used in this article (accelerator to sulfur
+                          dosage ratio of 1, which is between CV and EV). Both polysulphide bonds and a moderate
+                          amount of single and double sulfur crosslinked bonds existed in the resulting EPDM
+                          3. Results and Discussion
+Polymers 2023, 15, 2329                                                                                                     6 of 16
+                          3.1. Vulcanization Characteristics
+                                 The vulcanization characteristics curve of EPDM is shown in Figure 1. The fo
+                          tion   of a semi-effective
+                           vulcanized                   vulcanization
+                                        rubber. The resulting                systemrubber
+                                                                EPDM vulcanized        was used      in this
+                                                                                              has both       article (accelerator
+                                                                                                        polysulphide  bonds         t
+                          dosage              1, which
+                                     ratio ofamount
+                           and a moderate                 is between
+                                                      of single           CV and
+                                                                 and double    sulfurEV).  Both polysulphide
+                                                                                        crosslinked                bonds and a m
+                                                                                                      bonds. This combines
+                           the characteristics of both CV   and  EV  vulcanization    systems   to improve
+                          amount of single and double sulfur crosslinked bonds existed in the resulting     the thermal   and    EPD
+                           oxygen aging and fatigue resistance of the vulcanized rubber. The change in torque during
+                          canized rubber. The resulting EPDM vulcanized rubber has both polysulphide bon
+                           rubber vulcanization is proportional to the change in crosslinking density, and the rate of
+                             moderate
+                          achange         amount
+                                   in torque can be of single
+                                                    used        and double
+                                                           to characterize      sulfur
+                                                                            the rate      crosslinkedThe
+                                                                                     of vulcanization.   bonds.   Thisforcombines
+                                                                                                             equation      the      th
+                          acteristics             CVbeand
+                                         of both can
+                           rate of vulcanization              EV vulcanization
+                                                         expressed                     systems to improve the thermal and
+                                                                      as in Equation (15).
+                          aging and fatigue resistance of the vulcanized rubber. The change in torque during
+                                                             dln( M H − Mt )
+                          vulcanization is proportional
+                                                      V=          todtthe change
+                                                                               = K( M     − Mt ) n
+                                                                                     inHcrosslinking     density, and (15)the rate of
+                          in torque can be used to characterize the rate of vulcanization. The equation for
+                           where MH is the maximum torque (Nm); Mt (Nm) is the torque at vulcanization time t
+                          of vulcanization      can be expressed as in Equation (15).
+                          (min); K is the rate constant; n is the number of reaction stages.
+
+
+
+
+                          Figure 1. Vulcanization curves of EPDM vulcanizates: (#1) without antioxidant; (#2) with antioxidant.
+                          Figure 1. Vulcanization curves of EPDM vulcanizates: (#1) without antioxidant; (#2) with
+                          dant.According to the reaction model for the coking phase derived by Coran [27], the
+                          reaction equation for the vulcanization phase can be expressed as in Equation (16).
+                                                                     𝑑𝑙𝑛(𝑀
+                                                                     h       −𝑀 ) ) i
+                                                          Vut =𝑉 V=u∞ 1 − e𝐻−K2 (𝑡t−t=
+                                                                                     i 𝐾(𝑀𝐻 − 𝑀𝑡 )𝑛                           (16)
+                                                                                 𝑑𝑡
+
+                          where     MH is the
+                                In addition,     maximum
+                                             the reaction      torque
+                                                          during        (Nm);
+                                                                 the scorch      Mtis(Nm)
+                                                                             period            is the torque
+                                                                                       not a primary   reaction, at
+                                                                                                                 butvulcanization
+                                                                                                                     rather
+                          the true  primary  reaction begins when  the rate of change  of the
+                          (min); K is the rate constant; n is the number of reaction stages.   torque reaches a maximum,
+                          and the sulfation kinetics can be expressed as
+                                 According to the reaction model for the coking phase derived by Coran [27]
+                          action equation for the vulcanization           phase
+                                                        ln( M H − Mt ) = lnA       (t − be
+                                                                               − Kcan   tdis )expressed as in Equation (17) (16).
+                                                                                                −𝐾 (𝑡−𝑡 )
+                                In this case, tdis , the moment when the      𝑉𝑢𝑡rate=𝑉 of
+                                                                                         𝑢∞  [1 − 𝑒of torque
+                                                                                            change      2        ]
+                                                                                                              𝑖reaches  its maximum,
+                          is plotted against (t − tdis ) by ln(MH − Mt ) (Figure 2). K and lnA can be obtained from the
+                                 andaddition,
+                          slope In    intercept, the      reaction during the scorch period is not a primary reaction, bu
+                                                    respectively.
+                          the true
+                                As theprimary
+                                         sulfidation reaction
+                                                         process begins       when
+                                                                     after coking    wasthe        of change
+                                                                                              rate divided
+                                                                                          usually                  twothe
+                                                                                                             into of        torque
+                                                                                                                        stages.      reaches
+                                                                                                                                 After
+                          linear fitting
+                          mum,     and thethe data,              found that
+                                                       it was kinetics
+                                               sulfation                      thebe
+                                                                            can     result  was a smooth
+                                                                                                     as straight line, which was
+                                                                                       expressed
+                          consistent with a first-order kinetic reaction. Therefore, this sulfidation process can be
+                          divided into two first-order kinetic ln          (𝑀𝐻 − 𝑀𝑡 ) = 𝑙𝑛𝐴 − 𝐾(𝑡 − 𝑡𝑑𝑖𝑠 )
+                                                                         reactions.
+                                EPDM vulcanization rubber characteristics data are shown in Table 2. Due to the
+                                 In this
+                          addition         case, tdis,Tthe
+                                     of antioxidant,             moment when the rate of change of torque reaches its ma
+                                                           10 , Tdis were shortened, indicating that the start reaction time was
+                          is plotted
+                          earlier. The against       (t-tdis) bywas
+                                        reaction difficulty         ln(M   H-M
+                                                                        lower    t) (Figure
+                                                                               than   Sample 12).  K and
+                                                                                                 with      lnA can
+                                                                                                      increasing       be obtained
+                                                                                                                   vulcanization  rate from th
+                          K, CRI   value,  and  vulcanization
+                          and intercept, respectively.               speed.  However,      the crosslink density   was  lower  than in
+                          Sample 1.
+                               As the sulfidation process after coking was usually divided into two stage
+                          linear fitting the data, it was found that the result was a smooth straight line, wh
+                          consistent with a first-order kinetic reaction. Therefore, this sulfidation process ca
+                          vided into two first-order kinetic reactions.
+                               EPDM vulcanization rubber characteristics data are shown in Table 2. Due to
+                          dition of antioxidant, T10, Tdis were shortened, indicating that the start reaction ti
+Polymers 2023, 15, x FOR PEER REVIEW
+
+
+
+
+     Polymers 2023, 15, 2329                                                                            of 16 lower
+                                 K, CRI value, and vulcanization speed. However, the crosslink density7 was
+                                 Sample 1.
+
+
+
+
+                                 Figure 2.2.Relationship
+                                 Figure      Relationshipbetween ln(MH ln(M
+                                                             between         )－
+                                                                        − Mt H andMt tof EPDM
+                                                                                      ) and    vulcanizates:
+                                                                                            t of             (#1) without antioxidant;
+                                                                                                 EPDM vulcanizates:        (#1) without anti
+                                 (#2) with antioxidant.
+                                 (#2) with antioxidant.
+
+                                 Table 2.2.The
+                                 Table      The  data
+                                               data     of vulcanization
+                                                    of vulcanization       characteristics.
+                                                                     characteristics.
+
+
+     SampleMHM
+ Sample      /(N·  M) ML/(N·   M) MHM-M
+               H /(N ·M) ML /(N ·M)
+                                           L / M) T10/(min)
+                                         L/(N·
+                                      H -M
+                                                T 10 /(min)         T90/(min)
+                                                             T 90 /(min)
+                                                                            CRI/CRI/(min
+                                                                                    Tdis/ −1) Tdis/(min)
+                                                                                                  K            RK
+                                     (N ·M)                               (min−1 ) (min)
+   #1       20.29          2.09          18.2           1.46          12.23        9.07            1.89    0.23 */0.17 0.990
+       #1      20.29       2.09       18.2          1.46        12.23       9.07    1.89     0.23 */0.17 0.990 */0.998
+   #2 #2    18.55
+               18.55       2.25
+                           2.25          16.3
+                                      16.3          0.980.98    11.32 11.32 9.57   9.57
+                                                                                    1.19           1.19 0.987
+                                                                                             0.27 */0.18   0.27  */0.18 0.987
+                                                                                                               */0.997
+                                 Note:
+                                 Note: T10T10      time time
+                                               is the
+                                            is the            corresponding
+                                                        corresponding to a torque of to10%.
+                                                                                          a torque      oftime
+                                                                                               T90 is the   10%.   T90 is thetotime
+                                                                                                               corresponding           corresponding
+                                                                                                                                 a torque of 90%. CRI is to a t
+                                 90%.    CRI
+                                 the sulfur     is theindex,
+                                             addition    sulfur  = 100/(T90 −
+                                                             CRI addition      index,      CRI =the
+                                                                                 T1 ), reflecting   100/(T   of-T
+                                                                                                       speed 90   1), reflecting
+                                                                                                                vulcanization,      the speed
+                                                                                                                               the larger the CRI of vulcaniza
+                                                                                                                                                  value,
+                                 the faster the speed of vulcanization. *: First stage fitted data.
+                                 larger the CRI value, the faster the speed of vulcanization. *: First stage fitted data.
+                                 3.2. Physical Properties and Crosslinking Density
+                                 3.2. Physical Properties
+                                      The physical            Crosslinking
+                                                          andand
+                                                   properties               Density
+                                                                 crosslinking density changes of EPDM vulcanizates
+                                 after aging              in Figure 3.and
+                                              are shownproperties
+                                        The physical                   It can  be seen that the
+                                                                            crosslinking         tensilechanges
+                                                                                             density       strength,of
+                                                                                                                    hardness,
+                                                                                                                       EPDM and vulcanizat
+                                 crosslinking   density of two EPDM    vulcanizates   gradually   increase   with
+                                 aging are shown in Figure 3. It can be seen that the tensile strength, hardness, increasing  aging     and
+                                 time. However, the elongation at break decreased with increasing aging time. Basically,
+                                 linking                 two continue
+                                            density ofwould
+                                 EPDM vulcanizates                      to be crosslinkedgradually
+                                                              EPDM vulcanizates                         increase
+                                                                                           at 120 ◦ C, the          with transition
+                                                                                                            conformation  increasing agin
+                                 However,
+                                 of the polymerthechain
+                                                    elongation   at breakand
+                                                         was constrained,    decreased      with
+                                                                                the flexibility was    weakened, aging
+                                                                                                   increasing             time.
+                                                                                                                   which led      Basically
+                                                                                                                              to the
+                                 vulcanizates     would
+                                 increase in tensile        continue
+                                                     strength           to be
+                                                              and surface       crosslinked
+                                                                            hardness            at 120 would
+                                                                                      [4]. The polarity    °C, theincrease,
+                                                                                                                    conformation
+                                                                                                                            and the trans
+                                 flexibility would  decrease due to the  oxidative  degradation   of  the carbon–carbon
+                                 the polymer chain was constrained, and the flexibility was weakened, which led           backbone
+                                 during the thermal-oxidative aging of EPDM vulcanizates, leading to lower elongation
+                                 increase in tensile strength and surface hardness [4]. The polarity would increase,
+                                 at break.
+                                 flexibility  would at
+                                       The elongation   decrease
+                                                           break of due
+                                                                    Sample    thewas
+                                                                          to #2    oxidative
+                                                                                      higher thandegradation
+                                                                                                     that of Sampleof #1,
+                                                                                                                       thewhile
+                                                                                                                            carbon–carbo
+                                                                                                                                 the
+                                 bone    during   the  thermal-oxidative       aging   of  EPDM       vulcanizates,     leading
+                                 tensile strength, crosslinking density, and hardness were slightly lower than that of Sample     to lower
+                                        indicated
+                                 #1. It at
+                                 tion      break.that antioxidants had an effect on the vulcanization characteristics, which
+                                 can inhibit the generation of crosslinking network structure and a larger free volume of
+                                 the macromolecular chain. The degradation reaction and crosslinking reaction of EPDM
+                                 vulcanizates were competitive reactions during thermal-oxidative aging. Antioxidants
+                                 increase the imperfection degree of crosslinking structure. At the same time, chain breaking
+                                 and oxidation reactions play a leading role in increasing thermal oxygen aging time.
+                                 Therefore, both the crosslinking and degradation are quick as the crosslinking density
+                                 rapidly increases in 72 h, the hardness increases, and flexibility decreases rapidly. After
+                                 72 h, both crosslinking and degradation speed are reduced, and the hardness and flexibility
+                                 change slowly, which is caused by the disappearance of free radicals.
+            2023,15,
+   Polymers2023,
+   Polymers           x FOR PEER REVIEW
+                  15,2329                                                                                                                     16
+                                                                                                                                        88 of 16
+
+
+
+
+                                      Figure 3.
+                                     Figure  3. Changes
+                                                 Changes in in
+                                                            performance  of EPDM
+                                                               performance         vulcanizates
+                                                                             of EPDM             after aging:
+                                                                                        vulcanizates          (#1) without
+                                                                                                       after aging:        antioxidant;
+                                                                                                                      (#1) without      (#2)
+                                                                                                                                   antioxi-
+                                      with antioxidant. (a)  Hardness; (b)Tensile strength; (c) Elongation   at break  and (d) Crosslinking
+                                     dant; (#2) with antioxidant. (a) Hardness; (b) Tensile strength; (c) Elongation at break and
+                                      density.
+                                     (d) Crosslinking density.
+
+                                         The elongation
+                                   3.3. Aging                 at break
+                                                 Coefficient and        of Sample #2 was higher than that of Sample #1, while the
+                                                                  Retention
+                                   tensile  strength,    crosslinking   density,
+                                        The aging coefficient (AC) was obtained   and hardness
+                                                                                          from the were   slightly lower
+                                                                                                     relationship         thanphysical
+                                                                                                                                that of Sam-
+                                                                                                                     between             and
+                                   ple  #1.  It indicated    that  antioxidants   had   an  effect on   the  vulcanization
+                                   mechanical properties (e.g., tensile trength, elongation) before and after thermal and    characteristics,
+                                   which can
+                                   oxygen   aging.inhibit
+                                                     It wastheusually  a keyofindicator
+                                                               generation       crosslinking    network
+                                                                                         to evaluate   thestructure   and a largeroffree
+                                                                                                            overall performance          vol-
+                                                                                                                                      rubber
+                                   ume ofThe
+                                   aging.    the changes
+                                                   macromolecular      chain.
+                                                             in the aging      The degradation
+                                                                           coefficient             reaction
+                                                                                         and tearing          and crosslinking
+                                                                                                       elongation    retention atreaction
+                                                                                                                                   the break of
+                                   EPDM
+                                   of EPDM  vulcanizates
+                                                vulcanizates  were  competitive
+                                                                 with aging timereactions
+                                                                                    are shown during   thermal-oxidative
+                                                                                                 in Figure                   aging. Antioxi-
+                                                                                                              4. The aging coefficient   and
+                                   dants increase
+                                   elongation
+Polymers 2023, 15, x FOR PEER REVIEW                  the imperfection
+                                                 retention   rate of Sampledegree
+                                                                             #2 wereof larger
+                                                                                       crosslinking   structure.
+                                                                                               than those          At the
+                                                                                                            of Sample  #1.same   time,
+                                                                                                                           It meant    chain
+                                                                                                                                     that 9the
+                                                                                                                                             of 16
+                                   breaking     and  oxidation    reactions  play  a leading   role in  increasing   thermal
+                                   retention rate of the macro physical properties of EPDM vulcanized rubber with thermal     oxygen   aging
+                                   time.oxygen
+                                   and    Therefore,       wasthe
+                                                   agingboth       crosslinking
+                                                                improved          andofdegradation
+                                                                            because      the additionare of quick  as the crosslinking den-
+                                                                                                            antioxidants.
+                                   sity rapidly increases in 72 h, the hardness increases, and flexibility decreases rapidly.
+                                   After 72 h, both crosslinking and degradation speed are reduced, and the hardness and
+                                   flexibility change slowly, which is caused by the disappearance of free radicals.
+
+                                      3.3. Aging Coefficient and Retention
+                                           The aging coefficient (AC) was obtained from the relationship between physical and
+                                      mechanical properties (e.g., tensile strength, elongation) before and after thermal and ox-
+                                      ygen aging. It was usually a key indicator to evaluate the overall performance of rubber
+                                      aging. The changes in the aging coefficient and tearing elongation retention at the break
+                                      of EPDM vulcanizates with aging time are shown in Figure 4. The aging coefficient and
+                                      elongation retention rate of Sample #2 were larger than those of Sample #1. It meant that
+                                      the retention rate of the macro physical properties of EPDM vulcanized rubber with ther-
+                                      mal and oxygen aging was improved because of the addition of antioxidants.
+
+                                      Figure4.4.Elongation
+                                    Figure                    retentionatatbreak
+                                                 Elongationretention              andAC
+                                                                            breakand   ACofofEPDM
+                                                                                               EPDMvulcanizates      after aging:
+                                                                                                       vulcanizates after          (#1)without
+                                                                                                                           aging: (#1)  without an-
+                                    tioxidant;  (#2)(#2)
+                                      antioxidant;   with  antioxidant.
+                                                         with            (a)(a)
+                                                              antioxidant.   Aging  coefficient;
+                                                                                Aging              (b)Elongation
+                                                                                                       Elongation retention
+                                                                                      coefficient;(b)                        rate at
+                                                                                                                  retention rate  atbreak.
+                                                                                                                                     break.
+
+                                    3.4. Attenuated Total Reflection Fourier Transform Infrared Spectrometer (ATR-FTIR) Analysis
+                                         In this paper, the structure of EPDM vulcanizates was analyzed by the ATR-FTIR
+                                    method after aging. The change of the infrared spectrum of EPDM vulcanizates is shown
+                                    in Figure 5 with aging time. The same change rule of infrared absorption peaks can be
+                                    observed at different wavelengths for two samples.
+Polymers 2023, 15, 2329   Figure 4. Elongation retention at break and AC of EPDM vulcanizates after aging: (#1) without         16
+                                                                                                                           9 ofan-
+                          tioxidant; (#2) with antioxidant. (a) Aging coefficient; (b) Elongation retention rate at break.
+
+                               Attenuated Total
+                          3.4. Attenuated
+                          3.4.                   Reflection Fourier
+                                           Total Reflection Fourier Transform   InfraredSpectrometer
+                                                                     TransformInfrared                (ATR-FTIR)Analysis
+                                                                                         Spectrometer(ATR-FTIR)   Analysis
+                                In this
+                               In  this paper,  the structure
+                                        paper, the              of EPDM
+                                                     structure of   EPDM vulcanizates      was analyzed
+                                                                                                analyzed by
+                                                                            vulcanizates was                 the ATR-FTIR
+                                                                                                         by the  ATR-FTIR
+                          method    after aging. The  change   of the  infrared spectrum   of EPDM   vulcanizates
+                          method after aging. The change of the infrared spectrum of EPDM vulcanizates is            shown
+                                                                                                                  is shown
+                          in Figure   5 with  aging  time.  The  same    change  rule of infrared absorption
+                          in Figure 5 with aging time. The same change rule of infrared absorption peaks can  peaks      be
+                                                                                                                     can be
+                          observed   at different wavelengths     for two  samples.
+                          observed at different wavelengths for two samples.
+
+
+
+
+                          Figure 5.
+                          Figure 5. ATR-FTIR    spectraofofsample
+                                     ATR-FTIRspectra         sample EPDM
+                                                                       EPDM   vulcanizates: (#1)(#1)
+                                                                                vulcanizates:    without  antioxidant;
+                                                                                                     without            (#2) with
+                                                                                                              antioxidant;        anti-
+                                                                                                                             (#2) with
+                          oxidant. (a) ATR-FTIR
+                          antioxidant.            spectra
+                                       (a) ATR-FTIR  spectraof Sample
+                                                               of Sample #1 #1
+                                                                             with range
+                                                                               with rangeofof600–2000cm
+                                                                                              600–2000 cm; −(b)
+                                                                                                         −1       ATR-FTIR
+                                                                                                             1 ; (b) ATR-FTIRspectra of
+                                                                                                                               spectra
+                          Sample  #1  with  range of 2500–3500cm     -1; (c) ATR-FTIR spectra of Sample #2 with range of 600–
+                                                                           -1
+                          of Sample #1 with range of 2500–3500 cm ; (c) ATR-FTIR spectra of Sample #2 with range of
+                          2000cm−1 and (d) ATR-FTIR spectra of Sample #2 with range of 2500–3500cm−1.
+                          600–2000 cm−1 and (d) ATR-FTIR spectra of Sample #2 with range of 2500–3500 cm−1 .
+
+                                The peak at 3300 cm−1 was the stretching vibration peak of the hydroxyl group,
+                          which was attributed to the extended oxidation group of -OH (alcohol, hydroperoxide,
+                          and carboxylic acid) [28]. As a result of thermal-oxidative degradation, which content
+                          increased with increasing aging time. For pure EPDM, the peaks between 2800 cm−1 and
+                          3000 cm−1 were related to CH3 , CH2 , and CH [29]. The peak at 2850 cm−1 and 2920 cm−1
+                          belonged to the symmetric stretching vibration and asymmetric stretching vibration of the
+                          (-CH2 -) group, respectively [30], which decreased with aging time. The peak at 2960 cm−1
+                          reflects the asymmetric stretching vibration of methyl [31–34]. Its content increased with the
+                          extension of the aging time, indicating a chain-rupturing reaction of the EPDM structure.
+                                The peak at 1720 cm−1 was the characteristic peak of carbonyl, in which the peak area
+                          was a measure of the oxidative degradation degree of the polymer [35–37]. As carbonyl
+                          was the main product of oxidative degradation of EPDM vulcanizates, the carbonyl index
+                          can be determined, namely, the value of carbonyl sulfide line strength at 1720 cm−1 divided
+                          by methylene line strength at 1432 cm−1 [38]. Carbonyl content and carbonyl index were
+                          shown in Table 3. The upward trend of carbonyl content and carbonyl index with increasing
+                          aging time implied that EPDM vulcanizates were gradually oxidized and degraded.
+  Polymers 2023, 15, 2329                                                                                                               10 of 16
+
+
+
+
+                                        Table 3. Changes in the peak area of different groups of EPDM vulcanizates after aging.
+
+     Aging Time/h           3300 cm−1       2960 cm−1       1720 cm−1     1516 cm−1      1432 cm−1       1245 cm−1        #1 1        #2 1
+            0                200.17             1.46            2.42         40.59           1.16           24.75        2.086       0.638
+           24                204.51             2.11            2.71          33.6           1.13           25.14        2.398       0.638
+           72                 209.6             3.12            3.07         34.39           1.28           23.04        2.398       0.728
+           120               213.87             3.17            3.19         21.46           1.32           19.97        2.417       0.815
+           168               220.48             3.39            3.77         21.06           1.48           18.62        2.547       0.867
+           336               231.69             5.12            4.67         18.66           1.67           17.04        2.796       0.969
+                                        1 carbonyl index.
+
+
+
+                                              The carbonyl content and carbonyl index of Sample #2 with the addition of antioxi-
+                                        dants were smaller than those of Sample #1, indicating that the addition of RD and 4010NA
+                                        antioxidants can reduce the oxidation reaction on the surface of EPDM vulcanized rubber
+                                        to a certain extent and improve the resistance of heat and oxygen aging.
+                                              In the absorption region of 1500–800 cm−1 , the peak at 1432 cm−1 was the -CH2 -
+                                        shear vibration mode of the propylene unit of EPDM and CH band loss due to oxidative
+                                        degradation [39]. The peak at 1245 cm−1 was caused by macromolecular skeleton vibration,
+                                        and the content decreased with increasing aging time also implies that thermal oxygen
+                                        aging would lead to the fracture of the macromolecular skeleton.
+                                              The peaks at 872 cm−1 and 802 cm−1 were the deformation vibration of the typical
+                                        unsaturated zone C=C-H of the diene part, and 973 cm−1 was the shear deformation vi-
+                                        bration of C-H in the third monomer with double bond C=C-H. These content increased
+                                        first and then decreased with the increasing aging time, which was due to crosslinking
+                                        firstly, and then breakage loss of double bonds caused by the thermal-oxidative aging
+                                        degradation [40,41]. The carbonyl and ester groups were formed, and the unsaturation
+                                        of the third monomer decreased rapidly, which indicated that chain branching [42] and
+                                        crosslinking reactions [43] occur simultaneously during the aging process of EPDM vulcan-
+                                        izates. Therefore, thermal-oxidation aging of EPDM vulcanizates can be seen as a process
+                                        of breaking the main chain and oxidation.
+
+                                        3.5. Surface Property
+Polymers 2023, 15, x FOR PEER REVIEW The contact angle is an important parameter to measure the wetting performance of the 11 of 16
+                                        liquid on the surface of the material and can express the change of polarity, hydrophilicity,
+                                        and surface energy of the material surface.
+                                             Variations in the contact angle of EPDM vulcanized rubber with various aging times
+                                        angle
+                                        are    for two
+                                            shown        types6, of
+                                                    in Figure       EPDM
+                                                                 with      vulcanized
+                                                                      the specific         Table 4.can
+                                                                                   data inrubber    Thebe seen with
+                                                                                                        gradual       the in
+                                                                                                                          increase
+                                                                                                                decrease     contactin aging
+                                        time. for two types of EPDM vulcanized rubber can be seen with the increase in aging time.
+                                        angle
+
+
+
+
+                                        Figure6.6.Contact
+                                        Figure     Contactangle of EPDM
+                                                            angle        vulcanizates
+                                                                    of EPDM           after aging:
+                                                                              vulcanizates         (#1)
+                                                                                               after    without
+                                                                                                      aging:    antioxidant;
+                                                                                                             (#1)  without (#2) with antioxidant.
+                                                                                                                             antioxidant;  (#2) with anti
+                                        oxidant.
+
+                                             The reason was that the main chain of EPDM vulcanized rubber was broken and ox
+                                        idized with increasing oxygen-containing groups (such as carbonyl and carboxyl groups
+Polymers 2023, 15, 2329                                                                                            11 of 16
+
+
+
+
+                          Table 4. Contact angle of EPDM vulcanizates after aging.
+
+                            Samples          0h           24 h          72 h         120 h        168 h         336 h
+                               #1           104.0         105.5          97.0        95.5         93.5          91.5
+                               #2           108.0         108.1         107.5        105.1        102.6         94.8
+
+
+                               The reason was that the main chain of EPDM vulcanized rubber was broken and
+                          oxidized with increasing oxygen-containing groups (such as carbonyl and carboxyl groups
+                          on the surface). As a result, the number of carbon atoms in the main chain would decrease
+                          with increasing water solubility, indicating the hydrophilic energy gradually increased
+                          with decreasing contact angle. As the aging time is further prolonged, the aging reaction of
+                          ethylene propylene diene monomer would intensify, and the oxidative degradation of the
+                          main chain of EPDM would further intensify, leading to an increase in the carbonyl index,
+                          resulting in the decreased contact angle.
+                               The contact angle of Sample #2 with the addition of antioxidants was larger than
+                          Sample 1. It was probably due to the fact that the addition of the antioxidant affects the
+                          crosslinking reaction and network of the EPDM vulcanized rubber while reducing the
+                          oxidation reaction during the vulcanization process. Further, the oxidative degradation of
+                          the EPDM vulcanized rubber surface was more intense as the aging time increased. It was
+                          suggested that the addition of antioxidants RD and 4010-NA could significantly reduce the
+                          generation of oxidation groups on the surface with an increasing carbonyl index.
+
+                          3.6. Thermal Degradation Behavior and Kinetic
+                                The thermal stability of materials can be analyzed by TGA, which can reveal the rela-
+                          tionship between the mass of the sample and temperature or time under a certain flow rate
+                          atmosphere. The TGA test was the change of sample quality at the same heating rate and
+                          isothermal time. Different stages of thermal decomposition of the sample can be seen in the
+                          TG curve with the quantitative analysis and qualitative analysis of the composition change
+                          after aging. The DTG curve represents the weight-loss rate, which can be derived from
+                          the TG curve, and the two curves correspond. The decomposition stage, decomposition
+                          temperature, decomposition rate, thermal stability, and thermal decomposition activation
+                          energy of polymer materials can be obtained by thermogravimetric analysis. The TG/DTG
+                          curve of EPDM vulcanizate after aging is shown in Figure 7.
+                                According to the TG/DTG curve in Figure 7, the thermal weightlessness of EPDM
+                          vulcanizates can be divided into three stages. The specific data are listed in Table 5. It
+                          can be seen that the changing trend of the initial weight-loss temperature in the first stage
+                          gradually reduced with increasing aging time. However, no change can be seen with time
+                          in the second and third stages. The initial weight-loss temperature in the first stage also
+                          represents that its thermal stability gradually decreases. The weight-loss rate of EPDM
+                          vulcanizates in the first stage was gradually reduced with increasing aging time. The major
+                          losses were highly volatile substances (plasticizers, accelerators, water vapor, etc.), whose
+                          aging was accompanied by quality degradation in the first stage at 120 ◦ C. In the second
+                          stage, medium volatile substances (EPDM rubber) lost away largely. Some scholars [4]
+                          tracked the degradation and pyrolysis process of EPDM by gas chromatography to confirm
+                          that the main products were CO2 , H2 O, CO, CH4 , and C2 H6 . These combustible substances
+                          (carbon black, etc.) were burned slowly in the third stage. The remaining materials were
+                          some mineral additives, such as ZnO.
+                                The peak of the first weight-loss temperature increased with increasing aging time,
+                          while the peak of weight-loss temperature in the second and third stages did not change
+                          significantly. It was attributed to the loss of plasticizers, crosslinking, and degradation (the
+                          competitive reaction), which were caused by the decomposition of the carbon main chain,
+                          affecting the free volume of the material during the thermal-oxidative aging process of
+                          EPDM vulcanizates. The degradation was attributed to the oxidative degradation of the
+                          main chain of crosslinked EPDM in the second stage [44].
+Polymers 2023,15,
+Polymers2023,  15,2329
+                   x FOR PEER REVIEW                                                                                                     of 16
+                                                                                                                                      1212  of 16
+
+
+
+
+                                 Figure7.7.TG/DTG
+                                Figure      TG/DTG curves of EPDM vulcanizates          after aging:
+                                                                         vulcanizates after   aging: (#1) withoutantioxidant;
+                                                                                                                      antioxidant;(#2)
+                                                                                                      (#1)without                        withan-
+                                                                                                                                    (#2)with
+                                 tioxidant. (a)(a)TG
+                                antioxidant.       TGcurves       Sample#1;
+                                                       curvesofofSample       (b)TG
+                                                                         #1;(b)   TGcurves      Sample#2;
+                                                                                     curvesofofSample              DTGcurves
+                                                                                                         #2;(c)(c)DTG              Sample#1#1and
+                                                                                                                        curvesofofSample
+                                     DTG
+                                 (d) (d)
+                                and        curves
+                                         DTG        of Sample
+                                               curves  of Sample#2.#2.
+
+                                      According
+                                Table 5.         to the
+                                         TG/DTG curve      of EPDMcurve
+                                                        TG/DTG
+                                                      data              in Figure
+                                                                   vulcanizates         the thermal weightlessness of EPDM
+                                                                                after7,aging.
+                                 vulcanizates can be divided into three stages. The specific data are listed in Table 5. It can
+                       Initial Weight-Loss Temperature/ ◦C                Maximum    Weight-Loss Temperature/ ◦
+ Aging                           be seen that the changing trend of the initial weight-loss temperature in theC first stage
+ Time/h           First Stage    gradually       Stage with
+                                       Secondreduced            increasing
+                                                            Third   Stage agingFirsttime.  However,Second
+                                                                                        Stage                     Stagecan beThird
+                                                                                                          no change                    with time
+                                                                                                                               seenStage
+               #1           #2   in the  second
+                                            #1, #2  and  third  stages.
+                                                                #1, #2   The  initial
+                                                                                 #1    weight-loss
+                                                                                             #2        temperature
+                                                                                                             #1, #2    in  the  first stage
+                                                                                                                                  #1, #2     also
+                                 represents that its thermal stability gradually decreases. The weight-loss rate of EPDM
+    0          93           101              393                 800           245.67      253.33           479.33               1222.33
+   24          89           100 vulcanizates                     800 was gradually
+                                             393 in the first stage                        257.00 with increasing
+                                                                               244.30 reduced               479.33       aging 1222.33
+                                                                                                                                 time. The ma-
+   72          89           107 jor losses393  were highly volatile
+                                                                 800           298.00 (plasticizers,
+                                                                         substances        283.00         accelerators,
+                                                                                                            479.33                 vapor, etc.),
+                                                                                                                          water1222.33
+   120         89            97 whose aging  393 was accompanied 800           300.00 degradation
+                                                                         by quality        313.67       in the  first stage at 1222.33
+                                                                                                            480.33               120 °C. In the
+   168         86            89 second stage,393 medium volatile 800 substances318.67 (EPDM306.67
+                                                                                                rubber) lost480.33
+                                                                                                                 away largely.   1222.33
+                                                                                                                                   Some schol-
+   336         84            87              393                 800           325.00      327.67           479.67               1222.33
+                                 ars [4] tracked the degradation and pyrolysis process of EPDM by gas chromatography to
+                                 confirm that the main products were CO2, H2O, CO, CH4, and C2H6. These combustible
+                                 substances     (carbon
+                                      In this paper,      black,
+                                                        the       etc.) were
+                                                            temperature     interval    slowly ◦in
+                                                                              burned450–480        C the
+                                                                                                     wasthird
+                                                                                                            chosenstage.  The remaining
+                                                                                                                     to calculate    the heatma-
+                                 terials  were   some    mineral  additives,   such  as  ZnO.
+                                drop activation energy. This interval was mainly attributed to the EPDM main chain
+                                             peak ofthe
+                                       The where
+                                structure,                  first weight-loss
+                                                       theweight-loss           temperature
+                                                                         reaction  was relativelyincreased
+                                                                                                      intense.with    activation aging
+                                                                                                                 Theincreasing      energytime,
+                                                                                                                                             E
+                                 while
+                                and  thethe   peak of
+                                           number     of weight-loss
+                                                         reaction stepstemperature     in the second
+                                                                          n can be obtained       from theandslope
+                                                                                                               third and
+                                                                                                                      stages   did notofchange
+                                                                                                                            intercept     the
+                                straight  line byIthe
+                                 significantly.      wasFreeman–Carroll
+                                                          attributed to the method
+                                                                              loss of for graphing,crosslinking,
+                                                                                       plasticizers,    respectively (Figure     8). The data
+                                                                                                                        and degradation      (the
+                                of the  thermal    analysis  of the  TG/DTG     curve   of EPDM     vulcanization     rubber
+                                 competitive reaction), which were caused by the decomposition of the carbon main chain,       aging   can be
+                                seen         the6.free volume of the material during the thermal-oxidative aging process of
+                                      in Table
+                                 aﬀecting
+                                 EPDM vulcanizates. The degradation was attributed to the oxidative degradation of the
+                                 main chain of crosslinked EPDM in the second stage [44].
+                                       In this paper, the temperature interval 450–480 °C was chosen to calculate the heat
+                                 drop activation energy. This interval was mainly attributed to the EPDM main chain struc-
+                                 ture, where the weight-loss reaction was relatively intense. The activation energy E and
+                                 the number of reaction steps n can be obtained from the slope and intercept of the straight
+                          decrease with increasing thermal and oxygen aging time. This is due to the dual effect of
+                          chain breakage and crosslinking occurring simultaneously during thermal oxygen aging
+                          with the continuous crosslinking reaction of EPDM vulcanized rubber at 120 °C under
+                          thermal oxygen [39]. The increase in crosslinking density leads to a downward trend in
+                          the activation energy of thermal degradation.
+Polymers 2023, 15, 2329
+                               However, as the aging time increases, the oxidative degradation reaction 13       16
+                                                                                                            ofofthe
+                          EPDM backbone dominates, and the activation energy continuously decreases [44,47].
+
+
+
+
+                           Figure8.8. Relationship
+                          Figure                             △lg(dα/dT)/△ -α)
+                                      Relationship between ∆lg(dα/dT)/∆lg(1        and
+                                                                                − α)   △∆1000/T/∆lg(1
+                                                                                     and   1000/T/△lg(1-α)−ofα)EPDM    vulcanizates
+                                                                                                                 of EPDM     vulcan-
+                           after aging:
+                          izates         (#1) without
+                                  after aging:        antioxidant;
+                                               (#1) without        (#2) with
+                                                             antioxidant;    antioxidant.
+                                                                          (#2)            (a) Relationship
+                                                                               with antioxidant.            of Sample
+                                                                                                   (a) Relationship  of #1; (b) Rela-
+                                                                                                                         Sample  #1;
+                           tionship  of Sample   #2.
+                          (b) Relationship of Sample #2.
+
+                               It can be seen in the comparison of the results from the #2 (with antioxidant) and #1
+                          Table 6. Thermal analysis data of TG/DTG curve of EPDM vulcanizates after aging.
+                          (without antioxidant) samples that the EPDM vulcanization starting weight-loss temper-
+                          ature and the first-stage        Energy peak temperature
+                                                      weight-loss
+                                              Activation                                  was risen
+                                                                                  The Number   of   because of the addition
+                             Aging                           −1                                                  R
+                          of antioxidants.        E/kJ · mol                      Reaction Stages
+                             Time/h
+                                             #1 the number
+                               At the same time,                #2 of reaction stages
+                                                                                #1             #2 indicating
+                                                                                      was reduced,                    #2ther-
+                                                                                                            #1 that the
+                          mal degradation
+                                0            reaction
+                                           440.111       and  the oxidation
+                                                             434.951         effect
+                                                                              4.4084 were weakened
+                                                                                             4.0562  due to the
+                                                                                                         0.96104 0.96488of
+                                                                                                                existence
+                          antioxidants
+                               24       in Sample
+                                           434.981  2. This   was  generally
+                                                             431.557          consistent
+                                                                              4.1105     with the macroscopic
+                                                                                             3.9756            physical
+                                                                                                         0.95935         and
+                                                                                                                    0.9649
+                               72           426.952           411.185          4.0395           3.9283         0.97098    0.94975
+                               120          420.865           413.527          3.9563           3.7456          0.9716    0.97406
+                               168          424.908           412.543          3.9393           3.8535         0.97151    0.96355
+                               336          418.352           405.043          3.9443           3.7375         0.96546    0.95589
+
+
+                               It can be seen in these results that the degradation process of EPDM was complex, and
+                          which degradation reaction was not a simple stepwise reaction but a random degradation
+                          process [45]. The degradation of EPDM follows the Avrami-Erofeev two-dimensional
+                          nucleation model or random chain-breaking mechanism [46]. The activation energy E of
+                          thermal degradation of the EPDM vulcanized rubber backbone structure tends to decrease
+                          with increasing thermal and oxygen aging time. This is due to the dual effect of chain
+                          breakage and crosslinking occurring simultaneously during thermal oxygen aging with the
+                          continuous crosslinking reaction of EPDM vulcanized rubber at 120 ◦ C under thermal oxy-
+                          gen [39]. The increase in crosslinking density leads to a downward trend in the activation
+                          energy of thermal degradation.
+                               However, as the aging time increases, the oxidative degradation reaction of the EPDM
+                          backbone dominates, and the activation energy continuously decreases [44,47].
+                               It can be seen in the comparison of the results from the #2 (with antioxidant) and #1
+                          (without antioxidant) samples that the EPDM vulcanization starting weight-loss temper-
+                          ature and the first-stage weight-loss peak temperature was risen because of the addition
+                          of antioxidants.
+                               At the same time, the number of reaction stages was reduced, indicating that the
+                          thermal degradation reaction and the oxidation effect were weakened due to the existence
+                          of antioxidants in Sample 2. This was generally consistent with the macroscopic physical
+                          and mechanical properties. The activation energy of thermal degradation of Sample 2 was
+                          smaller than that of Sample 1. It was attributed to the competition between degradation
+                          and crosslinking of the EPDM backbone. The antioxidant enhanced the crosslinking rate
+                          without help to the complete crosslinking network of the EPDM curing rubber, reducing
+                          the stability of the carbon–carbon backbone. Herein, the degradation reaction played a
+                          major role in reducing the thermal degradation activation energy.
+Polymers 2023, 15, 2329                                                                                                         14 of 16
+
+
+
+
+                                  4. Conclusions
+                                      The structure and properties of EPDM vulcanizates with two kinds of semi-efficient
+                                 vulcanization systems before and after thermal-oxidative aging were investigated in detail,
+                                 including vulcanization characteristics, macroscopic physical properties, surface properties,
+                                 thermogravimetric behavior and kinetics, and so on.
+                                      The vulcanization characteristics showed that the vulcanization process of EPDM
+                                 vulcanizates consisted of two first-order kinetic reaction stages. Antioxidants can promote
+                                 the crosslinking reaction and improve the crosslinking speed but cannot form perfect
+                                 crosslinking network structures. With increasing aging time, EPDM vulcanizates can
+                                 continue to crosslink so that the conformational transformation of the polymer chain is
+                                 constrained and the flexibility is weakened. Finally, the macroscopic physical properties
+                                 (such as strength, elongation, hardness, etc.) were affected. The antioxidant can significantly
+                                 improve the aging coefficient and macroscopic physical retention of EPDM vulcanizates,
+                                 which can lower (reduce or decrease is OK) crosslinking density to produce larger free
+                                 volume, promoting the retention of elongation and hardness.
+                                      The same change of the infrared absorption peaks of two EPDM vulcanizates at
+                                 different wavelengths was shown in FTIR, which implied that the oxidation and degrada-
+                                 tion of the surface intensify as the aging time increases. Moreover, the carbonyl content
+                                 and carbonyl index gradually increase with increasing aging time. This phenomenon is
+                                 demonstrated macroscopically as an increase in contact angle. The degree of oxidation
+                                 and degradation of the surface of EPDM vulcanizates can be reduced by antioxidants.
+                                 Moreover, the thermal oxygen aging properties of the surface can be improved due to the
+                                 addition of antioxidants.
+                                      Three stages of the thermal decomposition of two EPDM vulcanizates can be seen
+                                 in TGA results. Sample #2, with the addition of the high boiling-point antioxidant, effec-
+                                 tively increased the initial weight-loss temperature and the peak of the first weight-loss
+                                 temperature in the first degradation stage. It can be seen in the kinetic study of the back-
+                                 bone of EPDM vulcanizates under the temperature range of 450–480 ◦ C that the addition
+                                 of antioxidants can reduce the reaction order and promote the formation of incomplete
+                                 crosslinked network structure, which intensifies the degradation reaction and reduces the
+                                 thermal degradation activation energy of the backbone.
+
+                                 Author Contributions: All authors contributed to the study’s conception and design. Material
+                                 preparation, data collection, and analysis were performed by Q.H., Q.C., P.S., X.G., J.C. and Y.Z.; the
+                                 first draft of the manuscript was written by Q.H.; and all authors commented on previous versions of
+                                 the manuscript. All authors have read and agreed to the published version of the manuscript.
+                                  Funding: The authors are grateful for the financial support from the Shandong Province Key Research
+                                  and Development Plan of China (Public Welfare Project 2019GGX102068) and the Program Fund of
+                                  Non-Metallic Excellence and Innovation Center for Building Materials, 2023TDA2-2, and Natural
+                                  Science Foundation of Shandong Province (ZR2020MB041).
+                                  Institutional Review Board Statement: Not Applicable.
+                                  Informed Consent Statement: Not applicable.
+                                  Data Availability Statement: Available data are presented in the manuscript.
+                                  Conflicts of Interest: The authors declare no conflict of interest.
+
+References
+1.    Torrejón, Y.N.; Giese, U.; Hannover. Consumption and reaction mechanisms of antioxidants during thermal oxidative aging. KGK
+      Rubberpoint 2012, 65, 25–31.
+2.    Azura, A.R.; Ghazali, S.; Mariatti, M. Effects of the filler loading and aging time on the mechanical and electrical conductivity
+      properties of carbon black filled natural rubber. J. Appl. Polym. Sci. 2008, 110, 747–752. [CrossRef]
+3.    Nakazono, T.; Ozaki, A.; Matsumoto, A. Phase separation and thermal aging behavior of styrene-butadiene rubber vulcanizates
+      using liquid polymers as plasticizers studied by differential scanning calorimetry and dynamic mechanical spectroscopy. J. Appl.
+      Polym. Sci. 2011, 120, 434–440. [CrossRef]
+Polymers 2023, 15, 2329                                                                                                               15 of 16
+
+
+
+
+4.    Tomer, N.; Delor-Jestin, F.; Singh, R.; Lacoste, J. Cross-linking assessment after accelerated ageing of ethylene propylene diene
+      monomer rubber. Polym. Degrad. Stab. 2007, 92, 457–463. [CrossRef]
+5.    Osswald, S.L.B. Influence of different types of antioxidants on the aging behavior of carbon-black filled NR and SBR vulcanizates.
+      Polym. Test. 2019, 79, 106053. [CrossRef]
+6.    Baldwin, J.M.; Bauer, D.R.; Ellwood, K.R. Rubber aging in tires. Part 1: Field results. Polym. Degrad. Stab. 2007, 92, 103–109.
+      [CrossRef]
+7.    Chakraborty, S.; Kar, S.; Dasgupta, S.; Mukhopadhyay, R.; Chauhan, N.P.; Ameta, S.C.; Bandyopadhyay, S. Effect of Ozone,
+      Thermo, and Thermo-oxidative Aging on the Physical Property of Styrene Butadiene Rubber-Organoclay Nanocomposites.
+      J. Elastomers Plast. 2010, 42, 443–452. [CrossRef]
+8.    Wen, H.; Wang, M.; Luo, S.; Zhou, Y.; Liu, T. Aramid fiber reinforced EPDM microcellular foams: Influence of the aramid fiber
+      content on rheological behavior, mechanical properties, thermal properties, and cellular structure. J. Appl. Polym. Sci. 2021,
+      138, 50531. [CrossRef]
+9.    Blivet, C.; Larché, J.-F.; Israëli, Y.; Bussière, P.-O.; Gardette, J.-L. Thermal oxidation of cross-linked PE and EPR used as insulation
+      materials: Multi-scale correlation over a wide range of temperatures. Polym. Test. 2021, 93, 106913. [CrossRef]
+10.   Bhattacharya, A.B.; Chatterjee, T.; Naskar, K. Dynamically vulcanized blends of UHM-EPDM and polypropylene: Role of
+      nano-fillers improving thermal and rheological properties. Mater. Today Commun. 2020, 25, 101486. [CrossRef]
+11.   Ma, H.; He, J.; Li, X.; Yang, R. High thermal stability and low flammability for Ethylene-Vinyl acetate Monomer/Ethylene-
+      Propylene-Diene Monomer by incorporating macromolecular charring agent. Polym. Adv. Technol. 2021, 6, 32. [CrossRef]
+12.   Nordin, R.; Latiff, N.; Yusof, R.; Nawawi, W.I.; Salihin, M.Z.; Ishak, Z.A.M. Effect of several commercial rubber as substrates for
+      zinc oxide in the photocatalytic degradation of methylene blue under visible irradiation. Express Polym. Lett. 2020, 14, 838–847.
+      [CrossRef]
+13.   Wang, W.; Qu, B. Photo-and thermo-oxidative degradation of photocrosslinked ethylene–propylene–diene terpolymer. Polym.
+      Degrad. Stab. 2003, 81, 531–537. [CrossRef]
+14.   Aimura, Y.; Wada, N. Reference materials for weathering tests on rubber products. Polym. Test. 2006, 25, 166–175. [CrossRef]
+15.   Barala, S.S.; Manda, V.; Jodha, A.S.; Meghwal, L.R.; Ajay, C.; Gopalani, D. Ethylene-propylene diene monomer-based polymer
+      composite for attenuation of high energy radiations. J. Appl. Polym. Sci. 2020, 138, 50334. [CrossRef]
+16.   Zaharescu, T.; Mateescu, C.; Dima, A.; Varca, G.H.C. Evaluation of thermal and radiation stability of EPDM in the presence of
+      some algal powders. J. Therm. Anal. Calorim. 2020, 147, 327–336. [CrossRef]
+17.   Yue, T.; Liu, P.; Zhao, H.; Li, S.; Zhang, L.; Liu, J. Chain dynamics evolution of ethylene-propylene-diene monomer in response to
+      hot humid and salt fog environment. J. Appl. Polym. Sci. 2021, 138, 50742. [CrossRef]
+18.   Mokhtari, S.; Mohammadi, F.; Nekoomanesh-Haghighi, M. Surface modification of PP-EPDM used in automotive industry by
+      mediated electrochemical oxidation. Iran. Polym. J. 2016, 25, 309–320. [CrossRef]
+19.   Rivaton, A.; Cambon, S.; Gardette, J.L. Radiochemical ageing of ethylene-propylene-diene elastomers. 4. Evaluation of some
+      anti-oxidants. Polym. Degrad. Stab. 2006, 91, 136–143. [CrossRef]
+20.   Ning, N.; Ma, Q.; Zhang, Y.; Zhang, L.; Wu, H.; Tian, M. Enhanced thermo-oxidative aging resistance of EPDM at high temperature
+      by using synergistic antioxidants. Polym. Degrad. Stab. 2014, 102, 1–8. [CrossRef]
+21.   Li, J.; Zhou, C.; Cao, M.S.D.; Liu, H. Synergistic Effects of Amine-Containing Antioxidants on the Aging Performances of Ethylene
+      Propylene Diene Rubber. Chem. Sel. 2020, 5, 4961–4966. [CrossRef]
+22.   El-Wakil, A.E.-A.A.; El-Mogy, S.; Halim, S.F.; Abdel-Hakim, A. Enhancement of aging resistance of EPDM rubber by natural
+      rubber-g-N (4-phenylenediamine) maleimide as a grafted antioxidant. J. Vinyl Addit. Technol. 2022, 2, 367–378. [CrossRef]
+23.   Liu, Y.; Gao, Q.; Liu, L.; Shi, G. Study on the Industrial Process of Rubber Anti-oxidant RD. J. Korean Chem. Soc. 2011, 55, 830–834.
+      [CrossRef]
+24.   Li, Z.H.; Chen, S.J.; Zhang, J.; Shi, D.Q. Influence of different antioxidants on cure kinetics and aging behaviours of ethylene
+      propylene diene rubber/low density polyethylene blends. Plast. Rubber Compos. 2013, 38, 187–194. [CrossRef]
+25.   Zhao, Z.; Tang, Q.; Zeng, S.; Yang, S.; Sun, J.; Liang, J. Effect of Sepiolite on Thermo-oxidative Stability Performance of Reinforced
+      EPDM. J. Mater. Res. 2017, 31, 867–873.
+26.   Freeman, E.S.; Carroll, B. The Application of Thermoanalytical Techniques to Reaction Kinetics: The Thermogravimetric
+      Evaluation of the Kinetics of the Decomposition of Calcium Oxalate Monohydrate. J. Phys. Chem. 1958, 62, 394–397. [CrossRef]
+27.   Albano, C.; Marianella, H.; Ichazo, M.N.; González, J.; DeSousa, W. Characterization of NBR/bentonite composites: Vulcanization
+      kinetics and rheometric and mechanical properties. Polym. Bull. 2011, 67, 653–667. [CrossRef]
+28.   Hacıoğlu, F.; Özdemir, T.; Çavdar, S.; Usanmaz, A. Possible use of EPDM in radioactive waste disposal: Long term low dose
+      rate and short term high dose rate irradiation in aquatic and atmospheric environment. Radiat. Phys. Chem. 2013, 83, 122–130.
+      [CrossRef]
+29.   Chen, W.L.; Chen, H.C.; Tan, J.Z.; Chao, Y.J.; Van Zee, J.W. Chemical degradation of five elastomeric seal materials in a simulated
+      and an accelerated PEM fuel cell environment. J. Power Sources 2011, 196, 1955–1966.
+30.   Boukezzi, L.; Boubakeur, A.; Laurent, C.; Lallouani, M. Observations on structural changes under thermal ageing of cross-linked
+      polyethylene used as power cables insulation. Iran. Polym. J. 2008, 17, 611–624.
+31.   Zhao, Y.; Ma, Y.; Yao, W.; Huang, B. Styrene-Assisted Grafting of Maleic Anhydride Onto Isotactic Poly butene-1. Polym. Eng. Sci.
+      2011, 51, 2483–2489. [CrossRef]
+Polymers 2023, 15, 2329                                                                                                         16 of 16
+
+
+
+
+32.   Zhao, Y.; Du, Y.; Han, L.; Liu, Z.; Chen, J. Study on DTBP initiated MAH onto polybutene-1 with melt-grafting. J. Polym. Eng.
+      2012, 32, 567–574. [CrossRef]
+33.   Zhao, Y.; Zhou, Y.; Chen, J.; Han, L. Grafting of glycidyl methacrylate onto isotactic polybutene-1 initiated by di-tert-butyl
+      peroxide. J. Elastomers Plast. 2015, 47, 262–276. [CrossRef]
+34.   Zhao, Y.; Chen, J.; Han, L.; Zhao, L. Nonisothermal crystallization kinetics of polybutene-1 containing nucleating agent with acid
+      amides structure. J. Polym. Eng. 2014, 34, 53–58. [CrossRef]
+35.   Kumar, A.; Commereuc, S.; Verney, V. Ageing of elastomers: A molecular approach based on rheological characterization. Polym.
+      Degrad. Stab. 2004, 85, 751–757. [CrossRef]
+36.   Zhao, Q.; Li, X.; Gao, J. Surface degradation of ethylene-propylene-diene monomer (EPDM) containing 5-ethylidene-2-norbornene
+      (ENB) as diene in artificial weathering environment. Polym. Degrad. Stab. 2008, 93, 692–699. [CrossRef]
+37.   Zhao, Q.; Li, X.; Gao, J. Aging of ethylene-propylene-diene monomer (EPDM) in artificial weathering environment. Polym. Degrad.
+      Stab. 2007, 92, 1841–1846. [CrossRef]
+38.   Snijders, E.A.; Boersma, A.; van Baarle, B.; Gijsman, P. Effect of dicumyl peroxide cross-linking on the UV stability of ethylene-
+      propylene-diene (EPDM) elastomers containing 5-ethylene-2-norbornene (ENB). Polym. Degrad. Stab. 2005, 89, 484–491. [CrossRef]
+39.   Sun, Y.; Luo, S.; Watkins, K.; Wong, C. Electrical approach to monitor the thermal oxidation aging of carbon black filled ethylene
+      propylene rubber. Polym. Degrad. Stab. 2004, 86, 209–215. [CrossRef]
+40.   Ozdemir, T. Gamma irradiation degradation/modification of 5-ethylidene 2-norbornene (ENB)-based ethylene propylene diene
+      rubber (EPDM) depending on ENB content of EPDM and type/content of peroxides used in vulcanization. Radiat. Phys. Chem.
+      2008, 77, 787–793. [CrossRef]
+41.   Delor, F.; Teissedre, G.; Baba, M.; Lacoste, J. Ageing of EPDM-2. Role of hydroperoxides in photo-and thermo-oxidation. Polym.
+      Degrad. Stab. 1998, 60, 321–331. [CrossRef]
+42.   Bhowmick, A.K.; Konar, J.; Kole, S.; Narayanan, S. Surface properties of EPDM, silicone rubber, and their blend during aging.
+      J. Appl. Polym. Sci. 1995, 57, 631–637. [CrossRef]
+43.   Palmas, P.; Le Campion, L.; Bourgeoisat, C.; Martel, L. Curing and thermal ageing of elastomers as studied by 1H broadband and
+      13C high-resolution solid-state NMR. Polymer 2001, 42, 7675–7683. [CrossRef]
+44.   Zaharescu, T.; Podinǎ, C. Radiochemical stability of EPDM. Polym. Test. 2001, 20, 141–149. [CrossRef]
+45.   Gamlin, C.; Dutta, N.; Roy-Choudhury, N.; Kehoe, D.; Matisons, J. Influence of ethylene–propylene ratio on the thermal
+      degradation behaviour of EPDM elastomers. Thermochim. Acta 2001, 367, 185–193. [CrossRef]
+46.   Gamlin, C.D.; Dutta, N.K.; Choudhury, N.R. Mechanism and kinetics of the isothermal thermodegradation of ethylene-propylene-
+      diene (EPDM) elastomers—ScienceDirect. Polym. Degrad. Stab. 2003, 80, 525–531. [CrossRef]
+47.   Assink, R.A.; Gillen, K.T.; Sanderson, B. Monitoring the degradation of a thermally aged EPDM terpolymer by 1H NMR relaxation
+      measurements of solvent swelled samples. Polymer 2002, 43, 1349–1355. [CrossRef]
+
+Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the individual
+author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to
+people or property resulting from any ideas, methods, instructions or products referred to in the content.
+

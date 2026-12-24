@@ -1,0 +1,253 @@
+       Engineering, Technology & Applied Science Research                Vol. 7, No. 4, 2017, 1737-1740                    1737
+
+
+           A Study of SiR/EPDM Mixtures for Outdoor
+                           Insulators
+
+       A. Sykaras                            V. Rajini                         M. G. Danikas                            R. Sarathi
+Democritus University of                SSN College of                   Democritus University of                  Indian Institute of
+ Thrace, Department of              Engineering, Department               Thrace, Department of                   Technology Madras,
+Electrical and Computer                 of Electrical and                Electrical and Computer                Department of Electrical
+  Engineering, Xanthi,              Electronics Engineering,               Engineering, Xanthi,                  Engineering, Chennai,
+         Greece                          Chennai, India                           Greece                           Tamil Nadu, India
+
+
+Abstract—This paper deals with the flashover voltages on               surface deterioration, the droplet conductivity, the surface
+samples of silicone rubber/ethylene propylene diene monomer            roughness, the charging of the droplet as well as the angle of
+(SiR/EPDM) mixtures under the influence of a uniform electric          the insulator sheds [6]. It has been reported elsewhere that the
+field. Five different mixtures of SiR/EPDM were investigated.          larger the droplet volume, the smaller the contact angle
+Various SiR/EPDM mixtures (100% EPDM, 10% SiR + 90%                    becomes, and consequently, the probability of a flashover
+EPDM, 30% SiR + 70% EPDM, 50% SiR + 50% EPDM, 70%                      increases [6]. The electric field distribution is greatly affected
+SiR + 30% EPDM, 90% SiR + 10% EPDM, 100% SiR) were                     by the presence of a droplet on an insulating surface. It is
+tested for different water droplet arrangements, different water       already noted that the field lines inside the droplet are less
+conductivities, different droplet volumes as well as different
+                                                                       dense because of the high dielectric constant of water. An
+droplet positioning w.r.t. the electrodes. The 50% SiR + 50%
+EPDM mixture proved to be the best mixture regarding the
+                                                                       intensification of electric field is observed at the triple junctions
+flashover voltage.                                                     (where the three materials, air/droplet/silicone rubber, meet) [6,
+                                                                       7].
+   Keywords-SIR; EPDM; insulators; high voltage; polymeric                  When a uniform electric field is applied, a water droplet
+                                                                       (not charged) begins to oscillate at a certain field value. The
+                       I.   INTRODUCTION                               oscillation frequency may be twice as much of that of the
+    Polymeric outdoor insulators are in use in the past few            applied voltage. As the voltage increases, the oscillation
+decades [1]. One of the most popular insulating materials for          becomes even more pronounced until a flashover ensues. With
+this application is silicone rubber [2]. Lately, efforts have been     a charged droplet, the shape of the droplet –as the voltage
+undertaken in order to combine mixtures of silicone rubber             increase– becomes asymmetrical and the oscillation frequency
+(SiR) with ethylene propylene diene monomer (EPDM), which              is the same with that of the applied voltage [6]. In the context
+is also a good insulating material. SiR has excellent                  of the present paper, various mixtures of SiR/EPDM (100%
+hydrophobicity [2] and it performs very well in polluted areas,        EPDM, 10% SiR + 90% EPDM, 30% SiR + 70% EPDM, 50%
+whereas it lacks in mechanical strength. EPDM has high                 SiR + 50% EPDM, 70% SiR + 30% EPDM, 90% SiR + 10%
+mechanical strength but its resistance to UV radiation is not          EPDM, 100% SiR) were investigated, with the purpose to see
+that good and it seems to loose, as time passes by, its                which of them presented the highest flashover voltage. In order
+hydrophobicity [3]. An admixture of the two aforementioned             to observe this, a uniform electrode arrangement was used.
+materials may be a good way of having a new polymer with               Since the flashover voltage is affected by the presence of
+improved properties, both electrical and mechanical. Mixtures          humidity (water droplets) on the surface of an insulator, water
+of the two materials in various proportions have been studied in       droplets of various conductivities and volumes were placed on
+[4]. Hydrophobic surfaces are characterized by a low surface           the surface of the samples.
+energy. On hydrophobic surfaces, water forms discrete droplets
+and, consequently, leakage currents are minimized and the                                   II.   SIR/EPDM MIXTURES
+formation of dry zones becomes more difficult [3]. As a result,            Silicone rubber is widely used for outdoor insulation
+the probability of flashover is reduced. The main characteristic       because of its excellent hydrophobicity, good resistance to
+of hydrophobicity is the contact angle. The lower the surface          oxidation and ozone as well its perseverance in higher
+energy of the insulating surface, the larger the contact angle θ       temperatures. Moreover, it is thermally stable and it functions
+[5]. Needless to say that, a hydrophobic surface presents a            well under polluted conditions. It is, however, more expensive
+contact angle of more than 900 whereas a hydrophilic surface           than other insulating materials and it has a smaller mechanical
+has a contact angle of less than 900.                                  strength. EPDM performs well under high temperatures and
+    On polymeric surfaces, the shape of water droplets                 humidity, it presents small dielectric losses and very good
+depends on the surface material, the surface pollution, the            dielectric strength, it is resistant to corona discharges and it is
+
+
+       www.etasr.com                                                 Sykaras et al.: A Study of SiR/EPDM Mixtures for Outdoor Insulators
+      Engineering, Technology & Applied Science Research                Vol. 7, No. 4, 2017, 1737-1740                        1738
+
+less expensive compared to silicone rubber. It is, however,                           TABLE I.       MIXTURE COMPOSITION
+
+sensitive to UV radiation and to pollution and it is less                    Blend       Percentage in SiR         Percentage in EPDM
+thermally stable in comparison to SiR. It is intended that a                   A               90%                         10%
+combination of the two aforementioned materials may give                       B               70%                         30%
+improvements regarding the mechanical strength, the resistance                 C               50%                         50%
+to UV radiation and to oxidation and ozone, the thermal                        D               30%                         70%
+stability, the hydrophobicity and the cost [6, 8, 9]. It has been              E               10%                         90%
+observed that, generally speaking, the electrical properties           IV. CONDUCTIVITIES, DROPLET                ARRANGEMENTS          AND
+improve with the increase of SiR in the mixture. Regarding the
+                                                                      EXPERIMENTAL PROCEDURE
+mechanical properties, the tensile strength decreases with the
+percentage increase of SiR, in other words, a percentage                  Water droplets of various conductivities were used, from
+increase of SiR implies a reduction of mechanical strength.           almost distilled water (1.4 μS/cm) up to 10000 μS/cm
+                                                                      (conductivities used were: 1.4 μS/cm, 100 μS/cm, 200 μS/cm,
+    Data published elsewhere, regarding the relation between          500 μS/cm, 1000 μS/cm, 2000 μS/cm, 5000 μS/cm and 10000
+the various percentages of SiR/EPDM mixtures with important           μS/cm). The droplets arrangements are shown in Figure 2. In
+quantities, such as tracking resistance, tensile strength,            the top arrangement (with one droplet) has a volume of 0.1 ml,
+dielectric strength, surface resistivity, volume resistivity, arc     at a distance of 1.25 cm from the electrodes. In the bottom
+resistance and dielectric constant, indicated that there is an        arrangement, the two droplets have each volume of 0.05 ml,
+interplay between the percentages of the two materials w.r.t.         and their distance from the respective electrodes is 0.8 cm. The
+the above properties [4]. Referring to the experimental data of       electrodes in all experiments were at a distance of 2.5 cm from
+[4], it is understandable that the mechanical strength of SiR can     each other.
+be considerably increased with the addition of EPDM. A
+SiR/EPDM mixture renders somehow worse electrical
+properties – in comparison to a 100% SiR – but such a decrease
+is not that big when the addition of EPDM is not more than
+50%. Mixtures having equal quantities of SiR and of EPDM
+present good electrical and mechanical properties. An addition
+of more than 50% EPDM is not to be recommended because of
+a significant degradation of the electrical properties. Mixtures
+with more than 70% SiR present excellent electrical properties
+but their mechanical strength is not that satisfying.
+Furthermore, mixtures of 50% SiR + 50% EPDM are less
+expensive than “pure” SiR.
+
+               III.      EXPERIMENTAL EQUIPMENT
+    For the experiments, a dry transformer was used giving
+voltages up to 24 kV. A horizontal wooden surface was used
+for putting the samples. Two copper electrodes were used. In
+the photographs shown in Figure 1 the power supply, the
+electrodes and the horizontal wooden surface, on which the
+                                                                                      Fig. 2.    Water droplet arrangements
+experiments were performed, can be seen. The insulating
+materials used in the context of the present paper are given in
+                                                                           After positioning the droplets on the polymer surface, the
+Table I.
+                                                                      voltage was slowly raised until flashover occurred. After that
+                                                                      and after cleaning the surface and positioning new droplets on
+                                                                      it, the voltage was raised up to the previous flashover value
+                                                                      minus 1.2 kV, so that no new flashover would occur. At this
+                                                                      voltage value, the arrangements could stay for 5 min. If no
+                                                                      flashover occurred, the voltage was raised by 0.4 kV and the
+                                                                      procedure was repeated until flashover occurred. The new
+                                                                      flashover value was recorded. The reason for allowing the
+                                                                      voltage for 5 min at each voltage level was because a ceratin
+                                                                      time was required for the droplets to deform and for the PD to
+                                                                      start. The deformation of a single droplet can be seen in Figure
+                                                                      3. In Figure 4, the successive phases of formation of an arc are
+                                                                      given for a single droplet of 1000 μS/cm on sample C.
+                                                                         The oscillations of droplets on samples rich in SiR
+                                                                      (mixtures A and B) are more intense because of their better
+                      Fig. 1.   Experimental set-up                   hydrophobicity, i.e. for a constant droplet volume, in
+                                                                      hydrophobic materials, the contact angle is large and the
+
+       www.etasr.com                                                Sykaras et al.: A Study of SiR/EPDM Mixtures for Outdoor Insulators
+          Engineering, Technology & Applied Science Research                        Vol. 7, No. 4, 2017, 1737-1740                            1739
+
+contact surface small and, consequently, the droplet oscillates                   matter the droplet arrangement, the droplet volume or the
+more. The flashovers on samples rich in SiR are more intense,                     droplet number, or even the sample composition, an increase in
+thus forming bigger arcs. An increase in droplet volume, in                       water conductivity leads to a decrease of flashover voltage.
+droplet number as well as in water conductivity, leads to a                       Droplet volume as well as droplet number effect was noted
+flashover in lower voltages. Increase of conductivity, and                        previously [10-13]. Larger droplet volume and/or droplet
+especially at values of 5000 μS/cm and 10000 μS/cm, causes                        number leads to a lower flashover voltage [14-15. The
+deterioration of the sample surface. Samples rich in EPDM                         beneficial effect of silicone rubber on EPDM was also noted
+show more intensive deterioration (especially in the higher                       recently [16].
+water conductivities), as is shown in Figure 5. Rich in EPDM
+samples showed a reduction of flashover voltage because of the
+deterioration of their surface.
+
+
+
+
+Fig. 3.     Deformation of a single droplet on sample A (droplet conductivity
+                                 1.4 μS/cm)
+
+
+
+
+                                                                                   Fig. 6.     Flashover voltage in terms of droplet conductivity with a 0.1 ml
+                                                                                                      water droplet for the various mixtures
+
+
+
+
+                Fig. 4.      Arcing of a single droplet on sample C
+
+
+
+
+           Fig. 5.        The state of the samples after the experiments.
+
+                                                                                     Fig. 7.    Flashover voltage in terms of droplet conductivity with two
+           V.        EXPERIMENTAL RESULTS AND DISCUSSION                                        droplets each of 0.05 ml for the various mixtures
+
+     Figure 6 refers to flashover voltages for samples A, B, C,                         It seems that mixture C (50% SiR - 50% EPDM) presents
+D, and E (Table I) and for a droplet volume of 0.1 ml at a                        a satisfying flashover behavior. This is in accordance with [4],
+distance of 1.25 cm from the electrodes. Figure 7 shows                           where it was shown that this mixture presented the best
+flashover voltages for samples A, B, C, D, and E for an                           combination of electrical and mechanical properties. Mixtures
+arrangement of two droplets, each of 0.05 ml at a distance of                     D and B (Table 1) follow regarding the flashover behavior.
+0.8 cm from the electrodes and also between them. From the                        Mixtures A (90% SiR – 10% EPDM) and E (10% SiR – 90%
+above mentioned figures, it is evident that the influence of                      EPDM) present the worst behavior regarding the flashover
+water conductivity on flashover voltage is prominent. No
+
+          www.etasr.com                                                         Sykaras et al.: A Study of SiR/EPDM Mixtures for Outdoor Insulators
+        Engineering, Technology & Applied Science Research                             Vol. 7, No. 4, 2017, 1737-1740                            1740
+
+voltage. From the measurements performed in the context of                           [10] Α. Bairaktari, M. Danikas, X. Zhao, Y. Cheng, Y. Zhang, “Behaviour
+this work, mixture C seems to electrically behave the best in                             of Water Droplets Under the Influence of a Uniform Electric Field in
+                                                                                          Nanocomposite Samples of Epoxy Resin/TiO2”, Engineering,
+comparison with the rest of the mixtures. This is perhaps due to                          Technology & Applied Science Research, Vol. 3, No. 5, pp. 511-515,
+the fact that the percentage 50% SiR – 50% EPDM preserves                                 2015
+somehow in the best way the electric and mechanical properties                       [11] C. Charalambous, M. Danikas, Y. Yin, N. Vordos, J. W. Nolan, A.
+of the constituent materials.                                                             Mitropoulos, “Study of the Behavior of Water Droplets Under the
+                                                                                          Influence of a Uniform Electric Field on Conventional Polyethylene and
+     For future work, it is recommended a further series of                               on Crosslinked Polyethylene (XLPE) with MgO Nanoparticles
+experiments regarding surface discharges and flashover                                    Samples”, Engineering, Technology & Applied Science Research, Vol.
+voltages, taking into account the surface roughness of the                                7, No. 1, pp. 1323-1328, 2017
+samples, the more detailed study of the contact angle for the                        [12] M. G. Danikas, P. Rakitzis, K. Karakoulidis, “Study of parameters
+various blends as well as the use of other electrode                                      related to deterioration phenomena due to water droplets on polymeric
+                                                                                          surfaces”, J. Electr. Eng., Vol. 57, No. 3, pp. 130-137, 2006
+arrangements and larger samples. The latter will allow the
+                                                                                     [13] M. G. Danikas, P. Ramnalis, R. Sarathi, “Experimental results on the
+probable use of larger water droplets, which in turn will give a                          behavior of water droplets on polymeric surfaces under the influence of
+more ample variety of results.                                                            electric fields: The case of an inclined test arrangement for PVC, rubber
+                                                                                          and silicone rubber”, Funktechnikplus Journal, Vol. 1, No.2, pp. 19-39,
+                                                                                          2013
+                            VI.     CONCLUSION
+                                                                                     [14] K. Karakoulidis, M. G. Danikas, P. Rakitzis, “Deterioration phenomena
+     In the context of this paper, an investigation was                                   on polymeric insulating surfaces due to water droplets”, J. Electr. Eng.,
+performed for various mixtures of SiR and EPDM, regarding                                 Vol. 56, No. 7-8, pp. 169-175, 2005
+the flashover voltage. Experiments with water droplets of                            [15] S. C. Kechagia, M. G. Danikas, R. Sarathi, “Water droplets and
+various conductivities under the influence of a uniform electric                          breakdown phenomena on polymer nanocomposite surfaces under the
+                                                                                          influence of uniform electric fields”, Malaysian Polym. J., Vol. 8, No. 2,
+field indicated that the mixture having 50% SiR – 50% EPDM                                pp. 41-47, 2013
+gives the most satisfactory data. This renders the                                   [16] A. Ragab, L. S. Nasrat, S. M. El-Khodary, S. El-Debeiky, “Performance
+aforementioned mixture a reliable candidate for industrial                                of EPDM cable terminations under various polluted conditions”,
+outdoor high voltage applications.                                                        International Journal of Innovative Research in Electrical, Electronics,
+                                                                                          Instrumentation and Control Engineering, Vol. 2, No. 8, pp. 1780-1783,
+                                                                                          2014
+                          ACKNOWLEDGMENTS
+   The samples were prepared at SSN College of Engineering,
+Department of Electrical and Electronics Engineering,
+Chennai, Tamil Nadu, India.
+
+                                REFERENCES
+[1]   R. Gorur, “High voltage outdoor insulation technology”, Cont. a. Dyn.
+      Syst., Vol. 44, pp. 131-191, 1994
+[2]   M. G. Danikas, "Ageing properties of silicone rubber materials used in
+      high voltage composite insulators", J. Elec. Electron. Engg., Austr.,
+      Vol.15, No. 2, pp. 193-202, 1995
+[3]   S. M. Gubanski, A. E. Vlastos, “Wettability of naturally aged silicone
+      and EPDM composite insulators”, IEEE Transactions on Power
+      Delivery, Vol. 5,No. 3, pp. 1527 – 1535, 1990
+[4]   R. R. Prabu, S. Usa, K. Udayakumar, M. A. Khan, S. S. M. Abdul
+      Majeed, “Electrical insulation characteristics of silicone and EPDM
+      polymeric blends – Part I”, IEEE Trans. Diel. Electr. Insul., Vol. 14, No.
+      5, pp. 1207-1214, 2007
+[5]   J. K. Kim, In-Hwan Kim, “Characteristics of surface wettability and
+      hydrophobicity and recovery ability of EPDM rubber and silicone rubber
+      for polymer insulators”, J. Appl. Polymer Sci., Vol. 79, pp. 2251-2257,
+      2001
+[6]   O. Fujii, K. Honsali, Y. Mizuno, K. Naito, “A basic study on the effect
+      of voltage stress on a water droplet on a silicone rubber surface”, IEEE
+      Trans. Diel. Electr. Insul., Vol. 16, No. 1, pp. 116-122, 2009
+[7]   E. Kuffel, W. S. Zaengl, J. Kuffel, High Voltage Engineering:
+      Fundamentals, Eds. Newness, Oxford, UK, 2000
+[8]   M. Mohseni, M. Geramian, H. Mirzadeh, “Manufacturing and evaluation
+      of EPDM-silicone blends used in housing of high voltage composite
+      insulators”, Proc. 17th Int. Conf. Electricity Distribution, Paper No. 44,
+      Session 1, Barcelona, Spain, 2003
+[9]    R. Deepalaxmi, V. Rajini, “Performance evaluation of gamma irradiated
+      SiR-EPDM blends”, Nuclear Engineering and Design, Vol. 273, pp.
+      602-614, 2014
+
+
+
+
+         www.etasr.com                                                             Sykaras et al.: A Study of SiR/EPDM Mixtures for Outdoor Insulators
+
