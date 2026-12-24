@@ -1,0 +1,1954 @@
+           polymers
+Article
+Simulation and Experimental Investigation on
+Carbonized Tracking Failure of EPDM/BN-Based
+Electrical Insulation
+Muhammad Tariq Nazir 1, * , Faizan Tahir Butt 2 , Bao Toan Phung 2 , Guan Heng Yeoh 1 ,
+Ghulam Yasin 3, * , Shakeel Akram 4 , Muhammad Shoaib Bhutta 5 , Shahid Hussain 6 and
+Tuan Anh Nguyen 7
+ 1   School of Mechanical and Manufacturing Engineering, University of New South Wales Sydney, NSW 2052,
+     Australia; g.yeoh@unsw.edu.au
+ 2   School of Electrical Engineering and Telecommunications, University of New South Wales Sydney,
+     NSW 2052, Australia; engrfaiz87@gmail.com (F.T.B.); toan.phung@unsw.edu.au (B.T.P.)
+ 3   State Key Laboratory of Chemical Resource Engineering, College of Energy, Beijing University of Chemical
+     Technology, Beijing 100029, China
+ 4   Institut d’Electronique et des Systèmes (IES), UMR 5214, CNRS, Université de Montpellier,
+     34095 Montpellier, France; shakeel.akram@ies.univ-montp2.fr
+ 5   The State Key Laboratory of Power Transmission Equipment and System Security and New Technology,
+     Chongqing University, Chongqing 400044, China; shoaibbhutta@hotmail.com
+ 6   School of Materials Science and Engineering, Jiangsu University, Zhenjiang 212013, China; shahid@ujs.edu.cn
+ 7   Institute for Tropical Technology, Vietnam Academy of Science and Technology, VAST, 18 Hoang Quoc Viet,
+     Cau Giay, Hanoi 122300, Vietnam; ntanh@itt.vast.vn
+ *   Correspondence: tariq.nazir@unsw.edu.au (M.T.N.); yasin@mail.buct.edu.cn (G.Y.)
+                                                                                                       
+ Received: 23 January 2020; Accepted: 4 March 2020; Published: 5 March 2020                            
+
+
+ Abstract: Ethylene propylene diene monomer (EPDM) is broadly employed as an insulating material
+ for high voltage applications. Surface discharge-induced thermal depolymerization and carbon
+ tracking adversely affect its performance. This work reports the electrical field modeling, carbon
+ tracking lifetime, infrared thermal distribution, and leakage current development on EPDM-based
+ insulation with the addition of nano-BN (boron nitride) contents. Melt mixing and compression
+ molding techniques were used for the fabrication of nanocomposites. An electrical tracking resistance
+ test was carried out as per IEC-60587. Simulation results show that contamination significantly
+ distorted the electrical field distribution and induced dry band arcing. Experimental results indicate
+ that electric field stress was noticed significantly higher at the intersection of insulation and edges of
+ the area of contamination. Moreover, the field substantially intensified with the increasing voltage
+ levels. Experimental results show improved carbonized tracking lifetime with the addition of nano-BN
+ contents. Furthermore, surface temperature was reduced in the critical contamination flow path.
+ The third harmonic component in the leakage current declined with the increase of the nano-BN
+ contents. It is concluded that addition of nano-BN imparts a better tracking failure time, and this is
+ attributed to better thermal conductivity and thermal stability, as well as an improved shielding effect
+ to electrical discharges on the surface of nanocomposite insulators.
+
+ Keywords: nanocomposites; dry band arcing (DBA); finite element analysis (FEA); carbon track;
+ tracking lifetime; thermal performance
+
+
+
+
+Polymers 2020, 12, 582; doi:10.3390/polym12030582                                www.mdpi.com/journal/polymers
+Polymers 2020, 12, 582                                                                               2 of 16
+
+
+
+1. Introduction
+      Polymeric insulators are emerging as a mature technology and outstanding insulating solution
+for power equipment that is engaged in outdoor electricity networks. An outstanding flashover
+characteristic is a key attribute for their preference over conventional non-polymeric technology [1,2].
+Among polymeric materials, ethylene propylene diene monomer (EPDM) is a popular choice after
+silicone rubber for outdoor insulators because it provides a better flexible design and pollution
+performance. In addition, EPDM insulation-based cables are used in nuclear radiation environments
+due to their superior resistance to gamma irradiation [3]. Polymeric materials have been found to
+render much better performance in highly polluted and contaminated sites. However, electrical
+discharge-induced carbonized conductive tracking is yet to be completely resolved due to the thermal
+aspects of the materials that are used in these scenarios.
+      It is well known that polymeric materials are prone to deteriorate under contaminated environment
+conditions due to the presence of electrical discharges [4]. Considerable leakage current can occur on a
+polluted wet surface of insulators. This current produces ohmic heating and the formation of dry band
+arcing (DBA) [5,6]. Incessant DBA activity destroys the surface hydrophobicity, which is considered as
+the first barrier against moisture ingress. Moreover, this incessant activity substantially enhances the
+electric field across dry bands [7]. This activity builds up the thermal stress and significantly escalates
+the temperature on the DBA area. This may lead to the thermal depolymerization of polymeric
+materials [8]. A polymeric structure may resist degradation up to a certain temperature, but, beyond
+that limit, it may undergo chemical alterations such as deterioration in the form of carbonized tracking.
+      A number of studies have been carried out on the tracking and erosion problem of
+polymeric materials over the past thirty years [9–11]. El-Hag reported the erosion resistance of
+polydimethylsiloxane (PDMS)-based silicone rubber-filled microns and nano-sized silica additives in
+an inclined place test (IPT) and concluded that five times lesser amounts of nano additives perform as
+well as micron silica additive-filled PDMS [12]. Another study by Ramirez reported the performance
+of PDMS filled with micron/nano additives and a surfactant in salt fog, IP, and ablation tests, and it
+was found that the surfactant improved the overall performance of PDMS [13].
+      As far as the electrical performance of EPDM is concerned, a number of studies have been conducted.
+Cheol compared performance in relation to the size of alumina trihydrate (ATH) particles [14] and
+found the tracking performance of EPDM declined while dielectric and water resistance properties
+improved with increasing particle size. Kurata explored the tracking performance of EPDM filled with
+ATH and carbon black particles [15]. It was demonstrated that tracking was dependent on particle size.
+Moreover, carbon black showed potential to improve weathering resistance. Lee [16] optimized the level
+of additive contents in order to enhance the tracking resistance of EPDM. With the increasing contents
+of ATH, EPDM performed better, and carbon black with a 1.5 pph positively impacted its tracking
+performance. Additionally, Ramirez found that EPDM filled with ATH additives performed better
+relative to its silica-filled counterparts [17]. Prabu [18] compared the tracking resistance performance
+of an EPDM/PDMS blend with individual polymers. Rajini [19] reported improved tracking and arc
+resistance performance in an EPDM/PDMS blend by exposing it to e-beam irradiation. Most recently,
+Fairus [20] explored the tracking performance of an EPDM/PDMS blend that contained nano Al2 O3
+and TiO2 particles. It was reported that the blend with nano additives performed well in the IPT and
+the 3 vol % of TiO2 performed equivalent to the 1 vol % of Al2 O3 . Refat compared the performance of
+EPDM with PDMS in the IPT under DC stress, and more early failure was seen in the −DC than +DC
+tested samples, regardless of the polymer type [21].
+      As far as the thermal depolymerization of EPDM is concerned, the literature is sparse. Meyer [22]
+investigated the correlation among degradation, discharge energy, and heat gain in the IPT for
+PDMS-filled ATH additives. Additionally, it was reported that the third harmonic component of
+leakage current was the key element that caused temperature escalation on the surface of the PDMS.
+Another study suggested that better thermal conductivity imparts better performance to PDMS and
+suppresses the DBA process [23]. A recent work by the authors compared the performance of PDMS
+Polymers 2020, 12, 582                                                                                                3 of 16
+
+
+Polymers 2020, 12, 582                                                                                               3 of 16
+filled with ATH/aluminium nitride (AlN)/boron nitride (BN) composites in the IPT [24]. It was shown
+that BN
+due       imparted
+      to its  better significant  improvement
+                      thermal conduction          in theOn
+                                               ability.   tracking/erosion  performance
+                                                              the other hand,   AlN-filledfollowed
+                                                                                              PDMS by    ATH due
+                                                                                                      composites
+               thermaljust
+to its betterpoorly,
+performed                  like pure ability.
+                        conduction     PDMS. On the other hand, AlN-filled PDMS composites performed
+poorly,  just like pure  PDMS.
+      To date, although studies have been done on the thermal depolymerization of PDMS-based
+      To date,
+silicone        although
+           rubber,              hashave
+                          studies
+                    no work          beenbeen done ontothedescribe
+                                            reported         thermal the
+                                                                      depolymerization   of PDMS-based
+                                                                          heat accumulation                silicone
+                                                                                                on EPDM-based
+             in thehas
+rubber, no work
+insulation              been
+                     IPT.     reported to
+                           Therefore,    thedescribe
+                                             presentthe   heat accumulation
+                                                       simulation             on EPDM-based
+                                                                     and experimental            insulation in the
+                                                                                                                 the
+                                                                                         study investigates
+IPT.  Therefore,   the present   simulation   and  experimental     study  investigates the  tracking
+tracking lifetime of EPDM/BN nanocomposites along with infrared thermal analysis, leakage current,     lifetime   of
+      electricnanocomposites
+EPDM/BN
+and             field modeling.along     with infrared
+                                    In addition,         thermal
+                                                   the role        analysis,stability
+                                                               of thermal             current,
+                                                                             leakage and        and electric
+                                                                                            thermal            field
+                                                                                                      conduction
+modeling.    In addition, the  role of thermal  stability
+characteristics are described to support the results.     and  thermal  conduction  characteristics are described
+to support the results.
+2. Materials and Methods
+2. Materials and Methods
+
+2.1. Nanocomposites
+2.1. Nanocomposites Fabrication
+                    Fabrication
+     For  nanocomposite synthesis,
+     For nanocomposite         synthesis, aa pristine   EPDM batch
+                                             pristine EPDM       batch (Keltan
+                                                                        (Keltan®®2470)     with aa density
+                                                                                   2470) with      density of of 860  kg/m33
+                                                                                                                 860 kg/m
+was used
+was  usedininthis    study.
+               thistudy.       This
+                            This    pristine
+                                 pristine     pellet
+                                           pellet form form   of EPDM
+                                                         of EPDM          was composed
+                                                                    was composed               of ethylene
+                                                                                       of ethylene   (69%) and(69%)   and a
+                                                                                                                  a bicyclic
+monomermonomer
+bicyclic                   norbornene norbornene
+            ethylideneethylidene         (4.2%). Boron(4.2%).       Boron
+                                                           nitride (BN)       nitride (BN) thermally-conductive
+                                                                          thermally-conductive        nanoparticles [25]
+nanoparticles   [25]  with   a size of 50 nm  and   a density   of
+with a size of 50 nm and a density of 2250 kg/m were suppliedwere  2250  kg/m           supplied        Beijing
+                                                                                                 DKbyNano         DK Nano
+                                                                               3
+                                                             3                     by Beijing                  Technology,
+Technology,    Beijing,    China.   The   surface   of  the  nanoparticle    was    functionalized
+Beijing, China. The surface of the nanoparticle was functionalized by KH570 silane coupling to reduce   by  KH570     silane
+coupling
+the degreetoofreduce                    agglomeration
+                        the degreeinofthe
+                agglomeration              composites. EPDMin the composites.     EPDM
+                                                                    was crosslinked      bywas        dicumylby
+                                                                                                 crosslinked
+                                                                                             adding                 adding
+                                                                                                                  peroxide
+dicumyl   peroxide    (DCP).    The  complete
+(DCP). The complete methodology of nanocomposites’ preparation is described in Figure 1. In order in
+                                                methodology       of nanocomposites’       preparation     is described    to
+Figure      theorder
+        1. In
+determine       nano-BN      dispersionthe
+                        to determine          nano-BN
+                                          in the           dispersion
+                                                  composites,            in the composites,
+                                                                 SEM micrographs                  SEM
+                                                                                        of selected      micrographs
+                                                                                                     samples     are shownof
+in Figure samples
+selected  2. Nano-BN   areparticles
+                            shown were      seen to2.beNano-BN
+                                      in Figure                      particles
+                                                         homogeneously           were seen
+                                                                            distributed         to samples,
+                                                                                            in the  be homogeneously
+                                                                                                                while some
+degree of agglomeration was observed in the nanocomposites with loadings of 5 and 7nanocomposites
+distributed  in the  samples,    while  some   degree    of agglomeration     was    observed    in the   wt % due to the
+with        effectofof5adjacent
+      loadings
+attraction               and 7 wt     % due to the
+                                  nanoparticles    underattraction   effect ofFinally,
+                                                            high contents.      adjacent all nanoparticles
+                                                                                             the samples were  under    high
+                                                                                                                   cleaned
+contents.  Finally,   all the  samples   were  cleaned     with  ethanol
+with ethanol and rested overnight in an oven before the experiments.       and   rested   overnight    in an   oven  before
+the experiments.
+
+                         Melting of raw granular EPDM              Ethanol cleaning and drying
+                             (Temperature = 90oC)
+
+
+
+                          Roller rotors speed = 20 RPM,               Cooling (time = 600 s)
+                               mixing time = 120 s
+
+                                                                    Hot press of nanocomposites
+                                 nano-BN mixing                        (Temperature = 170oC,
+                         (Speed =120 RPM, time =1800 s)             Pressure =10.0 MPa), time =
+                                                                              1800 s)
+
+
+                          Dicumyl peroxide (time=600 s)           Compression molding process
+
+
+             1. StepStep
+      Figure 1.
+      Figure              involved
+                      involved            the fabrication
+                                     for fabrication
+                                for the                         the ethylene
+                                                     of theofethylene        propylene
+                                                                      propylene        diene monomer
+                                                                                diene monomer (EPDM)
+      (EPDM)  nanocomposite.
+      nanocomposite.
+Polymers 2020, 12, 582                                                                                                 4 of 16
+Polymers 2020, 12, 582                                                                                                4 of 16
+
+
+
+
+                                       (a)                                         (b)
+
+
+
+
+                                       (c)                                         (d)
+                Nano-BN(boron
+      Figure 2. Nano-BN        nitride)distribution
+                        (boronnitride)  distributioninin(a)
+                                                          (a)0 0wtwt%,%,(b)(b)1 wt    (c)(c)
+                                                                                   %,%,
+                                                                                1 wt      5 wt  %%
+                                                                                             5 wt and     7 wt
+                                                                                                      (d)(d)
+                                                                                                    and        %
+                                                                                                             7 wt
+      nanocomposites.
+      % nanocomposites.
+
+     Electrical Tracking
+2.2. Electrical
+2.2.            Tracking Test
+                         Test
+     A protocol
+     A  protocol defined
+                    defined in     IEC-60587 was
+                               in IEC-60587              used for
+                                                  was used           the IPT
+                                                                 for the  IPT [26],   and a
+                                                                                [26], and   a schematic    diagram of
+                                                                                               schematic diagram          the
+                                                                                                                      of the
+experimental arrangement
+experimental    arrangement is       shown in
+                                  is shown        Figure 3.
+                                               in Figure        The samples
+                                                                      samples for
+                                                             3. The                  the IPT
+                                                                                 for the  IPT were   cast according
+                                                                                               were cast  according to to the
+                                                                                                                          the
+standard   with   a size  of 5  ×  12  ×  0.6 cm  3 , and five samples of each category were tested in order to
+standard with a size of 5 × 12 × 0.6 cm , and five samples of each category were tested in order to
+                                                  3
+
+          the failure
+estimate the
+estimate       failure criterion.    The EPDM
+                        criterion. The     EPDM nanocomposites
+                                                     nanocomposites were   were mounted
+                                                                                  mounted on     an electrically-insulated
+                                                                                              on an  electrically-insulated
+polytetrafluoroethylene (PTFE)
+polytetrafluoroethylene       (PTFE) support.
+                                         support. The       top high
+                                                      The top     high voltage    and bottom
+                                                                                       bottom ground
+                                                                        voltage and                        electrodes were
+                                                                                                 ground electrodes      were
+mounted,    and  eight
+mounted, and eight layers of filter papers were also inserted in the top high voltage electrodes toget
+                        layers  of  filter  papers   were   also   inserted  in the  top  high  voltage electrodes   to   geta
+smooth   contamination      liquid   path   on  the   sample.    The   contamination     liquid
+a smooth contamination liquid path on the sample. The contamination liquid was prepared by mixingwas  prepared   by  mixing
+NH44Cl
+NH   Cl salt  and Triton
+        salt and           X-100 (Sigma-Aldrich,
+                   Triton X-100    (Sigma-Aldrich, St.        Louis, MO,
+                                                          St. Louis,         USA) into
+                                                                       MO, USA)           deionized water.
+                                                                                    into deionized            The electrical
+                                                                                                      water. The   electrical
+conductivity   of the  contaminant      solution    was   adjusted    at 2.50 mS/cm    as  per the
+conductivity of the contaminant solution was adjusted at 2.50 mS/cm as per the standard. Protocol  standard.   Protocol  2 of
+                                                                                                                            2
+IEC-60587
+of IEC-60587 waswasused
+                     usedwith
+                            with     startingapplied
+                                a astarting     appliedvoltage           3000V,
+                                                           voltageofof3000         andthis
+                                                                                        thiswas
+                                                                                V,and         wasincreased    by 250
+                                                                                                   increased by   250 V   per
+                                                                                                                       V per
+hour until
+hour  until the  carbonized tracking
+             the carbonized                  failure criterion
+                                tracking failure       criterion waswas achieved.
+                                                                         achieved. The     flow of
+                                                                                      The flow   of contamination
+                                                                                                    contamination on  on the
+                                                                                                                          the
+peristaltic pump    was   controlled     at 0.30  mL
+peristaltic pump was controlled at 0.30 mL per minute.  per  minute.
+
+2.3. Tracking Life and Leakage Current
+2.3. Tracking Life and Leakage Current
+      The tracking failure criterion A was used for the evaluation of the tracking lifetime, as per IEC
+      The tracking failure criterion A was used for the evaluation of the tracking lifetime, as per IEC
+Standard 60587. A timer device with an accuracy of ±1 min per hour was engaged to measure the
+Standard 60587. A timer device with an accuracy of ±1 min per hour was engaged to measure the
+failure time. Moreover, the leakage current was considered a prime indicator in order to analyze the
+failure time. Moreover, the leakage current was considered a prime indicator in order to analyze the
+tracking failure behavior of the insulation. A sampling resistor of 0.10 kΩ was used to measure the
+tracking failure behavior of the insulation. A sampling resistor of 0.10 kΩ was used to measure the
+voltage drop. A 32-bit DAQPad-6251 (National Instruments, Austin, TX, USA was coupled with a PC
+voltage drop. A 32-bit DAQPad-6251 (National Instruments, Austin, TX, USA was coupled with a PC
+to record the signal. The signal was digitized at a 10 kS per second sampling rate, and a MATLAB code
+to record the signal. The signal was digitized at a 10 kS per second sampling rate, and a MATLAB
+was used to calculate the leakage current and its third harmonic component.
+code was used to calculate the leakage current and its third harmonic component.
+Polymers 2020, 12, 582                                                                                                     5 of 16
+Polymers 2020, 12, 582                                                                                                     5 of 16
+
+
+
+
+                                              3. Inclined
+                                       Figure3.
+                                       Figure             plane tracking
+                                                 Inclined plane           test setup.
+                                                                tracking test  setup.
+
+2.4. Thermal
+2.4.         Distribution Studies
+     Thermal Distribution Studies
+       Thermography was
+       Thermography          carried out
+                        was carried      by using
+                                     out by using an
+                                                   an infrared
+                                                       infrared camera   (FLIR E60,
+                                                                 camera (FLIR         Wilsonville, OR,
+                                                                                 E60, Wilsonville,  OR, USA)
+                                                                                                         USA)
+during   the IPT. The FLIR ResearchIR  software was  used for the post thermal  analysis of
+ during the IPT. The FLIR ResearchIR software was used for the post thermal analysis of the the thermographs.
+Thermal    distribution
+ thermographs.           profiles
+                   Thermal        were analyzed
+                            distribution profileson a horizontal
+                                                  were             on athat
+                                                        analyzed line                through
+                                                                            passed line
+                                                                        horizontal            the hot through
+                                                                                         that passed  spot on
+ the thermographs
+the   hot spot on theaccording   to methodology
+                       thermographs   according todefined  in reference
+                                                    methodology         [27].in reference [27].
+                                                                    defined
+
+ 2.5. Thermal
+2.5.           Stability and
+      Thermal Stability      Thermal Conductivity
+                         and Thermal  Conductivity
+      A  TGA/SDTA     851  (Mettler Toledo,
+       A TGA/SDTA 851 (Mettler Toledo,      Zurich, Switzerland)
+                                                Zurich,                  was toused
+                                                                   was used
+                                                         Switzerland)           compare   the thermal
+                                                                                     to compare   the stability
+                                                                                                      thermal
+of the nanocomposites
+ stability                  with thermogravimetric
+            of the nanocomposites                     analyzer (TGA) and
+                                          with thermogravimetric               derivative
+                                                                         analyzer     (TGA)thermogravimetric
+                                                                                              and derivative
+(DTG)    profiles. The weight
+ thermogravimetric              of each sample
+                        (DTG) profiles.          was taken
+                                          The weight         as 8.0–12.0
+                                                        of each   samplemg.was The  temperature
+                                                                                  taken           wasmg.
+                                                                                                      linearly
+                                                                                         as 8.0–12.0       The
+increased   at a rate  of 30 ◦ C/min  from  100 to 700 ◦ C.  Furthermore,   the  thermal  conductivity  of the
+ temperature was linearly increased at a rate of 30 °C/min from 100 to 700 °C. Furthermore, the thermal
+nanocomposites      was   measured   by using an  LFA447    (Netzsch,  Selb, Germany).    The
+ conductivity of the nanocomposites was measured by using an LFA447 (Netzsch, Selb, Germany).  sample size for
+thermal   conductivity    measurement    was controlled  at 1 × 1 × 0.1 cm 3.
+ The sample size for thermal conductivity measurement was controlled at 1 × 1 × 0.1 cm3.
+3. Results and Discussion
+3. Results and Discussion
+3.1. Electric Field Simulation
+ 3.1. Electric Field Simulation
+       The ANSYS Maxwell® finite element analysis (FEA) software (2017.1, ANSYS, Inc., Pittsburgh,
+       The ANSYS
+PA, USA)     was used  Maxwell      ® finite element analysis (FEA) software (2017.1, ANSYS, Inc., Pittsburgh,
+                          for the electric     field and voltage distribution modeling of the EPDM insulation.
+ PA,   USA)   was   used
+IEC 60587 was used as a reference field
+                           for  the   electric  for theand   voltage distribution
+                                                          modeling      of the parametersmodeling    of the
+                                                                                                 in the      EPDM insulation.
+                                                                                                         simulation     (Table 1).
+ IEC   60587  was    used  as  a  reference    for  the  modeling     of the
+                                                                          2   parameters
+A 2D EPDM insulation model with the size of 5 × 12 cm was designed along with steel high       in the  simulation    (Table  1). A
+                                                                                                                          voltage
+ 2D   EPDM     insulation    model     with   the  size  of  5  × 12 cm  2 was designed along with steel high voltage
+and ground electrodes as per the standard, as shown in Figure 4. Field modeling was performed
+       ground electrodes
+ and validated
+and                           as per the
+                   at the complete           standard,
+                                        formation         as shown
+                                                       of the          in Figurepath
+                                                                contamination       4. Field  modeling
+                                                                                          according        wasStandard
+                                                                                                       to IEC   performed      and
+                                                                                                                           60587.
+ validated   at  the  complete     formation     of  the
+The electrical conductivity and relative permittivity of the modelled items were required in The
+                                                         contamination       path  according      to IEC  Standard    60587.   the
+                 The relativeand
+ electrical conductivity
+simulation.                             relative permittivity
+                                   permittivity      of EPDM was          the modelled
+                                                                     of measured        throughitems   were required
+                                                                                                    a dielectric           in the
+                                                                                                                 spectroscopy
+ simulation. The
+experiment.       The relative           solution of
+                                   permittivity
+                       electrostatic                    EPDM
+                                                     type          was measured
+                                                           was validated       in the through       a dielectric
+                                                                                         2D analysis.    Figure 4a spectroscopy
+                                                                                                                      shows the
+ experiment.     The   electrostatic     solution    type  was    validated    in  the
+voltage distribution at the complete development of the contaminated path. The applied   2D   analysis.   Figure  4a   shows    the
+                                                                                                                          voltage
+ voltage distribution
+gradually    reduced from   at the
+                               the topcomplete     development
+                                          to the bottom              of The
+                                                            electrode.   the contaminated          path. The on
+                                                                              electric field distribution      applied    voltage
+                                                                                                                  the surface    of
+ gradually    reduced    from    the  top   to the
+the sample is shown in Figure 4b. It can be noticed that electric field stress was elevated at thesurface
+                                                    bottom    electrode.    The  electric   field  distribution  on   the  edges
+     the contamination.
+ of the
+of        sample is shown        in Figure
+                             Figure     5 shows     thecan
+                                               4b. It               of thethat
+                                                            be noticed
+                                                         profiles                electric
+                                                                                       fieldfield
+                                                                            electric               stress was
+                                                                                              distribution   onelevated
+                                                                                                                 a verticalatline
+                                                                                                                                the
+ edges of the
+bisecting        contamination.
+            the sample     (shown in   Figure
+                                          Figure5 shows
+                                                   4b) fromthetheprofiles
+                                                                   top toof   the
+                                                                            the    electric
+                                                                                bottom        field distribution
+                                                                                           electrode.    The resultsonshow
+                                                                                                                        a vertical
+                                                                                                                              that
+ line  bisecting   the sample     (shown     in Figure   4b)   from  the  top  to the   bottom    electrode.
+electric field strength was substantially higher at the intersection of the sample surface and the tapered    The   results show
+          of thefield
+ that electric
+section                strength was substantially higher at the intersection of the sample surface and the
+                  contamination.
+ tapered section of the contamination.
+Polymers 2020, 12, 582                                                                                                                 6 of 16
+
+Polymers 2020, 12, 582                                                                                                                6 of 16
+                                                                    Table 1. Permittivity and conductivity parameters of materials.
+
+                                                                     Material         Relative Permittivity      Conductivity (S/m)
+                                                                      EPDM                     2.43                  2.02 × 10−11
+                                                                       Steel                    1                      11 × 105
+
+Polymers 2020, 12, 582                               Contamination                           81 [28]                    0.020         6 of 16
+
+
+
+
+                                                                          (a)                                            (b)
+               Figure 4. Voltage (a) and electric field distribution (b) in the inclined place test (IPT).
+
+                                                                    Table 1. Permittivity and conductivity parameters of materials.
+
+                          Material         Relative Permittivity Conductivity (S/m)
+                            EPDM                       2.43                    2.02 × 10−11
+                                (a)                                                  (b)
+                             Steel                      1                        11 × 105
+               Figure 4.
+               Figure 4. Voltage (a) and
+                         Voltage (a)
+                       Contamination and electric    81distribution
+                                         electric field
+                                                  field distribution
+                                                         [28]        (b) in the inclined
+                                                                                  0.020 place test (IPT).
+                                                                          5
+                          1.0x10
+                          Table 1. Permittivity and conductivity parameters of materials.
+                                 4                                                           3.00kV
+                          9.5x10
+                           Material
+                                 4             Relative    Permittivity      Conductivity    3.25kV
+                                                                                                (S/m)
+                          9.0x10
+                             EPDM4                        2.43                      2.02 × 103.50kV
+                                                                                              −11
+                          8.5x10                                                             3.75kV
+                         Electric field (V/m)Electric field (V/m)
+
+
+
+
+                              Steel
+                          8.0x10
+                                 4                          1                         11 × 105
+                        Contamination
+                          7.5x10
+                                 4                       81 [28]                       0.020
+                                 45
+                          1.0x10
+                          7.0x10
+                                                                                             3.00kV
+                          9.5x104
+                          6.5x10
+                                 4                                                           3.25kV
+                          9.0x10
+                          6.0x10                                                             3.50kV
+                          8.5x104
+                          5.5x10                                                             3.75kV
+                                  4
+                          8.0x10
+                          5.0x10
+                          7.5x104
+                          4.5x10
+                                  4
+                          7.0x10
+                          4.0x10
+                          6.5x10
+                                  4       0          10         20         30         40          50
+                                  4                              Distance (mm)
+                          6.0x10
+                                  4
+                          5.5x10
+                              Figure
+                              Figure   5.Electric
+                                       5.           fieldprofiles
+                                           Electricfield  profilesat
+                                                                   atdifferent   voltage levels.
+                                                                      different voltage  levels.
+                                  4
+ 3.2. Carbon Tracking 5.0x104
+3.2. Carbon Tracking 4.5x10
+                           arises4 from a thermally decomposed carbon contents due to the high amount
+       Carbon tracking4.0x10
+      Carbon
+ of heat  that istracking      by from
+                          arises
+                   generated                         10 decomposed
+                                          0a thermally
+                                    electrical  discharges.     20 release
+                                                                The         carbon
+                                                                           30        contents
+                                                                                      40energydue
+                                                                                of high           50   to the
+                                                                                                   during      high
+                                                                                                             the IPTamount
+                                                                                                                      process
+of  heat that
+ initiates  the is generated
+                 thermal                          of EPDM, The
+                              by electrical discharges.
+                         depolymerization                            release
+                                                                 Distance
+                                                               and   carbon    of high energy
+                                                                            (mm)
+                                                                               tracking   tends to during   the IPT
+                                                                                                     start from   theprocess
+                                                                                                                      bottom
+initiates  the  thermal  depolymerization        of  EPDM,    and   carbon    tracking   tends
+ electrode and grow towards the high voltage upper electrode. Figure 6 shows the formation of theto  start from   the bottom
+electrode and grow towards    Figure      Electric
+                                       5. high
+                                     the           field profiles
+                                                voltage    upperatelectrode.
+                                                                     different voltage
+                                                                                  Figurelevels.
+                                                                                          6 shows the formation of the
+carbon track and the failure pattern on the surface of selected samples. It is clearly seen that a carbon
+       whichTracking
+3.2. Carbon
+path,           was electrically conductive, was formed on the surface between the electrodes. The heat
+     Carbon tracking arises from a thermally decomposed carbon contents due to the high amount
+of heat that is generated by electrical discharges. The release of high energy during the IPT process
+Polymers 2020, 12, 582                                                                                                     7 of 16
+
+
+
+         track12,and
+carbon 2020,
+Polymers           582 the failure pattern on the surface of selected samples. It is clearly seen that a carbon
+                                                                                                          7 of 16
+Polymers 2020, 12,
+path, which     was582electrically conductive, was formed on the surface between the electrodes. The      7 of 16
+                                                                                                            heat
+accumulation in
+accumulation    in the discharge area
+                   the discharge       broke the
+                                  area broke  the C–H  chemical bond
+                                                                bond in
+                                                  C–H chemical          the EPDM,
+                                                                     in the        and it resulted in
+                                                                            EPDM, and
+accumulation in the discharge area broke the C–H chemical bond in the EPDM, and it resulted in
+             carbon product
+conductive carbon
+conductive                    on the surface of the EPDM. For comparison,
+                     product on                                                      tracking failure
+                                                              comparison, the carbon tracking
+conductive carbon product on the surface of the EPDM. For comparison, the carbon tracking failure
+times of all the samples are shown in Figure 7.
+times of all the samples are shown in Figure 7.
+
+
+
+
+                                                                   (a)                     (b)
+                                                                   (a)                     (b)
+                   Figure 6. Carbonized tracking failure of the (a) 0 wt % and (b) 5 wt % samples.
+                             Carbonized tracking
+                   Figure 6. Carbonized           failure of the (a) 0 wt % and (b) 5 wt % samples.
+                                         tracking failure
+
+
+                                                           240
+                                                           240
+                                                           225
+                                                   (min)
+
+
+
+
+                                                           225
+                                                 (min)
+
+
+
+
+                                                           210
+                                                           210
+                                              time
+                                     failuretime
+
+
+
+
+                                                           195
+                                                           195
+                                                           180
+                                   failure
+
+
+
+
+                                                           180
+                                                           165
+                           Tracking
+
+
+
+
+                                                           165
+                          Tracking
+
+
+
+
+                                                           150
+                                                           150
+                                                           135
+                                                           135
+                                                                 0wt%    1wt%    3wt%      5wt%       7wt%
+                                                                 0wt%    1wt%    3wt%      5wt%       7wt%
+                                                                             Nanocomposites
+                                                                             Nanocomposites
+                                                 Figure 7.
+                                                 Figure               tracking lifetime
+                                                           Carbonized tracking
+                                                        7. Carbonized          lifetime of
+                                                                                        of the EPDM samples.
+                                                                                           the EPDM samples.
+                                                 Figure 7. Carbonized tracking lifetime of the EPDM samples.
+       The tracking
+      The     trackinglifetime
+                          lifetimeofofthethe   EPDM
+                                            EPDM        samples
+                                                     samples     waswas   measured
+                                                                      measured          at 135.0,
+                                                                                   at 135.0,  194.0,    206.0,206.0,
+                                                                                                      194.0,   213.0 213.0   and
+                                                                                                                      and 244.0
+244.0 The
+        min  tracking
+               for 0, 1, lifetime
+                         3, 5  and  of
+                                    7  the%EPDM
+                                      wt             samples
+                                              loadings,          was measured
+                                                         respectively,   as seen   at Figure
+                                                                                  in  135.0, 194.0,
+                                                                                               7.       206.0, 213.0
+                                                                                                   Interestingly,  theand   244.0
+                                                                                                                        tracking
+min for 0, 1, 3, 5 and 7 wt % loadings, respectively, as seen in Figure 7. Interestingly, the tracking life
+min   for 0, 1, 3, with
+life increased      5 and 7 wt     % loadings,     respectively,    as          Figurethat
+                                                                                         7. Interestingly,
+                                                                       seen indicate                           the tracking   life
+increased      with BN BN              in in
+                                 loading
+                            loading         thethe  EPDM.
+                                                  EPDM.             results
+                                                              Theresults
+                                                            The            indicate that      carbontracking
+                                                                                             carbon       tracking  failure was
+                                                                                                                             was
+                                                                                                                   failure
+increased      withhalted by
+substantially halted  BN    loading
+                            by the
+                                the BN  in  the   EPDM.
+                                         nanoparticles in
+                                    BN nanoparticles        The
+                                                              the composites.
+                                                           in the results  indicate
+                                                                   composites. The    that
+                                                                                  Thetracking
+                                                                                       trackinglifetime
+                                                                                             carbon      tracking
+                                                                                                    lifetimewas     failure  was
+                                                                                                                   significantly
+                                                                                                              wassignificantly
+substantially
+substantially
+higher   in   the  halted   by the BNwith
+                   nanocomposites        nanoparticles
+                                                a higher   in the composites.
+                                                          contents   of BN.      The tracking
+                                                                              Surprisingly,   a    lifetime
+                                                                                                small         was significantly
+                                                                                                          addition  of nano-BN
+higher in the nanocomposites with a higher contents of BN. Surprisingly, a small addition                               of nano-
+higher
+in the  1 inwthe%  nanocomposites
+                   sample     imparted   with    a higher
+                                           significant      contentstoofthe
+                                                        resistance        BN.   Surprisingly,
+                                                                              track formation        small
+                                                                                                  aand       additionthe
+                                                                                                          enhanced         nano-
+                                                                                                                        offailure
+BN in the 1 wt % sample imparted significant resistance to the track formation and enhanced                                   the
+BN
+time.    the reason
+     inThe      1 wt %forsample
+                            the     imparted
+                                 excellent        significant
+                                             tracking  lifetime resistance
+                                                                  of the     to the track
+                                                                         EPDM/BN       could formation
+                                                                                               have    been and
+                                                                                                              dueenhanced
+                                                                                                                  to better   the
+                                                                                                                             heat
+failure time. The reason for the excellent tracking lifetime of the EPDM/BN could have been due to
+failure   time. in
+distribution      The
+                    the reason    for the excellent tracking lifetime of the EPDM/BN could have been due to
+                          nanocomposites.
+better heat distribution in the nanocomposites.
+better heat distribution in the nanocomposites.
+3.3. Thermal Distribution
+3.3. Thermal Distribution
+      Carbon tracking failure occurs due to the thermal depolymerization of the insulating material
+      Carbon tracking failure occurs due to the thermal depolymerization of the insulating material
+due to excessive heat in the arcing area along the contamination path. Due to enhanced DBA activity
+due to excessive heat in the arcing area along the contamination path. Due to enhanced DBA activity
+with increasing voltage, the temperature on the surface of the sample varies on the journey of the
+with increasing voltage, the temperature on the surface of the sample varies on the journey of the
+Polymers 2020, 12, 582                                                                                       8 of 16
+
+
+
+3.3. Thermal Distribution
+     Carbon tracking failure occurs due to the thermal depolymerization of the insulating material due
+to excessive heat in the arcing area along the contamination path. Due to enhanced DBA activity with
+ Polymers 2020,
+increasing                                                                                            8 of 16
+                12, 582 the temperature on the surface of the sample varies on the journey of the tracking
+            voltage,
+process. Here, infrared thermal micrographs were recorded over extended periods until the failure
+ tracking process. Here, infrared thermal micrographs were recorded over extended periods until the
+of each sample, as shown in Figure 8. Thermal accumulation activity mostly occurred in the central
+ failure of each sample, as shown in Figure 8. Thermal accumulation activity mostly occurred in the
+discharge area. Thermal accumulation was significantly enhanced with the IPT time lapse. The most
+ central discharge area. Thermal accumulation was significantly enhanced with the IPT time lapse.
+severe DBA and thermal accumulation was exhibited at the failure stage of the samples.
+ The most severe DBA and thermal accumulation was exhibited at the failure stage of the samples.
+
+
+
+
+                             Figure 8. Infrared thermographs of the EPDM samples.
+
+     Figure 9 illustrates the thermal distribution of each sample according to the criteria described in
+Section 2.4. A higher thermal Figure  8. Infrared thermographs
+                                 accumulation                            EPDM samples.
+                                                                  of thebuild-up
+                                                  and a higher heat               in the central region are clearly
+witnessed in the infrared images. At the 60 min of the IPT, the recorded maximum temperatures for the
+       Figure 9 illustrates
+nanocomposites      were 256,the thermal
+                               203,        distribution
+                                    190, 132,            of for
+                                               and 124 ◦ C   each    0, 1, 3,according
+                                                                              5 and 7 wtto%the
+                                                                thesample                      criteriarespectively.
+                                                                                            samples,    described in
+ Section  2.4. A  higher thermal  accumulation      and a higher   heat  build-up  in the central
+A significant increase on the surface temperature was seen at the end of 120 min of the tests     region  arefor
+                                                                                                              clearly
+                                                                                                                 all
+ witnessed    in the infrared  images.   At  the
+samples except for that of 7 wt %. There was no failure seen in any sample at this point of the IPT. for
+                                                 60  min of the  IPT,  the  recorded  maximum      temperatures
+ the nanocomposites were 256, 203, 190, 132, and 124 °C for the 0, 1, 3, 5 and 7 wt % samples,
+ respectively. A significant increase on the surface temperature was seen at the end of 120 min of the
+ tests for all samples except for that of 7 wt %. There was no failure seen in any sample at this point of
+ the IPT.
+Polymers 2020, 12, 582                                                                                                    9 of 16
+Polymers 2020, 12, 582                                                                                                   9 of 16
+
+
+                                                  480
+                                                  400
+                                                                                     60 min
+                                                  320
+                                                  240
+                                                  160
+                                                   80
+                                                  480
+                                                  400
+                                                  320                              120 min
+                                                  240
+                               Temperature (°C)
+
+
+
+
+                                                  160
+                                                   80
+                                                  480
+                                                  400       0wt% (Failed)
+                                                  320                              180 min
+                                                  240
+                                                  160
+                                                   80
+                                                  480
+                                                  400       0wt% (Failed)
+                                                  320       1wt% (Failed)          210 min
+                                                  240
+                                                  160
+                                                   80
+
+                                                        0    5 10 15 20 25 30 35 40 45 50
+                                                                     Position on line
+                                                                0wt%        1wt%        3wt%
+                                                                      5wt%          7wt%
+                             Figure 9. Thermal distribution profiles of the EPDM samples.
+
+      A substantial
+      A                thermalaccumulation
+         substantialthermal       accumulationand    and a substantial  temperature
+                                                            a substantial    temperature       werewere
+                                                                                          riserise    seenseen
+                                                                                                             in theinthird  hour
+                                                                                                                      the third
+of theof
+       experiments.     At 180At min,                                                                                         ◦C
+hour      the experiments.         180the
+                                       min, temperatures
+                                               the temperatureswere outstandingly
+                                                                      were outstandinglyincreased    to 386, to
+                                                                                                 increased     82,386,   208283,
+                                                                                                                    283,82,
+208 the
+for      respective
+     °C for           samples,
+             the respective       as shown
+                              samples,          in Figure
+                                           as shown           9. The9.most
+                                                         in Figure     The mostinteresting    aspect
+                                                                                     interesting       of theofresults
+                                                                                                    aspect                at this
+                                                                                                                 the results    at
+stage  of the IPT  was   seen  in a 0 wt    %-unfilled     sample,   and  it  failed  due   to extreme
+this stage of the IPT was seen in a 0 wt %-unfilled sample, and it failed due to extreme DBA and          DBA     and  thermal
+accumulation.    At 210 min,
+thermal accumulation.       At the   min, severe
+                                 210 most    the most DBA    arcing
+                                                          severe     andarcing
+                                                                   DBA    thermal  andaccumulation       activity wasactivity
+                                                                                          thermal accumulation           seen in
+the tests, and  the  temperatures     were    measured      at 444, 446 and     275 ◦ C for the 3, 5 and 7 wt % samples,
+was seen in the tests, and the temperatures were measured at 444, 446 and 275 °C for the 3, 5 and 7
+respectively.
+wt % samples,   Moreover,           wt % sample
+                            the 1Moreover,
+                  respectively.                         wt suffered
+                                                 the 1also   % sample carbonized
+                                                                        also suffered tracking    failuretracking
+                                                                                                            at this stage.
+                                                                                           carbonized                 failure at
+      From experimental results, it can be conclusively said that temperature build-up was significantly
+this stage.
+reduced
+      From    the filled nanocomposites.
+           in experimental      results, it can    It was    noticed that the
+                                                      be conclusively         saidspecimen      could withstand
+                                                                                     that temperature          build-up up was
+                                                                                                                             to a
+certain  degree
+significantly     of temperature
+               reduced                      thermal accumulation
+                                     andnanocomposites.
+                          in the filled                                  and then
+                                                                 It was noticed        sharply
+                                                                                    that          tended to
+                                                                                          the specimen          fail withstand
+                                                                                                                     in the IPT.
+                                                                                                             could
+The  critical temperature     was   450  ◦ C, and once the temperature exceeded this threshold, all samples
+up to a certain degree of temperature and thermal accumulation and then sharply tended to fail in
+the IPT. little
+showed          resistance
+           The critical      to failure.was
+                        temperature              interesting
+                                           It is450  °C, and to    notice
+                                                                once  the that    EPDM filled
+                                                                           temperature             with nano-BN
+                                                                                             exceeded                 opposed
+                                                                                                           this threshold,     all
+samplesaccumulation
+thermal    showed little and    resistedtoDBA
+                           resistance             activity
+                                            failure.   It is on the surface;
+                                                             interesting                it enhanced
+                                                                                hence,that
+                                                                          to notice                     the tracking
+                                                                                              EPDM filled               lifetime
+                                                                                                               with nano-BN
+of the nanocomposites.
+opposed     thermal accumulation and resisted DBA activity on the surface; hence, it enhanced the
+tracking lifetime of the nanocomposites.
+3.4. Leakage Current
+3.4. Leakage Current tracking failure and thermal accumulation in the IPT were correlated with the
+      The carbonized
+third harmonic component of the leakage current during DBA activity. Figure 10 shows the time
+      The carbonized tracking failure and thermal accumulation in the IPT were correlated with the
+third harmonic component of the leakage current during DBA activity. Figure 10 shows the time
+domain and frequency domain amplitude of the leakage current during DBA. With the enhanced
+Polymers 2020, 12, 582                                                                                                          10 of 16
+
+
+
+domain2020,
+Polymers        582
+         and12,frequency                                                                10 of 16
+                         domain amplitude of the leakage current during DBA. With the enhanced
+ DBA activity, the third harmonic amplitude was increased significantly and caused major damage.
+DBA         the the
+      activity,
+Therefore,           third
+                 third     harmonic
+                       harmonic     amplitude
+                                component      wasleakage
+                                           of the   increased significantly
+                                                           current          and caused
+                                                                   was analyzed         major
+                                                                                 by using      damage.
+                                                                                          a fast Fourier
+Therefore,  the third  harmonic
+ transform in this study.       component  of the leakage current  was analyzed by using  a fast Fourier
+transform in this study.
+                         Waveform of LC (mA)
+                                                60                                                      Time domain
+                                                40
+                                                20
+                                                 0
+                                               -20
+                                               -40
+                                               -60
+                                                               1.00          1.05          1.10         1.15          1.20
+                                                                                    Time (s)
+                                               40
+                         Amplitude LC (mA)
+
+
+
+
+                                               32                                                  Frequency domain
+                                               24
+                                                                rd
+                                               16              3 harmonic component of LC
+
+                                                8
+                                                0
+                                                     0   100     200   300    400     500   600   700    800   900 1000
+                                                                               Frequency (Hz)
+
+                     Figure10.
+                     Figure         domainand
+                                Timedomain
+                            10.Time            frequencydomain
+                                           andfrequency        spectrum of
+                                                        domainspectrum  of leakage  current.
+                                                                            leakage current.
+
+      Figure 11
+      Figure   11 shows
+                   shows the      third harmonic
+                             the third                 component of
+                                           harmonic component          of the   leakage current
+                                                                                           current of
+                                                                          the leakage                    the samples.
+                                                                                                     of the   samples. The        result
+                                                                                                                            Theresult
+ shows   that   the  leakage     current      gained   amplitude       during     the  course
+shows that the leakage current gained amplitude during the course of the IPT regardless of the   of  the   IPT   regardless      of   the
+ nanoparticle    loading.       At   30  min   of  the  IPT,  the  amplitudes        were   noticeably
+nanoparticle loading. At 30 min of the IPT, the amplitudes were noticeably higher in the 0 wt %             higher    in  the   0  wt   %
+ sample relative
+sample    relative to   its counterparts.
+                    to its                       Moreover, an
+                            counterparts. Moreover,               increment in
+                                                              an increment           the peaks
+                                                                                         peaksof
+                                                                                 in the              leakagecurrent
+                                                                                                 ofleakage       currentwere        seen
+                                                                                                                            were seen
+ at 120 min   of the  IPT.   As   far  as  the  particle  loading   is  concerned,     the  amplitude
+at 120 min of the IPT. As far as the particle loading is concerned, the amplitude of the third harmonic     of the  third   harmonic
+ component in
+component          leakagecurrent
+               in leakage       current  was   seen
+                                             was         toconsistent
+                                                     to be
+                                                   seen                  with leakage
+                                                             be consistent                 currentcurrent
+                                                                                 with leakage         results that   werethat
+                                                                                                                results       recorded
+                                                                                                                                  were
+ at 30 min.    Nonetheless,        the   0  wt  %   sample   attained     a  relative   enhancement
+recorded at 30 min. Nonetheless, the 0 wt % sample attained a relative enhancement in the amplitudes        in  the  amplitudes        of
+ leakage   current   at 120    min,   as  it showed    an  increment     in   the  DBA    activity.
+of leakage current at 120 min, as it showed an increment in the DBA activity. This could have been   This   could    have    been    due
+ to the
+due           evaporation
+        fastfast
+     to the       evaporation   of the    liquid
+                                     of the  liquid  contamination,which
+                                                   contamination,                       fundamentalcause
+                                                                         whichisisaafundamental            cause for   this physical
+                                                                                                                  for this    physical
+phenomenon.        The   results    indicate    that the  EPDM     filled  with    nano-BN     could
+phenomenon. The results indicate that the EPDM filled with nano-BN could have restricted the third      have   restricted     the  third
+ harmonic    component        in the   leakage    current,  as  compared       to the  unfilled
+harmonic component in the leakage current, as compared to the unfilled 0 wt % EPDM. It is believed0  wt  %   EPDM.     It  is  believed
+ that nano-BN
+that  nano-BN could         have suppressed
+                   could have        suppressed the       third harmonic
+                                                     the third   harmonic component
+                                                                                component in    in the   leakage current
+                                                                                                    the leakage      current on       the
+                                                                                                                                 on the
+ surface of  the  nanocomposites          and   could  have   restricted    the  release   of high
+surface of the nanocomposites and could have restricted the release of high energy. Hence, it impededenergy.    Hence,    it  impeded
+ thermal depolymerization
+thermal    depolymerization of           the EPDM
+                                     of the   EPDM by      suppressing the
+                                                       by suppressing        the ohmic     heating of
+                                                                                  ohmic heating           the EPDM
+                                                                                                      of the             surface and
+                                                                                                               EPDM surface          and
+prolonging     the  carbon     track   failure
+prolonging the carbon track failure time.        time.
+Polymers 2020, 12, 582                                                                                                               11 of 16
+Polymers 2020, 12, 582                                                                                                              11 of 16
+
+
+
+                                                       4.50                        30 min
+                                                       3.75
+                                                       3.00
+                         Third Harmonic Component of   2.25
+                                                       1.50
+                                                       0.75
+                                   LC (mA)
+
+
+
+                                                       0.00
+                                                       4.50                       120 min
+                                                       3.75
+                                                       3.00
+                                                       2.25
+                                                       1.50
+                                                       0.75
+                                                       0.00
+                                                              0   20   40   60   80 100 120 140 160 180
+                                                                                 Time (s)
+                                                                       0wt%         5wt%     7wt%
+                Figure 11. Third harmonic component of leakage current of the EPDM nanocomposites.
+               Figure 11. Third harmonic component of leakage current of the EPDM nanocomposites.
+ 3.5. Influence of Thermal Conductivity and Thermal Stability
+3.5. Influence of Thermal Conductivity and Thermal Stability
+        A carbon track initiates due to a substantial amount of heat that is generated in discharge area,
+        A carbon
+ especially      closetrack    initiates
+                           to the   bottom      to a substantial
+                                          dueground       electrode,  amount            heat that is generated
+                                                                          and itofdepolymerizes                       in discharge
+                                                                                                            the chemical       structure area,of
+especially      close     to  the  bottom      ground     electrode,     and     it  depolymerizes
+ EPDM. It is believed that long and severe DBA activity decomposes C–H bonds in EPDM, and this             the    chemical    structure      of
+EPDM.       It is believed
+ decomposition         appears  that
+                                   in long   andof
+                                      the form     severe
+                                                     carbon, DBA
+                                                               whichactivity
+                                                                          producesdecomposes        C–H bonds
+                                                                                          an electrically            in EPDM,
+                                                                                                             conductive     failureandpath this
+                                                                                                                                             on
+decomposition          appears     in  the  form   of carbon,    which     produces        an  electrically
+ the surface [29]. A better thermal conduction in the discharge region could be a key player to suppress       conductive      failure   path
+ thethe
+on         surface
+       thermal                 A betterinthermal
+                       [29].gradient
+                   stress                             conduction
+                                             the discharge              in theFigure
+                                                                area [30].         discharge     region
+                                                                                            12 shows    thecould     be aconductivity
+                                                                                                               thermal      key player to     of
+ EPDM as a function of its nano-BN-filled counterparts. The results clearly suggest thatthe
+suppress       the   thermal       stress   gradient     in  the   discharge         area    [30].  Figure      12  shows       the thermal
+                                                                                                                                     thermal
+ conductivity of
+conductivity        of EPDM
+                         the filledas counterparts
+                                       a function ofwas  its nano-BN-filled
+                                                              higher than that        counterparts.
+                                                                                         of the unfilled The0 wt results  clearlyofsuggest
+                                                                                                                    % sample           EPDM.
+ The the
+that         thermal
+       thermal            conductivity
+                   conductivity                 the filled nanocomposites
+                                      of theofEPDM/BN        counterparts was            higher than
+                                                                                      increased     with that    of the unfilled
+                                                                                                          the addition                0 wt %
+                                                                                                                            of BN contents.
+sample
+ The leakageof EPDM.
+                  currentThe       thermal
+                               started  to flowconductivity
+                                                  from the top   oftothe
+                                                                       theEPDM/BN
+                                                                            bottom electrode,nanocomposites
+                                                                                                      and, therefore,increased
+                                                                                                                           it was with
+                                                                                                                                    involvedthe
+addition      of BN contents.
+ in the conduction,          DBA, and       leakageofcurrent
+                                      Theheating                  started
+                                                        the surface.               flow
+                                                                         It istowell       from that
+                                                                                        known     the top     to the bottom
+                                                                                                        a substantial     degree  electrode,
+                                                                                                                                    of liquid
+ evaporation occurs at the bottom electrode in an IPT, and it tends to enhance the dry bandknown
+and,    therefore,     it  was   involved     in the  conduction,       DBA,      and    heating    of the   surface.   It is well      arcing
+that   a substantial        degree   of liquid   evaporation      occurs     at   the   bottom
+ in the region that initiates the carbonization. The EPDM/BN nanocomposites with higher thermal    electrode     in an  IPT,  and    it tends
+to   enhance the
+ conductivity       could        band arcing
+                          dryconduct     the heatinout theto region
+                                                             the ambientthat from
+                                                                                initiates     the carbonization.
+                                                                                                           region andThe
+                                                                                         the discharge                     could EPDM/BN
+                                                                                                                                    suppress
+nanocomposites            with    higher   thermal    conductivity        could     conduct
+ the temperature build-up. This process may have reduced the evaporation of liquid contaminationthe   heat    out  to  the  ambient      fromon
+the   discharge      region     and   could    suppress    the  temperature          build-up.     This  process
+ the surface of the nanocomposites. Therefore, it is highly likely that less evaporation on the surface of           may    have    reduced
+the   evaporation of
+ nanocomposites              liquidreduce
+                          would      contamination
+                                             DBA activity on the
+                                                               andsurface
+                                                                     suppress  of the     nanocomposites.
+                                                                                     discharge     quantity [20]. Therefore,
+                                                                                                                      On the it    is highly
+                                                                                                                                 other   hand,
+likely    that   less    evaporation       on   the  surface     of  nanocomposites             would
+ less thermal conduction may enhance evaporation and increase DBA activity. Therefore, it is believed     reduce      DBA     activity    and
+suppress
+ that nano-BN  discharge
+                     will assistquantity
+                                    in better[20].
+                                                heatOn     the otherless
+                                                      conduction,          hand,       less thermal
+                                                                              evaporation,       reduced conduction
+                                                                                                              DBA, and may  betterenhance
+                                                                                                                                     tracking
+evaporation
+ lifetime of EPDM.and     increase   DBA     activity.  Therefore,     it is believed       that nano-BN       will  assist  in better heat
+conduction, less evaporation, reduced DBA, and better tracking lifetime of EPDM.
+Polymers 2020, 12, 582                                                                                                                               12 of 16
+         2020, 12,
+Polymers 2020,
+Polymers           582
+               12, 582                                                                                                                                 of 16
+                                                                                                                                                    12 of
+                                                                                                                                                    12     16
+
+
+
+                                                                  -1
+                                                          2.8x10-1
+                                                          2.8x10
+
+
+
+                                                (W/m.K)
+                                   conductivity(W/m.K)
+                                                                  -1
+                                                          2.7x10-1
+                                                          2.7x10
+                                                                  -1
+                                                          2.7x10-1
+                                                          2.7x10
+                           Thermalconductivity                    -1
+                                                          2.6x10-1
+                                                          2.6x10
+                                                                  -1
+                                                          2.6x10-1
+                                                          2.6x10
+                                                                  -1
+                                                          2.6x10-1
+                                                          2.6x10
+                          Thermal
+
+
+
+
+                                                                  -1
+                                                          2.5x10-1
+                                                          2.5x10
+                                                                  -1
+                                                          2.5x10-1
+                                                          2.5x10
+                                                                       0wt%
+                                                                       0wt%       1wt%
+                                                                                  1wt%    3wt%
+                                                                                          3wt%      5wt%
+                                                                                                    5wt%      7wt%
+                                                                                                              7wt%
+                                                                                      Nanocomposites
+                                                                                      Nanocomposites
+             Figure 12.
+             Figure                  measured thermal
+                        Experimental measured
+                    12. Experimental                  conductivity of
+                                              thermal conductivity    the EPDM
+                                                                   of the      nanocomposites.
+                                                                          EPDM nanocomposites.
+             Figure 12. Experimental measured thermal conductivity of the EPDM nanocomposites.
+      The repetitive DBA process thermally depolymerizes EPDM; hence, the thermal stability of
+            repetitive DBA process
+      The repetitive                      thermally depolymerizes
+                                process thermally      depolymerizes EPDM;
+                                                                         EPDM; hence,
+                                                                                   hence, the   thermal stability
+                                                                                           the thermal              of
+                                                                                                          stability of
+      The
+nanocomposites canDBA       play an important      role in tracking performance       [31]. Figure     13 shows the
+nanocomposites
+nanocomposites        can
+                      can   play  an  important    role  in tracking   performance     [31].  Figure  13  shows    the
+TGA/DTG profiles         of play           EPDM role
+                                  an important
+                            the selected                 in tracking performance
+                                                    nanocomposites.                    [31]. Figure
+                                                                        The nanocomposites        were13found
+                                                                                                          shows    the
+                                                                                                                stable
+TGA/DTG◦ profiles
+TGA/DTG       profiles of   the selected
+                         of the            EPDM nanocomposites.
+                                 selected EPDM      nanocomposites. The The nanocomposites
+                                                                              nanocomposites were       found stable
+                                                                                                 were found     stable
+until 300 C, and major degradation was observed beyond this temperature. The peak degradation
+until 300
+until 300 °C,    and major
+            °C, and            degradation was
+                      major degradation       was observed     beyond this
+                                                                       this temperature.
+                                                   observed beyond           temperature. The peak       degradation
+                                                                                                  peak degradation
+was observed      as the surface  temperature exceeded      400 ◦ C, which   was consistentThewith infrared   thermal
+was
+was   observed
+      observed     as  the   surface  temperature     exceeded    400 °C,  which    was   consistent   with  infrared
+analysis               theinitial
+           results.asThe    surface   temperature
+                                   degradation        exceeded (IDT)
+                                                  temperature          waswhich
+                                                                  400 °C,           was as
+                                                                             measured     consistent   with higher
+                                                                                             significantly   infrared
+                                                                                                                    in
+thermal analysis
+thermal    analysis results.    The initial
+                      results. The                          temperature (IDT)
+                                     initial degradation temperature               was measured
+                                                                                        measured as
+                                                                           (IDT) was                    significantly
+                                                                                                     as significantly
+the filled nanocomposites        relative todegradation
+                                              the 0 wt % sample, as shown        from the  DTG curves.     Moreover,
+higher in
+higher   in the  filled nanocomposites
+            the filled                       relative to
+                         nanocomposites relative          the 00 wt
+                                                       to the    wt % sample, as
+                                                                    % sample,       shown from
+                                                                                 as shown          the DTG
+                                                                                             from the          curves.
+                                                                                                        DTG curves.
+the primary     thermal    degradation temperatures        of various  weight losses    of the nanocomposites      are
+Moreover,
+Moreover,      the   primary     thermal    degradation     temperatures      of  various   weight    losses       the
+                                                                                                               of the
+presented inthe Tableprimary
+                        2.       thermal degradation temperatures of various weight losses of
+nanocomposites are
+nanocomposites            presented in
+                     are presented       Table 2.
+                                      in Table  2.
+
+                                                                                                                 2.4
+                                                                                                                 2.4
+                                                          100
+                                                          100
+                                                                     contents
+                                                                  BN contents
+                                                                  BN                                             2.0
+                                                                                                                                              °C)
+
+
+
+
+                                                          80                                                     2.0
+                                                                                                                                          (%/°C)
+
+
+
+
+                                                          80          0wt%
+                                                                      0wt%
+                                                                                                                                   weight(%/
+
+
+
+
+                                                                      5wt%
+                                                                      5wt%                                       1.6
+                                                          60
+                                                          60                                                     1.6
+                                                                      7wt%
+                                (%)
+
+
+
+
+                                                                                                                        Derivativeweight
+
+
+
+
+                                                                      7wt%
+                         Weight(%)
+
+
+
+
+                                                          40
+                                                          40                                                     1.2
+                                                                                                                 1.2
+                         Weight
+
+
+
+
+                                                                                                                       Derivative
+
+
+
+
+                                                          20
+                                                          20                                                     0.8
+                                                                                                                 0.8
+
+                                                           00                                                    0.4
+                                                                                                                 0.4
+                                                          -20
+                                                          -20                                                    0.0
+                                                                                                                 0.0
+                                                            100
+                                                            100        200
+                                                                       200      300
+                                                                                300    400
+                                                                                       400        500
+                                                                                                  500   600
+                                                                                                        600   700
+                                                                                                              700
+                                                                                                  C))
+                                                                                  Temperature ((°°C
+                                                                                  Temperature
+      Figure 13.  TGA;
+             13. TGA;   solid
+                      solid    lines
+                            lines    /DTG;
+                                  /DTG; dashed
+                                           dashed
+                                               lineslines (derivative
+                                                     (derivative                    profilesprofiles
+                                                                      thermogravimetric)
+                                                                 thermogravimetric)          of the   of the
+                                                                                                     EPDM
+                                                                                                the EPDM
+      Figure 13. TGA; solid lines /DTG; dashed lines (derivative thermogravimetric) profiles of
+      EPDM nanocomposites.                     nanocomposites.
+                                               nanocomposites.
+
+        is noted
+     It is
+     It           that the
+           noted that   the T T10%
+                                10%, T25% and T50% weight losses of the filled nanocomposites were
+                                   , T25% and T50% weight losses of the filled nanocomposites were
+significantly higher than  the   unfilled 00 wt
+significantly higher than the unfilled       wt %.  In addition,
+                                                %. In            the percentage
+                                                       addition, the              residual weight
+                                                                     percentage residual            of the
+                                                                                            weight of         wt
+                                                                                                       the 00 wt
+% sample
+%  sample was   almost zero
+           was almost   zero at    700 °C,
+                               at 700        but it
+                                        °C, but     was significantly
+                                                         significantly higher
+                                                 it was                        in the
+                                                                       higher in      filled nanocomposites.
+                                                                                  the filled  nanocomposites.
+From   TGA/DTG    results, it can   be said that the  carbonized  tracking  performance
+From TGA/DTG results, it can be said that the carbonized tracking performance of the       of     samples was
+                                                                                              the samples   was
+directly correlated  with   the   thermal   stability  performance   of the  nanocomposites.
+directly correlated with the thermal stability performance of the nanocomposites. The nano-BN    The  nano-BN
+Polymers 2020, 12, 582                                                                                              13 of 16
+
+
+
+              Table 2. Thermal parameters of the nanocomposites extracted from TGA/DTG profiles.
+
+                Sample        % Weight Loss Temperature Points                  % Residual Weight at 700 ◦ C
+                                T10%              T25%            T50%
+                 0 wt %          387              412              442                      0.00232
+Polymers 2020, 12,5582
+                    wt %         438              451              462                        5.6                  13 of 16
+
+                 7 wt %          436              450              464                        9.5
+interaction with the EPDM matrix was the major factor that enhanced the thermal stability
+performance of the matrix. It is highly likely that a strong interaction between the EPDM matrix and
+nano-BNIt is noted  that the Tthe
+              will enhance     10%chemical      T50% weight losses
+                                   , T25% andcross-linking            of the filled
+                                                               and physical           nanocomposites
+                                                                                 points,                 were significantly
+                                                                                           which will restrict    segmental
+higher     than  the unfilled  0 wt   %.  In addition,
+movement and improve thermal stability [24,32].         the percentage     residual    weight  of  the 0 wt %   sample  was
+                         ◦
+almost zero at 700 C, but it was significantly higher in the filled nanocomposites. From TGA/DTG
+results, it can       said
+                   be 2.
+                Table       that the
+                         Thermal       carbonized
+                                  parameters        tracking
+                                                of the         performance
+                                                       nanocomposites           of the
+                                                                         extracted       samples
+                                                                                      from  TGA/DTGwas profiles.
+                                                                                                        directly correlated
+with the thermal stability performance of the nanocomposites. The nano-BN interaction with the
+                Sample % Weight Loss Temperature Points % Residual Weight at 700 °C
+EPDM matrix was the major factor that enhanced the thermal stability performance of the matrix.
+                               T10%             T25%            T50%
+It is highly likely that a strong interaction between the EPDM matrix and nano-BN will enhance the
+                0 wt %          387             412             442                        0.00232
+chemical cross-linking and physical points, which will restrict segmental movement and improve
+                5 wt %[24,32]. 438
+thermal stability                               451             462                          5.6
+                7 wt %          436             450             464                          9.5
+3.6. Influence of Interparticle Distance and Surface Area of Nano-BN
+3.6. Influence of Interparticle Distance and Surface Area of Nano-BN
+       Interparticle distances, the surface area of particles, and EPDM chain dynamics are key factors
+      Interparticle
+that play    important distances,    thetracking
+                          roles in the    surface area   of particles,
+                                                   performance         and EPDM
+                                                                   of EPDM.     It is a chain
+                                                                                         commondynamics    areinterparticle
+                                                                                                                key factors
+                                                                                                   belief that
+that  play important
+distances                 roles inand
+               sharply decline     the tracking    performance
+                                         the surface               of EPDM.
+                                                       area of particles        It is a common
+                                                                            is drastically        belief that
+                                                                                              enhanced     withinterparticle
+                                                                                                                  increasing
+distances      sharply   decline  and    the surface   area  of particles   is drastically    enhanced
+nanoparticle contents in composites. A proposed model of EPDM filled with spherical shape nano-BN is      with   increasing
+nanoparticle
+shown in Figure   contents
+                      14, and   composites.
+                             inthis                proposed
+                                     illustratesAthe nano-BNmodel          EPDM
+                                                                 region,ofthe  EPDM   filled       spherical
+                                                                                             withthe
+                                                                                         region,              shape
+                                                                                                     interface,       nano-
+                                                                                                                 the particle
+size,isand
+BN       shown                     and this illustrates the nano-BN region, the EPDM region, the interface,
+                   in Figure 14,distance.
+              the interparticle
+the particle size, and the interparticle distance.
+
+
+
+
+                                       Nano-BN
+                                                                                     EPDM
+                                   Nano-BN region        EPDM region     Interface
+
+
+
+
+                                    Nano-BN
+                                   Diameter (d)
+
+                                                         Interparticle
+                                                         distance (D)
+
+                                    Figure 14. A model of nano-BN-filled EPDM.
+                                    Figure 14. A model of nano-BN-filled EPDM.
+
+     Interparticle distances and the total surface area of the nano-BN particles in the nanocomposites
+were calculated according to the method provided in references [33,34] by assuming the ideal
+distribution, as shown in Figure 15. The interparticle distance between nano-BN declined whilst the
+total surface of nano-BN increased with the addition of BN contents. Realistically, there was a
+possibility of agglomeration in the nanocomposites, and interparticle distances can vary in the
+Polymers 2020, 12, 582                                                                                                            14 of 16
+
+
+
+      Interparticle distances and the total surface area of the nano-BN particles in the nanocomposites
+were calculated according to the method provided in references [33,34] by assuming the ideal
+distribution, as shown in Figure 15. The interparticle distance between nano-BN declined whilst
+the total surface of nano-BN increased with the addition of BN contents. Realistically, there was
+a possibility of agglomeration in the nanocomposites, and interparticle distances can vary in the
+nanoscale range [8,35]. Moreover, it is expected that with increasing BN contents in nanocomposites,
+packing structure should be much better. Additionally, shorter interparticle distances will impart better
+shielding
+Polymers    by12,reducing
+         2020,    582     the chances of an EPDM matrix being exposed to dry band arcing.        14 of 16
+
+
+                                                       220
+                                                                                                    3.5
+                                                       200
+                                                                                                    3.0
+                         Interparticle distance (nm)
+
+
+
+
+                                                       180
+
+
+
+
+                                                                                                          Surface area (km2/m )
+                                                                                                    2.5
+                                                       160
+                                                                                                    2.0
+                                                       140
+                                                                                                    1.5
+                                                       120
+                                                                                                    1.0
+                                                       100
+
+
+
+
+                                                                                                                             3
+                                                                                                    0.5
+                                                       80
+                                                                                                    0.0
+                                                             1wt%   3wt%        5wt%   7wt%
+                                                                       BN contents
+       Figure15.
+      Figure  15.Results  onmathematical
+                  Resultson               calculationofofinterparticle
+                             mathematicalcalculation                     distancesand
+                                                           interparticledistances       surface
+                                                                                   andsurface      ofof
+                                                                                                area
+                                                                                              area      nano-
+                                                                                                      nano-BN.
+                                                      BN.
+4. Conclusions
+4. Conclusions
+     The electrical discharge-induced carbonized tracking failure of nano-BN-filled EPDM was
+ investigated     with the
+      The electrical           inclined plane test.
+                          discharge-induced                  Electrical
+                                                      carbonized             field simulation
+                                                                        tracking     failure of modeling,
+                                                                                                  nano-BN-filledtracking
+                                                                                                                      EPDM  lifetime,
+                                                                                                                                 was
+ infrared thermal
+investigated      withdistribution,
+                         the inclined      planecurrent,
+                                       leakage                 thermal conductivity,
+                                                     test. Electrical       field simulationand stability
+                                                                                                 modeling, were   studiedlifetime,
+                                                                                                                             in order
+                                                                                                               tracking
+             the performance
+ to assessthermal
+infrared                           of the
+                       distribution,         EPDMcurrent,
+                                         leakage       nanocomposites.           The following
+                                                                  thermal conductivity,         andconclusions     werestudied
+                                                                                                                          extracted
+                                                                                                      stability were               in
+        to simulation
+ from the
+order                      and experimental
+            assess the performance            of the results:
+                                                         EPDM nanocomposites. The following conclusions were
+       1. The
+extracted    from electric  field strength
+                    the simulation              was substantially
+                                        and experimental           results:higher at the intersection of the sample surface
+      the edges
+ and 1.             of
+            The electric field strength was substantially higher field
+                       the  area   of contamination.           An   increasing      at thewith  increasing
+                                                                                            intersection      voltage
+                                                                                                          of the  sampleintensified
+                                                                                                                             surface
+ the dry
+and   the band     of theactivity,
+           edgesarcing      area of which       initiated the
+                                      contamination.          An ohmic       heating-induced
+                                                                    increasing                   thermal depolymerization
+                                                                                   field with increasing     voltage intensified   of
+ EPDM     and   electrically   conductive      carbonized       tracking.
+the dry band arcing activity, which initiated the ohmic heating-induced thermal depolymerization of
+EPDM        Thelectrically
+       2. and     physical tracking
+                               conductivelifetime    of EPDM
+                                               carbonized          increased with the nano-BN contents. The higher the
+                                                                tracking.
+      2. The the
+ BN contents,                    the tracking
+                       highertracking
+                  physical                 lifetimefailure  time. increased with the nano-BN contents. The higher
+                                                       of EPDM
+the BN      Infraredthe
+       3. contents,        higheranalysis
+                        thermal      the trackingshowed      that
+                                                       failure       temperature buildup in the discharge region was
+                                                                  time.
+ substantially    reduced     with analysis
+                                    the nano-BN         addition.      It is concluded     that 450  ◦ C was the critical surface
+      3. Infrared       thermal                  showed       that temperature         buildup   in the   discharge region was
+ temperature.reduced
+substantially      Once thewith temperature
+                                    the nano-BN   exceeded
+                                                       addition. thisIthreshold,
+                                                                         is concluded the samples
+                                                                                          that 450 °Cshowed    little
+                                                                                                         was the      resistance
+                                                                                                                   critical        to
+                                                                                                                             surface
+ tracking   failure.
+temperature. Once the temperature exceeded this threshold, the samples showed little resistance to
+            The third harmonic component of leakage current attained amplitude with the passage of the
+       4. failure.
+tracking
+      but the
+ IPT, 4.    TheEPDM-filled
+                  third harmonic  nanocomposites
+                                       component of      performed         comparatively
+                                                                                    attainedbetter.
+                                                             leakage current                   amplitude with the passage of
+            Thethe
+       5. but
+the IPT,          excellent    carbonized
+                     EPDM-filled               tracking lifetime
+                                      nanocomposites           performed of thecomparatively
+                                                                                  EPDM nanocomposites
+                                                                                                  better.       was attributed to
+ improved
+      5. The   thermal   conductivity
+                  excellent    carbonized  andtracking       stabilityofwith
+                                                  thermallifetime            the nano-BN     addition. The lower
+                                                                                  EPDM nanocomposites                 interparticle
+                                                                                                               was attributed      to
+ distances    and   higher    total surface     area   of  the    nanocomposites         resulted
+improved thermal conductivity and thermal stability with nano-BN addition. The lower interparticle  in  better shielding      against
+ surface discharges.
+distances     and higher total surface area of the nanocomposites resulted in better shielding against
+surface discharges.
+Author Contributions: Conceptualization, experimental work and simulation, M.T.N. and F.T.B.; writing,
+M.T.N and B.T.P.; analysis, G.Y. and S.A.; writing—original draft preparation, M.T.N and S.H.; review and
+editing, M.S.B and T.A. N.; supervision, B.T.P and G.H.Y.; project administration, B.T.P.; All authors have read
+and agreed to the published version of the manuscript.
+
+Funding: This research received no external funding.
+
+Acknowledgments: University of New South Wales, Australia supported this work financially and provided
+Polymers 2020, 12, 582                                                                                          15 of 16
+
+
+
+Author Contributions: Conceptualization, experimental work and simulation, M.T.N. and F.T.B.; writing, M.T.N.
+and B.T.P.; analysis, G.Y. and S.A.; writing—original draft preparation, M.T.N. and S.H.; review and editing, M.S.B.
+and T.A.N.; supervision, B.T.P. and G.H.Y.; project administration, B.T.P.; All authors have read and agreed to the
+published version of the manuscript.
+Funding: This research received no external funding.
+Acknowledgments: University of New South Wales, Australia supported this work financially and provided
+necessary equipment in its high voltage laboratory to carry out all the tests.
+Conflicts of Interest: The authors declare no conflict of interest.
+
+References
+1.    Xidong, L.; Shaowu, W.; Ju, F. The development and study of composite insulators in China. IEEE Trans.
+      Dielectr. Electr. Insul. 1999, 6, 586–594.
+2.    Ali, M.; Hackam, R. Effects of saline water and temperature on surface properties of HTV silicone rubber.
+      IEEE Trans. Dielectr. Electr. Insul. 2008, 15, 1368–1378. [CrossRef]
+3.    Ohki, Y.; Hirai, N. Fault location in a cable for a nuclear power plant by frequency domain reflectometry.
+      In Proceedings of the 2016 International Conference on Condition Monitoring and Diagnosis (CMD), Xi’an,
+      China, 25–28 September 2016; pp. 36–39.
+4.    Nazir, M.T.; Phung, B.T.; Li, S.; Yu, S. Resistance against AC corona discharge of micro-ATH/ nano-Al2 O3
+      co-filled silicone rubber composites. IEEE Trans. Dielectr. Electr. Insul. 2018, 25, 657–667. [CrossRef]
+5.    Kim, S.H.; Cherney, E.A.; Hackam, R.; Rutherford, K.G. Chemical changes at the surface of RTV silicone
+      rubber coatings on insulators during dry-band arcing. IEEE Trans. Dielectr. Electr. Insul. 1994, 1, 106–123.
+6.    Gorur, R.S.; Cherney, E.A.; Hackam, R.; Orbeck, T. The electrical performance of polymeric insulating
+      materials under accelerated aging in a fog chamber. IEEE Trans. Power Deliv. 1988, 31, 157–1164. [CrossRef]
+7.    Gomez, A.D.; Mathersa, A.R.; Vasudev, N. Experimental and simulation studies on room temperature
+      vulcanization (RTV) silicone material under inclined plane tracking and erosion test. In Proceedings of the
+      2017 3rd International Conference on Condition Assessment Techniques in Electrical Systems (CATCON),
+      Rupnagar, India, 16–18 Novemebr 2017; pp. 302–305.
+8.    Venkatesulu, B.; Thomas, M.J. Erosion resistance of alumina filled silicone rubber nanocomposites. IEEE Trans.
+      Dielectr. Electr. Insul. 2010, 17, 615–624. [CrossRef]
+9.    Meyer, L.; Jayaram, S.; Cherney, E.A. Thermal conductivity of filled silicone rubber and its relationship to
+      erosion resistance in the inclined plane test. IEEE Trans. Dielectr. Electr. Insul. 2004, 11, 620–630. [CrossRef]
+10.   Kumagai, S.; Yoshimura, N. Tracking and erosion of HTV silicone rubbers of different thickness. IEEE Trans.
+      Dielectr. Electr. Insul. 2001, 8, 673–678. [CrossRef]
+11.   Kaaiye, S.F.; Nyamupangedengu, C. Comparative study of AC and DC inclined plane tests on silicone rubber
+      (SiR) insulation. High Volt. 2017, 2, 119–128. [CrossRef]
+12.   El-Hag, A.H.; Simon, L.C.; Jayaram, S.H.; Cherney, E.A. Erosion resistance of nano-filled silicone rubber.
+      IEEE Trans. Dielectr. Electr. Insul. 2006, 13, 122–128. [CrossRef]
+13.   Ramirez, I.; Jarayam, S.; Cherney, E.A. Performance of silicone rubber nanocomposites in salt-fog, inclined
+      plane, and laser ablation tests. IEEE Trans. Dielectr. Electr. Insul. 2010, 17, 206–213. [CrossRef]
+14.   Lee, C.H.; Kim, S.W.; Nam, J.H.; Oh, W.J.; Yoon, H.K.; Suh, K.S. Effects of particle size of alumina trihydrate on
+      electrical properties of EPDM. In Proceedings of the 1998 Annual Report Conference on Electrical Insulation
+      and Dielectric Phenomena (Cat. No.98CH36257), Atlanta, GA, USA, 25–28 October 1998; pp. 112–115.
+15.   Kurata, Y.; Takano, K.; Sakuraba, K.; Hayashi, M. Evaluation of EPDM rubber for high voltage insulator.
+      In Proceedings of the 1995 Conference on Electrical Insulation and Dielectric Phenomena, Virginia Beach,
+      VA, USA, 22–25 October 1995; pp. 471–474.
+16.   Lee, C.H.; Kim, S.W. Effects of compounding ingredients on surface tracking of EPDM. In Proceedings of the
+      1998 International Symposium on Electrical Insulating Materials, Toyohashi, Japan, 30–30 September 1998;
+      pp. 297–300.
+17.   Ramirez, I.; Cherney, E.A.; Jarayam, S. Comparison of the erosion resistance of silicone rubber and EPDM
+      composites filled with micro silica and ATH. IEEE Trans. Dielectr. Electr. Insul. 2012, 19, 218–224. [CrossRef]
+Polymers 2020, 12, 582                                                                                           16 of 16
+
+
+
+18.   Prabu, R.R.; Majeed, S.S.A.; Usa, S.; Thyagarajan, T. Tracking resistance behaviour of the blends of silicone
+      and EPDM polymeric insulators. In Proceedings of the 2001 International Symposium on Electrical Insulating
+      Materials (ISEIM 2001), Himeji, Japan, 22–22 November 2001; pp. 309–312.
+19.   Rajini, V.; Deepalaxmi, R. Property modification of SiR-EPDM blends by electron beam irradiation.
+      In Proceedings of the 2012 IEEE International Conference on Condition Monitoring and Diagnosis, Bali,
+      Indonesia, 23–27 September 2012; pp. 1071–1076.
+20.   Fairus, M.; Hafiz, M.; Mansor, N.S.; Kamarol, M.; Jaafar, M. Comparative study of SiR/EPDM containing
+      nano-alumina and titanium dioxides in electrical surface tracking. IEEE Trans. Dielectr. Electr. Insul. 2017, 24,
+      2901–2910. [CrossRef]
+21.   Ghunem, R.A.; Jayaram, S.H.; Cherney, E.A. Comparative inclined plane tests on silicone and EPDM
+      elastomers under DC. In Proceedings of the 2013 IEEE Electrical Insulation Conference (EIC), Ottawa, ON,
+      Canada, 2–5 June 2013; pp. 356–359.
+22.   Meyer, L.H.; Jayaram, S.H.; Cherney, E.A. Correlation of damage, dry band arcing energy, and temperature
+      in inclined plane testing of silicone rubber for outdoor insulation. IEEE Trans. Dielectr. Electr. Insul. 2004, 11,
+      424–432. [CrossRef]
+23.   Du, B.X.; Xu, H. Effects of thermal conductivity on dc resistance to erosion of silicone rubber/BN
+      nanocomposites. IEEE Trans. Dielectr. Electr. Insul. 2014, 21, 511–518. [CrossRef]
+24.   Nazir, M.T.; Phung, B.T.; Yu, S.; Li, S. Effects of thermal properties on tracking and erosion resistance of
+      micro- ATH/AlN/BN filled silicone rubber composites. IEEE Trans. Dielectr. Electr. Insul. 2018, 25, 2076–2085.
+      [CrossRef]
+25.   An, D.; Cheng, S.; Zhang, Z.; Jiang, C.; Fang, H.; Li, J.; Liu, Y.; Wong, C.P. A polymer-based thermal
+      management material with enhanced thermal conductivity by introducing three-dimensional networks and
+      covalent bond connections. Carbon 2019, 155, 258–267. [CrossRef]
+26.   IEC 60587. Electrical Insulating Materials Used Under Severe Ambient Conditions—Test Methods for Evaluating
+      Resistance to Tracking and Erosion; IEC: London, UK, 2007.
+27.   Nazir, M.T.; Phung, B.T.; Kabir, I.; Yuen, A.C.Y.; Yeoh, G.H.; Zhang, Y.; Yu, S.; Li, S. Investigation on dry
+      band arcing induced tracking failure on nanocomposites of EPDM matrix. In Proceedings of the 2019 2nd
+      International Conference on Electrical Materials and Power Equipment (ICEMPE), Guangzhou, China,
+      7–10 April 2019; pp. 309–312.
+28.   Muhamedin, F.L.; Piah, M.A.M.; Othman, N.A. Modelling on tracking test condition of polymer
+      nanocomposite using finite element simulation. Telkomnika 2015, 13, 1194–1203. [CrossRef]
+29.   Du, B.X.; Xiao, M.; Zhang, J.W. Effect of thermal conductivity on tracking failure of Epoxy/BN composite
+      under pulse strength. IEEE Trans. Dielectr. Electr. Insul. 2013, 20, 296–302. [CrossRef]
+30.   Xiao, M.; Du, B.X. Review of high thermal conductivity polymer dielectrics for electrical insulation. High Volt.
+      2016, 1, 34–42. [CrossRef]
+31.   Nazir, M.T.; Phung, B.T.; Li, S. Erosion resistance of micro-AlN and nano-SiO2 hybrid filled silicone rubber
+      composites. In Proceedings of the 2017 International Symposium on Electrical Insulating Materials (ISEIM),
+      Toyohashi, Japan, 11–15 September 2017; pp. 370–373.
+32.   Zhou, W.; Qi, S.; Tu, C.; Zhao, H. Novel heat-conductive composite silicone rubber. J. Appl. Polym. Sci. 2007,
+      104, 2478–2483. [CrossRef]
+33.   Tanaka, T.; Kozako, M.; Fuse, N.; Ohki, Y. Proposal of a multi-core model for polymer nanocomposite
+      dielectrics. IEEE Trans. Dielectr. Electr. Insul. 2005, 12, 669–681. [CrossRef]
+34.   Nazir, M.T.; Phung, B.T.; Hoffman, M. Effect of AC corona discharge on hydrophobic properties of silicone
+      rubber nanocomposites. In Proceedings of the 2015 IEEE 11th International Conference on the Properties
+      and Applications of Dielectric Materials (ICPADM), Sydney, NSW, Australia, 19–22 July 2015; pp. 412–415.
+35.   Nazir, M.T.; Phung, B.T. AC corona resistance performance of silicone rubber composites with micro/nano
+      silica fillers. In Proceedings of the 2016 IEEE International Conference on Dielectrics (ICD), Montpellier,
+      France, 3–7 July 2016; pp. 681–684.
+
+                         © 2020 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access
+                         article distributed under the terms and conditions of the Creative Commons Attribution
+                         (CC BY) license (http://creativecommons.org/licenses/by/4.0/).
+

@@ -1,0 +1,2720 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>CN102702624A - Ternary ethylenepropylene insulating sizing material for 35KV high-voltage cable accessory and preparation method for ternary ethylenepropylene insulating sizing material 
+        - Google Patents</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+    <meta name="referrer" content="origin-when-crossorigin">
+    <link rel="canonical" href="https://patents.google.com/patent/CN102702624A/en">
+    <meta name="description" content="
+     The invention belongs to the technical field of rubber, and relates to improvement aiming at the prior art, in particular to a ternary ethylenepropylene insulating sizing material for 35KV high-voltage cable accessory and a preparation method for the ternary ethylenepropylene insulating sizing material. The ternary ethylenepropylene insulating sizing material comprises the following components in part by mass: 100 parts of raw ethylene propylene terpolymer rubber, 15 to 25 parts of reinforcing agent, 40 to 70 parts of filler, 5 to 15 parts of zinc oxide, 0.5 to 1.5 parts of stearic acid, 1 to 2 parts of silane coupling agent, 10 to 30 parts of plasticizer, 2.5 to 3.5 parts of accelerator/co-crosslinking agent and 0.8 to 3 parts of vulcanizer. The sizing material is high in curing speed, and has high mechanical property and insulated electrical performance. The products prepared according to a formula cover set types of 35 KV and 800 A and below, fill the blank of domestic like products, and are first products which pass through type tests of the quality detection test center of power industrial electrical equipment in China. 
+   
+   ">
+    <meta name="DC.type" content="patent">
+    <meta name="DC.title" content="Ternary ethylenepropylene insulating sizing material for 35KV high-voltage cable accessory and preparation method for ternary ethylenepropylene insulating sizing material 
+       ">
+    <meta name="DC.date" content="2011-12-31" scheme="dateSubmitted">
+    <meta name="DC.description" content="
+     The invention belongs to the technical field of rubber, and relates to improvement aiming at the prior art, in particular to a ternary ethylenepropylene insulating sizing material for 35KV high-voltage cable accessory and a preparation method for the ternary ethylenepropylene insulating sizing material. The ternary ethylenepropylene insulating sizing material comprises the following components in part by mass: 100 parts of raw ethylene propylene terpolymer rubber, 15 to 25 parts of reinforcing agent, 40 to 70 parts of filler, 5 to 15 parts of zinc oxide, 0.5 to 1.5 parts of stearic acid, 1 to 2 parts of silane coupling agent, 10 to 30 parts of plasticizer, 2.5 to 3.5 parts of accelerator/co-crosslinking agent and 0.8 to 3 parts of vulcanizer. The sizing material is high in curing speed, and has high mechanical property and insulated electrical performance. The products prepared according to a formula cover set types of 35 KV and 800 A and below, fill the blank of domestic like products, and are first products which pass through type tests of the quality detection test center of power industrial electrical equipment in China. 
+   
+   ">
+    <meta name="citation_patent_application_number" content="CN:2011104583674A">
+    <meta name="citation_pdf_url" content="https://patentimages.storage.googleapis.com/c4/c6/ea/ee6d7d58b274bf/CN102702624A.pdf">
+    <meta name="citation_patent_publication_number" content="CN:102702624:A">
+    <meta name="DC.date" content="2012-10-03">
+    <meta name="DC.contributor" content="全超" scheme="inventor">
+    <meta name="DC.contributor" content="SHENZHEN LUOGENG ELECTRIC CO Ltd" scheme="assignee">
+    <meta name="DC.relation" content="JP:H076624:A" scheme="references">
+    <meta name="DC.relation" content="CN:102050999:A" scheme="references">
+    <meta name="DC.relation" content="CN:101704975:A" scheme="references">
+    <meta name="DC.relation" content="CN:101880480:A" scheme="references">
+    <meta name="DC.relation" content="CN:101914244:A" scheme="references">
+    <meta name="DC.relation" content="CN:102276933:A" scheme="references">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:400,400italic,500,500italic,700">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Product+Sans">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700">
+
+    <style>
+      
+      #gb { position: absolute; top: 6px; left: auto; right: 0; width: auto; min-width: 135px !important; }   
+      body { transition: none; }
+    </style>
+    <script></script>
+
+    <script>
+      window.version = 'patent-search.search_20261106_RC00';
+
+      function sendFeedback() {
+        userfeedback.api.startFeedback({
+          'productId': '713680',
+          'bucket': 'patent-search-web',
+          'productVersion': window.version,
+        });
+      }
+
+      window.experiments = {};
+      window.experiments.patentCountries = "ae,ag,al,am,ao,ap,ar,at,au,aw,az,ba,bb,bd,be,bf,bg,bh,bj,bn,bo,br,bw,bx,by,bz,ca,cf,cg,ch,ci,cl,cm,cn,co,cr,cs,cu,cy,cz,dd,de,dj,dk,dm,do,dz,ea,ec,ee,eg,em,ep,es,fi,fr,ga,gb,gc,gd,ge,gh,gm,gn,gq,gr,gt,gw,hk,hn,hr,hu,ib,id,ie,il,in,ir,is,it,jo,jp,ke,kg,kh,km,kn,kp,kr,kw,kz,la,lc,li,lk,lr,ls,lt,lu,lv,ly,ma,mc,md,me,mg,mk,ml,mn,mo,mr,mt,mw,mx,my,mz,na,ne,ng,ni,nl,no,nz,oa,om,pa,pe,pg,ph,pl,pt,py,qa,ro,rs,ru,rw,sa,sc,sd,se,sg,si,sk,sl,sm,sn,st,su,sv,sy,sz,td,tg,th,tj,tm,tn,tr,tt,tw,tz,ua,ug,us,uy,uz,vc,ve,vn,wo,yu,za,zm,zw";
+      
+      
+      window.experiments.keywordWizard = true;
+      
+      
+      
+      window.experiments.definitions = true;
+      window.experiments.plogs = true;
+
+      window.Polymer = {
+        dom: 'shady',
+        lazyRegister: true,
+      };
+    </script>
+
+    <script src="//www.gstatic.com/patent-search/frontend/patent-search.search_20261106_RC00/scs/compiled_dir/webcomponentsjs/webcomponents-lite.min.js"></script>
+    <link rel="import" href="//www.gstatic.com/patent-search/frontend/patent-search.search_20261106_RC00/scs/compiled_dir/search-app-vulcanized.html">
+  </head>
+  <body unresolved>
+    
+    
+    <script></script>
+    <script src="//www.gstatic.com/patent-search/frontend/patent-search.search_20261106_RC00/scs/compiled_dir/search-app-vulcanized.js"></script>
+    <search-app>
+      
+      
+
+      <article class="result" itemscope itemtype="http://schema.org/ScholarlyArticle">
+  <h1 itemprop="pageTitle">CN102702624A - Ternary ethylenepropylene insulating sizing material for 35KV high-voltage cable accessory and preparation method for ternary ethylenepropylene insulating sizing material 
+        - Google Patents</h1>
+  <span itemprop="title">Ternary ethylenepropylene insulating sizing material for 35KV high-voltage cable accessory and preparation method for ternary ethylenepropylene insulating sizing material 
+       </span>
+
+  <meta itemprop="type" content="patent">
+  <a href="https://patentimages.storage.googleapis.com/c4/c6/ea/ee6d7d58b274bf/CN102702624A.pdf" itemprop="pdfLink">Download PDF</a>
+  <h2>Info</h2>
+
+  <dl>
+    <dt>Publication number</dt>
+    <dd itemprop="publicationNumber">CN102702624A</dd>
+    <meta itemprop="numberWithoutCodes" content="102702624">
+    <meta itemprop="kindCode" content="A">
+    <meta itemprop="publicationDescription" content="Unexaminded application">
+    <span>CN102702624A</span>
+    <span>CN2011104583674A</span>
+    <span>CN201110458367A</span>
+    <span>CN102702624A</span>
+    <span>CN 102702624 A</span>
+    <span>CN102702624 A</span>
+    <span>CN 102702624A</span>
+    <span>CN 2011104583674 A</span>
+    <span>CN2011104583674 A</span>
+    <span>CN 2011104583674A</span>
+    <span>CN 201110458367 A</span>
+    <span>CN201110458367 A</span>
+    <span>CN 201110458367A</span>
+    <span>CN 102702624 A</span>
+    <span>CN102702624 A</span>
+    <span>CN 102702624A</span>
+
+    <dt>Authority</dt>
+    <dd itemprop="countryCode">CN</dd>
+    <dd itemprop="countryName">China</dd>
+
+    <dt>Prior art keywords</dt>
+    <dd itemprop="priorArtKeywords" repeat>parts</dd>
+    <dd itemprop="priorArtKeywords" repeat>epdm</dd>
+    <dd itemprop="priorArtKeywords" repeat>preparation</dd>
+    <dd itemprop="priorArtKeywords" repeat>agent</dd>
+    <dd itemprop="priorArtKeywords" repeat>rubber</dd>
+
+    <dt>Prior art date</dt>
+    <dd><time itemprop="priorArtDate" datetime="2011-12-31">2011-12-31</time></dd>
+
+    <dt>Legal status (The legal status is an assumption and is not a legal conclusion. Google has not performed a legal analysis and makes no representation as to the accuracy of the status listed.)</dt>
+    <dd itemprop="legalStatusIfi" itemscope>
+      <span itemprop="status">Granted</span>
+    </dd>
+  </dl>
+
+  <dt>Application number</dt>
+  <dd itemprop="applicationNumber">CN2011104583674A</dd>
+
+  <dt>Other languages</dt>
+  <dd itemprop="otherLanguages" itemscope repeat>
+    <a href="/patent/CN102702624A/zh">
+      <span itemprop="name">Chinese</span> (<span itemprop="code">zh</span>)
+    </a>
+  </dd>
+
+  <dt>Other versions</dt>
+  <dd itemprop="directAssociations" itemscope repeat>
+    <a href="/patent/CN102702624B/en">
+      <span itemprop="publicationNumber">CN102702624B</span>
+      (<span itemprop="primaryLanguage">en</span>
+    </a>
+  </dd>
+
+  <dt>Inventor</dt>
+  <dd itemprop="inventor" repeat>全超</dd>
+
+  <dt>Current Assignee (The listed assignees may be inaccurate. Google has not performed a legal analysis and makes no representation or warranty as to the accuracy of the list.)</dt>
+  <dd itemprop="assigneeCurrent" repeat>
+    Shenzhen Dingshengjia Technology Co ltd
+  </dd>
+
+  <dt>Original Assignee</dt>
+  <dd itemprop="assigneeOriginal" repeat>SHENZHEN LUOGENG ELECTRIC CO Ltd</dd>
+
+  <dt>Priority date (The priority date is an assumption and is not a legal conclusion. Google has not performed a legal analysis and makes no representation as to the accuracy of the date listed.)</dt>
+  <dd><time itemprop="priorityDate" datetime="2011-12-31">2011-12-31</time></dd>
+
+  <dt>Filing date</dt>
+  <dd><time itemprop="filingDate" datetime="2011-12-31">2011-12-31</time></dd>
+
+  <dt>Publication date</dt>
+  <dd><time itemprop="publicationDate" datetime="2012-10-03">2012-10-03</time></dd>
+
+  
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2011-12-31">2011-12-31</time>
+    <span itemprop="title">Application filed by SHENZHEN LUOGENG ELECTRIC CO Ltd</span>
+    <span itemprop="type">filed</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    
+    <span itemprop="assigneeSearch">SHENZHEN LUOGENG ELECTRIC CO Ltd</span>
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2011-12-31">2011-12-31</time>
+    <span itemprop="title">Priority to CN201110458367.4A</span>
+    <span itemprop="type">priority</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    <span itemprop="documentId">patent/CN102702624B/en</span>
+    
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2012-10-03">2012-10-03</time>
+    <span itemprop="title">Publication of CN102702624A</span>
+    <span itemprop="type">publication</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    <span itemprop="documentId">patent/CN102702624A/en</span>
+    
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2015-08-12">2015-08-12</time>
+    <span itemprop="title">Application granted</span>
+    <span itemprop="type">granted</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    
+    
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2015-08-12">2015-08-12</time>
+    <span itemprop="title">Publication of CN102702624B</span>
+    <span itemprop="type">publication</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    <span itemprop="documentId">patent/CN102702624B/en</span>
+    
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date">Status</time>
+    <span itemprop="title">Expired - Fee Related</span>
+    <span itemprop="type">legal-status</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    <span itemprop="current" content="true" bool>Current</span>
+    
+    
+    
+  </dd>
+  <dd itemprop="events" itemscope repeat>
+    <time itemprop="date" datetime="2031-12-31">2031-12-31</time>
+    <span itemprop="title">Anticipated expiration</span>
+    <span itemprop="type">legal-status</span>
+    <span itemprop="critical" content="true" bool>Critical</span>
+    
+    
+    
+    
+  </dd>
+
+  <h2>Links</h2>
+  <ul>
+    
+
+    <li itemprop="links" itemscope repeat>
+        <meta itemprop="id" content="espacenetLink">
+        <a href="https://worldwide.espacenet.com/publicationDetails/biblio?CC=CN&amp;NR=102702624A&amp;KC=A&amp;FT=D" itemprop="url" target="_blank"><span itemprop="text">Espacenet</span></a>
+      </li>
+      
+
+    
+
+    <li itemprop="links" itemscope repeat>
+      <meta itemprop="id" content="globalDossierLink">
+      <a href="https://globaldossier.uspto.gov/result/application/CN/201110458367/1" itemprop="url" target="_blank"><span itemprop="text">Global Dossier</span></a>
+    </li>
+
+    
+
+      
+
+      
+
+      
+      <li itemprop="links" itemscope repeat>
+        <meta itemprop="id" content="stackexchangeLink">
+        <a href="https://patents.stackexchange.com/questions/tagged/CN102702624A" itemprop="url"><span itemprop="text">Discuss</span></a>
+      </li>
+  </ul>
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  <section>
+    <h2>Landscapes</h2>
+    <ul>
+      <li itemprop="landscapes" itemscope repeat>
+        <span itemprop="name">Organic Insulating Materials</span>
+        (<span itemprop="type">AREA</span>)
+      </li>
+    </ul>
+  </section>
+
+
+  <section itemprop="abstract" itemscope>
+    <h2>Abstract</h2>
+    
+    <div itemprop="content" html><abstract lang="EN" load-source="patent-office" mxw-id="PA366639349">
+    <div class="abstract">The invention belongs to the technical field of rubber, and relates to improvement aiming at the prior art, in particular to a ternary ethylenepropylene insulating sizing material for 35KV high-voltage cable accessory and a preparation method for the ternary ethylenepropylene insulating sizing material. The ternary ethylenepropylene insulating sizing material comprises the following components in part by mass: 100 parts of raw ethylene propylene terpolymer rubber, 15 to 25 parts of reinforcing agent, 40 to 70 parts of filler, 5 to 15 parts of zinc oxide, 0.5 to 1.5 parts of stearic acid, 1 to 2 parts of silane coupling agent, 10 to 30 parts of plasticizer, 2.5 to 3.5 parts of accelerator/co-crosslinking agent and 0.8 to 3 parts of vulcanizer. The sizing material is high in curing speed, and has high mechanical property and insulated electrical performance. The products prepared according to a formula cover set types of 35 KV and 800 A and below, fill the blank of domestic like products, and are first products which pass through type tests of the quality detection test center of power industrial electrical equipment in China.</div>
+  </abstract>
+  </div>
+  </section>
+
+  <section itemprop="description" itemscope>
+    <h2>Description</h2>
+    <aside>Translated from <span itemprop="translatedLanguage">Chinese</span></aside>
+    <div itemprop="content" html><description lang="EN" load-source="google" mxw-id="PDES394961802">
+    <invention-title id="tilte1" lang="ZH">
+      <span class="notranslate"> <span class="google-src-text">一种用于35KV高压电缆附件的三元乙丙绝缘胶料及其制备方法</span>A kind of EPDM insulating compound for 35KV high-voltage cable accessories and preparation method thereof</span>
+    </invention-title>
+    <technical-field>
+      <p id="p0001" num="0001">
+        <span class="notranslate"> <span class="google-src-text">技术领域
+	</span>technical field
+	</span>
+      </p>
+      <p id="p0002" num="0002">
+        <span class="notranslate"> <span class="google-src-text">本发明属于耐高压电的特种橡胶技术领域，涉及一种胶料及其制备方法，具体是涉及一种用于35KV高压电缆附件的三元乙丙绝缘胶料及其制备方法。</span>The invention belongs to the technical field of high-voltage-resistant special rubber, and relates to a rubber material and a preparation method thereof, in particular to an EPDM insulating rubber material used for 35KV high-voltage cable accessories and a preparation method thereof.</span>
+      </p>
+    </technical-field>
+    <background-art>
+      <p id="p0003" num="0003">
+        <span class="notranslate"> <span class="google-src-text">技术背景
+	</span>technical background
+	</span>
+      </p>
+      <p id="p0004" num="0004">
+        <span class="notranslate"> <span class="google-src-text">三元乙丙橡胶(EPDM)因具有电性能优异、耐热耐老化性能高、韧性好等特点而被广泛用作电线电缆绝缘材料。针对国际风电厂行业技术创新发展趋势，例如欧美发达国家在35KV风电升压变压器附件的最新技术应用，我国仍然十分薄弱，比如，35KV，800A及以下系类，国内此类型的产品是空白的。因此，在国家大力发展新能源绿色环保经济的形式下，急需真正能为风电升压变压器提供安全可靠的35KV可触摸分离式电缆附件。</span>Ethylenepropylene diene monomer (EPDM) is widely used as wire and cable insulation material because of its excellent electrical properties, high heat and aging resistance, and good toughness. In view of the development trend of technological innovation in the international wind power plant industry, for example, the latest technology application of developed countries in Europe and the United States in the accessories of 35KV wind power step-up transformers is still very weak in my country. For example, 35KV, 800A and below series, domestic products of this type are blank. Therefore, in the form of the country&#39;s vigorous development of new energy, green and environmental protection economy, there is an urgent need to truly provide safe and reliable 35KV touchable separate cable accessories for wind power step-up transformers.</span>
+      </p>
+    </background-art>
+    <disclosure>
+      <p id="p0005" num="0005">
+        <span class="notranslate"> <span class="google-src-text">发明内容
+	</span>Contents of the invention
+	</span>
+      </p>
+      <p id="p0006" num="0006">
+        <span class="notranslate"> <span class="google-src-text">本发明的目的是一种用于35KV高压电缆附件的三元乙丙绝缘胶料及其制备方法，该绝缘胶料采用硅烷偶联剂来改性酸性填料表面，通过活性基团与无机填料结合，添加少量即可极快的提高硫化速度，硅烷偶联剂不仅能提高填料与橡胶相容性，还可与橡胶发生反应，导致填料与橡胶的结合力增大，使填料分散更加均匀；该绝缘胶料提高机械性能及绝缘电气性能，耐水性，耐热性等特点。</span>The object of the present invention is an EPDM insulating compound used for 35KV high-voltage cable accessories and its preparation method. The insulating compound uses a silane coupling agent to modify the surface of the acidic filler, and combines the active group with the inorganic filler. Adding a small amount can increase the vulcanization speed very quickly. The silane coupling agent can not only improve the compatibility between the filler and the rubber, but also react with the rubber, resulting in an increase in the bonding force between the filler and the rubber and a more uniform dispersion of the filler; The rubber compound improves the mechanical properties and electrical insulation properties, water resistance, heat resistance and other characteristics.</span>
+      </p>
+      <p id="p0007" num="0007">
+        <span class="notranslate"> <span class="google-src-text">一种用于35KV系列电缆附件的三元乙丙绝缘胶料，该绝缘胶料成份组分以质量份计如下：</span>An EPDM insulating compound used for 35KV series cable accessories, the components of the insulating compound are as follows in parts by mass:</span>
+      </p>
+      <p id="p0008" num="0008">
+        <span class="notranslate">
+          <span class="google-src-text">
+            <div class="patent-image"><a href="https://patentimages.storage.googleapis.com/0a/3b/f4/8731e7023ad484/BDA0000127857550000011.png"><img alt="Figure BDA0000127857550000011" class="patent-full-image" file="BDA0000127857550000011.GIF" he="331" height="1324" img-content="drawing" img-format="gif" inline="no" orientation="portrait" src="https://patentimages.storage.googleapis.com/0a/3b/f4/8731e7023ad484/BDA0000127857550000011.png" wi="700" width="2800"/></a></div>
+          </span>
+          <div class="patent-image"><a href="https://patentimages.storage.googleapis.com/0a/3b/f4/8731e7023ad484/BDA0000127857550000011.png"><img alt="Figure BDA0000127857550000011" class="patent-full-image" file="BDA0000127857550000011.GIF" he="331" height="1324" img-content="drawing" img-format="gif" inline="no" orientation="portrait" src="https://patentimages.storage.googleapis.com/0a/3b/f4/8731e7023ad484/BDA0000127857550000011.png" wi="700" width="2800"/></a></div>
+        </span>
+      </p>
+      <p id="p0009" num="0009">
+        <span class="notranslate"> <span class="google-src-text">进一步地，所述三元乙丙橡胶的第三单体为亚乙基降冰片烯(ENB)，其中ENB摩尔百分数为4％～10％，门尼粘度ML<sub>1+4</sub>，100℃为38～55。</span>Further, the third monomer of the EPDM rubber is ethylidene norbornene (ENB), wherein the molar percentage of ENB is 4% to 10%, and the Mooney viscosity ML <sub>1+4</sub> is 38 to 100°C. 55.</span>
+      </p>
+      <p id="p0010" num="0010">
+        <span class="notranslate"> <span class="google-src-text">进一步地，所述补强剂为气相法白炭黑；所述填充剂为煅烧高岭土或者滑石粉；所述填充剂的水分质量分数小于0.3％。</span>Further, the reinforcing agent is fumed white carbon black; the filler is calcined kaolin or talc; the moisture content of the filler is less than 0.3%.</span>
+      </p>
+      <p id="p0011" num="0011">
+        <span class="notranslate"> <span class="google-src-text">进一步地，所述氧化锌不含任何金属物，氧化锌含量≥99.7％。</span>Further, the zinc oxide does not contain any metal substance, and the content of zinc oxide is more than or equal to 99.7%.</span>
+      </p>
+      <p id="p0012" num="0012">
+        <span class="notranslate"> <span class="google-src-text">进一步地，其特征在于，所述硅烷偶联剂为乙烯基三(β-甲氧基乙氧基)硅烷或双-[<div class="patent-image"><a href="https://patentimages.storage.googleapis.com/70/08/a9/601d8637bbd4de/BDA0000127857550000021.png"><img alt="Figure BDA0000127857550000021" class="patent-full-image" file="BDA0000127857550000021.GIF" he="34" height="136" img-content="drawing" img-format="gif" inline="yes" orientation="portrait" src="https://patentimages.storage.googleapis.com/70/08/a9/601d8637bbd4de/BDA0000127857550000021.png" wi="29" width="116"/></a></div>-(三乙氧基硅)丙基]-四硫化物；所述增塑剂为石蜡油或环烷油。</span>Further, it is characterized in that the silane coupling agent is vinyl tris (β-methoxyethoxy) silane or bis-[ <div class="patent-image"><a href="https://patentimages.storage.googleapis.com/70/08/a9/601d8637bbd4de/BDA0000127857550000021.png"><img alt="Figure BDA0000127857550000021" class="patent-full-image" file="BDA0000127857550000021.GIF" he="34" height="136" img-content="drawing" img-format="gif" inline="yes" orientation="portrait" src="https://patentimages.storage.googleapis.com/70/08/a9/601d8637bbd4de/BDA0000127857550000021.png" wi="29" width="116"/></a></div> -(triethoxysilyl)propyl]-tetrasulfide; the plasticizer is paraffin oil or naphthenic oil.</span>
+      </p>
+      <p id="p0013" num="0013">
+        <span class="notranslate"> <span class="google-src-text">进一步地，所述促进剂/助交联剂为三元乙丙复合促进剂EG-3或过氧化物助交联剂异氰脲酸三烯丙酯；所述硫化剂为硫磺或过氧化二异丙苯。</span>Further, the accelerator/assistant crosslinking agent is EPDM composite accelerator EG-3 or peroxide auxiliary crosslinking agent triallyl isocyanurate; the vulcanizing agent is sulfur or diperoxide Cumene.</span>
+      </p>
+      <p id="p0014" num="0014">
+        <span class="notranslate"> <span class="google-src-text">如上所述的一种用于35KV系列电缆附件的三元乙丙绝缘胶料的制备方法，包括如下步骤：</span>A kind of preparation method for the EPDM insulating compound of 35KV series cable accessories as mentioned above, comprises the steps:</span>
+      </p>
+      <p id="p0015" num="0015">
+        <span class="notranslate"> <span class="google-src-text">1)密炼</span>1) Banbury</span>
+      </p>
+      <p id="p0016" num="0016">
+        <span class="notranslate"> <span class="google-src-text">室温下，向密炼机中投入100份三元乙丙橡胶生胶，塑炼1～3分钟；</span>At room temperature, put 100 parts of EPDM raw rubber into the internal mixer, and masticate for 1 to 3 minutes;</span>
+      </p>
+      <p id="p0017" num="0017">
+        <span class="notranslate"> <span class="google-src-text">依次加入氧化锌5～15份，补强剂15～25份，硅烷偶联剂1～2份，填充剂40～70份，增塑剂10～30份，硬脂酸0.5～1.5份，将密炼机上顶盖上，混炼，混炼时间20～50分钟后，当温度达到130℃时将制得的胶料取出；</span>Add 5-15 parts of zinc oxide, 15-25 parts of reinforcing agent, 1-2 parts of silane coupling agent, 40-70 parts of filler, 10-30 parts of plasticizer, 0.5-1.5 parts of stearic acid, and Put the top cover on the internal mixer, and knead. After 20-50 minutes of kneading, take out the prepared rubber when the temperature reaches 130°C;</span>
+      </p>
+      <p id="p0018" num="0018">
+        <span class="notranslate"> <span class="google-src-text">2)成品制备</span>2) Finished product preparation</span>
+      </p>
+      <p id="p0019" num="0019">
+        <span class="notranslate"> <span class="google-src-text">将步骤1)得到的胶料放入开炼机薄通，加入促进剂/助交联剂2.5～3.5份，硫化剂0.8～3份，打三角包10次后打卷下片。</span>Put the rubber material obtained in step 1) into the open mill Botong, add 2.5-3.5 parts of accelerator/assistant cross-linking agent, 0.8-3 parts of vulcanizing agent, pack it into triangular bags 10 times, and roll the next piece.</span>
+      </p>
+      <p id="p0020" num="0020">
+        <span class="notranslate"> <span class="google-src-text">进一步地，步骤1)中所述三元乙丙橡胶的第三单体为亚乙基降冰片烯(ENB)，其中ENB含量4％～10％，门尼粘度ML<sub>1+4</sub>，100℃为38～55。</span>Further, the third monomer of the EPDM rubber in step 1) is ethylidene norbornene (ENB), wherein the content of ENB is 4% to 10%, and the Mooney viscosity ML <sub>1+4</sub> at 100°C is 38~55.</span>
+      </p>
+      <p id="p0021" num="0021">
+        <span class="notranslate"> <span class="google-src-text">进一步地，步骤2)中所述补强剂为气相法白炭黑；所述填充剂为煅烧高岭土或滑石粉，其中水分含量少于0.3％；所述氧化锌不含任何金属物，氧化锌质量分数≥99.7％；所述硅烷偶联剂为乙烯基三(β-甲氧基乙氧基)硅烷或双-[<div class="patent-image"><a href="https://patentimages.storage.googleapis.com/d4/d3/14/5973855ca47991/BDA0000127857550000022.png"><img alt="Figure BDA0000127857550000022" class="patent-full-image" file="BDA0000127857550000022.GIF" he="34" height="136" img-content="drawing" img-format="gif" inline="yes" orientation="portrait" src="https://patentimages.storage.googleapis.com/d4/d3/14/5973855ca47991/BDA0000127857550000022.png" wi="29" width="116"/></a></div>-(三乙氧基硅)丙基]-四硫化物；所述增塑剂为石蜡油或环烷油；所述当温度达到130℃，所需的时间为20～50分钟。</span>Further, the reinforcing agent in step 2) is fumed white carbon black; the filler is calcined kaolin or talcum powder, wherein the moisture content is less than 0.3%; the zinc oxide does not contain any metal, zinc oxide Mass fraction ≥ 99.7%; the silane coupling agent is vinyl tris (β-methoxyethoxy) silane or bis-[ <div class="patent-image"><a href="https://patentimages.storage.googleapis.com/d4/d3/14/5973855ca47991/BDA0000127857550000022.png"><img alt="Figure BDA0000127857550000022" class="patent-full-image" file="BDA0000127857550000022.GIF" he="34" height="136" img-content="drawing" img-format="gif" inline="yes" orientation="portrait" src="https://patentimages.storage.googleapis.com/d4/d3/14/5973855ca47991/BDA0000127857550000022.png" wi="29" width="116"/></a></div> -(triethoxysilane)propyl]-tetrasulfide; the plasticizer is paraffin oil or naphthenic oil; when the temperature reaches 130° C., the required time is 20 to 50 minutes.</span>
+      </p>
+      <p id="p0022" num="0022">
+        <span class="notranslate"> <span class="google-src-text">进一步地，步骤3)中所述促进剂/助交联剂为三元乙丙专用高效复合促进剂或过氧化物助交联剂异氰脲酸三烯丙酯；所述硫化剂为硫磺或过氧化二异丙苯。</span>Further, the accelerator/assistant crosslinking agent described in step 3) is a special high-efficiency composite accelerator for EPDM or a peroxide auxiliary crosslinking agent triallyl isocyanurate; the vulcanizing agent is sulfur or Dicumyl peroxide.</span>
+      </p>
+      <p id="p0023" num="0023">
+        <span class="notranslate"> <span class="google-src-text">本发明有如下有益效果：</span>The present invention has following beneficial effect:</span>
+      </p>
+      <p id="p0024" num="0024">
+        <span class="notranslate"> <span class="google-src-text">本发明采用硅烷偶联剂来改性酸性填料表面，通过活性基团与无机填料结合，得到的胶料硫化速度快，机械性能高，并具有良好的绝缘电气性能。</span>The invention uses a silane coupling agent to modify the surface of the acidic filler, and combines the active group with the inorganic filler to obtain a rubber compound with fast vulcanization speed, high mechanical performance, and good electrical insulation performance.</span>
+      </p>
+    </disclosure>
+    <mode-for-invention>
+      <p id="p0025" num="0025">
+        <span class="notranslate"> <span class="google-src-text">具体实施方式
+	</span>Detailed ways
+	</span>
+      </p>
+      <p id="p0026" num="0026">
+        <span class="notranslate"> <span class="google-src-text">下面结合具体实施例对本发明作进一步处理，但本发明并不限于以下实施例。</span>The present invention is further processed below in conjunction with specific examples, but the present invention is not limited to following examples.</span>
+      </p>
+      <p id="p0027" num="0027">
+        <span class="notranslate"> <span class="google-src-text">本发明中产品的性能参数通过以下设备测试：</span>The performance parameter of product among the present invention is tested by following equipment:</span>
+      </p>
+      <p id="p0028" num="0028">
+        <span class="notranslate"> <span class="google-src-text">TS2、TC90：橡胶硫化仪；</span>TS2, TC90: rubber vulcanization meter;</span>
+      </p>
+      <p id="p0029" num="0029">
+        <span class="notranslate"> <span class="google-src-text">硬度：硬度计；</span>Hardness: durometer;</span>
+      </p>
+      <p id="p0030" num="0030">
+        <span class="notranslate"> <span class="google-src-text">拉伸强度、撕裂强度、断裂伸长率：橡胶强度测试机；</span>Tensile strength, tear strength, elongation at break: rubber strength testing machine;</span>
+      </p>
+      <p id="p0031" num="0031">
+        <span class="notranslate"> <span class="google-src-text">绝缘强度：工频耐压测试仪；</span>Dielectric strength: power frequency withstand voltage tester;</span>
+      </p>
+      <p id="p0032" num="0032">
+        <span class="notranslate"> <span class="google-src-text">体积电阻率：绝缘电阻测试仪。</span>Volume resistivity: Insulation resistance tester.</span>
+      </p>
+      <p id="p0033" num="0033">
+        <span class="notranslate"> <span class="google-src-text">实施例1：</span>Example 1:</span>
+      </p>
+      <p id="p0034" num="0034">
+        <span class="notranslate"> <span class="google-src-text">一种用于35KV高压电缆附件的三元乙丙绝缘胶料，该绝缘胶料成份组分如下(均为质量份计)：</span>An EPDM insulating compound used for 35KV high-voltage cable accessories, the insulating compound has the following components (all in parts by mass):</span>
+      </p>
+      <p id="p0035" num="0035">
+        <span class="notranslate">
+          <span class="google-src-text">
+            <div class="patent-image"><a href="https://patentimages.storage.googleapis.com/e2/70/ff/d0b7086b3299b7/BDA0000127857550000031.png"><img alt="Figure BDA0000127857550000031" class="patent-full-image" file="BDA0000127857550000031.GIF" he="309" height="1236" img-content="drawing" img-format="gif" inline="no" orientation="portrait" src="https://patentimages.storage.googleapis.com/e2/70/ff/d0b7086b3299b7/BDA0000127857550000031.png" wi="700" width="2800"/></a></div>
+          </span>
+          <div class="patent-image"><a href="https://patentimages.storage.googleapis.com/e2/70/ff/d0b7086b3299b7/BDA0000127857550000031.png"><img alt="Figure BDA0000127857550000031" class="patent-full-image" file="BDA0000127857550000031.GIF" he="309" height="1236" img-content="drawing" img-format="gif" inline="no" orientation="portrait" src="https://patentimages.storage.googleapis.com/e2/70/ff/d0b7086b3299b7/BDA0000127857550000031.png" wi="700" width="2800"/></a></div>
+        </span>
+      </p>
+      <p id="p0036" num="0036">
+        <span class="notranslate"> <span class="google-src-text">如上述的一种用于35KV高压电缆附件的三元乙丙绝缘胶料的制备方法，包括如下步骤：</span>A kind of preparation method for the EPDM insulating rubber compound that is used for 35KV high-voltage cable accessories as above, comprises the following steps:</span>
+      </p>
+      <p id="p0037" num="0037">
+        <span class="notranslate"> <span class="google-src-text">室温下向密炼机(浙江瑞安瑞日橡塑机械有限公司)中投入100份三元乙丙橡胶生胶，先塑炼1分钟后依次加入5份氧化锌，25份气相法白炭黑，1份乙烯基三(β-甲氧基乙氧基)硅烷(A-172)，70份煅烧高岭土，30份石蜡油，1份硬脂酸，将密炼机上顶盖上，混炼40分钟后，当温度达到130℃时将制得的胶料取出，放入开炼机(浙江无锡沪东橡塑机械厂，XK-400A)薄通，加入3份三元乙丙复合促进剂EG-3，1份硫磺，打三角包10次后打卷下片。其TS2：1.2min；TC90：4.1min；硬度：55(ShoreA)，拉伸强度：15.2Mpa；撕裂强度：26KN/m；断裂伸长率：650％；绝缘强度：23.5KV/mm，体积电阻率：1.2×10<sup>13</sup>Ω·cm。</span>Put 100 parts of EPDM raw rubber into the internal mixer (Zhejiang Ruian Ruiri Rubber and Plastic Machinery Co., Ltd.) at room temperature, first masticate for 1 minute, then add 5 parts of zinc oxide and 25 parts of fumed silica, 1 part of vinyl tris (β-methoxyethoxy) silane (A-172), 70 parts of calcined kaolin, 30 parts of paraffin oil, 1 part of stearic acid, put the top cover on the internal mixer, and knead for 40 minutes Finally, when the temperature reaches 130°C, take out the prepared rubber material, put it into an open mill (Zhejiang Wuxi Hudong Rubber and Plastic Machinery Factory, XK-400A) and add 3 parts of EPDM composite accelerator EG- 3. 1 part of sulfur, wrapped in a triangular bag 10 times, then rolled and sliced. Its TS2: 1.2min; TC90: 4.1min; hardness: 55 (ShoreA), tensile strength: 15.2Mpa; tear strength: 26KN/m; elongation at break: 650%; dielectric strength: 23.5KV/mm, volume Resistivity: 1.2×10 <sup>13</sup> Ω·cm.</span>
+      </p>
+      <p id="p0038" num="0038">
+        <span class="notranslate"> <span class="google-src-text">实施例2：</span>Example 2:</span>
+      </p>
+      <p id="p0039" num="0039">
+        <span class="notranslate"> <span class="google-src-text">一种用于35KV高压电缆附件的三元乙丙绝缘胶料，该绝缘胶料成份组分如下(均为质量份计)：</span>An EPDM insulating compound used for 35KV high-voltage cable accessories, the insulating compound has the following components (all in parts by mass):</span>
+      </p>
+      <p id="p0040" num="0040">
+        <span class="notranslate">
+          <span class="google-src-text">
+            <div class="patent-image"><a href="https://patentimages.storage.googleapis.com/27/23/7a/6243c78d2506de/BDA0000127857550000041.png"><img alt="Figure BDA0000127857550000041" class="patent-full-image" file="BDA0000127857550000041.GIF" he="318" height="1272" img-content="drawing" img-format="gif" inline="no" orientation="portrait" src="https://patentimages.storage.googleapis.com/27/23/7a/6243c78d2506de/BDA0000127857550000041.png" wi="700" width="2800"/></a></div>
+          </span>
+          <div class="patent-image"><a href="https://patentimages.storage.googleapis.com/27/23/7a/6243c78d2506de/BDA0000127857550000041.png"><img alt="Figure BDA0000127857550000041" class="patent-full-image" file="BDA0000127857550000041.GIF" he="318" height="1272" img-content="drawing" img-format="gif" inline="no" orientation="portrait" src="https://patentimages.storage.googleapis.com/27/23/7a/6243c78d2506de/BDA0000127857550000041.png" wi="700" width="2800"/></a></div>
+        </span>
+      </p>
+      <p id="p0041" num="0041">
+        <span class="notranslate"> <span class="google-src-text">如上述的一种用于35KV高压电缆附件的三元乙丙绝缘胶料的制备方法，包括如下步骤：</span>A kind of preparation method for the EPDM insulating rubber compound that is used for 35KV high-voltage cable accessories as above, comprises the following steps:</span>
+      </p>
+      <p id="p0042" num="0042">
+        <span class="notranslate"> <span class="google-src-text">室温下向密炼机中投入100份三元乙丙橡胶生胶，先塑炼3分钟后依次加入5份氧化锌，20份气相法白炭黑，1.5份乙烯基三(β-甲氧基乙氧基)硅烷(A-172)，60份煅烧高岭土，25份石蜡油，1份硬脂酸，将密炼机上顶盖上，混炼20分钟后，当温度达到130℃时将制得的胶料取出，放入开炼机薄通，加入2份异氰脲酸三烯丙酯，3份过氧化二异丙苯(DCP)，打三角包10次后打卷下片。其TS2：1min；TC90：3.8min；硬度：54(ShoreA)，拉伸强度：10.2Mpa；撕裂强度：21KN/m；断裂伸长率：360％；绝缘强度：22.8KV/mm，体积电阻率：1.3×10<sup>13</sup>Ω·cm。使用的设备：橡胶硫化仪，硬度计，橡胶强度测试机，工频耐压测试仪，绝缘电阻测试仪。</span>Put 100 parts of EPDM raw rubber into the internal mixer at room temperature, first masticate for 3 minutes, then add 5 parts of zinc oxide, 20 parts of fumed silica, 1.5 parts of vinyl tris(β-methoxy Ethoxy) silane (A-172), 60 parts of calcined kaolin, 25 parts of paraffin oil, 1 part of stearic acid, put the top cover on the internal mixer, and after mixing for 20 minutes, when the temperature reaches 130 ° C, it will be prepared The sizing material is taken out, put into the open mill thin pass, add 2 parts of triallyl isocyanurate, 3 parts of dicumyl peroxide (DCP), make triangle bag 10 times and roll the next sheet. Its TS2: 1min; TC90: 3.8min; hardness: 54 (ShoreA), tensile strength: 10.2Mpa; tear strength: 21KN/m; elongation at break: 360%; dielectric strength: 22.8KV/mm, volume resistance Ratio: 1.3×10 <sup>13</sup> Ω·cm. Equipment used: rubber vulcanization tester, hardness tester, rubber strength tester, power frequency withstand voltage tester, insulation resistance tester.</span>
+      </p>
+      <p id="p0043" num="0043">
+        <span class="notranslate"> <span class="google-src-text">实施例3：</span>Example 3:</span>
+      </p>
+      <p id="p0044" num="0044">
+        <span class="notranslate"> <span class="google-src-text">一种用于35KV高压电缆附件的三元乙丙绝缘胶料，该绝缘胶料成份组分如下(均为质量份计)：</span>An EPDM insulating compound used for 35KV high-voltage cable accessories, the insulating compound has the following components (all in parts by mass):</span>
+      </p>
+      <p id="p0045" num="0045">
+        <span class="notranslate">
+          <span class="google-src-text">
+            <div class="patent-image"><a href="https://patentimages.storage.googleapis.com/a9/77/24/55505568d79ce0/BDA0000127857550000042.png"><img alt="Figure BDA0000127857550000042" class="patent-full-image" file="BDA0000127857550000042.GIF" he="46" height="184" img-content="drawing" img-format="gif" inline="no" orientation="portrait" src="https://patentimages.storage.googleapis.com/a9/77/24/55505568d79ce0/BDA0000127857550000042.png" wi="700" width="2800"/></a></div>
+          </span>
+          <div class="patent-image"><a href="https://patentimages.storage.googleapis.com/a9/77/24/55505568d79ce0/BDA0000127857550000042.png"><img alt="Figure BDA0000127857550000042" class="patent-full-image" file="BDA0000127857550000042.GIF" he="46" height="184" img-content="drawing" img-format="gif" inline="no" orientation="portrait" src="https://patentimages.storage.googleapis.com/a9/77/24/55505568d79ce0/BDA0000127857550000042.png" wi="700" width="2800"/></a></div>
+        </span>
+      </p>
+      <p id="p0046" num="0046">
+        <span class="notranslate">
+          <span class="google-src-text">
+            <span class="patent-image-not-available"></span>
+          </span>
+          <span class="patent-image-not-available"></span>
+        </span>
+      </p>
+      <p id="p0047" num="0047">
+        <span class="notranslate"> <span class="google-src-text">如上述的一种用于35KV高压电缆附件的三元乙丙绝缘胶料的制备方法，包括如下步骤：</span>A kind of preparation method for the EPDM insulating rubber compound that is used for 35KV high-voltage cable accessories as above, comprises the following steps:</span>
+      </p>
+      <p id="p0048" num="0048">
+        <span class="notranslate"> <span class="google-src-text">室温下向密炼机中投入100份三元乙丙橡胶生胶，先塑炼2分钟后依次加入10份氧化锌，15份气相法白炭黑，0.8份乙烯基三(β-甲氧基乙氧基)硅烷(A-172)，55份煅烧高岭土，22份石蜡油，1份硬脂酸，将密炼机上顶盖上，混炼50分钟后，当温度达到130℃时将制得的胶料取出，放入开炼机薄通，加入3份三元乙丙复合促进剂EG-3，1.2份硫磺，打三角包10次后打卷下片。其TS2：1.1min；TC90：4.0min；硬度：50(ShoreA)，拉伸强度：10.5Mpa；撕裂强度：24KN/m；断裂伸长率：610％；绝缘强度：22.3KV/mm，体积电阻率：1.0×10<sup>13</sup>Ω·cm。使用的设备：橡胶硫化仪，硬度计，橡胶强度测试机，工频耐压测试仪，绝缘电阻测试仪。</span>Put 100 parts of EPDM raw rubber into the internal mixer at room temperature, first masticate for 2 minutes, then add 10 parts of zinc oxide, 15 parts of fumed silica, 0.8 parts of vinyl tris(β-methoxy Ethoxy) silane (A-172), 55 parts of calcined kaolin, 22 parts of paraffin oil, 1 part of stearic acid, put the top cover on the internal mixer, and after mixing for 50 minutes, when the temperature reaches 130 ° C, it will be prepared Take out the sizing material, put it into the open mill Botong, add 3 parts of EPDM composite accelerator EG-3, 1.2 parts of sulfur, make triangular bags 10 times, and roll the next sheet. Its TS2: 1.1min; TC90: 4.0min; hardness: 50 (ShoreA), tensile strength: 10.5Mpa; tear strength: 24KN/m; elongation at break: 610%; dielectric strength: 22.3KV/mm, volume Resistivity: 1.0×10 <sup>13</sup> Ω·cm. Equipment used: rubber vulcanization tester, hardness tester, rubber strength tester, power frequency withstand voltage tester, insulation resistance tester.</span>
+      </p>
+      <p id="p0049" num="0049">
+        <span class="notranslate"> <span class="google-src-text">实施例4：</span>Example 4:</span>
+      </p>
+      <p id="p0050" num="0050">
+        <span class="notranslate"> <span class="google-src-text">一种用于35KV高压电缆附件的三元乙丙绝缘胶料，该绝缘胶料成份组分如下(均为质量份计)：</span>An EPDM insulating compound used for 35KV high-voltage cable accessories, the insulating compound has the following components (all in parts by mass):</span>
+      </p>
+      <p id="p0051" num="0051">
+        <span class="notranslate"> <span class="google-src-text">三元乙丙橡胶生胶(第三单体是ENB，ENB含量是4％，</span>EPDM raw rubber (the third monomer is ENB, ENB content is 4%,</span>
+      </p>
+      <p id="p0052" num="0052">
+        <span class="notranslate">
+          <span class="google-src-text">
+            <div class="patent-image"><a href="https://patentimages.storage.googleapis.com/64/3e/8e/f9ce5bcacd58b1/BDA0000127857550000052.png"><img alt="Figure BDA0000127857550000052" class="patent-full-image" file="BDA0000127857550000052.GIF" he="279" height="1116" img-content="drawing" img-format="gif" inline="no" orientation="portrait" src="https://patentimages.storage.googleapis.com/64/3e/8e/f9ce5bcacd58b1/BDA0000127857550000052.png" wi="700" width="2800"/></a></div>
+          </span>
+          <div class="patent-image"><a href="https://patentimages.storage.googleapis.com/64/3e/8e/f9ce5bcacd58b1/BDA0000127857550000052.png"><img alt="Figure BDA0000127857550000052" class="patent-full-image" file="BDA0000127857550000052.GIF" he="279" height="1116" img-content="drawing" img-format="gif" inline="no" orientation="portrait" src="https://patentimages.storage.googleapis.com/64/3e/8e/f9ce5bcacd58b1/BDA0000127857550000052.png" wi="700" width="2800"/></a></div>
+        </span>
+      </p>
+      <p id="p0053" num="0053">
+        <span class="notranslate">
+          <span class="google-src-text">
+            <div class="patent-image"><a href="https://patentimages.storage.googleapis.com/29/04/55/f8bb8446ea101d/BDA0000127857550000061.png"><img alt="Figure BDA0000127857550000061" class="patent-full-image" file="BDA0000127857550000061.GIF" he="24" height="96" img-content="drawing" img-format="gif" inline="no" orientation="portrait" src="https://patentimages.storage.googleapis.com/29/04/55/f8bb8446ea101d/BDA0000127857550000061.png" wi="700" width="2800"/></a></div>
+          </span>
+          <div class="patent-image"><a href="https://patentimages.storage.googleapis.com/29/04/55/f8bb8446ea101d/BDA0000127857550000061.png"><img alt="Figure BDA0000127857550000061" class="patent-full-image" file="BDA0000127857550000061.GIF" he="24" height="96" img-content="drawing" img-format="gif" inline="no" orientation="portrait" src="https://patentimages.storage.googleapis.com/29/04/55/f8bb8446ea101d/BDA0000127857550000061.png" wi="700" width="2800"/></a></div>
+        </span>
+      </p>
+      <p id="p0054" num="0054">
+        <span class="notranslate"> <span class="google-src-text">如上述的一种用于35KV高压电缆附件的三元乙丙绝缘胶料的制备方法，包括如下步骤：</span>A kind of preparation method for the EPDM insulating rubber compound that is used for 35KV high-voltage cable accessories as above, comprises the following steps:</span>
+      </p>
+      <p id="p0055" num="0055">
+        <span class="notranslate"> <span class="google-src-text">室温下向密炼机中投入100份三元乙丙橡胶生胶，先塑炼3分钟后依次加入15份氧化锌，15份气相法白炭黑，2份双-[<div class="patent-image"><a href="https://patentimages.storage.googleapis.com/9a/38/85/4f4d4327ae1fa3/BDA0000127857550000062.png"><img alt="Figure BDA0000127857550000062" class="patent-full-image" file="BDA0000127857550000062.GIF" he="34" height="136" img-content="drawing" img-format="gif" inline="yes" orientation="portrait" src="https://patentimages.storage.googleapis.com/9a/38/85/4f4d4327ae1fa3/BDA0000127857550000062.png" wi="29" width="116"/></a></div>-(三乙氧基硅)丙基]-四硫化物，40份滑石粉，10份环烷油，1.5份硬脂酸，将密炼机上顶盖上，混炼30分钟后，当温度达到130℃时将制得的胶料取出，放入开炼机薄通，加入2.5份三元乙丙复合促进剂EG-3，0.8份硫磺，打三角包10次后打卷下片。</span>Put 100 parts of EPDM raw rubber into the internal mixer at room temperature, first masticate for 3 minutes and then add 15 parts of zinc oxide, 15 parts of fumed silica, 2 parts of bis-[ <div class="patent-image"><a href="https://patentimages.storage.googleapis.com/9a/38/85/4f4d4327ae1fa3/BDA0000127857550000062.png"><img alt="Figure BDA0000127857550000062" class="patent-full-image" file="BDA0000127857550000062.GIF" he="34" height="136" img-content="drawing" img-format="gif" inline="yes" orientation="portrait" src="https://patentimages.storage.googleapis.com/9a/38/85/4f4d4327ae1fa3/BDA0000127857550000062.png" wi="29" width="116"/></a></div> -(triethoxysilyl)propyl]-tetrasulfide, 40 parts of talcum powder, 10 parts of naphthenic oil, 1.5 parts of stearic acid, put the top cover on the internal mixer, and after mixing for 30 minutes, when the temperature reaches Take out the prepared rubber material at 130°C, put it into the open mill, add 2.5 parts of EPDM composite accelerator EG-3, and 0.8 parts of sulfur, pack it into a triangular bag 10 times, and roll it out.</span>
+      </p>
+      <p id="p0056" num="0056">
+        <span class="notranslate"> <span class="google-src-text">实施例5：</span>Example 5:</span>
+      </p>
+      <p id="p0057" num="0057">
+        <span class="notranslate"> <span class="google-src-text">一种用于35KV高压电缆附件的三元乙丙绝缘胶料，该绝缘胶料成份组分如下(均为质量份计)：</span>An EPDM insulating compound used for 35KV high-voltage cable accessories, the insulating compound has the following components (all in parts by mass):</span>
+      </p>
+      <p id="p0058" num="0058">
+        <span class="notranslate"> <span class="google-src-text">三元乙丙橡胶生胶(第三单体是ENB，ENB含量是10％，</span>EPDM raw rubber (the third monomer is ENB, ENB content is 10%,</span>
+      </p>
+      <p id="p0059" num="0059">
+        <span class="notranslate">
+          <span class="google-src-text">
+            <div class="patent-image"><a href="https://patentimages.storage.googleapis.com/93/16/d3/45e03f7db82d90/BDA0000127857550000063.png"><img alt="Figure BDA0000127857550000063" class="patent-full-image" file="BDA0000127857550000063.GIF" he="316" height="1264" img-content="drawing" img-format="gif" inline="no" orientation="portrait" src="https://patentimages.storage.googleapis.com/93/16/d3/45e03f7db82d90/BDA0000127857550000063.png" wi="700" width="2800"/></a></div>
+          </span>
+          <div class="patent-image"><a href="https://patentimages.storage.googleapis.com/93/16/d3/45e03f7db82d90/BDA0000127857550000063.png"><img alt="Figure BDA0000127857550000063" class="patent-full-image" file="BDA0000127857550000063.GIF" he="316" height="1264" img-content="drawing" img-format="gif" inline="no" orientation="portrait" src="https://patentimages.storage.googleapis.com/93/16/d3/45e03f7db82d90/BDA0000127857550000063.png" wi="700" width="2800"/></a></div>
+        </span>
+      </p>
+      <p id="p0060" num="0060">
+        <span class="notranslate"> <span class="google-src-text">如上述的一种用于35KV高压电缆附件的三元乙丙绝缘胶料的制备方法，包括如下步骤：</span>A kind of preparation method for the EPDM insulating rubber compound that is used for 35KV high-voltage cable accessories as above, comprises the following steps:</span>
+      </p>
+      <p id="p0061" num="0061">
+        <span class="notranslate"> <span class="google-src-text">室温下向密炼机中投入100份三元乙丙橡胶生胶，先塑炼3分钟后依次加入15份氧化锌，15份气相法白炭黑，2份双-[<span class="patent-image-not-available"></span>-(三乙氧基硅)丙基]-四硫化物，40份滑石粉，10份环烷油，0.5份硬脂酸，将密炼机上顶盖上，混炼30分钟后，当温度达到130℃时将制得的胶料取出，放入开炼机薄通，加入3.5份三元乙丙复合促进剂EG-3，0.8份硫磺，打三角包10次后打卷下片。</span>Put 100 parts of EPDM raw rubber into the internal mixer at room temperature, first masticate for 3 minutes and then add 15 parts of zinc oxide, 15 parts of fumed silica, 2 parts of bis-[ <span class="patent-image-not-available"></span> -(triethoxysilyl)propyl]-tetrasulfide, 40 parts of talcum powder, 10 parts of naphthenic oil, 0.5 part of stearic acid, put the top cover on the internal mixer, and after mixing for 30 minutes, when the temperature reaches Take out the prepared rubber material at 130°C, put it into the open mill, add 3.5 parts of EPDM composite accelerator EG-3, and 0.8 parts of sulfur, pack it into a triangular bag 10 times, and roll it out.</span>
+      </p>
+      <p id="p0062" num="0062">
+        <span class="notranslate"> <span class="google-src-text">显然，本发明的上述实施例仅仅是为清楚地说明本发明所作的举例，而并非是对本发明的实施方式的限定。对于所属领域的普通技术人员来说，在上述说明的基础上还可以做出其它不同形式的变化或变动。这里无法对所有的实施方式予以穷举。凡是属于本发明的技术方案所引伸出的显而易见的变化或变动仍处于本发明的保护范围之列。</span>Apparently, the above-mentioned embodiments of the present invention are only examples for clearly illustrating the present invention, rather than limiting the implementation of the present invention. For those of ordinary skill in the art, other changes or changes in different forms can be made on the basis of the above description. All the implementation manners cannot be exhaustively listed here. All obvious changes or variations derived from the technical solutions of the present invention are still within the protection scope of the present invention.</span>
+      </p>
+    </mode-for-invention>
+  </description>
+  </div>
+  </section>
+
+  <section itemprop="claims" itemscope>
+    <h2>Claims (<span itemprop="count">10</span>)</h2>
+    <aside>Translated from <span itemprop="translatedLanguage">Chinese</span></aside>
+    <div itemprop="content" html><claims lang="EN" load-source="google" mxw-id="PCLM390506092">
+    <claim id="zh-cl0001" num="0001">
+      <claim-text>
+        <span class="notranslate"> <span class="google-src-text">1.一种用于35KV系列电缆附件的三元乙丙绝缘胶料，其特征在于，该绝缘胶料成份组分如下，均为质量份：</span>1. An EPDM insulating compound for 35KV series cable accessories, characterized in that, the insulating compound has the following components, all in parts by mass:</span>
+      </claim-text>
+      <claim-text>
+        <span class="notranslate">
+          <span class="google-src-text">
+            <div class="patent-image"><a href="https://patentimages.storage.googleapis.com/c9/15/44/2acdf749e970be/FDA0000127857540000011.png"><img alt="Figure FDA0000127857540000011" class="patent-full-image" file="FDA0000127857540000011.GIF" he="533" height="2132" id="ifm0001" img-content="drawing" img-format="gif" inline="no" orientation="portrait" src="https://patentimages.storage.googleapis.com/c9/15/44/2acdf749e970be/FDA0000127857540000011.png" wi="700" width="2800"/></a></div>
+          </span>
+          <div class="patent-image"><a href="https://patentimages.storage.googleapis.com/c9/15/44/2acdf749e970be/FDA0000127857540000011.png"><img alt="Figure FDA0000127857540000011" class="patent-full-image" file="FDA0000127857540000011.GIF" he="533" height="2132" id="ifm0001" img-content="drawing" img-format="gif" inline="no" orientation="portrait" src="https://patentimages.storage.googleapis.com/c9/15/44/2acdf749e970be/FDA0000127857540000011.png" wi="700" width="2800"/></a></div>
+        </span>
+      </claim-text>
+    </claim>
+    <claim id="zh-cl0002" num="0002">
+      <claim-text>
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </claim-text>
+      <claim-text>
+        <span class="notranslate"> <span class="google-src-text">2.根据权利要求1所述的一种用于35KV系列电缆附件的三元乙丙绝缘胶料及其制备方法，其特征在于，所述三元乙丙橡胶的第三单体为亚乙基降冰片烯，其中亚乙基降冰片烯摩尔百分数为4％～10％，门尼粘度ML<sub>1+4</sub>，100℃为38～55。</span>2. A kind of EPDM insulating compound for 35KV series cable accessories and preparation method thereof according to claim 1, is characterized in that, the 3rd monomer of described EPDM rubber is ethylene glycol Bornene, wherein the mole percentage of ethylidene norbornene is 4%-10%, Mooney viscosity ML <sub>1+4</sub> , 38-55 at 100°C.</span>
+      </claim-text>
+    </claim>
+    <claim id="zh-cl0003" num="0003">
+      <claim-text>
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </claim-text>
+      <claim-text>
+        <span class="notranslate"> <span class="google-src-text">3.根据权利要求1所述的一种用于35KV高压电缆附件的三元乙丙绝缘胶料，其特征在于，所述补强剂为气相法白炭黑；所述填充剂为煅烧高岭土或者滑石粉；所述填充剂水分的质量分数小于0.3％。</span>3. A kind of EPDM insulating compound for 35KV high-voltage cable accessories according to claim 1, characterized in that, the reinforcing agent is fumed silica; the filler is calcined kaolin or Talc powder; the mass fraction of moisture in the filler is less than 0.3%.</span>
+      </claim-text>
+    </claim>
+    <claim id="zh-cl0004" num="0004">
+      <claim-text>
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </claim-text>
+      <claim-text>
+        <span class="notranslate"> <span class="google-src-text">4.根据权利要求1所述的一种用于35KV高压电缆附件的三元乙丙绝缘胶料，其特征在于，所述氧化锌不含任何金属物，氧化锌质量分数≥99.7％。</span>4. The EPDM insulating compound used for 35KV high-voltage cable accessories according to claim 1, wherein the zinc oxide does not contain any metal matter, and the mass fraction of zinc oxide is ≥99.7%.</span>
+      </claim-text>
+    </claim>
+    <claim id="zh-cl0005" num="0005">
+      <claim-text>
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </claim-text>
+      <claim-text>
+        <span class="notranslate"> <span class="google-src-text">5.根据权利要求1所述的一种用于35KV高压电缆附件的三元乙丙绝缘胶料，其特征在于，所述硅烷偶联剂为乙烯基三(β-甲氧基乙氧基)硅烷或双-[<div class="patent-image"><a href="https://patentimages.storage.googleapis.com/12/e7/7a/beca2b889ec1f0/FDA0000127857540000012.png"><img alt="Figure FDA0000127857540000012" class="patent-full-image" file="FDA0000127857540000012.GIF" he="34" height="136" id="ifm0002" img-content="drawing" img-format="gif" inline="yes" orientation="portrait" src="https://patentimages.storage.googleapis.com/12/e7/7a/beca2b889ec1f0/FDA0000127857540000012.png" wi="29" width="116"/></a></div>-(三乙氧基硅)丙基]-四硫化物；所述增塑剂为石蜡油或环烷油。</span>5. A kind of EPDM insulating compound for 35KV high-voltage cable accessories according to claim 1, characterized in that, the silane coupling agent is vinyl tris (β-methoxyethoxy) Silane or bis-[ <div class="patent-image"><a href="https://patentimages.storage.googleapis.com/12/e7/7a/beca2b889ec1f0/FDA0000127857540000012.png"><img alt="Figure FDA0000127857540000012" class="patent-full-image" file="FDA0000127857540000012.GIF" he="34" height="136" id="ifm0002" img-content="drawing" img-format="gif" inline="yes" orientation="portrait" src="https://patentimages.storage.googleapis.com/12/e7/7a/beca2b889ec1f0/FDA0000127857540000012.png" wi="29" width="116"/></a></div> -(triethoxysilyl)propyl]-tetrasulfide; the plasticizer is paraffin oil or naphthenic oil.</span>
+      </claim-text>
+    </claim>
+    <claim id="zh-cl0006" num="0006">
+      <claim-text>
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+      </claim-text>
+      <claim-text>
+        <span class="notranslate"> <span class="google-src-text">6.根据权利要求1所述的一种用于35KV高压电缆附件的三元乙丙绝缘胶料，其特征在于，所述促进剂/助交联剂为三元乙丙复合促进剂EG-3或过氧化物助交联剂异氰脲酸三烯丙酯；所述硫化剂为硫磺或过氧化二异丙苯。</span>6. A kind of EPDM insulating compound for 35KV high-voltage cable accessories according to claim 1, characterized in that, the accelerator/assistant crosslinking agent is EPDM composite accelerator EG-3 Or peroxide auxiliary cross-linking agent triallyl isocyanurate; the vulcanizing agent is sulfur or dicumyl peroxide.</span>
+      </claim-text>
+    </claim>
+    <claim id="zh-cl0007" num="0007">
+      <claim-text>
+        <claim-ref idref="zh-cl0001"> </claim-ref>
+        <claim-ref idref="zh-cl0002"> </claim-ref>
+        <claim-ref idref="zh-cl0003"> </claim-ref>
+        <claim-ref idref="zh-cl0004"> </claim-ref>
+        <claim-ref idref="zh-cl0005"> </claim-ref>
+        <claim-ref idref="zh-cl0006"> </claim-ref>
+      </claim-text>
+      <claim-text>
+        <span class="notranslate"> <span class="google-src-text">7.如权利要求1～6任一所述的一种用于35KV高压电缆附件的三元乙丙绝缘胶料的制备方法，其特征在于，包括如下步骤：</span>7. A kind of preparation method for the EPDM insulating compound of 35KV high-voltage cable accessories as described in any one of claims 1～6, it is characterized in that, comprises the steps:</span>
+      </claim-text>
+      <claim-text>
+        <span class="notranslate"> <span class="google-src-text">1)密炼</span>1) Banbury</span>
+      </claim-text>
+      <claim-text>
+        <span class="notranslate"> <span class="google-src-text">室温下，向密炼机中投入按质量份计的100份三元乙丙橡胶生胶，塑炼1～3分钟；依次加入按质量份计的氧化锌5～15份，补强剂15～25份，硅烷偶联剂1～2份，填充剂40～70份，增塑剂10～30份，硬脂酸0.5～1.5份，混炼，当温度达到130℃时将制得的胶料取出；</span>At room temperature, put 100 parts by mass of EPDM raw rubber into the internal mixer, and masticate for 1 to 3 minutes; sequentially add 5 to 15 parts by mass of zinc oxide, 15 to 15 parts of reinforcing agent 25 parts, 1 to 2 parts of silane coupling agent, 40 to 70 parts of filler, 10 to 30 parts of plasticizer, 0.5 to 1.5 parts of stearic acid, kneading, when the temperature reaches 130 ° C, the prepared rubber take out;</span>
+      </claim-text>
+      <claim-text>
+        <span class="notranslate"> <span class="google-src-text">2)成品制备</span>2) Finished product preparation</span>
+      </claim-text>
+      <claim-text>
+        <span class="notranslate"> <span class="google-src-text">将步骤2)得到的胶料放入开炼机薄通，加入按质量份计的促进剂/助交联剂2.5～3.5份，硫化剂0.8～3份，打三角包10次后打卷下片。</span>Put the rubber material obtained in step 2) into the open mill Botong, add 2.5-3.5 parts by mass of accelerator/assistant cross-linking agent, 0.8-3 parts of vulcanizing agent, pack it into a triangular bag 10 times, and roll it out piece.</span>
+      </claim-text>
+    </claim>
+    <claim id="zh-cl0008" num="0008">
+      <claim-text>
+        <claim-ref idref="zh-cl0007"> </claim-ref>
+      </claim-text>
+      <claim-text>
+        <span class="notranslate"> <span class="google-src-text">8.根据权利要求7所述的制备方法，其特征在于，步骤1)中所述三元乙丙橡胶的第三单体为亚乙基降冰片烯，其中亚乙基降冰片烯含量4％～10％，门尼粘度ML<sub>1+4</sub>，100℃为38～55。</span>8. The preparation method according to claim 7, wherein the third monomer of the EPDM rubber described in step 1) is ethylidene norbornene, wherein the content of ethylidene norbornene is 4% ~10%, Mooney viscosity ML <sub>1+4</sub> , 38-55 at 100°C.</span>
+      </claim-text>
+    </claim>
+    <claim id="zh-cl0009" num="0009">
+      <claim-text>
+        <claim-ref idref="zh-cl0007"> </claim-ref>
+      </claim-text>
+      <claim-text>
+        <span class="notranslate"> <span class="google-src-text">9.根据权利要求7所述的制备方法，其特征在于，步骤1)中所述补强剂为气相法白炭黑；所述填充剂为煅烧高岭土或滑石粉，其中水分含量小于0.3％；所述氧化锌不含任何金属物，氧化锌质量分数≥99.7％；所述硅烷偶联剂为乙烯基三(β-甲氧基乙氧基)硅烷或双-[<div class="patent-image"><a href="https://patentimages.storage.googleapis.com/df/58/cb/da0b211ff83d35/FDA0000127857540000021.png"><img alt="Figure FDA0000127857540000021" class="patent-full-image" file="FDA0000127857540000021.GIF" he="34" height="136" id="ifm0003" img-content="drawing" img-format="gif" inline="yes" orientation="portrait" src="https://patentimages.storage.googleapis.com/df/58/cb/da0b211ff83d35/FDA0000127857540000021.png" wi="29" width="116"/></a></div>-(三乙氧基硅)丙基]-四硫化物；所述增塑剂为石蜡油或环烷油；所述当温度达到130℃，所需的时间为20～50分钟。</span>9. The preparation method according to claim 7, wherein the reinforcing agent in step 1) is fumed silica; the filler is calcined kaolin or talc, wherein the moisture content is less than 0.3%; The zinc oxide does not contain any metals, and the mass fraction of zinc oxide is ≥99.7%; the silane coupling agent is vinyl tris (β-methoxyethoxy) silane or bis-[ <div class="patent-image"><a href="https://patentimages.storage.googleapis.com/df/58/cb/da0b211ff83d35/FDA0000127857540000021.png"><img alt="Figure FDA0000127857540000021" class="patent-full-image" file="FDA0000127857540000021.GIF" he="34" height="136" id="ifm0003" img-content="drawing" img-format="gif" inline="yes" orientation="portrait" src="https://patentimages.storage.googleapis.com/df/58/cb/da0b211ff83d35/FDA0000127857540000021.png" wi="29" width="116"/></a></div> -(triethoxysilane)propyl]-tetrasulfide; the plasticizer is paraffin oil or naphthenic oil; when the temperature reaches 130° C., the required time is 20 to 50 minutes.</span>
+      </claim-text>
+    </claim>
+    <claim id="zh-cl0010" num="0010">
+      <claim-text>
+        <claim-ref idref="zh-cl0007"> </claim-ref>
+      </claim-text>
+      <claim-text>
+        <span class="notranslate"> <span class="google-src-text">10.根据权利要求7所述的制备方法，其特征在于，步骤2)中所述促进剂/助交联剂为三元乙丙专用高效复合促进剂或过氧化物助交联剂异氰脲酸三烯丙酯；所述硫化剂为硫磺或过氧化二异丙苯。</span>10. The preparation method according to claim 7, characterized in that, the accelerator/crosslinking assistant described in step 2) is a special high-efficiency composite accelerator for EPDM or a peroxide auxiliary crosslinking agent isocyanurate acid triallyl ester; the vulcanizing agent is sulfur or dicumyl peroxide.</span>
+      </claim-text>
+    </claim>
+  </claims>
+  </div>
+  </section>
+
+  <section itemprop="application" itemscope>
+
+    <section itemprop="metadata" itemscope>
+      <span itemprop="applicationNumber">CN201110458367.4A</span>
+      <span itemprop="priorityDate">2011-12-31</span>
+      <span itemprop="filingDate">2011-12-31</span>
+      <span itemprop="title">A kind of Ethylene Propylene Terpolymer insulation compound for 35KV HV cable accessories and preparation method thereof 
+       </span>
+      <span itemprop="ifiStatus">Expired - Fee Related</span>
+      
+      <a href="/patent/CN102702624B/en">
+        <span itemprop="representativePublication">CN102702624B</span>
+        (<span itemprop="primaryLanguage">en</span>)
+      </a>
+    </section>
+
+    <h2>Priority Applications (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Application Number</th>
+          <th>Priority Date</th>
+          <th>Filing Date</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="priorityApps" itemscope repeat>
+          <td>
+            <span itemprop="applicationNumber">CN201110458367.4A</span>
+            
+            <a href="/patent/CN102702624B/en">
+              <span itemprop="representativePublication">CN102702624B</span>
+                (<span itemprop="primaryLanguage">en</span>)
+            </a>
+          </td>
+          <td itemprop="priorityDate">2011-12-31</td>
+          <td itemprop="filingDate">2011-12-31</td>
+          <td itemprop="title">A kind of Ethylene Propylene Terpolymer insulation compound for 35KV HV cable accessories and preparation method thereof 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Applications Claiming Priority (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Application Number</th>
+          <th>Priority Date</th>
+          <th>Filing Date</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="appsClaimingPriority" itemscope repeat>
+          <td>
+            <span itemprop="applicationNumber">CN201110458367.4A</span>
+            <a href="/patent/CN102702624B/en">
+              <span itemprop="representativePublication">CN102702624B</span>
+                (<span itemprop="primaryLanguage">en</span>)
+            </a>
+          </td>
+          <td itemprop="priorityDate">2011-12-31</td>
+          <td itemprop="filingDate">2011-12-31</td>
+          <td itemprop="title">A kind of Ethylene Propylene Terpolymer insulation compound for 35KV HV cable accessories and preparation method thereof 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+
+    
+
+    <h2>Publications (2)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Publication Number</th>
+          <th>Publication Date</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="pubs" itemscope repeat>
+          <td>
+            <span itemprop="publicationNumber">CN102702624A</span>
+            
+            <span itemprop="thisPatent">true</span>
+            <a href="/patent/CN102702624A/en">
+              CN102702624A
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+          </td>
+          <td itemprop="publicationDate">2012-10-03</td>
+        </tr>
+        <tr itemprop="pubs" itemscope repeat>
+          <td>
+            <span itemprop="publicationNumber">CN102702624B</span>
+            
+            <a href="/patent/CN102702624B/en">
+              CN102702624B
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+          </td>
+          <td itemprop="publicationDate">2015-08-12</td>
+        </tr>
+      </tbody>
+    </table>
+
+  </section>
+
+  <section itemprop="family" itemscope>
+    <h1>Family</h1>
+    <h2>ID=46895699</h2>
+
+    <h2>Family Applications (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Application Number</th>
+          <th>Title</th>
+          <th>Priority Date</th>
+          <th>Filing Date</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="applications" itemscope repeat>
+          <td>
+            <span itemprop="applicationNumber">CN201110458367.4A</span>
+            <span itemprop="ifiStatus">Expired - Fee Related</span>
+            
+            <a href="/patent/CN102702624B/en">
+              <span itemprop="representativePublication">CN102702624B</span>
+                (<span itemprop="primaryLanguage">en</span>)
+            </a>
+          </td>
+          <td itemprop="priorityDate">2011-12-31</td>
+          <td itemprop="filingDate">2011-12-31</td>
+          <td itemprop="title">A kind of Ethylene Propylene Terpolymer insulation compound for 35KV HV cable accessories and preparation method thereof 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+
+    
+
+    <h2>Country Status (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Country</th>
+          <th>Link</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="countryStatus" itemscope repeat>
+          <td>
+            <span itemprop="countryCode">CN</span>
+            (<span itemprop="num">1</span>)
+            <meta itemprop="thisCountry" content="true">
+          </td>
+          <td>
+            <a href="/patent/CN102702624B/en">
+              <span itemprop="representativePublication">CN102702624B</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Cited By (27)</h2>
+    <table>
+      <caption>* Cited by examiner, † Cited by third party</caption>
+      <thead>
+        <tr>
+          <th>Publication number</th>
+          <th>Priority date</th>
+          <th>Publication date</th>
+          <th>Assignee</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN103304904A/en">
+              <span itemprop="publicationNumber">CN103304904A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2013-05-14</td>
+          <td itemprop="publicationDate">2013-09-18</td>
+          <td><span itemprop="assigneeOriginal">安徽旺达铜业发展有限公司</span></td>
+          <td itemprop="title">Silane coupling agent A-171 modified chlorinated polyethylene cable material 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN103483698A/en">
+              <span itemprop="publicationNumber">CN103483698A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2013-10-08</td>
+          <td itemprop="publicationDate">2014-01-01</td>
+          <td><span itemprop="assigneeOriginal">江苏省电力公司常州供电公司</span></td>
+          <td itemprop="title">Ethylene-propylene-diene monomer rubber insulating gloves for 35kV live line work 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN103483852A/en">
+              <span itemprop="publicationNumber">CN103483852A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2013-06-18</td>
+          <td itemprop="publicationDate">2014-01-01</td>
+          <td><span itemprop="assigneeOriginal">山西省水利机械厂</span></td>
+          <td itemprop="title">Cable insulation layer and making method thereof 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN103497430A/en">
+              <span itemprop="publicationNumber">CN103497430A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2013-10-08</td>
+          <td itemprop="publicationDate">2014-01-08</td>
+          <td><span itemprop="assigneeOriginal">江苏省电力公司常州供电公司</span></td>
+          <td itemprop="title">Manufacturing method of ethylene-propylene-diene monomer rubber insulating gloves for hot-line work of 35kV 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN103496067A/en">
+              <span itemprop="publicationNumber">CN103496067A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2013-10-08</td>
+          <td itemprop="publicationDate">2014-01-08</td>
+          <td><span itemprop="assigneeOriginal">江苏省电力公司常州供电公司</span></td>
+          <td itemprop="title">Manufacturing method of ethylene-propylene-diene monomer (EPDM) rubber insulating glove 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN103642131A/en">
+              <span itemprop="publicationNumber">CN103642131A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2013-11-05</td>
+          <td itemprop="publicationDate">2014-03-19</td>
+          <td><span itemprop="assigneeOriginal">天津鹏翎胶管股份有限公司</span></td>
+          <td itemprop="title">Ethylene-propylene-diene monomer rubber composite capable of delaying blooming 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN104610664A/en">
+              <span itemprop="publicationNumber">CN104610664A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2015-01-26</td>
+          <td itemprop="publicationDate">2015-05-13</td>
+          <td><span itemprop="assigneeOriginal">长园电子（东莞）有限公司</span></td>
+          <td itemprop="title">Ethylene-propylene-diene monomer rubber cold-contraction material with good low-temperature contractibility for communication cable and preparation method for dual-layer pipe prepared from ethylene-propylene-diene monomer rubber cold-contraction material 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN105175902A/en">
+              <span itemprop="publicationNumber">CN105175902A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2015-07-15</td>
+          <td itemprop="publicationDate">2015-12-23</td>
+          <td><span itemprop="assigneeOriginal">繁昌县菲德通讯材料设计有限公司</span></td>
+          <td itemprop="title">High-strength wear-resistant tear-resistant cable 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN105295205A/en">
+              <span itemprop="publicationNumber">CN105295205A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2015-11-25</td>
+          <td itemprop="publicationDate">2016-02-03</td>
+          <td><span itemprop="assigneeOriginal">国家电网公司</span></td>
+          <td itemprop="title">Jacking apparatus specially used for electric reactor pillar porcelain insulator replacement 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN103483700B/en">
+              <span itemprop="publicationNumber">CN103483700B</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2013-10-08</td>
+          <td itemprop="publicationDate">2016-02-03</td>
+          <td><span itemprop="assigneeOriginal">江苏省电力公司常州供电公司</span></td>
+          <td itemprop="title">Terpolymer EP rubber insulating gloves and manufacture method thereof and application 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN105504544A/en">
+              <span itemprop="publicationNumber">CN105504544A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2015-12-31</td>
+          <td itemprop="publicationDate">2016-04-20</td>
+          <td><span itemprop="assigneeOriginal">珠海云智新材料科技有限公司</span></td>
+          <td itemprop="title">Acid-resisting low-compression permanent set rubber composite material and preparing method 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN106633432A/en">
+              <span itemprop="publicationNumber">CN106633432A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2016-12-23</td>
+          <td itemprop="publicationDate">2017-05-10</td>
+          <td><span itemprop="assigneeOriginal">太仓冠联高分子材料有限公司</span></td>
+          <td itemprop="title">EPDM (Ethylene-Propylene-Diene Monomer) rubber for medium/low-voltage cable accessories and preparation method of EPDM rubber 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN106751025A/en">
+              <span itemprop="publicationNumber">CN106751025A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2016-12-13</td>
+          <td itemprop="publicationDate">2017-05-31</td>
+          <td><span itemprop="assigneeOriginal">芜湖集拓橡胶技术有限公司</span></td>
+          <td itemprop="title">A kind of salt bath vulcanization ethylene propylene diene rubber cable sheath material 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN108178881A/en">
+              <span itemprop="publicationNumber">CN108178881A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2018-01-02</td>
+          <td itemprop="publicationDate">2018-06-19</td>
+          <td><span itemprop="assigneeOriginal">马鞍山佳夫尼电气科技有限公司</span></td>
+          <td itemprop="title">A kind of odorless insulation sheet rubber of high temperature resistant 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN108914720A/en">
+              <span itemprop="publicationNumber">CN108914720A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2018-07-05</td>
+          <td itemprop="publicationDate">2018-11-30</td>
+          <td><span itemprop="assigneeOriginal">江苏金洋机械有限公司</span></td>
+          <td itemprop="title">A kind of iron chair lower bolster and its manufacturing method 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN109486038A/en">
+              <span itemprop="publicationNumber">CN109486038A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2018-11-28</td>
+          <td itemprop="publicationDate">2019-03-19</td>
+          <td><span itemprop="assigneeOriginal">北京Bke电气有限公司</span></td>
+          <td itemprop="title">A kind of low smell ethylene propylene diene rubber and preparation method for cable accessory 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN110066469A/en">
+              <span itemprop="publicationNumber">CN110066469A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2019-04-17</td>
+          <td itemprop="publicationDate">2019-07-30</td>
+          <td><span itemprop="assigneeOriginal">东莞市利群榕兴高分子科技有限公司</span></td>
+          <td itemprop="title">A kind of stress ethylene propylene diene monomer (EPDM) material and its preparation process applied to cable accessory 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN110128755A/en">
+              <span itemprop="publicationNumber">CN110128755A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2019-05-24</td>
+          <td itemprop="publicationDate">2019-08-16</td>
+          <td><span itemprop="assigneeOriginal">烟台鑫汇包装有限公司</span></td>
+          <td itemprop="title">A kind of aerosol valves door system EPT rubber packing gasket 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN110343341A/en">
+              <span itemprop="publicationNumber">CN110343341A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2019-07-19</td>
+          <td itemprop="publicationDate">2019-10-18</td>
+          <td><span itemprop="assigneeOriginal">四川宏亿复合材料工程技术有限公司</span></td>
+          <td itemprop="title">A kind of ethylene propylene diene rubber and preparation method thereof 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN111647231A/en">
+              <span itemprop="publicationNumber">CN111647231A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2020-06-08</td>
+          <td itemprop="publicationDate">2020-09-11</td>
+          <td><span itemprop="assigneeOriginal">长缆电工科技股份有限公司</span></td>
+          <td itemprop="title">
+        A kind of functional EPDM rubber and preparation method thereof
+       
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN112126164A/en">
+              <span itemprop="publicationNumber">CN112126164A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2020-09-27</td>
+          <td itemprop="publicationDate">2020-12-25</td>
+          <td><span itemprop="assigneeOriginal">常熟市海虞橡胶有限公司</span></td>
+          <td itemprop="title">
+        A kind of high-pressure wire harness compound rubber and its preparation method and application
+       
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN112375276A/en">
+              <span itemprop="publicationNumber">CN112375276A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2020-10-28</td>
+          <td itemprop="publicationDate">2021-02-19</td>
+          <td><span itemprop="assigneeOriginal">诺博橡胶制品有限公司</span></td>
+          <td itemprop="title">High-resistance matte sealing strip and preparation method thereof 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN112898688A/en">
+              <span itemprop="publicationNumber">CN112898688A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2021-01-20</td>
+          <td itemprop="publicationDate">2021-06-04</td>
+          <td><span itemprop="assigneeOriginal">武汉科锐电气股份有限公司</span></td>
+          <td itemprop="title">Medium-low voltage grade halogen-free flame-retardant ethylene propylene rubber insulating material and preparation method thereof 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN114516990A/en">
+              <span itemprop="publicationNumber">CN114516990A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2022-03-16</td>
+          <td itemprop="publicationDate">2022-05-20</td>
+          <td><span itemprop="assigneeOriginal">重庆泰山电缆有限公司</span></td>
+          <td itemprop="title">Ethylene propylene diene monomer insulating material with high mechanical property and preparation method thereof 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN115181368A/en">
+              <span itemprop="publicationNumber">CN115181368A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2022-07-29</td>
+          <td itemprop="publicationDate">2022-10-14</td>
+          <td><span itemprop="assigneeOriginal">江苏亨通高压海缆有限公司</span></td>
+          <td itemprop="title">Preparation method and application of EPDM (ethylene-propylene-diene monomer) insulating rubber 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN115490969A/en">
+              <span itemprop="publicationNumber">CN115490969A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2022-09-27</td>
+          <td itemprop="publicationDate">2022-12-20</td>
+          <td><span itemprop="assigneeOriginal">东莞市利群榕兴高分子科技有限公司</span></td>
+          <td itemprop="title">Production and manufacturing method of ultrahigh-voltage insulation ethylene propylene diene monomer 
+       </td>
+        </tr>
+        <tr itemprop="forwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN121914488A/en">
+              <span itemprop="publicationNumber">CN121914488A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2026-02-12</td>
+          <td itemprop="publicationDate">2026-04-24</td>
+          <td><span itemprop="assigneeOriginal">湖北德乐电力科技有限公司</span></td>
+          <td itemprop="title">Ethylene propylene diene monomer insulating adhesive for wires and cables and preparation method thereof 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+
+    <h2>Citations (6)</h2>
+    <table>
+      <caption>* Cited by examiner, † Cited by third party</caption>
+      <thead>
+        <tr>
+          <th>Publication number</th>
+          <th>Priority date</th>
+          <th>Publication date</th>
+          <th>Assignee</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="backwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/JPH076624A/en">
+              <span itemprop="publicationNumber">JPH076624A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">1993-06-18</td>
+          <td itemprop="publicationDate">1995-01-10</td>
+          <td>
+            <span itemprop="assigneeOriginal">Fujikura Ltd</span>
+          </td>
+          <td itemprop="title">
+        Electrical insulation composition
+       
+       </td>
+        </tr>
+        <tr itemprop="backwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN101704975A/en">
+              <span itemprop="publicationNumber">CN101704975A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2009-11-25</td>
+          <td itemprop="publicationDate">2010-05-12</td>
+          <td>
+            <span itemprop="assigneeOriginal">威尔鹰集团有限公司</span>
+          </td>
+          <td itemprop="title">Insulation rubber for cable 
+     </td>
+        </tr>
+        <tr itemprop="backwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN101880480A/en">
+              <span itemprop="publicationNumber">CN101880480A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2010-05-12</td>
+          <td itemprop="publicationDate">2010-11-10</td>
+          <td>
+            <span itemprop="assigneeOriginal">广西象州联壮化工有限公司</span>
+          </td>
+          <td itemprop="title">Preparation method of calcinated argil 
+       </td>
+        </tr>
+        <tr itemprop="backwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN101914244A/en">
+              <span itemprop="publicationNumber">CN101914244A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2010-07-30</td>
+          <td itemprop="publicationDate">2010-12-15</td>
+          <td>
+            <span itemprop="assigneeOriginal">江苏巨业电缆有限公司</span>
+          </td>
+          <td itemprop="title">
+        Insulating rubber for single-core cables for low-smoke, halogen-free, flame-retardant rail vehicles with a rated voltage of 3000V
+       
+       </td>
+        </tr>
+        <tr itemprop="backwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN102050999A/en">
+              <span itemprop="publicationNumber">CN102050999A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2009-10-27</td>
+          <td itemprop="publicationDate">2011-05-11</td>
+          <td>
+            <span itemprop="assigneeOriginal">北京科力恒久电力技术股份有限公司</span>
+          </td>
+          <td itemprop="title">Insulation rubber for preparing cable joint and preparation method thereof 
+     </td>
+        </tr>
+        <tr itemprop="backwardReferencesOrig" itemscope repeat>
+          <td>
+            <a href="/patent/CN102276933A/en">
+              <span itemprop="publicationNumber">CN102276933A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2011-08-16</td>
+          <td itemprop="publicationDate">2011-12-14</td>
+          <td>
+            <span itemprop="assigneeOriginal">河北中联塑胶科技发展有限公司</span>
+          </td>
+          <td itemprop="title">Medium-pressure insulated rubber with excellent performance and preparation method thereof 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+
+    
+
+    <ul>
+      <li itemprop="applicationsByYear" itemscope repeat>
+        <span itemprop="year">2011</span>
+        <ul>
+          <li itemprop="application" itemscope repeat>
+            <span itemprop="filingDate">2011-12-31</span>
+            <span itemprop="countryCode">CN</span>
+            <span itemprop="applicationNumber">CN201110458367.4A</span>
+            <a href="/patent/CN102702624B/en"><span itemprop="documentId">patent/CN102702624B/en</span></a>
+            <span itemprop="legalStatusCat">not_active</span>
+            <span itemprop="legalStatus">Expired - Fee Related</span>
+            <span itemprop="thisApp" content="true" bool></span>
+          </li>
+        </ul>
+      </li>
+    </ul>
+
+    </section>
+
+  <section>
+    <h2>Patent Citations (6)</h2>
+    <table>
+      <caption>* Cited by examiner, † Cited by third party</caption>
+      <thead>
+        <tr>
+          <th>Publication number</th>
+          <th>Priority date</th>
+          <th>Publication date</th>
+          <th>Assignee</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="backwardReferences" itemscope repeat>
+          <td>
+            <a href="/patent/JPH076624A/en">
+              <span itemprop="publicationNumber">JPH076624A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">1993-06-18</td>
+          <td itemprop="publicationDate">1995-01-10</td>
+          <td><span itemprop="assigneeOriginal">Fujikura Ltd</span></td>
+          <td itemprop="title">
+        Electrical insulation composition
+       
+       </td>
+        </tr>
+        <tr itemprop="backwardReferences" itemscope repeat>
+          <td>
+            <a href="/patent/CN102050999A/en">
+              <span itemprop="publicationNumber">CN102050999A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2009-10-27</td>
+          <td itemprop="publicationDate">2011-05-11</td>
+          <td><span itemprop="assigneeOriginal">北京科力恒久电力技术股份有限公司</span></td>
+          <td itemprop="title">Insulation rubber for preparing cable joint and preparation method thereof 
+     </td>
+        </tr>
+        <tr itemprop="backwardReferences" itemscope repeat>
+          <td>
+            <a href="/patent/CN101704975A/en">
+              <span itemprop="publicationNumber">CN101704975A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2009-11-25</td>
+          <td itemprop="publicationDate">2010-05-12</td>
+          <td><span itemprop="assigneeOriginal">威尔鹰集团有限公司</span></td>
+          <td itemprop="title">Insulation rubber for cable 
+     </td>
+        </tr>
+        <tr itemprop="backwardReferences" itemscope repeat>
+          <td>
+            <a href="/patent/CN101880480A/en">
+              <span itemprop="publicationNumber">CN101880480A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2010-05-12</td>
+          <td itemprop="publicationDate">2010-11-10</td>
+          <td><span itemprop="assigneeOriginal">广西象州联壮化工有限公司</span></td>
+          <td itemprop="title">Preparation method of calcinated argil 
+       </td>
+        </tr>
+        <tr itemprop="backwardReferences" itemscope repeat>
+          <td>
+            <a href="/patent/CN101914244A/en">
+              <span itemprop="publicationNumber">CN101914244A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2010-07-30</td>
+          <td itemprop="publicationDate">2010-12-15</td>
+          <td><span itemprop="assigneeOriginal">江苏巨业电缆有限公司</span></td>
+          <td itemprop="title">
+        Insulating rubber for single-core cables for low-smoke, halogen-free, flame-retardant rail vehicles with a rated voltage of 3000V
+       
+       </td>
+        </tr>
+        <tr itemprop="backwardReferences" itemscope repeat>
+          <td>
+            <a href="/patent/CN102276933A/en">
+              <span itemprop="publicationNumber">CN102276933A</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+            <span itemprop="examinerCited">*</span>
+            
+          </td>
+          <td itemprop="priorityDate">2011-08-16</td>
+          <td itemprop="publicationDate">2011-12-14</td>
+          <td><span itemprop="assigneeOriginal">河北中联塑胶科技发展有限公司</span></td>
+          <td itemprop="title">Medium-pressure insulated rubber with excellent performance and preparation method thereof 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  
+
+  <h2>Cited By (32)</h2>
+  <table>
+    <caption>* Cited by examiner, † Cited by third party</caption>
+    <thead>
+      <tr>
+        <th>Publication number</th>
+        <th>Priority date</th>
+        <th>Publication date</th>
+        <th>Assignee</th>
+        <th>Title</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN103304904A/en">
+            <span itemprop="publicationNumber">CN103304904A</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2013-05-14</td>
+        <td itemprop="publicationDate">2013-09-18</td>
+        <td><span itemprop="assigneeOriginal">安徽旺达铜业发展有限公司</span></td>
+        <td itemprop="title">Silane coupling agent A-171 modified chlorinated polyethylene cable material 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN103483852A/en">
+            <span itemprop="publicationNumber">CN103483852A</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2013-06-18</td>
+        <td itemprop="publicationDate">2014-01-01</td>
+        <td><span itemprop="assigneeOriginal">山西省水利机械厂</span></td>
+        <td itemprop="title">Cable insulation layer and making method thereof 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN103483852B/en">
+            <span itemprop="publicationNumber">CN103483852B</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2013-06-18</td>
+        <td itemprop="publicationDate">2016-04-13</td>
+        <td><span itemprop="assigneeOriginal">山西省水利机械厂</span></td>
+        <td itemprop="title">Insulation layer of cable and preparation method thereof 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN103483700B/en">
+            <span itemprop="publicationNumber">CN103483700B</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2013-10-08</td>
+        <td itemprop="publicationDate">2016-02-03</td>
+        <td><span itemprop="assigneeOriginal">江苏省电力公司常州供电公司</span></td>
+        <td itemprop="title">Terpolymer EP rubber insulating gloves and manufacture method thereof and application 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN103483698A/en">
+            <span itemprop="publicationNumber">CN103483698A</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2013-10-08</td>
+        <td itemprop="publicationDate">2014-01-01</td>
+        <td><span itemprop="assigneeOriginal">江苏省电力公司常州供电公司</span></td>
+        <td itemprop="title">Ethylene-propylene-diene monomer rubber insulating gloves for 35kV live line work 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN103497430A/en">
+            <span itemprop="publicationNumber">CN103497430A</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2013-10-08</td>
+        <td itemprop="publicationDate">2014-01-08</td>
+        <td><span itemprop="assigneeOriginal">江苏省电力公司常州供电公司</span></td>
+        <td itemprop="title">Manufacturing method of ethylene-propylene-diene monomer rubber insulating gloves for hot-line work of 35kV 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN103496067A/en">
+            <span itemprop="publicationNumber">CN103496067A</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2013-10-08</td>
+        <td itemprop="publicationDate">2014-01-08</td>
+        <td><span itemprop="assigneeOriginal">江苏省电力公司常州供电公司</span></td>
+        <td itemprop="title">Manufacturing method of ethylene-propylene-diene monomer (EPDM) rubber insulating glove 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN103497430B/en">
+            <span itemprop="publicationNumber">CN103497430B</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2013-10-08</td>
+        <td itemprop="publicationDate">2015-12-02</td>
+        <td><span itemprop="assigneeOriginal">江苏省电力公司常州供电公司</span></td>
+        <td itemprop="title">The 35kV hot line work manufacture method of terpolymer EP rubber insulating gloves 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN103496067B/en">
+            <span itemprop="publicationNumber">CN103496067B</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2013-10-08</td>
+        <td itemprop="publicationDate">2015-12-09</td>
+        <td><span itemprop="assigneeOriginal">江苏省电力公司常州供电公司</span></td>
+        <td itemprop="title">The manufacture method of ethylene propylene diene rubber insulating glove 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN103483698B/en">
+            <span itemprop="publicationNumber">CN103483698B</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2013-10-08</td>
+        <td itemprop="publicationDate">2016-01-20</td>
+        <td><span itemprop="assigneeOriginal">江苏省电力公司常州供电公司</span></td>
+        <td itemprop="title">35kV hot line work terpolymer EP rubber insulating gloves 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN103642131A/en">
+            <span itemprop="publicationNumber">CN103642131A</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2013-11-05</td>
+        <td itemprop="publicationDate">2014-03-19</td>
+        <td><span itemprop="assigneeOriginal">天津鹏翎胶管股份有限公司</span></td>
+        <td itemprop="title">Ethylene-propylene-diene monomer rubber composite capable of delaying blooming 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN104610664A/en">
+            <span itemprop="publicationNumber">CN104610664A</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2015-01-26</td>
+        <td itemprop="publicationDate">2015-05-13</td>
+        <td><span itemprop="assigneeOriginal">长园电子（东莞）有限公司</span></td>
+        <td itemprop="title">Ethylene-propylene-diene monomer rubber cold-contraction material with good low-temperature contractibility for communication cable and preparation method for dual-layer pipe prepared from ethylene-propylene-diene monomer rubber cold-contraction material 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN105175902A/en">
+            <span itemprop="publicationNumber">CN105175902A</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2015-07-15</td>
+        <td itemprop="publicationDate">2015-12-23</td>
+        <td><span itemprop="assigneeOriginal">繁昌县菲德通讯材料设计有限公司</span></td>
+        <td itemprop="title">High-strength wear-resistant tear-resistant cable 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN105295205A/en">
+            <span itemprop="publicationNumber">CN105295205A</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2015-11-25</td>
+        <td itemprop="publicationDate">2016-02-03</td>
+        <td><span itemprop="assigneeOriginal">国家电网公司</span></td>
+        <td itemprop="title">Jacking apparatus specially used for electric reactor pillar porcelain insulator replacement 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN105504544A/en">
+            <span itemprop="publicationNumber">CN105504544A</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2015-12-31</td>
+        <td itemprop="publicationDate">2016-04-20</td>
+        <td><span itemprop="assigneeOriginal">珠海云智新材料科技有限公司</span></td>
+        <td itemprop="title">Acid-resisting low-compression permanent set rubber composite material and preparing method 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN106751025A/en">
+            <span itemprop="publicationNumber">CN106751025A</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2016-12-13</td>
+        <td itemprop="publicationDate">2017-05-31</td>
+        <td><span itemprop="assigneeOriginal">芜湖集拓橡胶技术有限公司</span></td>
+        <td itemprop="title">A kind of salt bath vulcanization ethylene propylene diene rubber cable sheath material 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN106633432A/en">
+            <span itemprop="publicationNumber">CN106633432A</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2016-12-23</td>
+        <td itemprop="publicationDate">2017-05-10</td>
+        <td><span itemprop="assigneeOriginal">太仓冠联高分子材料有限公司</span></td>
+        <td itemprop="title">EPDM (Ethylene-Propylene-Diene Monomer) rubber for medium/low-voltage cable accessories and preparation method of EPDM rubber 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN108178881A/en">
+            <span itemprop="publicationNumber">CN108178881A</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2018-01-02</td>
+        <td itemprop="publicationDate">2018-06-19</td>
+        <td><span itemprop="assigneeOriginal">马鞍山佳夫尼电气科技有限公司</span></td>
+        <td itemprop="title">A kind of odorless insulation sheet rubber of high temperature resistant 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN108914720A/en">
+            <span itemprop="publicationNumber">CN108914720A</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2018-07-05</td>
+        <td itemprop="publicationDate">2018-11-30</td>
+        <td><span itemprop="assigneeOriginal">江苏金洋机械有限公司</span></td>
+        <td itemprop="title">A kind of iron chair lower bolster and its manufacturing method 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN109486038A/en">
+            <span itemprop="publicationNumber">CN109486038A</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2018-11-28</td>
+        <td itemprop="publicationDate">2019-03-19</td>
+        <td><span itemprop="assigneeOriginal">北京Bke电气有限公司</span></td>
+        <td itemprop="title">A kind of low smell ethylene propylene diene rubber and preparation method for cable accessory 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN110066469A/en">
+            <span itemprop="publicationNumber">CN110066469A</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2019-04-17</td>
+        <td itemprop="publicationDate">2019-07-30</td>
+        <td><span itemprop="assigneeOriginal">东莞市利群榕兴高分子科技有限公司</span></td>
+        <td itemprop="title">A kind of stress ethylene propylene diene monomer (EPDM) material and its preparation process applied to cable accessory 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN110128755A/en">
+            <span itemprop="publicationNumber">CN110128755A</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2019-05-24</td>
+        <td itemprop="publicationDate">2019-08-16</td>
+        <td><span itemprop="assigneeOriginal">烟台鑫汇包装有限公司</span></td>
+        <td itemprop="title">A kind of aerosol valves door system EPT rubber packing gasket 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN110343341A/en">
+            <span itemprop="publicationNumber">CN110343341A</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2019-07-19</td>
+        <td itemprop="publicationDate">2019-10-18</td>
+        <td><span itemprop="assigneeOriginal">四川宏亿复合材料工程技术有限公司</span></td>
+        <td itemprop="title">A kind of ethylene propylene diene rubber and preparation method thereof 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN111647231A/en">
+            <span itemprop="publicationNumber">CN111647231A</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2020-06-08</td>
+        <td itemprop="publicationDate">2020-09-11</td>
+        <td><span itemprop="assigneeOriginal">长缆电工科技股份有限公司</span></td>
+        <td itemprop="title">
+        A kind of functional EPDM rubber and preparation method thereof
+       
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN112126164A/en">
+            <span itemprop="publicationNumber">CN112126164A</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2020-09-27</td>
+        <td itemprop="publicationDate">2020-12-25</td>
+        <td><span itemprop="assigneeOriginal">常熟市海虞橡胶有限公司</span></td>
+        <td itemprop="title">
+        A kind of high-pressure wire harness compound rubber and its preparation method and application
+       
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN112375276A/en">
+            <span itemprop="publicationNumber">CN112375276A</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2020-10-28</td>
+        <td itemprop="publicationDate">2021-02-19</td>
+        <td><span itemprop="assigneeOriginal">诺博橡胶制品有限公司</span></td>
+        <td itemprop="title">High-resistance matte sealing strip and preparation method thereof 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN112898688A/en">
+            <span itemprop="publicationNumber">CN112898688A</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2021-01-20</td>
+        <td itemprop="publicationDate">2021-06-04</td>
+        <td><span itemprop="assigneeOriginal">武汉科锐电气股份有限公司</span></td>
+        <td itemprop="title">Medium-low voltage grade halogen-free flame-retardant ethylene propylene rubber insulating material and preparation method thereof 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN114516990A/en">
+            <span itemprop="publicationNumber">CN114516990A</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2022-03-16</td>
+        <td itemprop="publicationDate">2022-05-20</td>
+        <td><span itemprop="assigneeOriginal">重庆泰山电缆有限公司</span></td>
+        <td itemprop="title">Ethylene propylene diene monomer insulating material with high mechanical property and preparation method thereof 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN115181368A/en">
+            <span itemprop="publicationNumber">CN115181368A</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2022-07-29</td>
+        <td itemprop="publicationDate">2022-10-14</td>
+        <td><span itemprop="assigneeOriginal">江苏亨通高压海缆有限公司</span></td>
+        <td itemprop="title">Preparation method and application of EPDM (ethylene-propylene-diene monomer) insulating rubber 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN115181368B/en">
+            <span itemprop="publicationNumber">CN115181368B</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2022-07-29</td>
+        <td itemprop="publicationDate">2023-08-22</td>
+        <td><span itemprop="assigneeOriginal">江苏亨通高压海缆有限公司</span></td>
+        <td itemprop="title">Preparation method and application of EPDM (ethylene-propylene-diene monomer) insulating rubber 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN115490969A/en">
+            <span itemprop="publicationNumber">CN115490969A</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2022-09-27</td>
+        <td itemprop="publicationDate">2022-12-20</td>
+        <td><span itemprop="assigneeOriginal">东莞市利群榕兴高分子科技有限公司</span></td>
+        <td itemprop="title">Production and manufacturing method of ultrahigh-voltage insulation ethylene propylene diene monomer 
+       </td>
+      </tr>
+      <tr itemprop="forwardReferences" itemscope repeat>
+        <td>
+          <a href="/patent/CN121914488A/en">
+            <span itemprop="publicationNumber">CN121914488A</span>
+            (<span itemprop="primaryLanguage">en</span>)
+          </a>
+          <span itemprop="examinerCited">*</span>
+          
+        </td>
+        <td itemprop="priorityDate">2026-02-12</td>
+        <td itemprop="publicationDate">2026-04-24</td>
+        <td><span itemprop="assigneeOriginal">湖北德乐电力科技有限公司</span></td>
+        <td itemprop="title">Ethylene propylene diene monomer insulating adhesive for wires and cables and preparation method thereof 
+       </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <section>
+    <h2>Also Published As</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Publication number</th>
+          <th>Publication date</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="docdbFamily" itemscope repeat>
+          <td>
+            <a href="/patent/CN102702624B/en">
+              <span itemprop="publicationNumber">CN102702624B</span>
+              (<span itemprop="primaryLanguage">en</span>)
+            </a>
+          </td>
+          <td itemprop="publicationDate">2015-08-12</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Similar Documents</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Publication</th>
+          <th>Publication Date</th>
+          <th>Title</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN102702624B/en">
+                <span itemprop="publicationNumber">CN102702624B</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2015-08-12">2015-08-12</time>
+            
+            
+          </td>
+          <td itemprop="title">A kind of Ethylene Propylene Terpolymer insulation compound for 35KV HV cable accessories and preparation method thereof 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN102382377B/en">
+                <span itemprop="publicationNumber">CN102382377B</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2013-01-02">2013-01-02</time>
+            
+            
+          </td>
+          <td itemprop="title">Medium-voltage ethylene propylene rubber insulating material and preparation method thereof 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN101619148A/en">
+                <span itemprop="publicationNumber">CN101619148A</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2010-01-06">2010-01-06</time>
+            
+            
+          </td>
+          <td itemprop="title">Composite insulation material for cable and preparation method thereof 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN103435869B/en">
+                <span itemprop="publicationNumber">CN103435869B</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2015-11-18">2015-11-18</time>
+            
+            
+          </td>
+          <td itemprop="title">A kind of light NBR/PVC oil-resistant rubber material of high acrylonitrile content 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/KR101644791B1/en">
+                <span itemprop="publicationNumber">KR101644791B1</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2016-08-10">2016-08-10</time>
+            
+            
+          </td>
+          <td itemprop="title">Charging cable for electronic vehicle and manufacturing method thereof 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN101544790A/en">
+                <span itemprop="publicationNumber">CN101544790A</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2009-09-30">2009-09-30</time>
+            
+            
+          </td>
+          <td itemprop="title">125 DEG C resistance low smoke non-halogen rubber-sheathed cable shielding material 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN105086458A/en">
+                <span itemprop="publicationNumber">CN105086458A</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2015-11-25">2015-11-25</time>
+            
+            
+          </td>
+          <td itemprop="title">Semi-conducting silicon rubber shielding material for cables 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN102391565A/en">
+                <span itemprop="publicationNumber">CN102391565A</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2012-03-28">2012-03-28</time>
+            
+            
+          </td>
+          <td itemprop="title">Mining rubber sleeve cable insulating material and preparation method thereof 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN105330990A/en">
+                <span itemprop="publicationNumber">CN105330990A</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2016-02-17">2016-02-17</time>
+            
+            
+          </td>
+          <td itemprop="title">Insulating material for new energy vehicle charging pile cable and preparation method of insulating material 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN103073756A/en">
+                <span itemprop="publicationNumber">CN103073756A</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2013-05-01">2013-05-01</time>
+            
+            
+          </td>
+          <td itemprop="title">High-ductility, low-smoke, environment-friendly, flame-retardant and oil-proof cable material 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/JP4692372B2/en">
+                <span itemprop="publicationNumber">JP4692372B2</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2011-06-01">2011-06-01</time>
+            
+            
+          </td>
+          <td itemprop="title">
+        Non-halogen flame retardant thermoplastic elastomer composition, method for producing the same, and electric wire / cable using the same
+       
+     </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN102977464A/en">
+                <span itemprop="publicationNumber">CN102977464A</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2013-03-20">2013-03-20</time>
+            
+            
+          </td>
+          <td itemprop="title">High strength EPDM/POE blended insulation rubber used for cables for coal mine application 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN105255017A/en">
+                <span itemprop="publicationNumber">CN105255017A</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2016-01-20">2016-01-20</time>
+            
+            
+          </td>
+          <td itemprop="title">
+        Ethylene-propylene insulating material for medium-voltage power cables and preparation method thereof
+       
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/JP2018203949A/en">
+                <span itemprop="publicationNumber">JP2018203949A</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2018-12-27">2018-12-27</time>
+            
+            
+          </td>
+          <td itemprop="title">Flame retardant resin composition, insulation wire, and cable 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN103601985B/en">
+                <span itemprop="publicationNumber">CN103601985B</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2015-09-02">2015-09-02</time>
+            
+            
+          </td>
+          <td itemprop="title">A kind of preparation method of midium voltage cable second third Insulation Material 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN107383643A/en">
+                <span itemprop="publicationNumber">CN107383643A</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2017-11-24">2017-11-24</time>
+            
+            
+          </td>
+          <td itemprop="title">Oil-immersed pump electric power cable oil resistant ethylene propylene rubber insulation material and preparation method thereof 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN115490969B/en">
+                <span itemprop="publicationNumber">CN115490969B</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2024-07-05">2024-07-05</time>
+            
+            
+          </td>
+          <td itemprop="title">Production and manufacturing method of ultrahigh-voltage insulation ethylene propylene diene monomer 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN105924805A/en">
+                <span itemprop="publicationNumber">CN105924805A</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2016-09-07">2016-09-07</time>
+            
+            
+          </td>
+          <td itemprop="title">Novel insulated rubber cable sheath formula 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN104861309A/en">
+                <span itemprop="publicationNumber">CN104861309A</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2015-08-26">2015-08-26</time>
+            
+            
+          </td>
+          <td itemprop="title">Low temperature resistant EPDM (ethylene-propylene-diene monomer) cable material and preparation method thereof 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/JP2011016940A/en">
+                <span itemprop="publicationNumber">JP2011016940A</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2011-01-27">2011-01-27</time>
+            
+            
+          </td>
+          <td itemprop="title">Rubber composition excellent in low-temperature shrinkability 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN104448584A/en">
+                <span itemprop="publicationNumber">CN104448584A</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2015-03-25">2015-03-25</time>
+            
+            
+          </td>
+          <td itemprop="title">High-temperature-resistant and oil-resistant fluorine rubber and ethylene propylene rubber composite insulated cable material and manufacturing method 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN114539679B/en">
+                <span itemprop="publicationNumber">CN114539679B</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2024-04-12">2024-04-12</time>
+            
+            
+          </td>
+          <td itemprop="title">Zinc-free high-temperature-resistant high-resistance peroxide vulcanized EPDM rubber and preparation method thereof 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN105802247B/en">
+                <span itemprop="publicationNumber">CN105802247B</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2019-04-19">2019-04-19</time>
+            
+            
+          </td>
+          <td itemprop="title">A kind of weatherability cable insulation material and preparation method thereof 
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN110423394A/en">
+                <span itemprop="publicationNumber">CN110423394A</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2019-11-08">2019-11-08</time>
+            
+            
+          </td>
+          <td itemprop="title">
+        A polyolefin insulator material with long-lasting hydrophobic properties
+       
+       </td>
+        </tr>
+        <tr itemprop="similarDocuments" itemscope repeat>
+          <td>
+            <meta itemprop="isPatent" content="true">
+              <a href="/patent/CN103146082A/en">
+                <span itemprop="publicationNumber">CN103146082A</span>
+                (<span itemprop="primaryLanguage">en</span>)
+              </a>
+            
+            
+          </td>
+          <td>
+            <time itemprop="publicationDate" datetime="2013-06-12">2013-06-12</time>
+            
+            
+          </td>
+          <td itemprop="title">Irradiation cross-linking EPDM (Ethylene-Propylene-Diene Monomer) insulating eraser and preparation method thereof 
+       </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Legal Events</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Code</th>
+          <th>Title</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2012-10-03">2012-10-03</time></td>
+          <td itemprop="code">C06</td>
+          <td itemprop="title">Publication</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2012-10-03">2012-10-03</time></td>
+          <td itemprop="code">PB01</td>
+          <td itemprop="title">Publication</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2013-04-10">2013-04-10</time></td>
+          <td itemprop="code">C10</td>
+          <td itemprop="title">Entry into substantive examination</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2013-04-10">2013-04-10</time></td>
+          <td itemprop="code">SE01</td>
+          <td itemprop="title">Entry into force of request for substantive examination</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2015-07-15">2015-07-15</time></td>
+          <td itemprop="code">C53</td>
+          <td itemprop="title">Correction of patent of invention or patent application</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2015-07-15">2015-07-15</time></td>
+          <td itemprop="code">CB02</td>
+          <td itemprop="title">Change of applicant information</td>
+          <td>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Address after</strong>:
+              <span itemprop="value">Baoan District Songgang Tangxia town Shenzhen city Guangdong province 518105 Yong Yang Chung Road rogain Power Industrial Park</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Applicant after</strong>:
+              <span itemprop="value">SHENZHEN LUOGENG ELECTRICAL Co.,Ltd.</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Address before</strong>:
+              <span itemprop="value">Baoan District Songgang Tangxia town Shenzhen city Guangdong province 518105 Yong Yang Chung Road rogain Power Industrial Park</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Applicant before</strong>:
+              <span itemprop="value">Shenzhen Luogeng Electric Co.,Ltd.</span>
+            </p>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2015-07-15">2015-07-15</time></td>
+          <td itemprop="code">COR</td>
+          <td itemprop="title">Change of bibliographic data</td>
+          <td>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Free format text</strong>:
+              <span itemprop="value">CORRECT: APPLICANT; FROM: SHENZHEN LUOGENG ELECTRIC CO., LTD. TO: SHENZHEN ROGAIN ELECTRIC CO., LTD.</span>
+            </p>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2015-08-12">2015-08-12</time></td>
+          <td itemprop="code">C14</td>
+          <td itemprop="title">Grant of patent or utility model</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2015-08-12">2015-08-12</time></td>
+          <td itemprop="code">GR01</td>
+          <td itemprop="title">Patent grant</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2023-12-22">2023-12-22</time></td>
+          <td itemprop="code">TR01</td>
+          <td itemprop="title">Transfer of patent right</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2023-12-22">2023-12-22</time></td>
+          <td itemprop="code">TR01</td>
+          <td itemprop="title">Transfer of patent right</td>
+          <td>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Effective date of registration</strong>:
+              <span itemprop="value">20231207</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Address after</strong>:
+              <span itemprop="value">518000, 3B11, Building D, Juji Industrial Park, Yabian Xueziwei, Yabian Community, Shajing Street, Bao&#39;an District, Shenzhen City, Guangdong Province</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Patentee after</strong>:
+              <span itemprop="value">Shenzhen Dingshengjia Technology Co.,Ltd.</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Address before</strong>:
+              <span itemprop="value">518105 Luogeng Power Industrial Park, Yangyong Road, tangxiayong, Songgang town, Bao&#39;an District, Shenzhen City, Guangdong Province</span>
+            </p>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Patentee before</strong>:
+              <span itemprop="value">SHENZHEN LUOGENG ELECTRICAL Co.,Ltd.</span>
+            </p>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2025-12-26">2025-12-26</time></td>
+          <td itemprop="code">CF01</td>
+          <td itemprop="title">Termination of patent right due to non-payment of annual fee</td>
+          <td>
+          </td>
+        </tr>
+        <tr itemprop="legalEvents" itemscope repeat>
+          <td><time itemprop="date" datetime="2025-12-26">2025-12-26</time></td>
+          <td itemprop="code">CF01</td>
+          <td itemprop="title">Termination of patent right due to non-payment of annual fee</td>
+          <td>
+            <p itemprop="attributes" itemscope repeat>
+              <strong itemprop="label">Granted publication date</strong>:
+              <span itemprop="value">20150812</span>
+            </p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+</article>
+
+    </search-app>
+    
+    <script></script>
+    <script type="text/javascript" src="//www.gstatic.com/feedback/api.js"></script>
+    <script type="text/javascript" src="//www.gstatic.com/feedback/js/help/prod/service/lazy.min.js"></script>
+    <script type="text/javascript">
+      if (window.help && window.help.service) {
+        helpApi = window.help.service.Lazy.create(0, {apiKey: 'AIzaSyDTEI_0tLX4varJ7bwK8aT-eOI5qr3BmyI', locale: 'en-US'});
+        window.requestedSurveys = new Set();
+        window.requestSurvey = function(triggerId) {
+          if (window.requestedSurveys.has(triggerId)) {
+            return;
+          }
+          window.requestedSurveys.add(triggerId);
+          helpApi.requestSurvey({
+            triggerId: triggerId,
+            enableTestingMode: false,
+            callback: (requestSurveyCallbackParam) => {
+              if (!requestSurveyCallbackParam.surveyData) {
+                return;
+              }
+              helpApi.presentSurvey({
+                productData: {
+                  productVersion: window.version,
+                  customData: {
+                    "experiments": "",
+                  },
+                },
+                surveyData: requestSurveyCallbackParam.surveyData,
+                colorScheme: 1,
+                customZIndex: 10000,
+              });
+            }
+          });
+        };
+
+        window.requestSurvey('YXTwAsvoW0kedxbuTdH0RArc9VhT');
+      }
+    </script>
+    <script src="/sw/null_loader.js"></script>
+  </body>
+</html>

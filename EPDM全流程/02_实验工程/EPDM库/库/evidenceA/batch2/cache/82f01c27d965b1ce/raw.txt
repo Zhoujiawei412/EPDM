@@ -1,0 +1,863 @@
+           polymers
+Article
+Significantly Improved Electrical Properties of
+Photo-Initiated Auxiliary Crosslinking EPDM Used
+for Cable Termination
+Zhong-Yuan Li, Wei-Feng Sun * and Hong Zhao *
+ Key Laboratory of Engineering Dielectrics and Its Application, Ministry of Education, Heilongjiang Provincial
+ Key Laboratory of Dielectric Engineering, School of Electrical and Electronic Engineering, Harbin University of
+ Science and Technology, Harbin 150080, China; zli_ma16@hrbust.edu.cn
+ * Correspondence: sunweifeng@hrbust.edu.cn (W.-F.S.); hongzhao_hrbust@126.com (H.Z.);
+   Tel.: +86-158-4659-2798 (W.-F.S.)
+                                                                                                       
+ Received: 21 September 2019; Accepted: 29 November 2019; Published: 13 December 2019                  
+
+
+ Abstract: In order to achieve high quality electrical materials for cable terminations, the
+ crosslinked ethylene-propylene-diene monomer (EPDM) materials, with adequate breakdown
+ strength, appropriately increased conductivity and are developed by employing auxiliary crosslinker
+ and ultraviolet (UV) photoinitiated crosslinking technique. The characteristic cyclic anhydrides with
+ coupled carbonyl groups are utilized as auxiliary crosslinkers to promote crosslinking efficiency
+ and provide polar-groups to EPDM molecules in UV-initiated crosslinking processes, which can be
+ effectively fulfilled in industrial cable production. The results of infrared spectroscopy show that the
+ auxiliary crosslinkers have been successfully grated to EPDM molecules through UV initiation process.
+ The conductivity of EPDM increases after individually utilizing three auxiliary crosslinkers to EPDM
+ at various temperatures of cable operations, by which the highest conductivity has been acquired
+ by grafting N.N-m-phenylene dimaleimide. The first-principles calculations demonstrate that some
+ occupied local electronic-states have been introduced in the band-gap of the EPDM crosslinked by
+ N.N-m-phenylene dimaleimide (EPDM-HAV2), which can be thermally excited from valence band
+ to conduction band at lower temperature or in higher density, leading to augmentation in electrical
+ conductivity. Meanwhile, the breakdown strength achieves a significant improvement in consistency
+ with the theoretical estimation that deeper hole-traps can be introduced by auxiliary-crosslinking
+ modification, and will consequently increase breakdown strength through the trapping mechanism
+ of space charge suppression. in relation to the appropriately increased conductivity, in combination
+ with persistent breakdown strength, the finite element simulations of the electric field distribution in
+ EPDM cable terminations suggest that the effectively homogenized electric field at the root of stress
+ cone will be realized for EPDM-HAV2. The present study offers a fundamental strategy to ameliorate
+ EPDM materials in the application of insulated cable accessories.
+
+ Keywords: electrical conductance; ultraviolet irradiation; crosslinking reaction; first-principles
+ calculation; finite element simulation
+
+
+
+1. Introduction
+     Ethylene propylene diene monomer (EPDM) is a representative terpolymer being copolymerized
+by ethylene, propylene, and non-conjugated diolefine. These belong to the polydiolefine family with
+the molecular backbone being completely saturated and only the branch containing unsaturated double
+bonds. The molecular structure characteristics of EPDM lead to high resistances to oxidation, chemical
+corrosion, and optical radiation, as well as the excellent vulcanization properties [1]. Among all the
+rubber, EPDM possesses the lowest specific gravity and can persist preferable electrical properties,
+
+
+Polymers 2019, 11, 2083; doi:10.3390/polym11122083                               www.mdpi.com/journal/polymers
+Polymers 2019, 11, 2083                                                                              2 of 11
+
+
+
+even after absorbing a large number of fillers and oil. In particular, EPDM is essentially non-polar
+and not compatible with polar molecules, resulting in a considerably low rate of water absorption
+and the extraordinary insulating performances [2]. Although EPDM has been preferably used as
+a qualified insulation material in high voltage direct current (HVDC) cable accessories, there are
+still unaddressed technological issues for the interface between cross-linked polyethylene (XLPE)
+and reinforced insulating EPDM, primarily due to the discrepant electrical conductivity between
+XLPE and EPDM [3]. Accordingly, space charges are liable to accumulate at the interface between
+cables and insulation accessories under DC electric field, giving rise to severe local distortion of
+electric field in cable accessories, and eventually causing electrical breakdown [4,5]. Furthermore,
+converter transformer and other non-synchronous apparatuses will produce transient overloading in
+the operating HVDC cables, which can also exacerbate space charge accumulations in cable accessories.
+The flaws in electrical conductivity of dielectric materials, that could not be pertinently utilized for
+cable accessories, are now substantially restricting the development of HVDC transmission [6].
+      Since the nano-dielectrics (polymer dielectric nanocomposites) were proposed in the 1990s, the
+underlying modification mechanism and realizing their applications in industrial production of
+insulated cables are always the most important issues. It is found that the dielectric properties of
+polymers can be significantly amended by filling nanoparticles. In order to investigate novel insulation
+materials to homogenize the electric field in cable accessories, the nonlinear nanocomposites have been
+focused as prospective candidates by which the electrical conductivity or dielectric permittivity will
+suddenly increase with the increment of applied electric field strength, due to back-to-back Schottky
+barrier formed by the accumulated charges at nano-interfaces [7–10]. The insulating materials with
+nonlinear dielectric properties can homogenize electric field distribution and thus reduce space charge
+accumulation caused by electric field distortion. Non-linear dielectric materials can overcome the
+technical problems that cannot be solved in traditional fabrication processes and structure design of
+cable manufactures. The nonlinear conductivity of nanocomposites depends on the effective contact
+area between nanoparticles and polymer matrix, which requires the nanofiller to be controlled with
+respect to the minimized size and highly dispersed distribution [11]. Meanwhile, in order to obtain
+nonlinear composites, the high content of non-linear nanofillers to achieve nonlinear conductivity
+will cause the deterioration of mechanical properties and breakdown strength. Therefore, these
+drawbacks and difficulties in developing cable accessories by nanodielectrics technology make it
+almost impossible to be fulfilled in practical industrial productions. Novel modification strategies
+are urgently needed to circumvent the inevitable limitations of nanodielectrics. At present, the other
+effective methods of modifying polymer insulation materials include ultra-clean process, blending, and
+chemical modification [12]. Based on the first-principles calculations, the energetic features of intrinsic
+traps, introduced by physical and chemical defects, have been reported to reasonably suggest that
+the polar group can present deep traps in polymer materials [13,14]. Recent reports indicated that the
+excellent dielectric properties of modified polymers via chemical grafting are attributed to the trapping
+mechanism of space charge suppression and breakdown strength improvement [15,16]. However,
+due to low gasification temperature, the grafted molecules are liable to vaporize in chemical grafting
+reactions to form gas bubbles in the pipeline of polymer material production, which will intensively
+deteriorate the insulation performance. It is inevitable for chemical grafting reactions to produce
+by-product impurity, which need to be carried out at high temperature and pressure for a long time,
+leading to severe mechanical degradation of polymer materials. Therefore, the traditional chemical
+method of grafting micro-molecules cannot be applied for industrial production of cable accessories.
+      In the present study, in order to fulfill the prospective molecular modification of polymer
+insulation materials, a new tactical scheme of initiating crosslinking reactions of the EPDM and the
+auxiliary crosslinking agents with polar-group by ultraviolet (UV) irradiation is employed. This
+results in the crosslinked EPDM, with preferable dielectric properties, to be specifically utilized in
+industrial productions of cable terminations. Accordingly, we adopt N.N-m-phenylene dimaleimide
+(HVA2), triallyl isocyanurate (TAIC) and trimethylolpropane trimethacrylate (TMPTMA) as auxiliary
+Polymers 2019, 11, 2083                                                                            3 of 11
+
+
+
+crosslinking agents, and benzophenone (BP) as photoinitiator to carry out crosslinking reactions
+under UV irradiation. Theoretically, the first-principles electronic structure calculations indicate that
+electronic bound states with the energy level located in the band-gap of EPDM arise after EPDM
+molecules are connected by auxiliary crosslinkers, which account for the underlying mechanism of
+increasing conductivity and breakdown strength. The electric field distributions in cable terminations
+are constructed with modified crosslinked EPDM, and are finally investigated by finite element
+numerical simulations.
+
+2. Experiments, Theoretical Calculations, and Finite Element simulations
+
+2.1. Material Synthesis
+      The melting blend and hot-pressing approaches are employed through the synthesis of modified
+EPDM with the basic raw materials being presented as follows: EPDM (4725P, American DuPont Co.,
+Ltd., Chicago, Illinois, USA) as parent material, benzophenone (BP, Jinleiyuan Chemical Co., Ltd.,
+Lianyungang, China) for initiating grafting reaction under photon irradiation, auxiliary crosslinking
+agents (HVA2, TAIC and TMPTMA, Sinopharm Chemical Reagent Co., Ltd., Shanghai, China), all of
+which are in the purity higher than 95%. In the melting blend process of preparing the initial mixtures,
+the pristine EPDM is melted uniformly in Torque Rheometer (RM200C, Hapro Company Ltd., Harbin,
+China) at 140 ◦ C for 11 min with a stirring speed of 60 rpm, and then 2 wt % BP photon-initiator
+and 1 wt % auxiliary crosslinking agent are added, then blended for 4min and cooled down to room
+temperature so as to obtain the uniform mixture materials, which will eventually be pressed into
+film specimens under a pressure of 15 MPa for 30 min at 140 ◦ C. For photon-initiated crosslinking
+reactions, the prepared hot-pressed blend is firstly treated in a flat vulcanizer at 120 ◦ C with the
+pressure being increased by 5 MPa per 5 min from 0 to 15 MPa so as to make the material melt, and
+then the melt material is irradiated by a light source array of UV LED units (NVSU233A-U365, Riya
+Electronics Chemistry Co., Ltd., Shanghai, China) for 2 s on a pre-irradiation platform at the normal
+pressure and room temperature in air atmosphere. The electrically modified EPDM materials are
+finally achieved after short-circuit degassing at 80 ◦ C for 48 h in a vacuum oven so as to eliminate the
+residual impurities of small molecules. In photon-initiated crosslinking process under UV irradiation,
+the power and wavelength of light-emitting are controlled on 1.0 W, and 365 nm, respectively, and
+light incident direction is 60◦ angle with the plane of thin film sample. Besides, in order to ensure
+homogeneous crosslinking reactions across the film plane of EPDM materials, the samples are mounted
+on the conveyor belt at a constant speed of 1.5 mm/s with a distance of 15 mm between the film plane
+and UV light source.
+
+2.2. Characterization and Measurement
+     In order to verify whether the auxiliary crosslinkers are grafted onto EPDM molecular chains
+through UV-initiated crosslinking reactions, the molecular structures of prepared homologous
+composites and crosslinked EPDM are characterized by Fourier Transform Infrared (FT-IR) Spectroscopy
+(FT/IR-6100, Jiasco Trading Co., Ltd., Shenyang, China) in the spectral range of 500–4000 cm−1 with
+the scanning resolution of 2 cm−1 . In accordance to the standards of GB/T 2951.21-2008, and ASTM D
+2765-2011, respectively, the crosslinking degrees of EPDM are verified through thermal elongation and
+gel extraction experiments in which the prepared materials are pressed into dumbbell-shaped samples
+under 0.2 MPa and then degassed in a vacuum oven at 200 ◦ C for 30 min.
+     Electrical conductivity is tested by a three-electrode system at various temperatures from 30 to
+70 ◦ C for the circular film samples of 50 mm diameter and 300 µm thickness with the evaporated
+aluminum electrodes on both sides. The protective electrode in annular shape (inner and outer
+diameters of 54, and 76 mm, respectively) encircles the disc of measuring electrode (50 mm in diameter)
+on one side of the film samples, and the circular electrode with a larger diameter of 78 mm on the other
+side is used for applying high voltage. The three-electrode system is composed of a high-voltage DC
+Polymers 2019, 11, 2083                                                                                4 of 11
+
+
+
+power supply (continuously adjustable output voltage from 0 to 15 kV), an Ammeter with a testing
+range of 10−4 –10−15 A) and an oven with a maximum operating temperature of 200 ◦ C. After the
+tested samples are preheated in the oven for 1 h with the protection, high voltage and measuring
+electrodes being connected to ground, DC power supply, and Ammeter, respectively, DC power voltage
+is increased gradually to each level of testing voltage (electric field covering the range of 3–40 kV/mm)
+keeping for 1 h, on which the stable conductance current and voltage values are recorded. In order to
+reduce random error in testing experiments, three identical samples are prepared for each testing point
+of electrical conductance under the same condition, by which the averaged values are obtained as the
+final results to be plotted into conductivity-electric field curves. The DC dielectric breakdown strength
+of the circular film samples with a diameter of 80 mm and a thickness of 0.1 mm are tested with
+asymmetric columnar electrodes (25 and 75 mm in diameter for high voltage, and ground electrodes,
+respectively) by recording the maximum voltage before the sample breakdown when the applied
+electric field is raised continuously at a constant speed of 4 kV/s.
+
+2.3. Molecular Model and Theoretical Methodology
+     The molecular models of EPDM molecules are chemically connected by auxiliary crosslinker
+and initially constructed with random distributed torsion, by which the EPDM molecules of 20
+polymerization degree are crosslinked by auxiliary crosslinker molecule near the middle position of
+EPDM backbone chain, based on rotational isomeric state (RIS) model [17]. The constructed initial
+polymer configurations are geometrically optimized to structural relaxation by total energy functional
+minimization with conjugated gradient algorithm in first-principles calculations [18], so that the energy
+change, atomic force and displacement are theoretically evaluated to be lower than 1.0 × 10−5 eV/atom,
+0.03 eV/Å, and 0.001 Å, respectively. The electronic structures are calculated based on the molecular
+orbitals and electronic density of states to investigate the band-edge features and grafting-introduced
+trap states. The first-principles calculations are performed by employing the scheme of all-electron and
+numerical atom-orbitals as implemented in DMol3 program of Materials studio 8.0 software package
+(Accelrys Inc., Materials Stutio v8.0.0.843, San Diego, CA, USA), as the detailed methodology adopted
+in calculations listed in Table 1.
+
+             Table 1. Schemes and parameters adopted in the first-principles calculations by DMol3.
+
+       Electronic Hamiltonian                   Scheme                      Condition and Parameter
+                                       Meta-generalized-gradient
+    Exchange-correlation energy                                                    M11-L [19]
+                                            approximation
+         Integration accuracy                                                 2000 grid points /atom
+                                              Tolerance                         1 × 10−6 eV/atom
+                  SCF                    Multipolar expansion                       Octupole
+                                         Charge density mixing                Charge = 0.3, DIIS = 5
+           Core treatment                    All Electron
+          Numerical basis set                    DNP                               Basis file 4.4
+            Orbital cutoff                      Global                                5.0 Å
+
+
+2.4. Finite Element Simulations
+     In order to investigate the electric field homogenization, caused by appropriately increasing the
+conductance in the reinforced insulation layer of modified EPDM, the HVDC cable termination under
+a voltage level of 200kV is simulated by finite element numerical schemes of electric-thermal field
+coupling [20] for the structure schematically shown in Figure 1. The cable termination is modeled by
+the geometry as follows: Diameter of core is 38mm, and the thicknesses of XLPE insulation, inner
+shield, outer shield and reinforced insulation are 16, 2, 1, and 68 mm, respectively. In our simulations,
+the core and ambient temperatures are set at 70 and 20 ◦ C, with the electrical and thermal parameters of
+each constituting part, as listed in Table 2, substantially approaching the actual cable termination [21].
+As implemented in the multi-physics field coupling module of COMSOL finite-element software
+Polymers 2019, 11, 2083                                                                                               5 of 11
+
+Polymers 2019, x, x FOR PEER REVIEW                                                                                  5 of 11
+ package, the electric field distributions in cable termination are particularly evaluated, which are
+package,  the electric
+ self-consistently       field distributions
+                      coupling    with thermal      field. termination
+                                                 in cable   In the finiteare  particularly
+                                                                           element           evaluated,
+                                                                                     simulations     withwhich
+                                                                                                           COMSOL, are self-
+                                                                                                                          the
+consistently  coupling
+ free triangular    mesh with     thermal
+                            generation    is field.
+                                             adopted In the  finite local
+                                                         to refine  elementmeshsimulations     with COMSOL,
+                                                                                  at the position    where electricthe free
+                                                                                                                        field
+triangular  mesh generation
+ changes greatly                  is adopted to
+                     in cable termination.         refine local
+                                                  According    tomesh   at thetriangulation
+                                                                  Delaunay      position where     electric field
+                                                                                                              the changes
+                                                                                                algorithm,         model is
+ dividedininto
+greatly     cable   termination.
+                211593    elements According
+                                     in total withtotheDelaunay
+                                                          maximum  triangulation
+                                                                      and minimum       elementsthe
+                                                                                    algorithm,      aremodel
+                                                                                                        adjustedis divided
+                                                                                                                   until the
+into  211593 elements
+ obtuse-angle               in total
+                 triangulation        with theThe
+                                  disappears.      maximum
+                                                       element and     minimum
+                                                                  growth            elements
+                                                                           rate is set to 1.5 and     adjusted
+                                                                                                 arethe relaxationuntil  the
+                                                                                                                     degree
+obtuse-angle   triangulation
+ of narrow region     is set to 1disappears.     The element
+                                 in mesh generation.        The growth    rate isallows
+                                                                 chosen mesh             theand
+                                                                                  set to 1.5       the relaxation
+                                                                                              finite-element        degreeto
+                                                                                                               solutions
+ benarrow
+of  obtainedregion                   mesh generation.
+                     is set to 1ofinelement
+               independent                     size.        The chosen mesh allows the finite-element solutions
+to be obtained independent of element size.
+
+
+
+
+      Figure
+  Figure               cablecable
+               1. Schematic
+          1. Schematic             termination
+                             termination   model:model:
+                                                   1-core;1-core; 2-cross-linked
+                                                           2-cross-linked        polyethylene
+                                                                            polyethylene      (XLPE);
+                                                                                          (XLPE);      3-inner
+                                                                                                  3-inner
+      shield; 4-reinforced insulation; 5-stress cone; 6-outer shield.
+  shield; 4-reinforced insulation; 5-stress cone; 6-outer shield.
+       Table 2. The electrical and thermal parameters of materials adopted in electric field simulations.
+      Table 2. The electrical and thermal parameters of materials adopted in electric field simulations.
+                                                   Relative           Specific Heat         Coefficient of Heat
+     Materials           Density (g/cm3 ) Relative             Specific Heat(J/kg·K) Coefficient      of Heat
+  Materials     Density(g/cm )   3               Permittivity        Capacity                  Conductivity
+                                             Permittivity            Capacity (J/kg·K)                Conductivity
+          XLPE                      910                   2.27                    1640                     0.285
+   XLPE
+    inner shield           910      950         2.27      100             1640 2500                      0.285
+                                                                                                           0.291
+inner shield               950                   100                      2500                           0.291
+  3. Results and Discussion
+3. Results and Discussion
+  3.1. Material Characterization
+3.1. Material Characterization
+        Thermal elongation and gel extraction experiments are carried out by referring to the standards of
+  GB/T Thermal            and and
+                   elongation
+         2951.21-2008,         ASTMDgel extraction
+                                         2765-2011,experiments  are
+                                                    respectively.   carried
+                                                                  The  resultsoutfor
+                                                                                   byall
+                                                                                       referring  to theare
+                                                                                                         standards
+                                                                                         the samples        listed in
+of  GB/T
+  Table  3. 2951.21-2008,     theASTMD
+             It appears thatand                        degrees beingThe
+                                           2765-2011, respectively.
+                                  EPDM crosslinking                      resultsby
+                                                                      initiated    for  all the samples
+                                                                                     UV-irradiation       arevarious
+                                                                                                       with   listed
+    Table 3.crosslinking
+inauxiliary     It appears that   the EPDM    crosslinking degrees   being   initiated   by   UV-irradiation
+                             agents have reached an adequately high level to be mechanically qualified          with
+                                                                                                                  for
+various     auxiliary   crosslinking  agents  have  reached  an  adequately    high    level  to be   mechanically
+  cable terminations. This result proves the competent efficiency of UV-initiation crosslinking technique
+qualified      for cable
+  with auxiliary                   agents. This result proves the competent efficiency of UV-initiation
+                           terminations.
+                     crosslinking
+crosslinking technique with auxiliary crosslinking agents.
+      Table 3. Thermal extensibility and gel content for the crosslinked ethylene-propylene-diene monomer
+     Table 3. Thermal
+      (EPDM)          extensibility
+               with various         and
+                            auxiliary   gel content for the crosslinked ethylene-propylene-diene monomer
+                                      crosslinkers.
+     (EPDM) with various auxiliary crosslinkers.
+                     Samples                 Thermal Extensibility /%            Gel Content /%
+                                          Thermal Extensibility    Gel Content
+                   EPDM-TMPTMA
+                          Samples                 25                          87
+                     EPDM-TAIC                     /%
+                                                  25                    /% 85
+                       EPDM-TMPTMA
+                    EPDM-HAV2                      25
+                                                  20                    87 92
+                     EPDM+DCP
+                         EPDM-TAIC                35
+                                                   25                   85 84
+                       EPDM-HAV2                   20                   92
+                        EPDM+DCP
+       Auxiliary crosslinkers                      35
+                              grafted on EPDM molecular                 84
+                                                         chains are characterized by IR spectroscopy
+ in comparison   to the homologous
+     Auxiliary crosslinkers           blend
+                             grafted on EPDM sample   obtained
+                                                molecular        though
+                                                            chains        the similar preparation
+                                                                   are characterized                 process
+                                                                                         by IR spectroscopy
+ without UV  irradiation or degassing treatment, as the results shown  in  Figure  2, implying
+in comparison to the homologous blend sample obtained though the similar preparation process    the molecular
+ structural
+without  UVchanges   caused
+              irradiation  or by UV initiated
+                              degassing       crosslinking
+                                         treatment,  as the reactions.  The TMPTMA,
+                                                              results shown     in Figure 2,TAIC  and HAV2
+                                                                                               implying  the
+ can be identified by  the stretching vibration peaks   of carbonyl  (C=O)    at 1742,  1700, and  1718 cm −1
+molecular structural changes caused by UV initiated crosslinking reactions. The TMPTMA, TAIC            and
+HAV2 can be identified by the stretching vibration peaks of carbonyl (C=O) at 1742, 1700, and 1718
+cm−1 respectively in IR transmission spectra, which are engendered by UV irradiation and are
+retained after hot-degassing treatment. Conversely, for the mixture of EPDM and BP without
+ Polymers 2019, 11, 2083                                                                                               6 of 11
+
+
+Polymers 2019, x, x FOR PEER REVIEW                                                                                  6 of 11
+ respectively in IR transmission spectra, which are engendered by UV irradiation and are retained after
+ hot-degassing treatment. Conversely, for the mixture of EPDM and BP without auxiliary crosslinking
+auxiliary crosslinking agents, these characteristic peaks are not presented even through the UV
+ agents, these characteristic peaks are not presented even through the UV irradiation process, which
+irradiation process, which confirms the definite correlation of these characteristic peaks to the
+ confirms the definite correlation of these characteristic peaks to the auxiliary crosslinkers being
+auxiliary crosslinkers being chemically connected (grafted) between EPDM molecules. The FT-IR
+ chemically connected (grafted) between EPDM molecules. The FT-IR results reasonably demonstrate
+results reasonably demonstrate that the auxiliary crosslinking agents have been successfully grafted
+ that the auxiliary crosslinking agents have been successfully grafted to EPDM molecules.
+to EPDM molecules.
+
+
+
+
+      Figure 2. Infrared transmission spectra of ethylene-propylene-diene monomer (EPDM) + Auxiliary +
+  Figure 2. Infrared transmission spectra of ethylene-propylene-diene monomer (EPDM) + Auxiliary +
+      benzophenone (BP) mixture in UV-initiation process (Auxiliary = TMPTMA, TAIC or HAV2), together
+  benzophenone (BP) mixture in UV-initiation process (Auxiliary = TMPTMA, TAIC or HAV2), together
+     with EPDM + BP mixture in comparison.
+  with EPDM + BP mixture in comparison.
+ 3.2. Electrical Conductance and Dielectric Breakdown Strength
+3.2. Electrical Conductance and Dielectric Breakdown Strength
+        The electrical conductance of EPDM materials is highly dependent on temperature and electric
+ field,The electrical
+         which         conductance
+                is explicitly  verifiedofbyEPDM      materials is highlyfield
+                                             the conductivity-electric      dependent     on temperature
+                                                                                (γ-E) varying   curves at the and   electric
+                                                                                                                 archetypal
+field,   which
+ operating       is explicitly
+             temperature         verified
+                              of DC          by the
+                                                 cableconductivity-electric
+                                     insulated           (30–70 ◦ C), as shownfield    (γ-E)
+                                                                                 in Figure      varying
+                                                                                             3a–c.         curves at theof
+                                                                                                   The conductivities
+archetypal    operating    temperature      of DC   insulated    cable  (30–70  °C),  as shown
+ modified EPDM materials are appreciably higher than pure EPDM with the largest improvement       in Figure             The
+                                                                                                               3(a–c).being
+conductivities     of modified    EPDM     materials    are appreciably    higher  than   pure  EPDM
+ acquired by EPDM-g-HAV2. Moreover, based on the gradients of γ-E curves, the electrical conductance     with  the   largest
+improvement       being acquired
+ can be distinguished       into Ohm      EPDM-g-HAV2.
+                                      byregion                      region, based
+                                                               Moreover,
+                                                 and trap active             where onthethe
+                                                                                          demarcation     of γ-E
+                                                                                             gradients point        curves,
+                                                                                                                 represents
+ the critical electric field that the dominant carrier transport alters from Ohm conductance to charge the
+the  electrical  conductance      can  be  distinguished     into  Ohm    region  and   trap  active  region,   where     trap
+demarcation     point
+ scattering [22].    Therepresents
+                          γ-E curves theincritical
+                                           Figureelectric    field that
+                                                    3 also indicate      thevident
+                                                                       the   dominant     carrierof
+                                                                                    increment     transport    alters from
+                                                                                                     critical electric   field
+Ohm
+ caused   by graftingtoauxiliary
+        conductance        charge trap                 [22]. The
+                                          scatteringagents
+                                     crosslinking             ontoγEPDM
+                                                                     -E curves  in FigureThe
+                                                                             molecules.     3 also indicate the evident
+                                                                                                two-parameter       Weibull
+ statistics are utilized to analyze the experimental data, as the fitted results of dielectriconto
+increment     of  critical  electric  field   caused    by  grafting    auxiliary  crosslinking    agents            EPDM
+                                                                                                               breakdown
+molecules.   The two-parameter
+ strength (DBS)     shown in Figure    Weibull
+                                         3d. The    DBS of are
+                                                  statistics      utilized toauxiliary-crosslinking
+                                                             UV-initiated     analyze the experimental  EPDM  data,   as the
+                                                                                                                  is slightly
+fitted results of dielectric breakdown strength (DBS) shown in Figure 3(d). The DBS of UV-initiated
+auxiliary-crosslinking EPDM is slightly lower than that of pure EPDM with the most reduced
+characteristic DBS approaching to 104 kV/mm at 70 °C for EPDM-HAV2, which preserves sufficient
+suitability for cable accessories [23].
+Polymers 2019, 11, 2083                                                                                               7 of 11
+
+
+
+lower than that of pure EPDM with the most reduced characteristic DBS approaching to 104 kV/mm at
+70 ◦ C for EPDM-HAV2, which preserves sufficient suitability for cable accessories [23].
+ Polymers 2019, x, x FOR PEER REVIEW                                                         7 of 11
+
+
+
+
+      Figure
+    Figure        (a–c)
+            3.3.(a-c) γ-Eγ-E curves
+                           curves   and(d)
+                                  and        characteristicdielectric
+                                         (d)characteristic  dielectric breakdown
+                                                                       breakdown   strength  (DBS)
+                                                                                      strength     of EPDM
+                                                                                                (DBS)        materials
+                                                                                                       of EPDM
+                  ◦
+         30–70at C.         conductivity
+                       The°C.               property  of XLPE    also being   presented   for analyzing  electric field
+    materials       30–70      The conductivity   property   of XLPE   also being presented   for analyzing electric field
+      distribution    in cable termination.
+    distribution in cable termination.
+
+       In order to render the theoretical basis for the experimental results of conductivity and DBS,
+        In order to render the theoretical basis for the experimental results of conductivity and DBS, the
+the first-principles electronic structure calculations are performed for crosslinked EPDM models as a
+  first-principles electronic structure calculations are performed for crosslinked EPDM models as a
+multiple of EPDM molecules being chemically connected by an auxiliary crosslinker. The representative
+  multiple of EPDM molecules being chemically connected by an auxiliary crosslinker. The
+structural schematics of relaxed EPDM-HAV2 molecule and the energetic distribution of electronic
+  representative structural schematics of relaxed EPDM-HAV2 molecule and the energetic distribution
+states (density of states, DOS) are shown in Figure 4. The density of states near conduction band
+  of electronic states (density of states, DOS) are shown in Figure 4. The density of states near
+minimum (CBM) and valance band maximum (VBM) of polymer molecules pertains to the probability
+  conduction band minimum (CBM) and valance band maximum (VBM) of polymer molecules
+of the carrier transition between the adjacent levels of electronic states at band-edge, which thus
+  pertains to the probability of the carrier transition between the adjacent levels of electronic states at
+dominate the carrier mobility without consideration of impurity or defect scattering. Accordingly, as
+  band-edge, which thus dominate the carrier mobility without consideration of impurity or defect
+illustrated by Figure 4b in comparison, plenty of occupied electronic states have been introduced by
+  scattering. Accordingly, as illustrated by Figure 4(b) in comparison, plenty of occupied electronic
+grafting HVA2, resulting in substantially higher DOS in both conduction and valance bands, which
+  states have been introduced by grafting HVA2, resulting in substantially higher DOS in both
+means the considerably higher carrier mobility has been acquired, and thus, consistently explains the
+  conduction and valance bands, which means the considerably higher carrier mobility has been
+highest conductivity of EPDM-HAV2 as the experimental results of Figure 3a–c. According to electronic
+  acquired, and thus, consistently explains the highest conductivity of EPDM-HAV2 as the
+structure theory of condensed matter physics, carrier mobility can be reduced from carrier-phonon
+  experimental results of Figure 3(a-c). According to electronic structure theory of condensed matter
+scattering only when the temperature being highly raised, for which we can eliminate the temperature
+  physics, carrier mobility can be reduced from carrier-phonon scattering only when the temperature
+effect on carrier mobility of EPDM materials at 30–70 ◦ C. Furthermore, the thermal excitation of
+  being highly raised, for which we can eliminate the temperature effect on carrier mobility of EPDM
+electrons through reduced transition energy will cause increment of carrier density at band-edge, the
+  materials at 30–70 °C. Furthermore, the thermal excitation of electrons through reduced transition
+probability of which also increases with increasing temperature in near ambient range for the transition
+  energy will cause increment of carrier density at band-edge, the probability of which also increases
+energy values of EPDM materials. Therefore, the conductivity of EPDM molecules being crosslinked by
+  with increasing temperature in near ambient range for the transition energy values of EPDM
+an auxiliary crosslinker is evidently promoted as the temperature is raised in the cable working range
+  materials. Therefore, the conductivity of EPDM molecules being crosslinked by an auxiliary
+  crosslinker is evidently promoted as the temperature is raised in the cable working range of 30–70 °C.
+  It is also observable for all the auxiliary-crosslinked EPDM from Figure 4(b) that multiple occupied
+  electronic states can been introduced by grafting auxiliary crosslinker with the energy levels higher
+  than the highest occupied molecular orbital (HOMO) of pure EPDM. This leads to a reduced
+  transition energy from HOMO to lowest unoccupied molecular orbital (LUMO), which produces a
+Polymers 2019, 11, 2083                                                                                           8 of 11
+
+
+
+of 30–70 ◦ C. It is also observable for all the auxiliary-crosslinked EPDM from Figure 4b that multiple
+occupied electronic states can been introduced by grafting auxiliary crosslinker with the energy levels
+higher than the highest occupied molecular orbital (HOMO) of pure EPDM. This leads to a reduced
+    Polymers 2019, x, x FOR PEER REVIEW                                                                   8 of 11
+transition energy from HOMO to lowest unoccupied molecular orbital (LUMO), which produces a
+higher   carrier
+    higher         density
+             carrier   density   thethe
+                              at at   same
+                                        same  temperature. These
+                                            temperature.    These theoretical          elucidatethe
+                                                                               results elucidate
+                                                                   theoretical results            theunderlying
+                                                                                                      underlying
+molecular
+    molecular physics
+                 physics     improving
+                          of of improvingelectrical    conductivity consistently
+                                            electricalconductivity                with the
+                                                                                        the experimental
+                                                                    consistently with        experimentalEPDM
+                                                                                                          EPDM
+modification     of  grafting   auxiliary crosslinking   agents by way  of UV-initiated   crosslinking
+    modification of grafting auxiliary crosslinking agents by way of UV-initiated crosslinking process.process.
+
+
+
+
+                                                           (a)
+
+
+
+
+                                                           (b)
+      Figure 4.
+      Figure  4. (a) Schematicmolecular
+                 (a) Schematic             structureofofEPDM-HAV2,
+                                 molecularstructure      EPDM-HAV2,(   (b)b)Density
+                                                                             Density ofof
+                                                                                        states
+                                                                                          states   EPDM
+                                                                                               forfor    molecules
+                                                                                                      EPDM molecules
+      being chemically connected by different auxiliary crosslinkers in which the highest occupied molecular
+      being  chemically  connected  by different auxiliary crosslinkers in  which   the highest   occupied molecular
+      orbital  (HOMO)    is referenced as energy zero  level indicated by  vertical  dashed
+      orbital (HOMO) is referenced as energy zero level indicated by vertical dashed lines.  lines.
+
+    3.3. Electrical Field Distribution in DC Cable Termination
+        Due to the presence of temperature and electric field gradients that are generated in HVDC cable
+    during steady state operation, conductivity perturbations may lead to local distortions of electric field
+Polymers 2019, 11, 2083                                                                                                               9 of 11
+
+
+
+3.3. Electrical Field Distribution in DC Cable Termination
+Polymers 2019, x, x FOR PEER REVIEW                                                                                                   9 of 11
+      Due to the presence of temperature and electric field gradients that are generated in HVDC cable
+ and eventually
+during    steady state  cause     electrical
+                             operation,          breakdown.
+                                             conductivity           Accordingly,
+                                                                perturbations       may theleadelectric
+                                                                                                   to local field   distortion
+                                                                                                               distortions           derives
+                                                                                                                                 of electric
+ essentially    from    the   conductivity       discrepancy       between      cable     insulation
+field and eventually cause electrical breakdown. Accordingly, the electric field distortion derives       and   reinforced       insulation
+ with XLPE,
+essentially   fromandtheEPDM       as dielectric
+                            conductivity               materials,
+                                              discrepancy             respectively,
+                                                                between    cable insulationespecially     for high cable
+                                                                                                   and reinforced       insulationoperating
+                                                                                                                                        with
+ temperatures.
+XLPE,    and EPDM            dielectriconductivity
+                    Theaselectrical                       of XLPE increases
+                                          materials, respectively,       especially intensively       with the
+                                                                                         for high cable           rises oftemperatures.
+                                                                                                             operating        temperature
+       electric field,
+ and electrical
+The                         which are
+                   conductivity       of XLPEattributed
+                                                   increasesto thermal
+                                                                 intensivelyelectronic-excitation,           and impactand
+                                                                                 with the rises of temperature                  ionization,
+                                                                                                                                     electric
+ respectively.
+field,  which are  When      the temperature
+                      attributed                    increases from 30 to and
+                                    to thermal electronic-excitation,            70 °C,      the electrical
+                                                                                        impact     ionization,  conductivity
+                                                                                                                   respectively.       XLPE
+                                                                                                                                    ofWhen
+ willtemperature
+the    go up by three          and from
+                       increases              30 to 70of◦ C,
+                                      one orders           magnitude        under
+                                                               the electrical         low, and of
+                                                                                 conductivity         high
+                                                                                                         XLPE fields,
+                                                                                                                  will respectively,
+                                                                                                                        go up by three      as
+ compared
+and            in Figure
+      one orders              3(a–c). Hence
+                      of magnitude         underfor low,   andtermination,
+                                                        cable                     it is difficult as
+                                                                  high fields, respectively,           to compared
+                                                                                                           achieve sufficiently
+                                                                                                                         in Figure 3a–c. high
+ conductivity
+Hence    for cable approaching
+                      termination,that   it isof  XLPE,towhile
+                                               difficult      achievepersisting     an adequate
+                                                                         sufficiently                    insulation
+                                                                                           high conductivity            strength under
+                                                                                                                     approaching         that
+ typical   cable   working      conditions,       as  the  contrasting      results    shown
+of XLPE, while persisting an adequate insulation strength under typical cable working conditions, in   Figure    3, implying        that   the
+ conductivities
+as  the contrasting of all   samples
+                          results  shown except    EPDM-HAV2
+                                               in Figure               are lower
+                                                             3, implying     that thethan     that of XLPE.ofProminently,
+                                                                                           conductivities          all samples except almost
+                   are lower has
+ identical conductivity
+EPDM-HAV2                       thanbeen
+                                       that ofacquired     by EPDM-HAV2
+                                                XLPE. Prominently,         almostinidentical
+                                                                                       a high field       region athas
+                                                                                                  conductivity         a representative
+                                                                                                                          been acquired
+ cable
+by      operating temperature
+    EPDM-HAV2          in a high field      70 °C, while
+                                        of region            retaining adequately
+                                                      at a representative                   high DBS.
+                                                                               cable operating            Therefore, of
+                                                                                                       temperature                ◦ C, while
+                                                                                                                         it is70reasonably
+              that the EPDM-HAV2
+ suggestedadequately
+retaining                                      will be capable
+                              high DBS. Therefore,                  of restraining
+                                                             it is reasonably           electric that
+                                                                                   suggested        fieldthe
+                                                                                                           distortion
+                                                                                                                EPDM-HAV2and contribute
+                                                                                                                                     will be
+ to homogenization.
+capable    of restraining electric field distortion and contribute to homogenization.
+       In the interest
+      In        interestofofanalyzing
+                                 analyzing        ability
+                                             thethe        of modified
+                                                      ability    of modifiedEPDM      materials
+                                                                                   EPDM              for homogenizing
+                                                                                               materials      for homogenizing  the electric
+                                                                                                                                          the
+            cable
+ field infield
+electric             termination,
+                 in cable               the COMSOL
+                             termination,      the COMSOL     multi-physics
+                                                                  multi-physics   finite
+                                                                                     finitelement
+                                                                                               elementsimulations
+                                                                                                           simulations represent
+                                                                                                                            represent the  the
+ distribution     characteristics     of   electrostatic    electrical   fields,   with    the  voltage
+distribution characteristics electrostatic electrical fields, with the voltage and temperature of core      and   temperature         of core
+ regionsbeing
+regions     beingsetset    200200
+                       as as    kV,kV,
+                                    and and70 ◦ C,    °C, respectively,
+                                                 70respectively,                          It has 5.
+                                                                             as in 5.Figure
+                                                                     as in Figure                beenIt has    beenthat
+                                                                                                         attested     attested      that the
+                                                                                                                          the maximum
+ maximum
+electric         in the field
+          fieldelectric   HVDC   in cable
+                                    the HVDC         cable termination
+                                             termination      locates in the locates    in the insulation
+                                                                                reinforced       reinforcedlayer insulation
+                                                                                                                       near the  layer   near
+                                                                                                                                      root  of
+ the root  of stress   cone,   approaching        to  43, 36,  25, and   20 kV/mm        for
+stress cone, approaching to 43, 36, 25, and 20 kV/mm for pure EPDM, EPDM-TAIC, EPDM-TMPTMA,   pure    EPDM,     EPDM-TAIC,           EPDM-
+ TMPTMA,
+and   EPDM-HAV2,and EPDM-HAV2,
+                          respectively. Thisrespectively.
+                                                   confirmsThis      confirms
+                                                                the ability        the ability oftoEPDM-HAV2
+                                                                             of EPDM-HAV2                ameliorate thetodistribution
+                                                                                                                                ameliorate
+ the distribution      of  electric  fields   in
+of lectric fields in reinforced insulation layer.reinforced      insulation    layer.
+
+
+
+
+      Figure
+   Figure     5. Simulated
+           5. Simulated      electric
+                         electric     field
+                                  field     distribution
+                                         distribution     in cable
+                                                       in cable    terminations
+                                                                terminations      being
+                                                                               being     constructed
+                                                                                      constructed    with
+                                                                                                   with  (a)(a) EPDM,
+                                                                                                             EPDM,  (b)
+      (b) EPDM-TAIC,
+   EPDM-TAIC,            (c) EPDM-TMPTMA,
+                   (c) EPDM-TMPTMA,         and (d)and  (d) EPDM-HAV2
+                                                     EPDM-HAV2       as the as the dielectric
+                                                                            dielectric        materials
+                                                                                       materials        in reinforced
+                                                                                                 in reinforced
+      insulation  layer under                                                       ◦
+   insulation  layer  under  200200 kV/mm
+                                 kV/mm        thethe
+                                           at at     cable
+                                                  cable    core
+                                                         core   temperature
+                                                              temperature   of of
+                                                                               7070
+                                                                                  °C. C.
+Polymers 2019, 11, 2083                                                                                            10 of 11
+
+
+
+4. Conclusions
+     Employing auxiliary crosslinking agents, a specific crosslinked EPDM material with significantly
+increased conductivity and adequate insulation strength has been developed by UV-initiation
+crosslinking technique. The underlying mechanism of promoting electrical conductance are elucidated
+by quantum mechanics calculations in combination with conductivity-electric field variation curves, at
+various temperatures of operating insulated cable. The electrical compatibility of modified EPDM
+materials is proven by finite element numerical simulations of electric field distributions, in order to
+avoid electric field distortion in cable termination. It has been demonstrated that UV cross-linking
+technique can successfully initiate crosslinking reactions of EPDM molecules and auxiliary crosslinking
+agents to achieve modified crosslinked EPDM materials with sufficient crosslinking degree and
+excellent thermal elongation performance. Compared with pure EPDM, higher conductivity has been
+acquired by the modified EPDM materials with auxiliary crosslinkers, by which HVA2 represents
+prominent efficiency for ameliorating electrical performances. The first-principles calculations show
+that multiple electronic states have been engendered by the grafted auxiliary crosslinkers which will
+reduce band-gap and increase the density of state, in both conduction and valance bands, consequently
+leading to increments of carrier mobility and density. Finite element numerical simulations verify that
+EPDM-HAV2 can most effectively homogenize electric field distribution at the root of cable termination.
+
+Author Contributions: Conceptualization, H.Z.; data curation and formal analysis, Z.Y.L.; investigation and
+writing, W.-F.S.; project administration, H.Z.
+Funding: This research was funded by National Natural Science Foundation of China (Grant No. 51337002).
+Conflicts of Interest: The authors declare no conflict of interest.
+
+References
+1.    Eichhorn, R.M. A critical comparison of XLPE-and EPR for use as electrical insulation on underground
+      power cables. IEEE Trans. Electr. Insul. 1981, 16, 469–482. [CrossRef]
+2.    Roberto, A.; Gennaro, G.; Maurizio, A.; Cosimo, C.; Maria, E.E. Polymer–filler interactions in PET/CaCO3
+      nanocomposites: Chain ordering at the interface and physical properties. Euro. Polym. J. 2013, 49, 419–427.
+3.    Lan, L.; Wu, J.D.; Wang, Y.N.; Yin, Y. Space charge property at the interface in low density
+      polyethylene/ethylene propylene rubber double-layered insulation. Proc. CSEE 2015, 35, 1266–1272.
+4.    Hanley, T.L.; Burford, R.P.; Fleming, R.J. A general review of polymeric insulation for use in HVDC cables.
+      IEEE Electr. Insul. Maga. 2003, 19, 13–24. [CrossRef]
+5.    Rogti, F.; Mekhaldi, A.; Laurent, C. Space charge behavior at physical interfaces in cross-linked polyethylene
+      under DC field. IEEE Trans. Electr. Insul. 2008, 15, 1478–1485. [CrossRef]
+6.    Wang, C.; Liu, Y.G.; Liu, G.; Zhang, Y. Analysis of faults on cable terminal stress cone based on finite element
+      method. High Volt. Eng. 2007, 33, 152–154.
+7.    Wu, J.D.; Yin, Y.; Lan, L.; Wang, Q.H.; Li, X.G.; Xiao, D.M. The influence of nano-filler concentration on space
+      charge behavior in LDPE/Silica nanocomposite. Proc. CSEE 2012, 32, 177–183.
+8.    Zheng, Y.; Wu, J.D.; Wang, Q.H.; Wang, Y.Q.; Yin, Y. Research on the space charge suppressing mechanism of
+      nano-MgO in XLPE with a joint measuring technology of DC conduction and space charge. Trans. Chin.
+      Electrotech. Soc. 2012, 27, 126–131.
+9.    Huang, J.C. Carbon black filled conducting polymers and polymer blends. Adv. Polym. Technol. 2002, 21,
+      299–313. [CrossRef]
+10.   Donzel, L.; Greuter, F.; Christen, T. Nonlinear resistive electric field grading, part 2: Materials and applications.
+      IEEE Electr. Insul. Maga. 2011, 27, 18–29. [CrossRef]
+11.   Li, S.T.; Yin, G.L.; Chen, G.; Li, J.Y.; Bai, S.N.; Zhong, L.S.; Zhang, Y.X.; Lei, Q.Q. Short-term breakdown
+      and long-term failure in nanodielectrics: A review. IEEE Trans. Dielectr. Electr. Insul. 2010, 17, 1523–1535.
+      [CrossRef]
+12.   Zhou, Y.; Hu, J.; Dang, B.; He, J.L. Mechanism of highly improved electrical properties in polypropylene by
+      chemical modification of grafting maleic anhydride. J. Phys. D Appl. Phys. 2016, 49, 415301. [CrossRef]
+Polymers 2019, 11, 2083                                                                                        11 of 11
+
+
+
+13.   Meunier, M.; Quirke, N. Molecular modeling of electron trapping in polymer insulators. J. Chem. Phys. 2000,
+      113, 369–376. [CrossRef]
+14.   Meunier, M.; Quirke, N. Molecular modeling of electron traps in polymer insulators: Chemical defects and
+      impurities. J. Chem. Phys. 2001, 115, 2876–2881. [CrossRef]
+15.   Chen, G.; Xu, Z.Q. Charge trapping and detrapping in polymeric materials. J. Appl. Phys. 2009, 106, 637–644.
+      [CrossRef]
+16.   Baba, A.; Ikezaki, K. Thermally stimulated currents from positively corona-charged polypropylene films.
+      Appl. Phys. Lett. 1982, 40, 1027–1028. [CrossRef]
+17.   Rigby, D.; Roe, R.J. Molecular dynamics simulation of polymer liquid and glass. ii. short range order and
+      orientation correlation. J. Chem. Phys. 1989, 89, 5280–5290. [CrossRef]
+18.   Baker, A.; Kessi, B.; Delley, A. The generation and use of delocalized internal coordinates in geometry
+      optimization. J. Chem. Phys. 1996, 105, 192–212. [CrossRef]
+19.   Peverati, R.; Truhlar, D.G. M11-L: A local density functional that provides improved accuracy for electronic
+      structure calculations in chemistry and physics. J. Phys. Chem. Lett. 2012, 3, 117–124. [CrossRef]
+20.   Ye, X.; Han, B.; Huang, Q.; Zhao, H.; Yang, J. Simulation of electrical field distribution of XLPE insulated
+      HVDC cable. Electr. Mach. Control. 2014, 18, 19–23.
+21.   Zhang, R.; Li, Z.H.; Guo, W.M.; Lu, X. Simulation of response characteristics of nonlinear insulating dielectrics
+      in coaxial electrodes under the step voltage. High Volt. Eng. 2008, 34, 1363–1367.
+22.   Diaham, S.; Locatelli, M.L. Space-charge-limited currents in polyimide films. Appl. Phys. Lett. 2012, 101,
+      242905. [CrossRef]
+23.   Li, J.; Du, B.X.; Kong, X.X.; Li, Z.L. Nonlinear conductivity and interface charge behaviors between LDPE and
+      EPDM/SiC composite for HVDC cable accessory. IEEE Trans. Electr. Insul. 2017, 24, 1566–1573. [CrossRef]
+
+                          © 2019 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access
+                          article distributed under the terms and conditions of the Creative Commons Attribution
+                          (CC BY) license (http://creativecommons.org/licenses/by/4.0/).
+

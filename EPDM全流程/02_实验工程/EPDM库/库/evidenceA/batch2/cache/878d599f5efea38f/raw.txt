@@ -1,0 +1,506 @@
+Comparing of EPDM/SIR insulation performance
+and mechanism analysis of the distribution cable
+accessories under moisture condition
+Weixin Sun
+ Qingdao University of Science and Technology
+Kongying Guo
+ Qingdao University of Science and Technology
+Wen Luo
+ Qingdao University of Science and Technology
+Guochang Li (  Lgc@qust.edu.cn )
+ Qingdao University of Science and Technology
+Yanhui Wei
+ Qingdao University of Science and Technology
+Xiaojian Liang
+ Qingdao University of Science and Technology
+Yongjie Nie
+ Yunnan power Gird Co., Ltd
+
+
+
+Research Article
+
+Keywords: cable accessories, silicone rubber, dielectric properties, breakdown characteristics
+
+Posted Date: June 8th, 2023
+
+DOI: https://doi.org/10.21203/rs.3.rs-2993267/v1
+
+License:   This work is licensed under a Creative Commons Attribution 4.0 International License.
+Read Full License
+
+Additional Declarations: No competing interests reported.
+
+
+Version of Record: A version of this preprint was published at Electrical Engineering on August 7th, 2023.
+See the published version at https://doi.org/10.1007/s00202-023-01960-x.
+
+
+
+
+                                                 Page 1/19
+Abstract
+Moisture in the insulation of distribution cable accessories is one of the important causes of insulation
+degradation and discharge failure of the accessories. The changes in the insulation properties of EPDM
+(Ethylene-Propylene-Diene Monomer) and SIR (Silicone Rubber) with the time of dampness are studied,
+and the mechanism of dampness is revealed by combining the surface water absorption characteristics
+and functional group analysis. The results show that the hydrophobicity of EPDM specimens is lower
+than that of SIR, resulting in the electrical properties of EPDM being significantly lower than those of SIR
+after water immersion. The resistivity and the flashover voltage of both specimens decrease significantly
+with the increase of moisture exposure time, and the decrease of EPDM is more obvious than that of SIR.
+The breakdown voltage of EPDM decreases by 26.6% and that of SIR decreased by 13.06%. Besides, the
+flashover voltage along the surface of both EPDM and SIR decreases with the increase of water
+immersion time, and the decreasing trend of both of them is basically the same. This work has guiding
+significance for the material selection of the cable accessories and the analysis of damp failure.
+
+
+1 Introduction
+Power cable accessory is an important device to connect the cable with the transmission line and the
+transformer substation[1–3]. During the installation and operation of XLPE (Cross-Linked Polyethylene)
+cable, moisture in the environment can intrude into the insulation materials and interfaces of the cable
+body and the accessories, leading to the insulation decline or even the insulation breakdown of the
+cable[4–6]. As a result, it is of great significance for improving the stability of the cable line to fully
+understand the dampness properties of the cable accessory.
+
+SIR and EPDM are mainly used as the reinforced insulation of cable accessories for their excellent
+dielectric and mechanical properties[7]. At present, researchers have carried out a lot of studies focusing
+on SIR. Kemaloglu et al. researched the effect of different fillers on the thermal property of SIR[8].
+Jahromi et al. reported the effect of surface degradation of silicone rubber for the high voltage insulator
+coating[9]. KAMIYA et al. declared the effect of secondary crosslinking reaction on the initial voltage of
+the electrical branch in SIR dielectric and found that the tree voltage of SIR increases after the degassing
+process and it decreases after the process of reaeration[10]. For EPDM material, Bouguedad et al. studied
+the physical characteristics of EPDM material before and after aging[11]. Florkowska et al. researched the
+characteristics of space charge and discharge at the interface between EPR and other dielectrics[12].
+
+The studies above mainly focus on the high and low-temperature resistance, corrosion resistance, and
+aging characteristics of the cable accessories. At present, research on the moisture exposure of cable
+accessory materials is relatively scarce. In particular, there is a lack of performance comparison between
+EMDM and SIR materials in a damp environment.
+
+In this paper, EPDM and SIR samples were prepared, and the damp treatment was carried out. Firstly, the
+volume resistivity, dielectric property, breakdown property, and surface discharge characteristics of
+
+                                                     Page 2/19
+samples with different degrees of dampness were tested and analyzed. Secondly, the water absorption
+and functional group distribution of two types of material were compared. Finally, the wetting mechanism
+was discussed. This work has guiding significance for the material selection of the cable accessories and
+the analysis of damp failure.
+
+
+2 Sample preparation and experimental method
+2.1 Sample preparation
+In the experiment, EPDM and SIR materials of the commercial cable accessories were used. For the
+specimen preparation of EPDM, Firstly, the processes of molding and exhaust treatment were carried out
+by the press vulcanizer under 160 ℃, 15 MPa. And then, the samples were cooled to room temperature.
+The size of the samples is 100mm×100mm×0.3mm.
+
+For the specimen preparation of SIR. Firstly, the dried SIR granules were processed with molding and
+exhaust treatment under 160 ℃ and 15 MPa. Secondly, the crosslinking reaction was carried out at the
+vulcanizer. Finally, the samples were taken out and placed in the oven at 200 ℃ for secondary
+vulcanization to remove the by-products. The size of the samples is 100mm×100mm×0.3mm.
+
+2.2 Experimental method
+The samples were subjected to immersion treatment by a dampness simulation device of insulation
+material. Considering the average insulation temperature of the cable during normal operation, the
+immersion temperature was set at 60℃. According to IEC-60212[13], the EPDM and SIR samples were
+placed in two identical containers of deionized water at 60℃, respectively. The electrical properties of
+EPDM and SIR specimens were tested and analyzed for water immersion times of 0h, 4h, 24h, 48h, 168h,
+336h, and 720h, respectively. The diagram of sample preparation and experimental method is shown in
+Fig. 1.
+
+1. Volume resistivity test
+
+The insulation resistivity of EPDM and SIR samples with different degrees of dampness was measured
+by a three-electrode system. The system consists of a temperature control chamber, high voltage power
+supply, high voltage electrode, testing electrode, and electrometer, which is shown in Fig. 2. The surface
+moisture of samples was removed by filter paper before testing. Then, the sample was put into the three-
+electrode system and the resistivity is obtained.
+
+2. Dielectric property test
+
+The dielectric property tester is used to measure the change of relative dielectric permittivity under
+different frequencies and temperatures[14]. In this experiment, the upper and lower surfaces of the
+specimen were coated before the test to improve accuracy. And the relative permittivity was obtained at
+50Hz with different temperatures.
+                                                  Page 3/19
+3. Breakdown Strength test
+
+The breakdown strength of samples was measured by the voltage breakdown tester, both the upper and
+lower electrode is cylindrical with a diameter of 25 mm, and the boost rate is 500 V/s until the breakdown.
+The Weibull distribution is used to process experimental results to reduce the dispersion of
+breakdown[15].
+
+4. Surface flashover test
+
+The chamber of the surface flashover device is made of spherical stainless steel with an outer diameter
+of 300 mm and a height of 350 mm. The quartz glass window is set above and in front of the chamber
+for observing the experimental phenomena. Three sets of two-dimensional operating devices are installed
+in the chamber to change the position of the sample. The discharge location of the specimen can be
+changed through the three-dimensional directional movement of the sample platform. Meanwhile, the
+purpose of close contact between the electrode and the specimen can be achieved. The discharge
+distance can be adjustable by the movement of the ground electrode back and forth. The diagram of the
+device is shown in Fig. 3.
+
+
+3 Experimental results and analysis
+3.1 Volume resistivity
+The experimental results of the resistivity of different specimens after dampness are shown in Fig. 4.
+
+As can be seen from Fig. 4, with the increase of EPDM immersion time, the volume resistivity of EPDM
+decreases significantly, from 5.88×1014Ω·cm with untreated to 3.04×1013Ω·cm after 1 month of
+moisture, the decrease is about one order of magnitude. From Fig. 4(b), it can be seen that the volume
+resistivity of SIR declined from 7.17×1014Ω·cm to 3.74×1014Ω·cm, a decrease of about 48.3%.
+
+The effect of moisture on the resistivity of EPDM is greater than that of SIR. With the increase of
+immersion time, the resistivity of EPDM changes slowly in the early 48 h, with a decrease of 22%, when
+the time exceeds 48 h, the resistivity decreases more obviously. In contrast, the SIR samples showed a
+certain tendency to decrease in the initial stage of immersion, and the volume resistivity decreased not
+significantly after 48h. This indicates that moisture has an effect on the volume resistivity of SIR
+specimens in the initial period, but does not change in the middle to late period.
+
+3.2 Dielectric properties
+Dielectric permittivity is the most basic parameter to characterize the dielectric, and it is the crucial
+parameter to influence the electric field distribution inside the cable accessories of AC distribution. Before
+the test, the surface moisture of the specimen was completely absorbed by filter paper, the specimen was
+processed into a 0.3mm thin sheet with a diameter of 20 mm. The temperature range was set at 25℃
+and 30℃ to 90℃ with an interval of 10℃. The experimental results are shown in Fig. 5.
+                                                  Page 4/19
+Comparing Fig. 5(a) (b), it can be seen that the relative permittivity of EPDM and SIR both raised to
+different degrees with the increase of water immersion time, and EPDM was more variation. The relative
+permittivity of EPDM increased from 2.58 (0h) to 3.35 (720h), and SIR increased from 3.03 to 3.16. With
+the increase in temperature, the thermal movement between molecules was enhanced, resulting in the
+decrease of dielectric permittivity. Analysis of the variation of the two materials with temperature shows
+that the SIR is more significantly affected by temperature change. For the specimens with 720h
+immersion, the dielectric permittivity of SIR decreases from 3.16 at room temperature to 2.88 at 90°C, a
+decrease of about 9%, while, EPDM only decreases by 3%.
+
+3.3 Breakdown performance
+According to IEC 62539 (2007-07)., the breakdown data of EPDM and SIR insulation samples were
+analyzed by two-parameter Weibull distribution. The statistical model of Weibull distribution can be used
+to analyze the dimension and dispersion of breakdown strength of dielectric materials. The stability
+analysis results of the breakdown of dielectric materials can be obtained. The expression of the Weibull
+distribution for the two parameters is shown in Eq. 2.1
+
+                                                                    β
+                                                                y
+                                      F (y) = 1 − exp (−(           ) )
+                                                                α
+
+
+
+2.1
+In Eq. 2.1, y is the electrical strength obtained from the test. α is the scale parameter, kV/mm, which can
+indicate the physical scale of breakdown strength. And it is the characteristic electrical strength at a
+cumulative probability of breakdown strength of 63.2%. β is the shape parameter, which is a
+dimensionless characteristic parameter and is related to the type of defects that produce breakdown, the
+degree of insulation deterioration and experimental conditions[16], etc. The larger its value, the better the
+electrical strength of the material. The more concentrated the data, the better the stability of the material.
+The measured Weibull distribution is shown in Fig. 6.
+
+As can be seen from Fig. 6, the breakdown strength of EPDM decreases significantly with the increase in
+water immersion time. The breakdown strength of EPDM decreases from 60.9 kV/mm with the untreated
+specimen to 44.68 kV/mm after 1 month of water immersion, a decrease of 26.6%. In comparison, the
+breakdown strength of SIR decreases from 47.00 kV/mm to 40.86 kV/mm after 720h immersion, a
+decrease of 13.06%, which is relatively small. The EPDM and SIR breakdown strength (α values) and β
+values are shown in Table 1.
+
+
+
+
+                                                   Page 5/19
+                                                Table 1
+                                  The α and β values of EPDM and SIR
+                                 specimens for different damping times
+                                        α(kV/mm)             β
+
+                                        EPDM      SIR        EPDM    SIR
+
+                                0h      60.90     47.00      24.1    51.3
+
+                                4h      54.73     46.36      11.6    15.5
+
+                                24h     58.69     44.15      22.6    39.8
+
+                                48h     57.02     43.99      17.4    21.4
+
+                                168h    52.88     43.71      13.8    45.5
+
+                                336h    52.52     41.66      12.1    21.1
+
+                                720h    44.73     40.86      6.3     21.5
+
+
+
+
+Table 1 shows that the breakdown strength of untreated EPDM is higher than that of SIR. But with the
+increase of water immersion time, the breakdown strength of EPDM decreases more severely than that of
+SIR, which means that with the infiltration of dampness, the breakdown performance of EPDM has a
+greater impact, while the SIR is relatively more resistant to dampness.
+
+The damped sample surface was wiped clean with qualitative filter paper, the distance between the two
+electrodes was set to 10 mm, and the experimental temperature was kept to 25°C. The electrodes and the
+damped sample were placed in the air, and the experiment was conducted with a uniform step-up voltage
+of 0.1 kV/s until the surface flashover occurred, and the voltage and current waveforms of each flashover
+were recorded. Ten replicate experiments were carried out for each set of parameters, with 5 min intervals
+between two flashes. The discharge position of the material surface had to be changed before the next
+set of experiments to ensure that had no flashover on the surface of the specimen between the
+electrodes. The flashover voltages of different specimens are shown in Fig. 7.
+
+Compared with Fig. 7, it can be seen that the flashover voltage along the surface of both EPDM and SIR
+decreases with the increase of water immersion time, and both have the same downward trend. Moisture
+causes high-conductivity water molecules to adhere to the insulation surface, which inevitably invades
+the surface microscopic pores of the specimen, bringing about a significant drop in the flashover voltage
+along the surface.
+
+
+4. Mechanistic Analysis
+
+
+                                                 Page 6/19
+In Fig. 8, water molecules enter the microscopic pores inside the sample after immersion, which results in
+a large number of water-filled micro-pores. The H+ and OH− in the water combine with the molecular
+chains in the sample to form new conductive groups. The damped samples were analyzed by contact
+angle and infrared spectroscopy for the moisture mechanism.
+
+In this experiment, the contact angle meter is used to accurately reflect the wettability of liquids on solids.
+The measurement results of untreated specimens are shown in Fig. 9.
+
+From Fig. 9(a), the contact angle between EPDM and water is 90.96° > 90°, and the SIR is 97.56° > 90°,
+both of them exhibiting hydrophobicity. The results show that moisture does not easily penetrate inside
+the EPDM and SIR insulation, and only moves relatively easily over the surface of both materials. The
+comparison shows that the hydrophobicity of SIR is slightly stronger than EPDM.
+
+The voltage is applied to the dipping insulation medium, when the test voltage is stable, the current
+flowing through the specimen is the leakage current Ig, which is inversely proportional to the total
+resistance of the specimen (Rwater + Rsample). Although the two insulation materials are not hydrophilic,
+due to the internal microscopic pores of EPDM and SIR materials, with the prolongation of water
+immersion time, moisture will inevitably invade the interior of the materials. The material in the SIR and
+EPDM matrix absorbs water and swells, the free volume increases, and some of the material breaks away
+from the matrix and acts as impurity ions, which increases the carrier concentration and mobility[17].
+Resulting in the leakage current after moisture being much larger than that of the untreated specimen,
+therefore the resistivity of both samples decreases after moisture.
+
+The relative permittivity of both EPDM and SIR decreases with the increase in temperature. That is due to
+the enhanced thermal and disordered intermolecular motion, which decreases the dielectric constant with
+the temperature rise. Compared with EPDM, the polarization of SIR is greatly affected by temperature.
+Since the intrinsic dipole moment of SIR is large, the disorder of its internal molecular thermal motion
+increases as temperature goes up, and it is difficult to establish the dipole turning polarization, hence the
+dielectric relaxation strength gradually decreases.
+
+Water molecules entering the internal pores of the specimen, which leads the original solid dielectric into
+a solid-liquid composite dielectric, form a large number of water-filled micropores. The water in the
+internal micropores is polarized by the electric field, which increases the electric field inside the material
+and the electrostatic gravitational force. Local heating and softening exacerbate electrostatic
+gravitational force, resulting in stress-strain changes in the dielectric. Microcracks cause by local stress
+concentration inside the dielectric, the microcracks are expanding under the action of electrostatic and
+mechanical stresses. The channels are formed within the material to interconnect with each other, which
+leads to a reduction in breakdown strength and eventually dielectric material breakdown[18].
+
+To analyze the functional group changes, molecular structure, and chemical composition of the
+insulation materials caused by moisture. The infrared spectrometer (FTIR) was used to characterize the
+different specimens. The results are shown in Fig. 10.
+                                                   Page 7/19
+In Fig. 10(a), the obvious absorption peaks in the FTIR spectrum of EPDM are the -CH2- symmetric
+stretching vibration peak at wave number 2914 cm− 1. The -CH3 bending vibration peak at 1462 cm− 1, the
+-C = C-stretching vibration peak at 1376 cm− 1, and the -CH out-of-plane bending vibration peak at 1013
+cm− 1.
+
+As can be seen from Fig. 10(b), the obvious absorption peaks in the FTIR spectrum of SIR are the Si-O-Si
+bond stretching vibration absorption peaks with wave numbers in the range of 1000–1100 cm− 1. The
+symmetric deformation vibration absorption peak of Si-CH3 at 1260 cm− 1. Compared with the untreated
+specimens, the damped EPDM specimens showed new O-H stretching vibration peaks at 3750 cm− 1 and
+O-H bending vibration peaks at 1630 cm− 1. The absorption peaks at wave number 3305 cm− 1 and 1635
+cm− 1 of the damped SIR specimens were the stretching vibration peaks and bending vibration peaks of
+the O-H bond, respectively, which proved that the moisture entered the material through penetration.
+
+It can be seen from Fig. 10, the O-H bond peak in EPDM samples increases significantly with the
+additional immersion time. However, the increase of the O-H peak in the SIR sample is relatively small.
+This indicates that the water absorption of SIR is smaller than EPDM during the immersion process,
+which is consistent with the conclusion of the contact angle.
+
+The overall tendencies of hydroxyl vibration peak area and absorbance showed an increasing trend with
+rising soaking time. The -OH in the water molecule will replace some -H atoms with smaller bonding
+energy on the insulation surface, which leads to an increase in the number of -OH on the specimen
+surface during the immersion[19]. In addition, the effect of vibration of the immersion process causes the
+inorganic and organic impurities in the surface voids of the sample to dissolve in the water or out of the
+voids, making the pore structure larger. Furthermore, this leads to an increase in the surface area of the
+specimens and contact area with water. With the days of immersion, the absorbance of the hydroxyl
+vibrational peaks of both specimens increased slightly but not significantly.
+
+
+5. Conclusions
+In this paper, the variation patterns of electrical insulation properties of DPEM and SIR with different
+degrees of dampness were obtained, meanwhile, the mechanism of dampness was revealed. The
+conclusions are as follows.
+
+(1) The electrical properties of EPDM after water immersion reduces more seriously compared to SIR. The
+resistivity of EPDM decreases from 5.88×1014Ω·cm to 3.04×1013Ω·cm after 720h immersion. The
+resistivity of the SIR only decreases by 48.3%. The permittivity of EPDM and SIR at 25℃ increases by
+29.7% and 7.83% respectively.
+
+(2) The breakdown strength of EPDM decreases from 60.9 kV/mm to 44.68 kV/mm, decreasing 26.6%,
+while that of SIR reduces by 13.06%. The decreasing trend of flashover voltage along the surface of
+
+
+                                                  Page 8/19
+EPDM and SIR is the same. This is mainly due to the EPDM having more internal microscopic pores,
+which are less hydrophobic than SIR.
+
+(3) The contact angles of EPDM and SIR are 90.96° and 97.56°, and they both exhibited hydrophobicity.
+The comparison of the infrared spectra of EPDM and SIR before and after water immersion reveals that
+the O-H groups of the two reinforced insulations increased with time. The longer the water immersion
+time, the more O-H groups there are in both reinforced insulation materials, and the increase of O-H
+groups in EPDM is more obvious compared with SIR.
+
+
+Declarations
+Acknowledgement
+
+This work was supported by the National Natural Science Foundation of China (Grant No. 52107154).
+Youth Innovation Technology Support Plan of Shandong Province universities (Grant No. 2021KJ023).
+
+Conflict of interest The authors hereby declare that they have no competing interests as defined by
+Springer or other interests that might be perceived to influence the results and/or discussion reported in
+this paper.
+
+Ethical approval Not applicable.
+
+Funding This work was supported by the National Natural Science Foundation of China (Grant No.
+52107154). Youth Innovation Technology Support Plan of Shandong Province universities (Grant No.
+2021KJ023).
+
+Authors' contributions Weixin Sun: Investigation, Experiments, analysis. Kongying Guo: Data
+curation.Wen Luo: IR experiment. Guochang Li: Investigation. Yanhui Wei: Investigation. Xiaojian Liang:
+Conceptualization, Investigation, review. Yongjie Nie: Conceptualization.
+
+
+References
+  1. Fynes-Clinton, Daniel, C. Nyamupangedengu. "Partial discharge characterization of cross-linked
+     polyethylene medium voltage power cable termination defects at very low frequency (0.1 Hz) and
+     power frequency test voltages." IEEE Electrical Insulation Magazine 32.4(2016):15-23.
+  2. Raicevic, et al. "Reducing the impact of ELF electromagnetic fields of HV power cables on the
+    environment by modeling the cable accessories. " Compel (2015).
+  3. Stojanović, M., Klimenta, J., Panić, M. et al. Thermal aging management of underground power
+     cables in electricity distribution networks: a FEM-based Arrhenius analysis of the hot spot effect.
+     Electr Eng 105, 647–662 (2023). https://doi.org/10.1007/s00202-022-01689-z
+  4. Paunović, I.Ž. Expressions for the earth resistance of the human feet in safety studies of earthing
+     systems. Electr Eng 105, 1377–1396 (2023). https://doi.org/10.1007/s00202-023-01736-3
+                                                  Page 9/19
+ 5. Cai, L., Yan, G. & Lin, J. Lifetime prediction of ship EPR cable under two factors based on retention
+    rate of hardness. Electr Eng 105, 1839–1848 (2023). https://doi.org/10.1007/s00202-023-01748-z
+ 6. Thomas, A. J, T. K. Saha. "A new dielectric response model for water tree degraded XLPE insulation -
+    part a: model development with small sample verification." IEEE Transactions on Dielectrics &
+    Electrical Insulation 15.4(2008):1131-1143.
+ 7. Joneidi, I.A., Kamarposhti, M.A., Shayegani Akmal, A.A. et al. Leakage current analysis, FFT
+   calculation and electric field distribution under water droplet on polluted silicon rubber insulator.
+   Electr Eng 95, 315–323 (2013). https://doi.org/10.1007/s00202-012-0260-8
+ 8. Kemaloglu, S. , G. Ozkoc, A. Aytac. "Properties of thermally conductive micro and nano size boron
+    nitride reinforced silicon rubber composites." Thermochimica Acta 499.1(2010):40-47.
+ 9. Jahromi, A. N. , et al. "Accelerated Acid-Water Aging of RTV Silicone Rubber Coatings." IEEE
+    Conference on Electrical Insulation & Dielectric Phenomena IEEE, 2006.
+10. Kamiya, Y. , Y. Muramoto, N. Shimizu. "Effect of gas impregnation in silicone rubber on electrical tree
+   initiation." Electrical Insulation and Dielectric Phenomena, 2007. CEIDP 2007. Annual Report -
+   Conference on IEEE, 2007.
+11. Bouguedad, D. , et al. "Physico-chemical study of thermally aged EPDM used in power cables
+    insulation." IEEE Transactions on Dielectrics & Electrical Insulation 22.6(2016):3207-3215.
+12. Florkowska, B. , et al. "Interaction of conductor with polymeric materials (XLPE/EPR) at partial
+    discharges." IEEE Transactions on Dielectrics & Electrical Insulation 19.6(2013):2119-2127.
+13. "Standard conditions for use prior to and during the testing of solid electrical insulating materials
+   (Endorsed by AENOR in October of 2011.)".UNE-EN 60212-2011.2011.
+14. Mansour, Dea, et al. "Recent Advances in Polymer Nanocomposites Based on Polyethylene and
+    Polyvinylchloride for Power Cables." Materials 14.1(2020):66.
+15. Saidj, I Ben, et al. "Effects of Hydrothermal Aging on the Breakdown Voltage of Polyesterimide."
+    Annales de Chimie-Science des Materiaux 2(2022):46.
+16. G. Li et al., "The Lifetime Prediction and Insulation Failure Mechanism of XLPE for High-Voltage
+    Cable," IEEE Transactions on Dielectrics and Electrical Insulation 30.2(2023):761-768.
+17. Sekii, Y. , K. Asakawa, K. Mouri. "Statistical investigation of dielectric breakdown of LDPE."
+   International Symposium on Electrical Insulating Materials IEEE, 2001.
+18. Fothergill, J. C. "Filamentary electromechanical breakdown." IEEE Transactions on Electrical
+    Insulation 26.6(1991):1124-1129.
+19. Jing Zhang, et al."Study on drying performance of high voltage cable buffer layer
+    material".Proceedings of 2022 2nd International Conference on Advanced Energy,Power and
+    Electrical Engineering(AEPEE2022).Ed.. EDP Sciences (2022):15-22.
+
+
+Figures
+
+                                                 Page 10/19
+Figure 1
+
+Diagram of sample preparation and experimental method
+
+
+
+
+                                            Page 11/19
+Figure 2
+
+Schematic of volume resistivity test
+
+
+
+
+                                       Page 12/19
+Figure 3
+
+Diagram of surface flashover voltage test device
+
+
+
+
+                                               Page 13/19
+Figure 4
+
+Histogram of EPDM/SIR resistivity with water immersion time
+
+
+
+
+                                              Page 14/19
+Figure 5
+
+Image of relative dielectric permittivity with temperature
+
+
+
+
+                                                  Page 15/19
+Figure 6
+
+Weibull distribution of EPDM/SIR breakdown strength before and after water immersion
+
+
+
+
+                                              Page 16/19
+Figure 7
+
+Flashover voltages along the surface of EPDM/SIR before and after immersion
+
+
+
+
+                                             Page 17/19
+Figure 8
+
+Schematic diagram of macroscopic and microscopic changes of EPDM and SIR after immersion
+
+
+
+
+Figure 9
+                                           Page 18/19
+Image of the contact angle with untreated samples
+
+
+
+
+Figure 10
+
+Infrared spectra of EPDM and SIR with different immersion times
+
+
+
+
+                                              Page 19/19
+

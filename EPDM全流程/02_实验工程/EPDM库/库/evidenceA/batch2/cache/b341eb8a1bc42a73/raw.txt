@@ -1,0 +1,871 @@
+Chapter
+
+Reduction of ZnO in Crosslinked
+EPDM Mixtures for Improved
+Electrical Efficiency and Thermal
+Stability
+Jelena Radosavljević
+
+
+
+Abstract
+
+   Comparative study of the influence of reducing ZnO in EPDM peroxide and
+sulfur-cured mixtures with various concentrations of peroxide and activators TMTD,
+zMBT (zinc salt of 2-mercaptobenzothiazole) on the mechanical, thermal, and
+electrical properties of EPDM-based materials was investigated to keep up with this
+research and support the future development of new rubber products with great
+characteristics for industrial use. Identification of EPDM formulations was carried
+out with Fourier transform infrared spectroscopy (FTIR) analysis of vulcanized and
+unvulcanized EPDM samples, which shows that the identification of functional
+groups of additives is possible before and after the vulcanization process, and results
+show that this technique can identify functional groups of additives in lower
+concentrations. Other analyses employed included mechanical characterization
+before and after aging of EPDM samples, measuring crosslinking rate, DMA analysis,
+and electrical characterization. Results showed that the reduction of additives by 5%
+of ZnO in the peroxide vulcanization of EPDM samples and in sulfur vulcanization
+shows great mechanical and electrical properties; the only differences are in the
+results of thermal stability, where peroxide-cured samples of EPDM with reduced
+ZnO concentration show high thermal stability, whereas sulfur-cured samples of
+EPDM with low concentrations of additives have shown very low thermal stability,
+and EPDM samples were degraded.
+
+Keywords: peroxide crosslinking, EPDM, electrical properties, thermal stability,
+ZnO
+
+
+1. Introduction
+
+   Reducing filler content in crosslinked EPDM mixtures leads to the development of
+potential formulations that have a high percentage of protection under conditions
+that induce thermo-oxidative stress. Additionally, reducing the amount of ZnO in the
+EPDM formulation lowers the possibility of premature crosslinking due to the
+presence of excessive ZnO in EPDM mixtures. Analyses used for the examination of
+
+1
+Nanocomposites – A Revolution in Materials Engineering
+
+
+EPDM formulations with reduced filler content include Fourier transform infrared
+spectroscopy (FTIR), DMA characterization, electrical and rheological testing, as
+well as mechanical properties testing [5]. Filler ZnO plays a major role in the thermal
+resistance of peroxide-crosslinked EPDM. These materials are typically composed of
+an insulating polymer matrix with a semiconducting filler such as ZnO [1]. Other
+types of fillers can also exhibit nonlinear field dependence near the percolation
+threshold. With carbon black as a filler, the nonlinearity is often weak and not
+reproducible during the manufacturing process [2, 3]. ZnO-containing materials can
+thus be effectively used as electrical insulation materials in power systems [3]. EPDM
+formulations with a high content of filler have excellent mechanical and electrical
+properties and thermal stability, so it is very important to develop materials with
+similar properties that will lead to high electrical performance in cables.
+
+
+2. Mechanical and electrical characterization of EPDM mixtures with
+   lower concentration of ZnO
+
+2.1 Reactants used to make EPDM mixtures
+
+    Commercial types of EPDM rubbers were used for peroxide crosslinking: Keltan
+2470 (75%), Keltan 2450 (45%), and Keltan 5469 Q with an ethylene content of 59%
+and diene (ENB) of 4.0%, purchased from Lanxess Bayer, Leverkusen (Germany).
+Commercial types of EPDM rubbers most often contain 4 wt.% ENB. Ethylidene
+norbornene has the highest activity in synthesis compared to other dienes, giving from
+3 to 15 double bonds per 1,000 C atoms. The structure, composition, and saturation of
+the main chain give EPDM rubbers specific characteristics: Excellent stability at
+temperatures above 150°C, good flexibility at low temperatures down to −55°C, good
+dielectric properties, low swelling, and low water absorption. Due to the above
+characteristics, it is not necessary to add anti-aging agents to EPDM rubber. EPDM
+rubbers are able to absorb relatively large amounts of oil and carbon black, which, in
+practice, makes EPDM mixtures cheaper and gives them an advantage in use over
+some other rubbers. In this work, dicumyl peroxide (DCP), AkzoNobel (Netherlands),
+was used. DCP is a white powder with a molar mass of 270.4 g/mol, an active oxygen
+content of 2.31%–2.43%, and a density of 1.53 g/cm3. The second choice peroxide is Di
+(tert-butylperoxyisopropyl) benzene (DIB) (Akzo Nobel, Netherlands). Di(tert-
+butylperoxyisopropyl) benzene peroxide is a yellow powder with a molar mass of
+338.5 g/mol, an active oxygen content of at least 9.08%, and a density of 1.08 g/cm3.
+The main decomposition products are 2-methyl-2-propanol, acetone, methane,
+dihydroxy isopropyl benzene, and 2-(3-acetylphenyl)-2-propanol. The third
+crosslinking agent that was used is 2,5-Dimethyl-2,5-di(tert-butylperoxy) hexane
+peroxide (DPH), Akzo Nobel (Netherlands), a yellow powder with a molar mass of
+290.4 g/mol, an active oxygen content of 11.02%, and a density of 1.50 g/cm3. Zinc
+oxide, commercial name Isoqure ZnO 25CC, Isochem (Germany), was used as a filler.
+ZnO is a white powder with a purity of 93%. 4,5-Methylbenzimidazole-2-thiol,
+trade name Vulkanox MB, Lanxess (Germany), was used as an antioxidant. The
+antioxidant 4,5-methylbenzimidazole-2-thiol is a white crystalline substance with
+a purity of 97% and a melting point around 270°C. Vinyl silane, with the trade name
+Silane DSC, Hexopol Compounding (Belgium), was used as the coupling agent. Vinyl
+silane is a white crystalline substance with a density of 1.15 g/cm3. Calcined clay,
+
+2
+Reduction of ZnO in Crosslinked EPDM Mixtures for Improved Electrical Efficiency…
+DOI: http://dx.doi.org/10.5772/intechopen.1014156
+
+trade name Polestar R, Imerys Minerals (England), was used as an anti-blocking agent.
+The clay was calcined at a temperature above 1,000°C, with a purity of 98%, silica
+content less than 1 wt.%, moisture content of 0.2%, oil absorption of 50 g per 100 g of
+EPDM, particle size of 53 µm maximum 0.5%, 10 µm maximum 8%, 2 µm maximum
+55%, and 1 µm maximum 25%. Triallyl cyanurate, trade name Rhenofit (TAC), Rhein
+Chemie (Germany), was used as the activator. Rhenofit TAC is a white powder
+containing 70% triallyl cyanurate and 30% silica, with a density of 1.25 g/cm3 [6]. For
+sulfuric vulcanization of EPDM mixtures, the same ingredients were used as in the
+peroxide formulation in the same concentrations. Instead of peroxide, the formulation
+included soluble sulfur containing a dispersing and wetting agent, trade name Struktol
+SK-120(S), Schill Seilacher, in a concentration of 1%. This is a non-dusting powder
+that contains 83% sulfur, 16% organic dispersing agent, and 1% inorganic dispersing
+agent, with a density of 1,650 kg/m3, (tetramethylthiuram disulfide), a very active,
+sulfur-bearing, non-discoloring rubber accelerator, contains 13% available sulfur and
+has a specific gravity of 1.43 (Akrochem Corporation). zMBT (zinc salt of
+2-mercaptobenzothiazole) is a versatile semi-ultra accelerator that was used to activate
+basic accelerators and extend the processing safety of thiuram cures without
+discoloration, with a specific gravity of 1.70 (Akrochem Corporation). These two
+accelerators were added to EPDM formulations in concentrations of 1%, 1.5%, and 3%.
+
+2.2 Prepararation of EPDM mixtures
+
+    Preparation of EPDM peroxide-crosslinked EPDM mixtures was carried out as
+follows: An accurately measured amount of EPDM, 600 g, was mixed. After five
+minutes of mixing, the following were added: 30 g of zinc oxide filler, 12 g of
+4,5-methylbenzimidazole-2-thiol antioxidant, 9 g of triallyl cyanurate activator, 600 g
+of calcined clay as an antiblocking agent, and 9 g of vinyl silane (Silane DSC). The
+resulting composition was mixed for 10 minutes at 15 rpm until a homogeneous mixture
+was obtained. Finally, the selected peroxide was added to the formulation. Instead of
+peroxide in sulfur vulcanization, two activators, TMTD and zMBT, were added in
+three series of samples with 6, 9, and 18 g (1%, 1.5%, and 3%), along with a wetting
+agent, 6 g, which was mixed for another five minutes. Samples for further research were
+prepared on a Berstroff double-roller, Hamburg, according to the ASTM D 3162-07
+standard. After preparation on the double-roller, the samples were placed in a mold, or
+rather in a press, where they were further crosslinked at 175°C for 20 minutes. In the
+peroxide crosslinking of EPDM, the following variables were adjusted: the ethylene
+content in EPDM, the crosslinker concentration, and the ZnO concentration, while
+the concentrations of the other components of the formulation were kept constant. For
+the peroxide crosslinking of EPDM, three series of samples were prepared for each of
+three different types of crosslinkers, with the ethylene content in EPDM being 45%,
+59%, and 75%, and the amounts of crosslinkers being 7.5%, 10%, and 12.5%. The
+amounts of ZnO were 5% and 15% relative to the amount of the EPDM formulation.
+In the following text, EPDM/DCP formulations will be abbreviated as EPDM/DCP,
+EPDM/di(tert-butylperoxyisopropyl) benzene formulations as EPDM/DIB, and
+EPDM/DPH. After crosslinking of EPDM formulations, 2 mm thick sample plates were
+used for property testing and were stored for at least 72 hours before analysis. The
+accelerated aging process was tested at 135°C for seven days. The preparation process
+of EPDM mixtures and their appearance before and after peroxide crosslinking are
+shown in Figures 1–3 [6].
+
+3
+Nanocomposites – A Revolution in Materials Engineering
+
+
+
+
+Figure 1.
+Preparation of EPDM mixtures using a double roller.
+
+
+
+
+Figure 2.
+Pressing of EPDM mixture samples.
+
+2.3 Characterization of EPDM formulations
+
+2.3.1 Mechanical property testing
+
+   The tests were conducted using samples in the form of weights measured
+with a testing machine, OTTO Wolpert, and prepared on a double roller. The
+samples were pressed. Examination of the elastomers’ crosslinking degree
+properties involved pressing 2 mm thick sheets into molds at 175°C, which were
+then stored for at least 72 hours before all measurements. The mechanical
+4
+Reduction of ZnO in Crosslinked EPDM Mixtures for Improved Electrical Efficiency…
+DOI: http://dx.doi.org/10.5772/intechopen.1014156
+
+
+
+
+Figure 3.
+Appearance of uncrosslinked and peroxide-crosslinked EPDM mixtures.
+
+properties after aging were examined at 135°C for seven days, during which aging
+occurred. The tensile test under aging showed the occurrence of degradation.
+Degradation can lead to both small and larger mechanical deformations. These
+mechanical test specimens were cut from plates using an automatic cutting
+machine and tested on a chipper (see Figure 1). The sample was prepared
+according to the standard in the form of a tube. The test stand and the movable
+bridge have clamps for securing samples that stretch as the bridge is raised. The
+force and deformation data are processed by computer software, and a stress
+diagram is generated. This method provides insight into the overall behavior of
+the material, from initial elastic elongation to final rupture. The values of
+breaking elongation and tensile strength are determined as the average of five
+measurements. Shore A hardness was tested by measuring with a durometer
+(China) according to ISO 7619:1986.
+
+2.3.2 Electric property testing
+
+   Capacitance (ε) and dissipation factor values of the tested EPDM formulations
+were obtained using an AC dielectric test with a Schering bridge model PS-1-GP-
+50220 (Industrial Instruments, Cedar Grove, NJ) according to ASTM 150-98 [4].
+Volume resistivity was determined by placing a sample of the appropriate size, as
+specified in ASTM D 257-99, between two electrical electrodes [5]. The voltage was
+measured using a Megaohmmeter type 1864 BP according to ASTM D 257-83, and the
+electrical resistivity of the sample was then calculated.
+
+2.3.3 Monitoring of the crosslinking process
+
+   Monitoring of the crosslinking process of the tested EPDM formulations
+was carried out using a Moving Die rheometer. Samples of EPDM formulations
+weighing approximately 4 g were tested. Monitoring of the crosslinking
+process of the tested EPDM formulations was carried out using a Moving Die
+rheometer.
+5
+Nanocomposites – A Revolution in Materials Engineering
+
+
+2.3.4 FTIR characterization
+
+  FTIR spectra of the EPDM pattern filmed on the FTIR spectroscope
+(Hartman and Braun MB-100) is the transfer mode of the initial retrieval reflection
+(ATR) of the longitudinal wave. Patterns are applied in the form of KBr lozenges.
+
+2.4 Results and discussion
+
+2.4.1 FTIR characterization
+
+   FTIR analysis is used for tracking polymer crosslinking, in this case, by
+observing intensity changes of the characteristic bands [7]. Bands at a wavelength
+of 804 /cm were analyzed for mixtures with different ethylene content (45%,
+59%, 75%) and ZnO concentrations (5% and 15%), using the same type of
+peroxide, DIB, at a concentration of 7.5%. The intensity of the band
+corresponding to the C=C bond decreases with increasing crosslinking [6, 8]. This
+decrease is more pronounced for samples with a higher amount of ZnO. The
+decrease in the intensity of the double bond peak can be interpreted as evidence
+of a loss of unsaturation and an increase in crosslink density [6]. Therefore,
+a higher degree of crosslinking was achieved for EPDM with 15% ZnO compared
+to EPDM with 5% ZnO in formulations with 45% and 59% ethylene [6]. This is in
+accordance with the rheological tests. However, this is not the case in the EPDM/
+DIB formulations with 75% ethylene [6]. The decrease in the intensity of the band
+with a maximum at 804 /cm [9] in the E75/DIB7.5/5ZnO formulation containing
+5% ZnO is evidence of a higher crosslinking density than in the E75/DIB7.5/ZnO15
+formulation with 15% ZnO, as shown in Figure 4. Additionally, the increased
+absorption intensity originating from the C–O–C vibration generated during
+peroxide vulcanization can be used to monitor crosslinking reactions. The
+presence of C–O–C vibrations is indicated by the appearance of a band with
+a maximum at 1,100 /cm [10]. The intensity of the aforementioned band was
+higher for the E75/DIB7.5/ZnO5 formulation with 5% ZnO, as shown in Figure 4.
+Therefore, this result can be considered further evidence of higher crosslinking in
+the EPDM/DIB formulation E75/DIB7.5/ZnO5. In conclusion, to achieve optimal
+final product characteristics, it is necessary to use the EPDM/DIB formulation
+with 75% ethylene and a lower ZnO content of 5% [6].
+   Modifications occurring during the process of sulfur crosslinking can be
+detected by FTIR analysis. Consumption of additives is greater during heat, so the
+results obtained before and after the process of vulcanization can be different. The
+double peaks at 2,192–2,178 /cm and 1,540–1,525 /cm can be attributed to the
+additives TMDT and zMBT, as can be seen from Figures 5a and 5b. From
+Figure 5a, we can see that the EPDM mixture, which contains 59% ethylene, has
+greater consumption of additives after crosslinking due to the lower intensity of the
+peak at 2192–2178 /cm
+   EPDM mixture with 45% ethylene, according to FTIR analysis, has greater
+consumption of additives with a small concentration of 1% TMTD and zMBT.
+The EPDM mixture with 75% ethylene shows strong bonds in the spectrum of
+crosslinked EPDM, even when additives should be largely consumed and the
+intensity of the bonds is smaller. In Figure 5b, FTIR spectra of vulcanized and
+unvulcanized EPDM mixtures with 59% ethylene and reduced concentration of
+
+6
+Reduction of ZnO in Crosslinked EPDM Mixtures for Improved Electrical Efficiency…
+DOI: http://dx.doi.org/10.5772/intechopen.1014156
+
+
+
+
+Figure 4.
+FTIR spectra of EPDM formulations with various contents of ethylene (D-75%, F-59%, E-45%) and filler ZnO
+(5% – D, F, E; 15% – D1, F1, E1) [11].
+
+
+ZnO, which has the most efficient crosslinking process where most additives
+were used, are shown according to Figure 4a. Results of the FTIR spectrum show
+that the most stable crosslinking process, with greater consumption of additives,
+is observed in the EPDM mixture with 1.5% additive TMTD and zMBT.
+    FTIR analysis can be used as a great tool in sulfuric EPDM vulcanization for the
+detection of sulfur additives present in mixtures in concentrations of 1%–1.5%. It can
+also be used for the detection of non-using sulfur additives during vulcanization
+vulcanization process. In this study, for EPDM mixtures containing 3% of additives,
+which evidence is correlated to further study of low mechanical and electrical
+properties and low thermal stability.
+
+2.4.2 Testing crosslinking properties
+
+   The rheological behavior of the uncured elastomer after the addition of (5, 15) phr of
+the loaded ZnO to the EPDM was examined. Testing of the crosslinking density of
+EPDM mixtures has shown that DCP peroxide can successfully crosslink EPDM
+mixtures at 180°C for 11 minutes and at 190°C for 5 minutes [6]. At 180°C, optimal
+crosslinking was achieved for at least 11 minutes, until the DIB peroxide in the
+vulcanizate was consumed. The formulation with 59% ethylene and a concentration of
+7
+Nanocomposites – A Revolution in Materials Engineering
+
+
+
+
+        (a)
+
+
+
+
+8
+9
+     (b)
+                                                                                                                                                                                    DOI: http://dx.doi.org/10.5772/intechopen.1014156
+                                                                                                                                                                                    Reduction of ZnO in Crosslinked EPDM Mixtures for Improved Electrical Efficiency…
+
+
+
+
+    Figure 5.
+    (a) FTIR spectra of sulfuric unvulcanized and vulcanized EPDM formulations with various contents of ethylene (D-75%, F-59%, E-45%) and filler ZnO 5%, and various contents of
+    activators TMTD (1%, 1.5%, 3%) and zMBT (1%, 1.5%, 3%). (b) FTIR spectra of sulfuric unvulcanized and vulcanized EPDM formulations with ethylene 59% and filler ZnO 5%
+    and various contents of activators TMTD (1%, 1.5%, 3%), zMBT (1%, 1.5%, 3%).
+Nanocomposites – A Revolution in Materials Engineering
+
+
+ZnO at 15 phr shows almost the same MH values as the formulation with 45% ethylene
+and the same degree of crosslinking. The peroxide decomposition rate at 180°C
+increases, and at 190°C (t100), it remains almost constant. At 200°C, the peroxide
+decomposition rate is high, and it is consumed within a limited time, so the crosslinking
+time t100 is lower. The torque difference value, ΔM, decreases with increasing
+crosslinking temperature above 180°C. It can be assumed that the appropriate thermal
+energy required to complete the crosslinking process at 180°C is available, while at
+higher temperatures, the energy required for segmental and diffusional movements of
+the polymer chain is exceeded, leading to a lower ΔM value [12]. For the formulation
+with a concentration of 5% ZnO at 180°C, the ΔM value is higher than for the
+formulation with a concentration of 15%. Formulations with a higher ZnO content
+above 180°C have low ΔM values, which can be described as a crosslinking effect, as
+seen in Figure 6a. This data indicates that the formulation with lower ZnO content is
+more suitable for industrial processing because it reduces the possibility of crosslinking
+that occurs in formulations with a higher ZnO concentration. The initial crosslinking
+time was obtained as the ts2 value from the rheometer curves. Experimental data shows
+that the formulation with 75% ethylene and a lower concentration of ZnO has a longer
+initial curing time, ts2. The initial curing time gradually decreases with increasing ZnO
+content. At higher temperatures, the initial curing time, ts2, of the E75/DIB7.5/ZnO5
+formulation has higher values than that of the E75/DIB7.5/ZnO15, indicating that the
+formulation can be processed at high temperatures. Higher curing temperatures lead to
+an increase in curing time and the initial curing time, causing lower crosslinking. This
+observation has been previously reported by other authors and is, in most cases,
+explained by the availability of more thermal energy and lower mixture density after
+increasing the curing temperature, which leads to facilitated crosslinking and network
+formation [13–15]. This is consistent with the FTIR analysis, where the results show that
+the formulation with a higher amount of ZnO has a lower crosslink density. The EPDM/
+DIB formulation with a lower ZnO content shows a higher density and resistance to
+polymer chain rupture upon thermal exposure. By choosing the optimal ethylene
+content in EPDM (in this case, 75% ethylene), the initial and optimal crosslinking time
+and ts2 can be obtained for formulations containing small amounts of ZnO [6]. The E59/
+DIB7.5/ZnO15 and E45/DIB7.5/ZnO15 formulations have higher crosslinking density
+values with higher ZnO concentrations, resulting in optimal t90 and ts2 values [11], as
+shown in Figures 6b and 7. In EPDM formulations with a lower amount of ZnO (5%),
+the optimal values of t90 and ts2 were achieved by increasing the ethylene content in
+EPDM. In contrast, at higher concentrations of ZnO (15%) in the E75/DIB7.5/ZnO15
+formulation, increasing the ethylene content in EPDM leads to premature crosslinking
+[11], as shown in Figure 7.
+    TMTD and MBT are very fast crosslinkers, and the process of crosslinking rubber
+is fast, requiring a shorter curing time than with peroxide crosslinking. This is due to
+the chemical structure of the accelerator, which is also a sulfur donor that it has in its
+structure and therefore contributes to crosslinking. Theoretically, due to a larger
+amount of accelerator, faster networking occurs. However, this is not the case in this
+study, where with a larger concentration of accelerator and ethylene content in
+75% EPDM, we have low ΔM values and smaller values of crosslink density, which is
+in accordance with the results of FTIR analysis. For the formulation with
+a concentration of 5% ZnO and an accelerator concentration of 1% and 1.5%, the
+ΔM value is higher, and crosslinking scorch time is fast. Here, we have a very short
+vulcanization time, which is highly desirable in industrial conditions.
+
+10
+Reduction of ZnO in Crosslinked EPDM Mixtures for Improved Electrical Efficiency…
+DOI: http://dx.doi.org/10.5772/intechopen.1014156
+
+
+
+
+Figure 6.
+(a) Change in torque differences as a function of temperature in EPDM formulations [11]. (b) Change in cure
+time as a function of ethylene content in EPDM formulations [11].
+
+
+
+2.4.3 Mechanical testing
+
+    It can be seen that the hardness values are higher for higher zinc oxide content only
+for samples with 59% ethylene in EPDM [4]. EPDM with a higher content of ethylene
+(75%) and a small concentration of ZnO has higher hardness because of the limited
+mobility of chains in the molecule and the higher density of crosslinked parts in the
+
+11
+Nanocomposites – A Revolution in Materials Engineering
+
+
+
+
+Figure 7.
+Change in scorch time as a function of ethylene content in EPDM formulations [11].
+
+
+molecule [6]. Higher concentrations of filler, greater than 15%, lead to lower
+mechanical properties of EPDM samples [11]. Dynamic mechanical analysis indicates
+that the energy storage and loss moduli, tg δ and Tg, do not change significantly
+with the change in peroxide concentration in the tested EPDM formulations, as shown
+in Figure 8. The glass transition temperature of the EPDM mixture changes from
+
+
+
+
+Figure 8.
+DMA of EPDM formulations with various types of ethylene and concentrations of peroxides [6].
+
+12
+Reduction of ZnO in Crosslinked EPDM Mixtures for Improved Electrical Efficiency…
+DOI: http://dx.doi.org/10.5772/intechopen.1014156
+
+−52.2°C to −52.3°C [6], as shown in Figure 8. EPDM formulations that contain DCP
+peroxide in a concentration of 10% and ethylene content of 45% and 59% at
+temperatures below Tg show the highest values of the stored energy modulus, while in
+the case of the EPDM formulation with the highest content of ethylene (75%), the
+stored energy modulus shows the lowest values, as shown in Figure 8. EPDM
+formulations with an ethylene content of 45% and a concentration of peroxide DCP
+and DPH at 10% have benzene rings in their structure due to the peroxides DCP (two
+benzene rings) and DPH (one benzene ring). The presence of benzene rings in the
+structure makes the chain much more rigid, and thus relaxation modes appear at
+higher temperatures than in the EPDM mixture that contains peroxide DIB [4]. The
+mechanical characteristics were investigated to determine the appropriate properties
+of the vulcanizate for final functional applications. DMA analysis showed that the
+Tg values shift from −52.4°C to −50°C for the 5% ZnO systems compared to the
+15% ZnO formulations. The loss modulus of the EPDM blend shows single transition
+peaks, indicating the presence of a homogeneous phase in the blends [11], as shown in
+Figure 9. The tg δ, which represents the ratio of stored to lost energy per cycle of the
+formulation with a lower ZnO concentration, is smaller (formulation E75/DIB7.5/
+ZnO5) due to the reduction in free volume that limits the movement of polymer chain
+
+
+
+
+Figure 9.
+Change in loss modulus as a function of temperature in EPDM formulations [6].
+
+13
+Nanocomposites – A Revolution in Materials Engineering
+
+
+
+
+Figure 10.
+Change in storage modulus as a function of temperature in EPDM formulations [6].
+
+
+
+
+Figure 11.
+Change in tan δ as a function of temperature in EPDM formulations [6].
+
+
+
+segments, as shown in Figure 11. There are changes in the tg δ values; the stored
+energy modulus increases with decreasing ZnO due to the increased formation of
+cross-linked structures [11], as shown in Figure 10. Figures 12 and 13 show the values
+
+
+14
+Reduction of ZnO in Crosslinked EPDM Mixtures for Improved Electrical Efficiency…
+DOI: http://dx.doi.org/10.5772/intechopen.1014156
+
+
+
+
+Figure 12.
+Tensile strength of EPDM samples with various contents of ethylene and zinc oxide concentrations before and
+after seven days of aging at 135°C [6].
+
+
+
+
+Figure 13.
+Elongation at break of EPDM samples with various content of ethylene and ZnO concentrations before and after
+aging for seven days at 135°C [6].
+
+
+
+
+15
+Nanocomposites – A Revolution in Materials Engineering
+
+
+of tensile strength and elongation at break after aging conditions for all EPDM
+mixtures [6]. A higher amount of other fillers is needed to achieve great mechanical
+stability; conversely, ZnO nano filler in smaller amounts in an appropriate EPDM
+formulation can provide great mechanical stability.
+    From Figure 12, values of tensile strength gradually increase with higher content
+of ethylene in EPDM samples and higher concentration of ZnO under aging
+conditions. This evidence is in accordance with the findings of Fourier transform
+characterization and testing of density in crosslinked parts of EPDM. Low values of
+elongation at break are attributed to the stiffness of the mixture, which is influenced
+by the addition of larger or smaller amounts of filler, reducing the flexibility of the
+EPDM mixture [11]. The effect of thermal aging on the mechanical properties of
+EPDM formulations crosslinked with DIB peroxide, with different ZnO content and
+ethylene content in the EPDM, was investigated. Values of relative change in tensile
+strength and elongation at break after seven days at 135°C are given in Table 1 [6].
+    In general, the retention percentage of the mechanical properties of the EPDM
+rubber after aging is good with a higher concentration of filler ZnO (15%) and ethylene
+content (45% and 59%). The aging resistance of the EPDM sample with 75%
+ethylene and 5% ZnO is higher compared to the EPDM formulation with 75% ethylene
+and 15% filler, where the changes in the values of tensile strength and elongation at
+break are significantly larger [6]. Results after the aging test showed that EPDM
+samples with higher crosslink density have better performance and thermal stability
+during the aging process than those with lower crosslink density, based on the changes
+in tensile strength and elongation at break values after aging. High values of density
+during crosslinking cause a reduction in the length of polymer chain branches between
+two consecutive network nodes and limit polymer chain segments. Low segment
+mobility further limits the orientation of the crosslinked polymer chains and results in
+a reduction in the tensile strength values [11]. The results show that the EPDM
+formulation with 75% ethylene and 5% ZnO exhibits small changes in tensile strength
+and elongation at break values during accelerated aging and may be suitable for
+further development in accordance with all industrially required criteria [11].
+    Results of mechanical testing are shown in Table 2 for EPDM mixtures with
+accelerator concentrations of 1% and 1.5% TMTD and zMBT with ethylene content
+
+
+ EPDM formulations                      Tensile strength (MPa)                Elongation at break (%)
+ ethylene/peroxide/ZnO
+                              Before          After        relative     Before       After        Relative
+ (%)
+                              seven days      seven days   change       seven days   seven days   change
+                              135°C           135°C        (%)          135°C        135°C        (%)
+
+ 75/7.5/5                            5.43         5.59           2.94      118          110          6.72
+ 75/7.5/15                           5.07         6.29           24.0      132           77          41.7
+ 59/7.5/5                            3.50         4.96           41.7      414          289          30.2
+ 59/7.5/15                           3.54         4.50           27.2      290          268          3.07
+ 45/7.5/5                            4.94         5.60           13.3      168          150          10.7
+ 45/7.5/15                           5.43         5.70           4.97      150          100          −33.3
+Source: Study by Radosavljević [6]
+
+
+Table 1.
+Values of tensile strength and elongation at break for EPDM/DIB mixtures at 135°C over seven days.
+
+
+16
+Reduction of ZnO in Crosslinked EPDM Mixtures for Improved Electrical Efficiency…
+DOI: http://dx.doi.org/10.5772/intechopen.1014156
+
+
+ EPDM formulations TMTD/               Elongation at break relative         Tensile strength relative
+ zMBT(%)                                       change (%)                         change (%)
+
+ After seven days 135°C 1/1                         5.2                               40.0
+ After seven days 135°C 1.5/1.5                    3.6                                38.6
+ After seven days 135°C 3/3                        2.0                                  -
+
+
+Table 2.
+Values of tensile strength and elongation at break of EPDM/TMTD/zMBT mixtures at 135°C for seven days.
+
+
+
+of 45% and 59%. The crosslinking density increased accordingly, as did the tensile
+strength values, due to the elasticity of the chains in the rubber matrix. The lowest
+tensile strength values were observed in EPDM mixtures with 3% accelerator and the
+highest ethylene content in EPDM, where the samples degraded after seven days at
+135°C. Peroxide-cured EPDM mixtures, which form rigid carbon bonds that restrict
+the mobility and elasticity of rubber chains, showed higher tensile strength values
+than sulfur-cured EPDM mixtures, which form more elastic and flexible sulfidic
+rubber chains. This is evidence that the optimal selection of ingredients and
+reduction of filler can develop materials with improved mechanical properties and
+thermal stability.
+
+2.4.4 Electrical characteristics testing
+
+    Developing EPDM formulations for electrical applications includes achieving high
+values of electrical resistivity. By examining the electrical properties, it was observed
+that the most intense value of the loss factor is found in the formulation with 12.5% DCP.
+Mixtures with a low concentration of peroxide (DCP 7.5%) have higher values of the loss
+factor and lower values of conductivity than mixtures with the other two peroxides. The
+conductivity values of EPDM formulations increase when the DCP peroxide dose is
+raised to 10%, and at ethylene content levels in EPDM of 45% and 75%, as well as with
+the other two types of peroxide, as shown in Figure 14. Measure of energy stored in
+a sample during cyclic electric excitation represents the real component of permittivity,
+while the measure of energy lost in a system during cyclic excitation is the imaginary
+component of permittivity [4]. The differences between the real and imaginary parts of
+the dielectric constant of the EPDM/DCP formulation with 75% ethylene are larger than
+those of the EPDM/DIB formulation [4], as shown in Figure 14. Crosslinks in
+formulations with a higher dose of peroxide DCP could facilitate the packing of ethylene
+chains into crystal lattices. Higher crystallinity leads to more interfacial polarity, which
+influences energy loss, so the differences between the real and imaginary parts of the
+dielectric constant of the EPDM/DCP formulation are more significant than those in
+EPDM/DIB [4]., as shown in Figure 14. Figure 15 represents the effect of various types
+and loadings of peroxides, as well as the ethylene content in EPDM, on electrical
+conductivity. The dielectric percolation threshold for DIB peroxide is approximately
+10% in EPDM with 75% ethylene. For DIB peroxide, the percolation threshold shifts
+further with increasing ethylene content in EPDM [4], as shown in Figure 15. Figure 16
+shows the change in the volume electrical resistivity of EPDM formulations with various
+ethylene contents and concentrations of peroxide and filler [6].
+    From Figure 16, it can be seen that in the EPDM formulations, ethylene content has
+no influence on the values of electrical resistance at lower filler concentrations; the
+
+17
+18
+                                                                                                                               Nanocomposites – A Revolution in Materials Engineering
+
+
+
+
+     Figure 14.
+     Change in the imaginary component of permittivity (ε″) and the real part of permittivity (εʹ) in EPDM formulations [8].
+Reduction of ZnO in Crosslinked EPDM Mixtures for Improved Electrical Efficiency…
+DOI: http://dx.doi.org/10.5772/intechopen.1014156
+
+
+
+
+Figure 15.
+Change in electrical conductivity of EPDM formulations with various types and concentrations of
+peroxides in (a) EPDM formulations with 45% ethylene, (b) EPDM formulations with 59% ethylene,
+(c) EPDM formulations with 75% ethylene [8].
+
+
+values of electrical resistance are constant and high. EPDM formulations with higher
+concentrations of filler (15%) and ethylene content of 45% have very low electrical
+resistance values [6]. All EPDM formulations with small amounts of filler show good
+electrical characteristics [6]. When the amount of filler is smaller, the distance between
+the conductive particles is larger, and the tunneling effect, with the help of the electric
+field, is dominant. Then, the electrical conductivity depends on the strength of the
+
+19
+Nanocomposites – A Revolution in Materials Engineering
+
+
+
+
+Figure 16.
+Change in volume electrical resistivity of EPDM formulations with 5% and 15% ZnO and ethylene content [6].
+
+applied electric field [5]. At a weaker electric field, the carriers cannot obtain enough
+energy to cross the barrier between the filler and the matrix [16]. However, when the
+applied electric field is gradually increased, the electric fields between the ZnO particles
+become large enough in EPDM, and then the tunneling effect between the ZnO
+particles occurs, which increases their transport through the barrier and leads to an
+increase in the nonlinear conductive characteristics of the EPDM formulation. As the
+amount of filler in EPDM increases, a conductive path is formed, and the percolation
+effect becomes dominant [17]. Figure 17 shows the effect of different ZnO filler
+concentrations and ethylene content in EPDM mixtures on the electrical conductivity
+of formulations with 7.5% peroxide DIB [6]. The electrical conductivity values for the
+tested EPDM/DIB formulations are low and constant for samples with lower ZnO
+content. At higher ZnO content, the electrical resistivity values decrease with
+increasing ethylene content in EPDM. Increasing the average distance between ZnO
+aggregates can lead to an improvement in electrical conductivity [8].
+    In Table 3, the dielectric properties of EPDM sulfur mixtures with accelerators
+TMTD/czMBT are shown to be high and stable. Adding a higher concentration than
+1.5% of accelerators in EPDM with a content higher than 59% of ethylene will not
+improve electrical properties, such as electrical conductivity; on the contrary, it will
+lower the insulating characteristics of the EPDM material.
+
+3. Conclusions
+
+   The ZnO content can be significantly reduced in the formulations for peroxide
+and sulfuric vulcanization of EPDM in order to improve the final mechanical
+properties, electrical properties, and thermal stability. EPDM formulation can be
+used as a material for the production of medium-voltage cable insulation that has
+
+20
+Reduction of ZnO in Crosslinked EPDM Mixtures for Improved Electrical Efficiency…
+DOI: http://dx.doi.org/10.5772/intechopen.1014156
+
+
+
+
+Figure 17.
+Change in electrical conductivity with 5% and 15% ZnO and ethylene content in the EPDM formulations [11].
+
+
+
+              EPDM (45%) 1% TMTD/1%                  EPDM (45% Et.) 1.5%          EPDM (45 % Et.)3%
+               czMBT 1112 (EEeEt1Et.)                TMTD, 1.5% czMBT1            TMTD, 3% czMBT
+
+ εʹ                       2.91                      2.97      2.86     2.91      2.90     2.95      2.92
+ ε″                      0.016                      0.021    0.022    0.022     0.017    0.019     0.014
+ tanδ                   0.0063                     0.0075   0.0078    0.0074   0.0055    0.0057   0.0064
+        EPDM (59%) 1% TMTD/1% czMBT 1112             EPDM (59% Et.) 1.5%          EPDM (59% Et.) 3%
+                   (EEeEt1Et.)                       TMTD, 1.5% czMBT1             TMTD, 3% czMBT
+ εʹ                       2.91                      2.99      2.96     3.05      2.98     2.95      2.95
+ ε″                      0.016                      0.021    0.022    0.022     0.017    0.019     0.014
+ tanδ                   0.0063                     0.0075   0.0078    0.0074   0.0055    0.0057   0.0064
+         EPDM (75%) 1% TMTD/1% czMBT 1112            EPDM (75% Et.) 1.5%          EPDM (75 % Et.) 3%
+                     (EEeEt1Et.)                     TMTD, 1.5% czMBT1             TMTD, 3% czMBT
+ εʹ                       2.81                      2.89      2.86     2.81      2.60     2.75      2.32
+ ε″                      0.010                      0.016    0.018     0.011    0.017    0.016     0.010
+ tanδ                    0.0053                    0.0075   0.0078    0.0074   0.0055    0.0057   0.0044
+
+
+Table 3.
+Dielectric properties of sulfur-cured EPDM with TMTD/czMBT.
+
+
+
+great electrical and mechanical properties. A new peroxide-crosslinked EPDM
+and sulfuric-crosslinked formulation with improved rheological, mechanical, and
+electrical performance, as well as thermal stability, was developed. Experimental
+
+21
+Nanocomposites – A Revolution in Materials Engineering
+
+
+results show that the EPDM formulation with DIB represents the most stable
+system and has better mechanical and electrical properties than formulations
+with the other two peroxides. EPDM formulation with peroxide DIB in
+a concentration of 7.5% and ethylene content of 75%, and EPDM/TMTD/zMBT
+with 1.5% of both accelerators and ethylene content of 59% in EPDM, has the
+highest crosslink density.
+
+
+Acknowledgments
+
+    The experimental part was carried out in the laboratories of the AD Holding Kablovi
+factory of cables in Jagodina, Serbia. The tests of rheological and mechanical charac­
+teristics before and after accelerated aging, as well as electrical characteristics, were
+carried out in the laboratories of the AD Holding Kablovi Institute in Jagodina. The tests
+of dynamic-mechanical characteristics were carried out in the laboratory of the Faculty
+of Technology and Metallurgy in Belgrade. The experimental part was carried out in the
+laboratories of the Faculty of Technology in Leskovac, University of Niš.
+
+
+Appendices and nomenclature
+
+EPDM               Ethylene propylene diene
+ENB                Ethylene norbornene diene
+TAC                Triallyl cyanurate
+tgδ                Loss factor
+Gʹ                 Energy storage modulus
+G˝                 Energy dissipation modulus
+Tg                 Glass transition temperature of polymer
+MH                 Maximum torque
+ML                 Minimum torque
+ts2                Initial crosslinking time
+t90                Time to reach 90% of maximum torque
+tg(δ)el            Factor of dielectric loss
+ε                  Electrical capacitance
+
+
+
+Author details
+
+Jelena Radosavljević
+Faculty of Technology, Leskovac, Serbia
+
+*Address all correspondence to: jelena18.pn@gmail.com
+
+
+
+© 2025 The Author(s). Licensee IntechOpen. This chapter is distributed under the
+terms of the Creative Commons Attribution License (http://creativecommons.org/
+licenses/by/4.0/), which permits unrestricted use, distribution, and reproduction in
+any medium, provided the original work is properly cited.
+22
+Reduction of ZnO in Crosslinked EPDM Mixtures for Improved Electrical Efficiency…
+DOI: http://dx.doi.org/10.5772/intechopen.1014156
+
+References
+
+
+[1] Cheremisinoff MD, Nicholas P.               EPDM used for outdoor insulators
+Handbook of Polymer Science and                 under accelerated ultraviolet
+Technology, 2nd ed. New York &                  weathering condition. IEEE
+Bassel: CRC Press; 1989. 133–134 p              Transactions on Dielectrics and
+                                                Electrical Insulation. 2005;12(5):
+[2] Strobl R, Haverkamp W, Malin G,             1015–1024. DOI: 10.1109/
+Fitzgerald F. Evolution of stress control       TDEI.2005.1522194
+systems in medium voltage cable
+accessories. IEEE/PES Transmission and          [8] Radosavljević J, LJ N, Nikolić M,
+Distribution Conference and                     Ilić-Stojanović S. Interplay between key
+Exposition. IEEE; 2001. p. 843–848.             variables of peroxide cured EPDM and
+DOI: 10.1109/TDC.2001.971348                    evaluation of electromechanical
+                                                efficiency for MV cables. Journal of
+[3] Nakamura S, Saito K, Kitagawa G.            Applied Polymer Science. 2018;135
+Percolation Threshold of carbon                 (15):46193. DOI: 10.1002/app.46139
+black-polyethylene composites.
+Japanese Journal of Applied Physics.            [9] Ikeda Y, Sakaki Y, Yasuda Y,
+1997;36:5163–5168. DOI: 10.1143/                Junkong P, Ohashi T, Miyaji K,
+JJAP.36.5163                                    Kobayashi H. Roles of dinuclear
+                                                bridging bidentate zinc/stearate
+[4] Wang S, Chen G, Niu S, Chen K,              complexes in sulfur cross-linking of
+Gan T, Wang Z, Wang H, Du P,                    isoprene rubber. Organometallics.
+Leung CW, Qu S. Magnetic-assisted               2019;38(11):2363–2380. DOI: 10.1021/
+transparent and flexible percolative            acs.organomet.9b00193
+composite for highly sensitive
+piezoresistive sensor via hot embossing         [10] El-shazely RM, Shallaby AM,
+technology. ACS Applied Materials &             Mostafa MM. Metal complexes and
+Interfaces. 2019;11(51):48331–48340.            metal promoted reactions of
+DOI: 10.1021/acsami.9b16215                     salicylaldehyde cyanoacetylhydrazone
+                                                in ethanol. Part III. Synthesis and
+[5] Du BX, Li ZL, Yang ZR. Field-               Reactivity in Inorganic and Metal-
+dependent conductivity and space                Organic Chemistry. 1990;20(3):
+charge behavior of silicone rubber/SiC          283–299. DOI: 10.1080/
+composites. IEEE Transactions on                00945719008048135
+Dielectrics and Electrical Insulation.
+2016;23:3108–3116. DOI: 10.1109/                [11] Radosavljević J, Nikolić L,
+TDEI.2016.005768                                Nikolić M, Ilić-Stojanović S. Effect of
+                                                ZnO on mechanical and electrical
+[6] Radosavljević J. Optimization of the        properties of peroxide cured EPDM.
+Cross-linking of the Insulation Layer of        International Polymer Processing.
+Medium Voltage Cables Based on                  2018;33(5):695–697. DOI: 10.3139/
+Ethylene-propylen-diene Polymers.               217.3560
+Leskovac: Faculty of Technology; 2019
+                                                [12] Akhlaghi S, Kalaee M, Mazinani S,
+[7] Youn B-H, Huh C-S. Surface                  Jowdar E, Nouri A, Sharif A,
+degradation of HTV silicone rubber and          Sedaghat N. Effect of zinc oxide
+
+23
+Nanocomposites – A Revolution in Materials Engineering
+
+
+nanoparticles on isothermal cure
+kinetics, morphology and mechanical
+properties of EPDM rubber.
+Thermochimica Acta. 2012;527:91–98.
+DOI: 10.1016/J.tca.2011.10.015
+
+[13] Begum PMS, Joseph KKMR.
+Preparation and use of nano zinc oxide
+in neoprene rubber. International
+Journal of Polymeric Materials. 2008;57
+(12):1083–1094. DOI: 10.1080/
+00914030802341646
+
+[14] Sahoo S, Maiti M, Ganguly A,
+Jacob George J, Bhowmick AK. Effect of
+zinc oxide nanoparticles as cure
+activator on the properties of natural
+rubber and nitrile rubber. Journal
+of Applied Polymer Science. 2007;105
+(4):2407–2415. DOI: 10.1002/
+app.26296
+
+[15] Przybyszewska M, Zaborski M.
+Effect of ionic liquids and surfactants on
+zinc oxide nanoparticle activity in
+crosslinking of acrylonitrile butadiene
+elastomer. Journal of Applied Polymer
+Science. 2010;116(1):155–164. DOI:
+10.1002/app.31519
+
+[16] Li Z, Zhao H, Zhang C. Study on
+nonlinear conductivity of CCTO/EPDM
+rubber composites. Materials (Basel).
+2018;11(9):1590. DOI: 10.3390/
+ma11091590
+
+[17] Strumpler R, Glatz-Reichenbach J.
+Conducting polymer composites.
+Journal of Electroceramics. 1999;3
+(4):329–346. DOI: 10.1023/
+A:1009909812823
+
+
+
+
+24
+

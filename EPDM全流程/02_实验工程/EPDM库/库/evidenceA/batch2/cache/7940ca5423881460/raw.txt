@@ -1,0 +1,547 @@
+電気学会論文誌 A（基礎・材料・共通部門誌）
+IEEJ Transactions on Fundamentals and Materials
+Vol.139 No.2 pp.78-84     DOI: 10.1541/ieejfms.139.78
+
+
+                                                                                                                                       Paper
+
+       The Influence of Polarity Reversal on Two-layered EPR and LDPE
+                          Simulating DC Cable Joints
+                  Tsuyoshi Tohmine＊ Associate,                               Kumiko Iguchi＊     Student Member
+                  Keita Sonoda＊      Associate,                              Hiroaki Miyake＊
+                                                                                                Member
+                                 ＊a)
+                  Yasuhiro Tanaka    Senior Member,                          Yoshinao Murata ＊＊
+                                                                                                Member
+                  Yukito Ida＊＊
+                                     Non-member,                             Yoshiyuki Inoue＊＊
+                                                                                                Member
+
+                                            (Manuscript received April 27, 2018, revised Sept. 13, 2018)
+
+
+        The consideration of space charge accumulation characteristics in DC cable systems are important. However, there have not
+     been many reports on the space charge accumulation characteristics at the joints, although there have been many reports at the
+     cables itself. Therefore, space charge accumulation characteristics at the joints must be put into account, since interface charge
+     accumulation caused by the difference in permittivity, conductivity, etc. is likely to occur, since two different types of insulating
+     materials are being used. It is also likely that a polarity reversal of the applied voltage to the insulating material causes an unexpected
+     accident at the joints in the cable system, while in some power transmission systems, the polarity reversal is an inevitable procedure.
+     Therefore, in this paper, we investigated the influence of polarity reversal upon space charge distribution and electric field
+     distribution in two-layered samples composed of different materials, to identify issues in cable joints under DC voltage.
+
+     Keywords : space charge, pulsed electro-acoustic method, cable accessories, polarity reversal
+
+                                                                             insulating materials. This may accelerate the degradation of the
+  1. Introduction
+                                                                             insulating performance, especially when the polarity of the voltage
+   HVDC networking projects are in high progress due to its                  applied to the insulating materials are reversed, when inverting the
+feasibility of a lower transmission loss and its application to a            direction of the power flow. However, although there have been
+power generation system using renewable energy for long distance             reports on the interface charge in cable accessories(4)(5), the effect
+power transmission, since it can solve the problem of the power              of polarity reversal has not much yet been investigated. Therefore,
+system instability in AC transmission when used for such                     in this paper we first measured the basic space charge accumulation
+environment. This can be realized since there is no need to take             behavior in both single-layered samples (LDPE, EPR), and a
+into consideration the phase shift between the power transmitting            two-layered sample (EPR placed on top of LDPE) by applying a
+and receiving. However, under DC voltage, a large amount of                  DC voltage corresponding to an electric field of 10 to 60 kV/mm
+charge accumulation occurs in XLPE which leads to a high                     escalated continuously. Then we conducted a polarity reversal
+possibility of an electrical breakdown(1), even though XLPE is               measurement, to investigate the influence it has upon the space
+known for its excellent insulating performance under AC voltage.             charge distribution and the electric field distribution in cable joints.
+In fact, according to our previous measurement results(2) obtained
+                                                                                2. Space Charge Accumulation Characteristics in
+using the PEA (Pulsed electro-acoustic) method(3), an extremely
+                                                                                   Each Samples
+large amount of packet like positive charge was injected into LDPE
+under high DC stress, resulting in a large distortion of the electric           2.1 Sample Preparation and Measurement Condition
+field which induced an electrical breakdown. In such reports, the               For this measurement, we used the PEA system(2) and the DCIC
+applied electric stress was much larger than the actual working              (Direct current integrated charge) -Q(t) system(6)(7) to evaluate the
+stress, and it has been recognized that this may not occur in the            space charge accumulation characteristics in each of the samples.
+actual system. However, cable joints bring forth a further concern.          We conducted the same voltage application procedure, which is
+EPR is widely used at cable joints for its elastomeric properties            written below, to compare the results.
+and low production costs. However, cable joints are considered to               As for the samples, EPR and LDPE, both commercially available,
+be the weakest part of the whole insulating system. This is because          were used for the measurements. In this paper, the samples were
+cable joints confront a problem of interface charge accumulation             measured separately (single-layered measurement) and when one of
+due to the difference in permittivity, conductivity, etc. of the             them was positioned on top of another (two-layered measurement)
+                                                                             to simulate the structure of the insulating materials used in cable
+  a) Correspondence to: Yasuhiro Tanaka. E-mail: ytanaka@tcu.ac.jp           joints. The two-layered samples were prepared by positioning EPR
+  ＊
+     Measurement and Electric Machine Control Lab, Tokyo City                on top of LDPE. The reason for the positioning order is due to the
+     University                                                              constraints of the PEA system and is as follows: when the pressure
+     1-28-1, Tamazutsumi, Setagaya-ku, Tokyo 158-8557, Japan
+                                                                             wave propagates through a sample, the attenuation becomes greater
+ ＊＊
+     Sumitomo Electric Industries, Ltd.
+     5-1-1, Hidaka-cho, Hitachi 319-1414, Japan                              when the sample is more flexible. Therefore, if EPR, which has a
+
+© 2019 The Institute of Electrical Engineers of Japan.                  78
+                                   Polarity Reversal on Two-layered EPR and LDPE (Tsuyoshi Tohmine et al.)
+
+
+far greater flexibility compared to LDPE, is positioned at the                                                                                             1st peak           2nd peak
+grounded electrode near the piezo-electric transducer, the output
+signal will become extremely small. Therefore we have measured
+only in this combination for the two-layered sample. In the case of
+the measurement of the two-layered sample, two flesh samples were
+                                                                                                                                                                         ∆t
+prepared. In the two-layered sample, a small amount of silicone oil
+was dipped between the layers, and a certain pressure was applied                 Fig. 1. Schematic diagram to measure the thickness of flexible
+through the upper electrode unit to make a contact between the                    samples
+layers tight. Since any observation using a microscope at the
+interface between the layers did not be carried out, actual interface
+
+
+
+
+                                                                                   Electric field E(t)[kV/mm]
+                                                                                                                                     Short circuit 1 min
+condition is not clear. However, since EPR is a rubber material, it                                             60
+is assumed that the contact between two layers must be tight and                                                50
+                                                                                                                40
+smooth. The thicknesses of the samples for the two-layered sample                                               30
+                                                                                                                20
+were carefully chosen not to be observed any acoustic wave                                                      10
+
+reflected at the interfaces within the observed space charge signal.
+                                                                                                                     5 min   5 min      5 min     5 min    5 min      5 min
+As for the signal processing in the two-layered sample, strictly
+speaking it has to be conducted by putting in account the difference
+in permittivity and sound velocity in each of the samples. This is                                                                       Time t[min]
+due to the space charge accumulation at the interface of the                      Fig. 2. Voltage application procedure when increasing the
+two-layers caused by the difference in permittivity. To simplify                  applied average electric field from 10 to 60 kV/mm stepwisely
+this, we have done the signal processing when assuming that the                   and continuously
+permittivity of either of the samples are 2.3, which value is closed
+to the permittivity of LDPE. Moreover, we used the average                   kV/mm up to 60 kV/mm at most. During the above procedure, when
+velocity of the two samples for the sound velocity of the two-layer          the applied voltage was increased, a voltage increase rate was a
+sample. In other words, we assumed that the two-layer sample was             constant value of 1 kV/s. To obtain the PEA signal, the pulse voltage
+one single layer and conducted the signal processing. Therefore,             of 500 V with a width of 5 ns was applied to the sample, and the
+the evaluated numbers obtained from this measurement cannot be               measurement interval was 10 s.
+proved valid. However, from the measurement results of EPR                      2.2 Measurement Results Obtained from the PEA Method
+obtained from the DCIC-Q(t) method shown later in Fig. 4 (B),                   Figures 3 (A), (B) and (C) show the PEA measurement results
+EPR has a permittivity of around 2.3. Therefore, we can say that             when the applied average electric field was continuously escalated
+this is appropriate. However, we have a problem for the PEA                  from 10 to 60 kVmm by 10 kV/mm each. In Figs. 3 (A) and (B) for
+measurement on EPR. Since EPR has a large flexibility, it was                single-layered samples, (a) and (b) show the time dependent space
+hard to measure the thickness of the sample of EPR because an                charge distribution and maximum electric field, respectively. As
+adequate pressure is intentionally given to the sample in the PEA            for the two-layered sample shown in Fig. 3 (C), (b) and (c) show
+measurement to provide good contacting conditions at the interfaces          the time dependent maximum electric field in EPR and LDPE,
+between the samples and electrodes. In such condition, it was hard           respectively. The vertical axes in (a) is the position in the direction
+to measure the thickness of the EPR sample. Therefore, we had                of the thickness of the sample z (mm), and (b) and (c) show the
+tried to calculate the thickness of the EPR sample. Figure 1 shows           maximum electric field |Emax (t)| (kV/mm). As for the horizontal
+the schematic diagram to measure the thickness of a flexible sample.         axes, they show the elapsed time t (min). Moreover, the value of
+As shown in the figure, a flat PMMA plate with an eddy-current               the amount of space charge distribution corresponds to the colour
+sensor (Model 1191-505/Z01, SHINKAWA Sensor Technology,                      of the colour bar shown in the right side of each figure.
+Inc.) was inserted between the sample and the top electrode unit of             As shown in Fig. 3 (A), in LDPE positive charge injection was
+the PEA system. After giving an adequate pressure to the sample,             obviously observed from the anode into the sample when the
+we measured the sample thickness ds using this sensor. Then, we              applied average electric field was increased to 30 kV/mm. When the
+also obtained the PEA signal by applying a relatively low voltage.           applied average electric field increased furthermore, this positive
+From the signal, we can observe the peaks of the charge induced              charge gradually moved deeper into the sample, resulting in the
+to the electrodes by the application of dc voltage. Since the peaks          maximum electric field to finally reach around 1.2 times larger than
+were observed with a certain time difference ∆t, corresponding to            the applied average electric field of 60 kV/mm. In EPR as shown
+a traveling time of acoustic wave through the sample, we can                 in Fig. 3 (B), no charge accumulation was observed inside the
+calculate the acoustic velocity in the sample by calculating the             sample even under an average electric field of 60 kV/mm. Therefore,
+ds /∆t. Since the obtained velocity of the acoustic wave was constant        the maximum electric field hardly distorted. On the other hand, in
+in EPR samples, with various measurements, we have treated it as             the two-layered EPR/LDPE, when the applied average electric
+constant. Therefore, we can know the thickness of the sample                 field was increased to 20 kV/mm, a small amount of positive charge
+using a previously observed reference signal.                                appeared from the interface of the two layers and it was seen
+   Figure 2 shows the voltage application procedure for both                 moving into LDPE. Next, negative charge was seen generated at
+measurement systems. A positive voltage corresponding to an                  the interface of the two layers when the applied average electric
+electric field of 10-60 kV/mm was applied continuously to each               field was increased to 30 kV/mm. However, this negative charge
+sample for both measurement systems. The applied average electric            did not move into either of the samples but stayed accumulated at
+field would be increased by 10 kV/mm after every 5 minutes of                the interface. The amount of this negative charge accumulation
+voltage application and a minute of short circuit starting from 10           increased as the applied electric field increased. Accordingly, the
+
+                                                                        79                                                           IEEJ Trans. FM, Vol.139, No.2, 2019
+                                   Polarity Reversal on Two-layered EPR and LDPE (Tsuyoshi Tohmine et al.)
+
+
+                                                                                                                      3000       10kVmm
+                                                                                                                                 20kVmm
+                                                                                                                      2500
+                                                                                                                                 30kVmm
+
+
+
+
+                                                                                           Amont of charge Q[nC]
+                                                                                                                                 40kVmm
+                                                                                                                      2000
+                                                                                                                                 50kVmm
+                                                                                                                                 60kVmm
+                                                                                                                      1500
+
+                                                                                                                      1000
+
+                                                                                                                       500
+
+                                                                                                                         0
+                                                                                                                             0     50       100     150       200   250   300
+                                                                                                                                                  Time t[s]
+
+
+
+                                                                                                                                 (A) Single-layered LDPE
+
+                                                                                                                      3000       10 kV/mm
+                                                                                                                                 20 kV/mm
+                                                                                                                      2500       30 kV/mm
+
+
+
+
+                                                                                           Amount of charge Q[nC]
+                                                                                                                                 40 kV/mm
+                                                                                                                      2000       50 kV/mm
+                                                                                                                                 60 kV/mm
+                                                                                                                      1500
+
+                      (A) Single-layered LDPE                                                                         1000
+
+                                                                                                                       500
+
+                                                                                                                         0
+                                                                                                                             0     50       100     150       200   250   300
+                                                                                                                                                  Time t[s]
+
+
+                                                                                                                                  (B) Single-layered EPR
+
+                                                                                                                      3000
+                                                                                                                                   10 kV/mm             20 kV/mm
+                                                                                                                                   30 kV/mm             40 kV/mm
+                                                                                                                      2500
+
+
+
+
+                                                                                             Amount of charge Q[nC]
+                                                                                                                                   50 kV/mm             60 kV/mm
+                                                                                                                      2000
+
+                                                                                                                      1500
+
+                                                                                                                      1000
+
+                                                                                                                       500
+
+                                                                                                                         0
+                                                                                                                             0     50       100     150       200   250   300
+                                                                                                                                                  Time t[s]
+
+
+                                                                                                                                 (C) Two-layered EPR/LDPE
+
+                       (B) Single-layered EPR                                  Fig. 4. The amount of charge accumulation Q(t) obtained by
+                                                                               the DCIC-Q(t) method
+
+                                                                          and accurately even in a material with complicated shape even at
+                                                                          high temperature. Comparing to the PEA measurement method,
+                                                                          the sensitivity of it to find the accumulation of the charge is much
+                                                                          higher. Therefore, this method is expected to apply diagnostic
+                                                                          measurement test for the actual insulating systems. Details of this
+                                                                          measurement is described elsewhere(7). In Fig. 4, time dependences
+                                                                          of Q(t) under the applied electric stress of 10-60 kV/mm are
+                                                                          described. In this figure, the first folding point of the curve (near
+                                                                          t = 0) is close to a theoretical value Q0 ( = CV0), where C and V0 are
+                                                                          the capacitance of the sample and the applied voltage. In the case
+                                                                          when there are no injected charge, Q(t) must not increase over Q0 ,
+                                                                          because the leakage current is usually very small. For example, as
+                                                                          shown in Fig. 4 (A), there is no increase after the Q0 under the
+                                                                          applied electric field of 10 and 20 kV/mm to LDPE. However, a
+                                                                          slight increase in the amount of charge accumulation Q(t) was seen
+                                                                          when the applied average electric field was increased to 30 kV/mm.
+                     (C) Two-layered EPR/LDPE
+                                                                          To show the increment of the Q(t) compared to Q0 , we usually
+    Fig. 3. Space charge distribution in each samples obtained by         calculate the rate of increment Q ( t = 300 s) / Q0 , where Q ( t = 300 s)
+    the PEA method                                                        is a value of Q(t) at the end of the measurement. If this value is
+                                                                          nearly equal to 1, it is assumed there is no charge accumulation in
+maximum electric field in EPR started to increase largely, and it         the bulk of the sample(7). In other words, if the rate exceeds the
+finally reached around 1.5 times larger than the applied average          value of “1” obviously, it indicates the charge accumulated in the
+electric field of 60 kV/mm.                                               bulk of the sample. Figure 5 shows the relationship between the
+   2.3 Measurement Results Obtained from the DCIC-Q(t)                    applied electric field and the rate of the total amount of charge
+Method           Figures 4 (A), (B) and (C) show the typical              accumulation Q ( t = 300s ) / Q0 . When the applied average electric
+measurement results of DCIC-Q(t) in LDPE, EPR and two-layered             field reached 60 kV/mm, the rate of the total amount of charge
+samples, respectively. DCIC-Q(t) is a simple and easy measurement         accumulation Q ( t = 300 s) / Q0 increased to around 2.2. Judging from
+method to reveal the charge accumulation in dielectric materials.         the results shown in Fig. 5, it was confirmed that charge injection
+While the method doesn’t show any distribution of the accumulated         and accumulation starts to occur in LDPE when the applied average
+charge in dielectrics, it shows the accumulation of charge clearly        electric field is over 40 kV/mm. Space charge accumulation was
+
+                                                                     80                                                                 IEEJ Trans. FM, Vol.139, No.2, 2019
+                                    Polarity Reversal on Two-layered EPR and LDPE (Tsuyoshi Tohmine et al.)
+
+
+
+
+                                                                                                    Electric field E(t)[kV/mm]
+                                                                                                                                 40
+
+
+
+
+                                                                                                                                 -40
+                                                                                                                                       30 min     30 min
+
+                                                                                                                                          Time t[min]
+     Fig. 5. The rate of the total amount of charge accumulation                     Fig. 6. Voltage application procedure when the polarity of the
+     Q ( t = 300 s ) / Q0 for each sample                                            applied voltage is reversed
+
+seen when the applied average electric field was 40 kV/mm from
+the PEA measurement results in LDPE (Fig. 3 (A)), as written above.
+Therefore, the DCIC-Q(t) results are satisfactory. In EPR, as shown
+in Fig. 4 (B), no change of the amount of charge accumulation Q(t)
+over time was observed even when the applied electric field was
+increased to 60 kV/mm. Therefore, the rate of the total amount of
+charge accumulation Q ( t = 300 s ) / Q0 stayed at around 1 throughout
+the whole measurement. This also fits the results obtained from
+the PEA measurement results, since no charge accumulation was
+observed in EPR even when the applied electric field was increased
+to 60 kV/mm (Fig. 3 (B)). In the two-layer EPR/LDPE as shown in
+Fig. 3 (C), it could be seen that the amount of charge accumulation
+Q(t) gradually started to increase by time starting from when the
+applied average electric field was increased to 30 kV/mm. In the end,
+when the applied average electric field was increased to 60 kV/mm,
+the rate of the total amount of charge accumulation Q ( t = 300 s ) / Q0
+reached 1.7 as shown in Fig. 5. Since positive charge injection
+from the interface of the two layers followed by negative charge
+accumulation at the interface of the two layers was observed, this
+also fits the PEA measurement results. Moreover, from the
+                                                                                      (A) Single-layered LDPE                                     (B) Single-layered EPR
+DCIC-Q(t) measurement, we obtained results showing that LDPE
+has a larger conductivity compared to EPR. In two layer dielectrics,                Fig. 7. Polarity reversal measurement in single-layered samples
+if either of the insulating materials have a higher conductivity,                   ( ± 40 kV/mm)
+space charge accumulation occurs at the interface of the two layers.
+That is to say, more space charge would be supplied to the interface            field of − 40 kV/mm was applied for an additional 30 min. To
+from the electrode in contact with the insulating material with a               investigate the effect of remaining charge accumulation on the
+higher conductivity. Therefore, the negative charge accumulated at              space charge behavior after the polarity reversal, for certain
+the interface of the two layers can be assumed to have accumulated              two-layer samples, the circuit was shortened after the first positive
+by the difference in conductivity. In other words, the accumulated              voltage application for 15 or 30 min just before polarity reversal.
+negative charge at the interface may be injected electrons from the             The pulse voltage and the measurement intervals were the same as
+cathode in to the bulk of LDPE. However, this alone cannot explain              the previous measurement. Moreover, the applied average electric
+the positive charge injected into LDPE, the moment positive voltage             field was also risen by the same speed (1 kV/s).
+was applied. However, we were able to obtain results showing that                  3.2 Measurement Results in Single-layered LDPE and
+just by placing two different samples, one with a relatively slight             EPR        Figures 7 (A) and (B) show the measurement results in
+amount of charge accumulation and the other with no visible charge              the single-layered samples of LDPE and EPR, respectively, and in
+accumulation, an extremely large amount of charge accumulation                  each figure, (a) and (b) show the time dependent space charge and
+was observed at the interface of the two layers, which caused the               electric field distributions, respectively. In the single-layered
+maximum electric field in the two layers to distort largely.                    samples shown in Fig. 7, (c) shows the time dependent maximum
+                                                                                electric field. As for the two-layered samples shown in Fig. 8, (c)
+  3. Polarity Reversal of the Applied Electric Field
+                                                                                and (d) show the time dependent maximum electric field in EPR and
+   3.1 Sample Preparation and Measurement Condition                             LDPE, respectively. In addition to the diagram as explained in Fig. 3,
+   The same samples as the previous measurement were used. This                 we have added the electric field distribution. The vertical and
+is to say, two single-layered samples, LDPE, EPR and a two-layered              horizontal axes indicate the position in the direction of the thickness
+sample EPR/LDPE which is composed of EPR positioned on top                      of the sample z (mm), and the elapsed time t (min), respectively.
+of LDPE was used. Figure 6 shows the voltage application                           As shown in Fig. 7 (A)-(a), in LDPE, when the positive voltage
+procedure. Firstly, a DC voltage corresponding to an electric field             was applied before polarity reversal, a small amount of positive
+of + 40 kV/mm was applied to the samples for 30 min. Then the                   charge was seen injected into the sample from the anode and it
+polarity of the applied electric field was reversed and an electric             thinly accumulated throughout the sample by time. Next, when the
+
+                                                                           81                                                          IEEJ Trans. FM, Vol.139, No.2, 2019
+                                    Polarity Reversal on Two-layered EPR and LDPE (Tsuyoshi Tohmine et al.)
+
+
+
+
+        (A) Without short circuit                       (B) 15 min short circuit                                    (C) 30 min short circuit
+
+                                     Fig. 8. Polarity reversal measurement in two-layered samples ( ± 40 kV/mm)
+
+applied voltage was reversed and a negative voltage was applied,                   application, the electric field in EPR had increased up to around
+this positive charge decreased for a moment although after a while,                70 kV/mm although it had decreased to around 20 kV/mm in LDPE
+a slightly larger amount of positive charge compared to before the                 (steady state). After the polarity of the applied voltage was reversed,
+polarity was reversed, was injected into the sample. However,                      a large amount of packet like positive charge which was not seen
+since the amount of positive charge accumulation was small, the                    in the single-layered samples, was injected from the anode (Al)
+maximum electric field only slightly increased (Fig. 7 (A)-(c)). In                and this time, the maximum electric field in LDPE increased
+EPR, as shown in Fig. 7 (B)-(a), no visible charge accumulation                    significantly (almost 80 kV/mm). However, after a few minutes,
+was seen in the sample even after polarity reversal. Therefore, the                the negative charge accumulated at the interface of the two layers
+maximum electric field stayed flat and it was hardly distorted                     was replaced by a large amount of positive charge. In this state, the
+(Fig. 7 (B)-(c)).                                                                  maximum electric field in EPR had increased (around 70 kV/mm)
+   From these results, it was confirmed that almost no charge                      although it decreased in LDPE (around 20 kV/mm). Therefore, just
+accumulation occurs in the single-layered EPR and although                         by placing two different materials, which both show good insulating
+positive charge accumulation was observed in the single-layered                    performances under an average electric field of ± 40 kV/mm, on
+LDPE, the amount was slight even after polarity reversal.                          top of each other, an extremely dangerous state was observed. It
+Therefore, the maximum electric field stayed almost flat                           seems that the charge remained at the interface after the polarity
+throughout the measurement, showing that in single-layered                         reversal, must have affected the temporal enhancement of the
+samples, under an electric field of ± 40 kV/mm, no dangerous                       electric field. Therefore, we checked to see if by providing a short
+space charge accumulation behavior would be observed.                              circuit before polarity reversal, we could suppress the interface
+   3.3 Measurement Results in Two-layered EPR/LDPE                                 charge accumulation and the increase in the maximum electric field
+   Figure 8 show the measurement results in the two-layer                          in LDPE after polarity reversal. As shown in Figs. 8 (B) and (C),
+EPR/LDPE when the polarity was reversed with (A) no short                          when a short circuit was provided for 15 or 30 min respectively,
+circuit, (B) 15 min of short circuit and (C) 30 min of short circuit               the amount of negative charge accumulation at the interface of the
+just before polarity reversal, respectively. As shown in Fig. 8 (A)-(a),           two-layers seemed to decrease by time. Accordingly, the maximum
+in the two-layered EPR/LDPE (without short circuit), when a                        electric field in both EPR and LDPE decreased by time as shown
+positive voltage was applied before polarity reversal, positive charge             in Figs. 8 (c) and (d) of the figures. However, after the polarity
+appeared from the interface between the two samples and it moved                   reversal was conducted, a large amount of packet like positive
+into LDPE towards the cathode (Al). After this positive charge                     charge was still seen injected from the anode (Al), and the
+drifted, an extremely large amount of negative charge accumulated                  maximum electric field in LDPE still shot up to around 70 kV/mm
+at the interface of these two samples in the place of this positive                when the short circuit was provided for 15 mins (Fig. 8 (B)), and
+charge as seen in Fig. 3 (C). From the maximum electric field as                   up to around 60 kV/mm when the short circuit time was provided
+shown in Figs. 8 (A)-(c) and (A)-(d), after 30 minutes of voltage                  for 30 mins. This shows that even when the circuit was shortened,
+
+                                                                             82                                 IEEJ Trans. FM, Vol.139, No.2, 2019
+                                                                                Polarity Reversal on Two-layered EPR and LDPE (Tsuyoshi Tohmine et al.)
+
+
+                                          LDPE              EPR                                                            LDPE         EPR                                                                                                       -V
+                                                                                                                                                                                                 +V
+
+
+
+
+                                                                                  Electric Field E(z) [kV/mm]
+  Charge density ρ(z) [C/m ]
+
+
+
+
+                                100                                                                             100
+  3
+
+
+
+
+                                          Just after polarity reversal                                                              Just after polarity reversal
+                                          Just before polarity reversal                                                             Just before polarity reversal
+
+                                 50                                                                              50
+                                                                                                                                                                                  Al         LDPE         EPR        SC       Al           LDPE            EPR        SC
+                                  0                                                                                0
+
+                                -50                                                                              -50                                                                     0            z          a                     0               z          a
+
+                                                                                                                                                                                  ρ (z)                                       ρ (z)
+                               -100                                                                             -100
+                                      0              140                  240                                          0          140                       240
+                                          Position z [µm]                                                                  Position z [µm]
+
+                                (A) Space charge distribution                                                    (B) Electric field distribution
+
+                               Fig. 9. Space charge and Electric field distribution just
+                               before/after polarity reversal in two-layered EPR/LDPE shown                                                                                      E (z)                                        E (z)        ELDPE           EEPR
+                               in Fig. 8 (A)                                                                                                                                                                              Eaverage
+
+the maximum electric field still increased up to 1.5 times larger
+                                                                                                                                                                                                                                   0
+
+
+than the applied average maximum electric field. Moreover, even                                                                                                               Eaverage
+though the severe space charge behaviour after polarity reversal                                                                                                                             ELDPE        EEPR
+was slightly suppressed, we cannot forget that before polarity
+                                                                                                                                                                                 (A) Just before polarity reversal           (B) Just after polarity reversal
+reversal, the average electric field was largely distorted and that in
+what we call the steady state (after 30 min of voltage application),                                                                                                          Fig. 10. Model of space charge and electric field distribution
+the maximum electric field in EPR had increased to around 70                                                                                                                  just before/after polarity reversal in two-layered EPR/LDPE
+kV/mm, almost twice the applied average electric field which was                                                                                                              shown in Fig. 8 (A)
+only 40 kV/mm.
+   3.4 Consideration of the Measurement Results Figures                                                                                                                  (B), we can see that when a large amount of negative charge stays
+9 (A) and (B) show the space charge distribution and electric field                                                                                                      accumulated at the interface of the two-layers even after the
+distribution waveforms obtained from Fig. 8 (A), just before                                                                                                             polarity is reversed and a negative voltage is applied, an extremely
+polarity reversal (waveform in black) and just after polarity                                                                                                            large amount of positive charge is induced to the anode (Al). This
+reversal (waveform in red). Figure 9 shows the space charge and                                                                                                          causes the electric field in LDPE to shoot up, making large
+the electric field distribution models simulating the space charge                                                                                                       amounts of positive charge to be injected into LDPE, creating a
+accumulation and electric field behavior (A) just before polarity                                                                                                        packet like positive charge, causing a dangerous state in the
+reversal and (B) just after polarity reversal in Fig. 8 (A)-(a). The                                                                                                     two-layer EPR/LDPE.
+upper figures shown in Figs. 10 (A) and (B) are the schematic
+                                                                                                                                                                           4. Conclusion
+views of the space charge accumulation in the two layered samples.
+Moreover, the middle figures show the space charge distribution and                                                                                                         In this paper, we investigated the space charge accumulation
+the lower figures show the electric field distribution evaluated from                                                                                                    characteristics in two-layered samples composed of different
+the middle figures (space charge distribution). In this measurement                                                                                                      materials (EPR and LDPE), placed on top of each other
+procedure, due to the voltage application conditions, just before                                                                                                        (EPR/LDPE), to identify issues when using cable joints for DC
+polarity reversal means after 30 min of the first positive voltage                                                                                                       transmission. Firstly, we escalated the applied average electric
+application. On the other hand, just after polarity reversal means                                                                                                       field from low electric field (10 kV/mm) to high electric field (60
+just after the applied negative voltage has reached the target value                                                                                                     kV/mm) continuously to investigate the basic space charge
+(an electric field corresponding to − 40 kV/mm).                                                                                                                         accumulation behavior using the PEA method and DCIC-Q(t)
+   As shown in Fig. 8, in the first positive voltage application, a                                                                                                      method. As a result, although only a small amount of charge
+large amount of negative charge accumulation was observed. This                                                                                                          accumulation was observed in the single-layered EPR and LDPE,
+can be also seen from Fig. 9 (A) (waveform in black) and this model                                                                                                      an extremely large amount of negative charge accumulation
+is shown in Fig. 10 (A). Although positive charge accumulation                                                                                                           occurred at the interface of the two-layered EPR/LDPE, which
+can also be seen, the amount is slight. Therefore, we assumed that                                                                                                       was likely to have accumulated by the difference in conductivity,
+only negative charge had accumulated in the model for simplicity.                                                                                                        causing the a large distortion of the electric field.
+At this point, since the electric field distribution can be achieved                                                                                                        Next, we conducted a polarity reversal measurement under an
+by integrating the space charge distribution from 0→a, just before                                                                                                       average electric field of ± 40 kV/mm to simulate the environment
+polarity reversal, the electric field in EPR would increase largely                                                                                                      when used for DC transmission. As a result, although hardly no
+resulting in the electric field in LDPE to decrease largely (Fig. 10                                                                                                     influence was seen upon the single-layered samples, in the
+(A) lower figure), due to the extremely large amount of negative                                                                                                         two-layered EPR/LDPE, an extremely large amount of negative
+charge accumulation at the interface of the two-layers. The same                                                                                                         charge accumulated at the interface of the two-layers, and the
+electric field distribution was also seen in the measurement results                                                                                                     electric field at the EPR side doubled. However, after the polarity
+shown in Fig. 9 (B) (waveform in black). Therefore, this model is                                                                                                        reversal, this time, the maximum electric field in the LDPE side shot
+satisfactory. This is the steady state for the two-layered EPR/LDPE.                                                                                                     up to almost 2 times larger than the applied average electric field
+Next, when the polarity of the applied voltage was reversed in this                                                                                                      (almost 80 kV/mm), causing an extremely large amount of packet
+state, we can see that the negative charge stayed accumulated at the                                                                                                     like positive charge injection. We revealed that this phenomenon
+interface of the two-layers, and the electric field in EPR reduced by                                                                                                    was caused by the large amount of negative charge accumulated at
+half, although the electric field in LDPE increased largely (Fig. 8                                                                                                      the interface of the two layers which stayed accumulated for a
+(a)). From the model simulating this phenomenon shown in Fig. 10                                                                                                         while even after polarity reversal. Furthermore, the electric field
+
+                                                                                                                                                                    83                                           IEEJ Trans. FM, Vol.139, No.2, 2019
+                                         Polarity Reversal on Two-layered EPR and LDPE (Tsuyoshi Tohmine et al.)
+
+
+distortion did decrease slightly by providing a short circuit since                            Keita Sonoda        (Associate) was born in Kanagawa, Japan in 1993. He
+this negative charge dissipates slowly by time, and this does not                                                  received the B.E. degree in mechanical systems
+relive the steady state in the two-layered EPR/LDPE. Therefore,                                                    engineering from Tokyo City University in 2016 and he
+we confirmed that it is important to suppress the interface charge                                                 is a candidate for the master degree in mechanical
+of the two-layers in cable joints when used for DC transmission.                                                   systems engineering. Currently, he is researching the
+    Finally, we would like to show an idea to avoid the significant                                                space charge properties in the polymeric material.
+distortion of the electric field in two-layered condition by
+accumulation of the space charges at the interface. Judging from
+the measurement results in two-layered sample, the electric field
+distortion seems to be induced by a large amount of charge passing                           Hiroaki Miyake        (Member) was born in Tokyo, Japan, in 1975. He
+through the LDPE layer. Especially, as shown in Fig. 8, it is found                                                received the B.E. degree in mechanical engineering, the
+that the packet-like charge generation was resulting in the significant                                            M.E. degree in mechanical manufacturing engineering,
+distortion of the electric field. Therefore, to avoid such distortion,                                             and the Ph.D. degree in mechanical system engineering
+it is necessary to prevent the generation of the packet-like charge in                                             from Musashi Institute of Technology, Japan, in 1999,
+the LDPE layer. As we have already reported, adding some kinds                                                     2001, and 2005, respectively. He became an Aerospace
+of nano-size inorganic fillers to LDPE is effective to suppress such                                               Project Research Associate with the Japan Aerospace
+packet-like charge in LDPE(8). Therefore, to use such material                                                     Exploration Agency, Tsukuba, Japan, in 2005. He
+instead of pure LDPE, it is expected to avoid such significant                              became a Lecture, Associate Professor at Tokyo City University in 2008 and
+electric field distortion.                                                                  2012, respectively. He was also a visiting research fellow at JAXA (2012-2016)
+                                                                                            and LAPLACE/CNRS-UPS-IP (2016-2017).
+                                References
+
+  (1)   Y. Li and T. Takada : “Progress in Space Charge Measurement of Solid                 Yasuhiro Tanaka       (Senior Member) was born in Fukuoka, Japan in 1961.
+        Insulating Materials in Japan”, IEEE EI Magazine, Vol.10, No.5, pp.16-28                                   He received the B.E., the M.E. and Ph. D. degrees in
+        (1994)                                                                                                     Electrical Engineering from Waseda University, Japan,
+  (2)   K. Matsui, Y. Tanaka, T. Takada, and T. Fukao : “Space Charge Behavior in
+        Low-density Polyethylene at Pre-breakdown”, IEEE Trans. DEI, Vol.12,                                       in1986, 1988 and 1991, respectively.            He became a
+        No.3, pp.406-415 (2005)                                                                                    Lecturer, an Associate Professor and a Professor at
+  (3)   Y. Li, M. Yasuda, and T. Takada : “Pulsed Electroacoustic Method for                                       Musashi Institute of Technology (presently Tokyo City
+        Measurement of Charge Accumulation in Solid Dielectric”, IEEE Trans.
+                                                                                                                   University), in 1992, 1998 and 2004, respectively.
+        DEI, Vol.1, No.2, pp.185-195 (1994)
+  (4)   J. Li, B. Du, et al : “Interface charge distribution between LDPE and carbon
+        black filled EPDM”, IEEE Trans. DEI, Vol.1, No.2, pp.406-409 (2016)
+  (5)   C. Han, B. Du, et al : “Trap dependent interface charge behaviors of
+        fluorinated HVDC cable accessories”, IEEE Trans. DEI, Vol.24, No.2,                  Yoshinao Murata       (Member)     is    a   researcher    of   the    Technology
+        pp.621-624 (2017)                                                                                          Development       Department    at    Sumitomo       Electric
+  (6)   T. Takada, T. Mori, et al : “New Diagnosis Method for Electrical Insulation
+                                                                                                                   Industries. He was born in Chiba, Japan, in 1968. He
+        Properties by DC Integration Charge”, The Papers of Technical Meeting,
+        IEE Japan, DEI-16-058, EW-16-013 (2016)                                                                    received the B.S. degree in physics from the Science
+  (7)   T. Takada, T. Fujitomi, T. Mori, T. Iwata, T. Ono, H. Miyake, and Y.                                       University of Tokyo in 1992. In the same year he joined
+        Tanaka : “New Diagnosis Method of Electrical Insulation Properties based                                   Hitachi Cable Ltd. He Joined Sumitomo Electric
+        on Current Integration”, IEEE Trans. DEI, Vol.24, No.4, pp.2549-2558
+        (2017)                                                                                                     Industries, Ltd in 2016. He has been engaged in
+  (8)   Y. Hayase, H. Aoyama, K. Matsui, Y. Tanaka, T. Takada, and Y. Murata :                                     research and development of insulating materials and
+        IEEJ Trans. FM, Vol.126, No.11, pp.1084-1089 (2006)                                 power cables.
+
+
+Tsuyoshi Tohmine        (Associate) was born in Kanagawa, Japan in 1993. He                     Yukito Ida         (Non-member) is a researcher of the Technology
+                       received his B.E. degree in mechanical systems                                              Development       Department    at    Sumitomo       Electric
+                       engineering from Tokyo City University in 2016 and he                                       Industries. He was born in Kyoto, Japan, in 1989. He
+                       is a candidate for master degree of mechanical systems                                      received the M.E. degree in Energy and Environmental
+                       engineering. Currently, he is researching the space                                         Engineering from Osaka University in 2014. In the
+                       charge properties in polymeric materials used for DC                                        same year he joined Sumitomo electric Industries, Ltd.
+                       cable joints.                                                                               He has been engaged in research and development of
+                                                                                                                   insulating materials and power cables.
+
+
+  Kumiko Iguchi         (Student Member) was born in Tokyo, Japan in 1995.                   Yoshiyuki Inoue       (Member)     is    a   researcher    of   the    Technology
+                       She received the B.E. degree in mechanical systems                                          Development       Department    at    Sumitomo       Electric
+                       engineering from Tokyo City University in 2018 and                                          Industries. He received his B.E. degree in Fuel
+                       she is a candidate for the master degree in mechanical                                      Chemistry from Kyoto University in 1980. In the same
+                       systems engineering. Currently, he is researching the                                       year he joined Sumitomo Electric Industries, Ltd. He is
+                       space charge properties in the polymeric material.                                          presently engaged in the development of insulation
+                                                                                                                   materials for power cables.
+
+
+
+
+                                                                                       84                                   IEEJ Trans. FM, Vol.139, No.2, 2019
+
