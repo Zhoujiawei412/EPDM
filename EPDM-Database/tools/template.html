@@ -1,0 +1,52 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EPDM 牌号检索</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f8;color:#173144;font:15px/1.6 "Microsoft YaHei",sans-serif}header{background:#123044;color:white;padding:22px 4%}h1,h2,p{margin:0 0 8px}h1{font-size:25px}main{margin:20px 4%}header span{color:#8de1cf;font:14px monospace;letter-spacing:2px}section{background:white;padding:14px;border:1px solid #dae4e7;border-radius:10px;margin-bottom:12px}input,select,button{font:inherit;padding:7px 10px;border:1px solid #bbccd3;border-radius:6px;margin:4px;color:inherit;background:white;max-width:100%}button{cursor:pointer;background:#106758;color:white;border:0}button:hover{background:#1b4859}input[type=number]{width:98px}#word{width:335px}.box{max-height:61vh;overflow:auto;border-radius:8px}table{border-collapse:separate;border-spacing:0;width:100%;background:white;font-size:14px}td,th{padding:9px 12px;text-align:left;white-space:nowrap;border-bottom:1px solid #e5ecf0}th{background:#e0eaf0;position:sticky;top:0}tr:hover td{background:#edf8f5}td:first-child{color:#0b6359;font-weight:bold}tbody tr{cursor:pointer}a{color:#026b81}dialog{max-width:min(950px,94vw);max-height:88vh;border:none;border-radius:14px;color:inherit;padding:22px;overflow-wrap:anywhere}dialog::backdrop{background:#09243298}dialog td{white-space:normal;vertical-align:top}dialog td:first-child{min-width:125px}dialog tr{cursor:default}summary{font-weight:bold;cursor:pointer;padding:12px 0;color:#0b6456}#count{font-weight:bold;margin:14px 0}small{color:#4a6576}.close{float:right;position:sticky;top:0}label{white-space:nowrap}
+</style>
+<header><span>EPDM / MATERIALS</span><h1>乙丙橡胶牌号检索</h1>点击牌号查看字段出处、油量证据和关联文献。目录值不代表到货批次实测。</header>
+<main><section><select id="mode"><option>主表</option><option>地区及冲突附表</option><option>文献与试片</option></select><input id="word" placeholder="牌号、用途、文献或指标，空格分词" aria-label="关键词"><button id="reset">重置</button><button id="save">导出筛选结果</button>
+<div id="filters"><select id="supplier"></select><select id="oil"></select><select id="type"></select><select id="temp"></select><select id="ml"></select><br>
+<select id="metric"></select><input type="number" id="lo" placeholder="下限" step="any">至<input type="number" id="hi" placeholder="上限" step="any"><label><input type="checkbox" id="paper">有关联文献</label> <label><input type="checkbox" id="problem">有指标冲突</label><br>
+<small>空缺显示为 — 。按数值筛选时排除缺失项。油量单位及乙烯分母须分别核对。目录倾向未充油的记录不计作零油。</small></div></section>
+<div id="count"></div><div class="box"><table id="grid"></table></div></main>
+<dialog id="info"><button class="close" onclick="this.parentNode.close()">关闭</button><div id="body"></div></dialog>
+<script>
+const [G,S,O,L,A,P,V]=__DATA__;
+const $=id=>document.getElementById(id),esc=s=>String(s??'—').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const link=u=>/^https?:\/\//.test(u)?'<a target="_blank" rel="noopener noreferrer" href="'+esc(u)+'">'+esc(u)+'</a>':esc(u);
+const filters={supplier:['厂家','全部厂家'],oil:['充油状态','全部充油状态'],type:['第三单体','全部第三单体'],temp:['温度 ℃','门尼温度'],ml:['ML 程序','门尼程序']};
+for(const [id,[k,n]] of Object.entries(filters)){
+ $(id).add(new Option(n,''));
+ for(const v of [...new Set([...G,...V].map(r=>r[k]).filter(Boolean))].sort())$(id).add(new Option(v,v));
+}
+for(const v of ['门尼 MU','乙烯目录 %','二烯 wt%','原报 phr','原报 wt%','折算 phr','密度 g/cm³'])$('metric').add(new Option(v,v));
+let rows=[];
+const norm=x=>x.toLowerCase().replace(/[\s‐–\-]/g,'');
+const cache=new Map([...G,...V,...P].map(r=>[r,norm(JSON.stringify([Object.values(r),O[r.记录键],L[r.记录键],(r.来源编号||'').split(' | ').map(n=>S[n])]))]));
+function render(){
+ const m=$('mode').selectedIndex,lit=m===2,data=[G,V,P][m],keys=lit?['样品','指标','结果','单位','材料状态','条件','来源']:['牌号','厂家','充油状态','原报 phr','原报 wt%','折算 phr','第三单体','二烯 wt%','乙烯目录 %','门尼 MU','ML 程序','温度 ℃','用途与加工提示','原表用途'];
+ $('filters').hidden=lit;
+ const terms=$('word').value.trim().split(/\s+/).map(norm);
+ rows=data.filter(r=>{
+ if(!terms.every(t=>cache.get(r).includes(t)))return false;
+ if(lit)return true;
+ for(const [id,[k]] of Object.entries(filters))if($(id).value&&String(r[k])!==$(id).value)return false;
+ if($('paper').checked&&!L[r.记录键]||$('problem').checked&&!r.数值冲突)return false;
+ const v=r[$('metric').value],lo=$('lo').value,hi=$('hi').value;
+ return (lo===''||v!=null&&v>=+lo)&&(hi===''||v!=null&&v<=+hi)
+ });
+ $('count').textContent='匹配 '+rows.length+' / '+data.length+' 条'+(!lit?'　·　明确未充油 '+rows.filter(r=>r.充油状态==='明确未充油').length+'　·　充油已定量 '+rows.filter(r=>r.充油状态==='已充油·有定量').length:'');
+ $('grid').innerHTML='<thead><tr>'+keys.map(k=>'<th>'+esc(k)+'</th>').join('')+'</tr></thead><tbody>'+rows.map((r,i)=>'<tr tabindex="0" data-i="'+i+'">'+keys.map(k=>'<td>'+esc(r[k])+'</td>').join('')+'</tr>').join('')+'</tbody>'
+}
+function show(i){
+ const r=rows[i],k=r.记录键;
+ const table=rr=>'<table>'+Object.entries(rr).filter(([n,v])=>v!=null).map(([n,v])=>'<tr><td>'+esc(n)+'</td><td>'+String(v).split(' | ').map(link).join(' · ')+'</td></tr>').join('')+'</table>';
+ const block=(title,a=[])=>!a.length?'':'<details><summary>'+title+' · '+a.length+'</summary>'+a.map(table).join('<hr>')+'</details>';
+ $('body').innerHTML='<h2>'+esc(r.牌号||r.样品)+'</h2>'+table(r)+block('牌号资料',(r.来源编号||'').split(' | ').map(n=>S[n]).filter(Boolean))+block('原表引文',A[k])+block('关联文献',L[k])+block('原始指标与补录',O[k]);
+ $('info').showModal();$('info').scrollTop=0
+}
+$('grid').onclick=e=>{const tr=e.target.closest('tr[data-i]');if(tr)show(+tr.dataset.i)};
+$('grid').onkeydown=e=>{if(e.key==='Enter'&&e.target.dataset.i)show(+e.target.dataset.i)};
+$('reset').onclick=()=>{document.querySelectorAll('input,select').forEach(e=>{if(e.tagName==='SELECT')e.selectedIndex=0;else{e.value='';e.checked=false}});render()};
+$('save').onclick=()=>{if(!rows.length)return;const csv=[Object.keys(rows[0]),...rows.map(Object.values)].map(a=>a.map(x=>'"'+String(x??'').replaceAll('"','""')+'"').join(',')).join('\r\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv'}));a.download='EPDM.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+document.addEventListener('input',render);render()
+</script></html>

@@ -1,0 +1,94 @@
+﻿牌号,来源,网址或文献名,位置,样品,材料状态,条件,指标,结果,单位,记录键
+NORDEL IP 4725P,Li 2019,https://doi.org/10.3390/polym11122083,表3,4725P TMPTMA,交联试片,光交联 BP 2 wt% 助剂1 wt%,热延伸,25,百分比,DOW|NORDELIP4725P
+NORDEL IP 4725P,Li 2019,https://doi.org/10.3390/polym11122083,表3,4725P TMPTMA,交联试片,光交联 BP 2 wt% 助剂1 wt%,凝胶含量,87,百分比,DOW|NORDELIP4725P
+NORDEL IP 4725P,Li 2019,https://doi.org/10.3390/polym11122083,表3,4725P TAIC,交联试片,光交联 BP 2 wt% 助剂1 wt%,热延伸,25,百分比,DOW|NORDELIP4725P
+NORDEL IP 4725P,Li 2019,https://doi.org/10.3390/polym11122083,表3,4725P TAIC,交联试片,光交联 BP 2 wt% 助剂1 wt%,凝胶含量,85,百分比,DOW|NORDELIP4725P
+NORDEL IP 4725P,Li 2019,https://doi.org/10.3390/polym11122083,表3,4725P HAV2,交联试片,光交联 BP 2 wt% 助剂1 wt%,热延伸,20,百分比,DOW|NORDELIP4725P
+NORDEL IP 4725P,Li 2019,https://doi.org/10.3390/polym11122083,表3,4725P HAV2,交联试片,光交联 BP 2 wt% 助剂1 wt%,凝胶含量,92,百分比,DOW|NORDELIP4725P
+NORDEL IP 4725P,Li 2019,https://doi.org/10.3390/polym11122083,表3,4725P DCP,交联试片,DCP对照,热延伸,35,百分比,DOW|NORDELIP4725P
+NORDEL IP 4725P,Li 2019,https://doi.org/10.3390/polym11122083,表3,4725P DCP,交联试片,DCP对照,凝胶含量,84,百分比,DOW|NORDELIP4725P
+NORDEL IP 4725P,Li 2022,https://doi.org/10.3390/polym14214625,表3,4725P EPDM,论文试片,DSC，按原文热流峰命名,升温峰,39.36,摄氏度,DOW|NORDELIP4725P
+NORDEL IP 4725P,Li 2022,https://doi.org/10.3390/polym14214625,表3,4725P EPDM,论文试片,DSC，按原文热流峰命名,降温峰,23.73,摄氏度,DOW|NORDELIP4725P
+NORDEL IP 4725P,Li 2022,https://doi.org/10.3390/polym14214625,表5,4725P EPDM,拟合参数,30℃，导电模型,跳跃距离,3.34,nm,DOW|NORDELIP4725P
+NORDEL IP 4725P,Li 2022,https://doi.org/10.3390/polym14214625,表5,4725P EPDM,拟合参数,40℃，导电模型,跳跃距离,2.36,nm,DOW|NORDELIP4725P
+NORDEL IP 4725P,Li 2022,https://doi.org/10.3390/polym14214625,表5,4725P EPDM,拟合参数,50℃，导电模型,跳跃距离,2.27,nm,DOW|NORDELIP4725P
+NORDEL IP 4725P,Li 2022,https://doi.org/10.3390/polym14214625,表5,4725P EPDM,拟合参数,70℃，导电模型,跳跃距离,2.23,nm,DOW|NORDELIP4725P
+NORDEL IP 4725P,Li 2022,https://doi.org/10.3390/polym14214625,表3,4725P EPDM-g-GMO,论文试片,DSC，按原文热流峰命名,升温峰,39.51,摄氏度,DOW|NORDELIP4725P
+NORDEL IP 4725P,Li 2022,https://doi.org/10.3390/polym14214625,表3,4725P EPDM-g-GMO,论文试片,DSC，按原文热流峰命名,降温峰,22.73,摄氏度,DOW|NORDELIP4725P
+NORDEL IP 4725P,Li 2022,https://doi.org/10.3390/polym14214625,表5,4725P EPDM-g-GMO,拟合参数,30℃，导电模型,跳跃距离,4.82,nm,DOW|NORDELIP4725P
+NORDEL IP 4725P,Li 2022,https://doi.org/10.3390/polym14214625,表5,4725P EPDM-g-GMO,拟合参数,40℃，导电模型,跳跃距离,4.73,nm,DOW|NORDELIP4725P
+NORDEL IP 4725P,Li 2022,https://doi.org/10.3390/polym14214625,表5,4725P EPDM-g-GMO,拟合参数,50℃，导电模型,跳跃距离,4.67,nm,DOW|NORDELIP4725P
+NORDEL IP 4725P,Li 2022,https://doi.org/10.3390/polym14214625,表5,4725P EPDM-g-GMO,拟合参数,70℃，导电模型,跳跃距离,3.83,nm,DOW|NORDELIP4725P
+NORDEL IP 4770P,Polymers 2023,https://doi.org/10.3390/polym15030642,材料、图1–2正文,NORDEL IP 4770P,原料与WAXD,25℃，4770P晶峰，4725P非晶散射，门尼程序见原厂另核,乙烯,70,百分比,DOW|NORDELIP4770P
+NORDEL IP 4770P,Polymers 2023,https://doi.org/10.3390/polym15030642,材料、图1–2正文,NORDEL IP 4770P,原料与WAXD,25℃，4770P晶峰，4725P非晶散射，门尼程序见原厂另核,ENB,5,百分比,DOW|NORDELIP4770P
+NORDEL IP 4770P,Polymers 2023,https://doi.org/10.3390/polym15030642,材料、图1–2正文,NORDEL IP 4770P,原料与WAXD,25℃，4770P晶峰，4725P非晶散射，门尼程序见原厂另核,门尼,70,MU,DOW|NORDELIP4770P
+NORDEL IP 4770P,Polymers 2023,https://doi.org/10.3390/polym15030642,材料、图1–2正文,NORDEL IP 4770P,原料与WAXD,25℃，4770P晶峰，4725P非晶散射，门尼程序见原厂另核,衍射角,20.83,度,DOW|NORDELIP4770P
+NORDEL IP 4770P,Polymers 2023,https://doi.org/10.3390/polym15030642,图1正文,NORDEL IP 4770P,交联测试,DCP体系，非TPV,T90,4.2,min,DOW|NORDELIP4770P
+NORDEL IP 4725P,Polymers 2023,https://doi.org/10.3390/polym15030642,材料、图1–2正文,NORDEL IP 4725P,原料与WAXD,25℃，4770P晶峰，4725P非晶散射，门尼程序见原厂另核,乙烯,70,百分比,DOW|NORDELIP4725P
+NORDEL IP 4725P,Polymers 2023,https://doi.org/10.3390/polym15030642,材料、图1–2正文,NORDEL IP 4725P,原料与WAXD,25℃，4770P晶峰，4725P非晶散射，门尼程序见原厂另核,ENB,5,百分比,DOW|NORDELIP4725P
+NORDEL IP 4725P,Polymers 2023,https://doi.org/10.3390/polym15030642,材料、图1–2正文,NORDEL IP 4725P,原料与WAXD,25℃，4770P晶峰，4725P非晶散射，门尼程序见原厂另核,门尼,25,MU,DOW|NORDELIP4725P
+NORDEL IP 4725P,Polymers 2023,https://doi.org/10.3390/polym15030642,材料、图1–2正文,NORDEL IP 4725P,原料与WAXD,25℃，4770P晶峰，4725P非晶散射，门尼程序见原厂另核,衍射角,19.76,度,DOW|NORDELIP4725P
+NORDEL IP 4725P,Polymers 2023,https://doi.org/10.3390/polym15030642,图1正文,NORDEL IP 4725P,交联测试,DCP体系，非TPV,T90,4.4,min,DOW|NORDELIP4725P
+NORDEL IP 4725P,Zhang 2025,https://doi.org/10.1049/hve2.12502,表1,NORDEL 4725P,原料引述,DuPont Dow,乙烯,70,百分比,DOW|NORDELIP4725P
+NORDEL IP 4725P,Zhang 2025,https://doi.org/10.1049/hve2.12502,表1,NORDEL 4725P,原料引述,DuPont Dow,丙烯,25,百分比,DOW|NORDELIP4725P
+NORDEL IP 4725P,Zhang 2025,https://doi.org/10.1049/hve2.12502,表1,NORDEL 4725P,原料引述,DuPont Dow,ENB,5,百分比,DOW|NORDELIP4725P
+SUPRENE S553,sk1,https://hongrunplastics.com/public/uploads/images/20260206/Suprene%20553.pdf,Cured properties,SUPRENE 553 配方1,厂家硫化配方,160℃ 20min ASTM D2240 / D412；配方见该PDS,硬度,67,ShoreA,SKGEOCENTRIC|SUPRENES553
+SUPRENE S553,sk1,https://hongrunplastics.com/public/uploads/images/20260206/Suprene%20553.pdf,Cured properties,SUPRENE 553 配方1,厂家硫化配方,160℃ 20min ASTM D2240 / D412；配方见该PDS,拉伸强度,190,kgf每cm2,SKGEOCENTRIC|SUPRENES553
+SUPRENE S553,sk1,https://hongrunplastics.com/public/uploads/images/20260206/Suprene%20553.pdf,Cured properties,SUPRENE 553 配方1,厂家硫化配方,160℃ 20min ASTM D2240 / D412；配方见该PDS,伸长率,405,百分比,SKGEOCENTRIC|SUPRENES553
+SUPRENE S553,sk1,https://hongrunplastics.com/public/uploads/images/20260206/Suprene%20553.pdf,Cured properties,SUPRENE 553 配方1,厂家硫化配方,160℃ 20min ASTM D2240 / D412；配方见该PDS,定伸100,39,kgf每cm2,SKGEOCENTRIC|SUPRENES553
+SUPRENE S553,sk1,https://hongrunplastics.com/public/uploads/images/20260206/Suprene%20553.pdf,Cured properties,SUPRENE 553 配方2,厂家硫化配方,160℃ 20min ASTM D2240 / D412；配方见该PDS,硬度,73,ShoreA,SKGEOCENTRIC|SUPRENES553
+SUPRENE S553,sk1,https://hongrunplastics.com/public/uploads/images/20260206/Suprene%20553.pdf,Cured properties,SUPRENE 553 配方2,厂家硫化配方,160℃ 20min ASTM D2240 / D412；配方见该PDS,拉伸强度,102,kgf每cm2,SKGEOCENTRIC|SUPRENES553
+SUPRENE S553,sk1,https://hongrunplastics.com/public/uploads/images/20260206/Suprene%20553.pdf,Cured properties,SUPRENE 553 配方2,厂家硫化配方,160℃ 20min ASTM D2240 / D412；配方见该PDS,伸长率,280,百分比,SKGEOCENTRIC|SUPRENES553
+SUPRENE S553,sk1,https://hongrunplastics.com/public/uploads/images/20260206/Suprene%20553.pdf,Cured properties,SUPRENE 553 配方2,厂家硫化配方,160℃ 20min ASTM D2240 / D412；配方见该PDS,定伸100,44.3,kgf每cm2,SKGEOCENTRIC|SUPRENES553
+SUPRENE S5206F,sk2,https://kahrobaco.com/wp-content/uploads/2025/11/Suprene-5206F-PDS-180706.pdf,Cured properties,SUPRENE 5206F 配方1,厂家硫化配方,160℃ 20min ASTM D2240 / D412；配方见该PDS,硬度,68,ShoreA,SKGEOCENTRIC|SUPRENES5206F
+SUPRENE S5206F,sk2,https://kahrobaco.com/wp-content/uploads/2025/11/Suprene-5206F-PDS-180706.pdf,Cured properties,SUPRENE 5206F 配方1,厂家硫化配方,160℃ 20min ASTM D2240 / D412；配方见该PDS,拉伸强度,159,kgf每cm2,SKGEOCENTRIC|SUPRENES5206F
+SUPRENE S5206F,sk2,https://kahrobaco.com/wp-content/uploads/2025/11/Suprene-5206F-PDS-180706.pdf,Cured properties,SUPRENE 5206F 配方1,厂家硫化配方,160℃ 20min ASTM D2240 / D412；配方见该PDS,伸长率,318,百分比,SKGEOCENTRIC|SUPRENES5206F
+SUPRENE S5206F,sk2,https://kahrobaco.com/wp-content/uploads/2025/11/Suprene-5206F-PDS-180706.pdf,Cured properties,SUPRENE 5206F 配方1,厂家硫化配方,160℃ 20min ASTM D2240 / D412；配方见该PDS,定伸100,41.2,kgf每cm2,SKGEOCENTRIC|SUPRENES5206F
+SUPRENE S5890F,sk3,https://hongrunplastics.com/public/uploads/images/20250724/Suprene%205890F%20PDS-180704.pdf,Cured properties,SUPRENE 5890F 配方1,厂家硫化配方,160℃ 20min ASTM D2240 / D412；配方见该PDS,硬度,70,ShoreA,SKGEOCENTRIC|SUPRENES5890F
+SUPRENE S5890F,sk3,https://hongrunplastics.com/public/uploads/images/20250724/Suprene%205890F%20PDS-180704.pdf,Cured properties,SUPRENE 5890F 配方1,厂家硫化配方,160℃ 20min ASTM D2240 / D412；配方见该PDS,拉伸强度,189,kgf每cm2,SKGEOCENTRIC|SUPRENES5890F
+SUPRENE S5890F,sk3,https://hongrunplastics.com/public/uploads/images/20250724/Suprene%205890F%20PDS-180704.pdf,Cured properties,SUPRENE 5890F 配方1,厂家硫化配方,160℃ 20min ASTM D2240 / D412；配方见该PDS,伸长率,412,百分比,SKGEOCENTRIC|SUPRENES5890F
+SUPRENE S5890F,sk3,https://hongrunplastics.com/public/uploads/images/20250724/Suprene%205890F%20PDS-180704.pdf,Cured properties,SUPRENE 5890F 配方1,厂家硫化配方,160℃ 20min ASTM D2240 / D412；配方见该PDS,定伸100,40.4,kgf每cm2,SKGEOCENTRIC|SUPRENES5890F
+SUPRENE S5890F,sk3,https://hongrunplastics.com/public/uploads/images/20250724/Suprene%205890F%20PDS-180704.pdf,Cured properties,SUPRENE 5890F 配方2,厂家硫化配方,160℃ 20min ASTM D2240 / D412；配方见该PDS,硬度,75,ShoreA,SKGEOCENTRIC|SUPRENES5890F
+SUPRENE S5890F,sk3,https://hongrunplastics.com/public/uploads/images/20250724/Suprene%205890F%20PDS-180704.pdf,Cured properties,SUPRENE 5890F 配方2,厂家硫化配方,160℃ 20min ASTM D2240 / D412；配方见该PDS,拉伸强度,121,kgf每cm2,SKGEOCENTRIC|SUPRENES5890F
+SUPRENE S5890F,sk3,https://hongrunplastics.com/public/uploads/images/20250724/Suprene%205890F%20PDS-180704.pdf,Cured properties,SUPRENE 5890F 配方2,厂家硫化配方,160℃ 20min ASTM D2240 / D412；配方见该PDS,伸长率,219,百分比,SKGEOCENTRIC|SUPRENES5890F
+SUPRENE S5890F,sk3,https://hongrunplastics.com/public/uploads/images/20250724/Suprene%205890F%20PDS-180704.pdf,Cured properties,SUPRENE 5890F 配方2,厂家硫化配方,160℃ 20min ASTM D2240 / D412；配方见该PDS,定伸100,59.5,kgf每cm2,SKGEOCENTRIC|SUPRENES5890F
+SUPRENE S590F,sk5,https://hongrunplastics.com/public/uploads/images/20250724/Suprene%20590F%20PDS-181024.pdf,Cured properties,SUPRENE 590F 配方1,厂家硫化配方,180℃ 10min ASTM D2240 / D412；配方见该PDS,硬度,76,ShoreA,SKGEOCENTRIC|SUPRENES590F
+SUPRENE S590F,sk5,https://hongrunplastics.com/public/uploads/images/20250724/Suprene%20590F%20PDS-181024.pdf,Cured properties,SUPRENE 590F 配方1,厂家硫化配方,180℃ 10min ASTM D2240 / D412；配方见该PDS,拉伸强度,79,kgf每cm2,SKGEOCENTRIC|SUPRENES590F
+SUPRENE S590F,sk5,https://hongrunplastics.com/public/uploads/images/20250724/Suprene%20590F%20PDS-181024.pdf,Cured properties,SUPRENE 590F 配方1,厂家硫化配方,180℃ 10min ASTM D2240 / D412；配方见该PDS,伸长率,225,百分比,SKGEOCENTRIC|SUPRENES590F
+SUPRENE S590F,sk5,https://hongrunplastics.com/public/uploads/images/20250724/Suprene%20590F%20PDS-181024.pdf,Cured properties,SUPRENE 590F 配方1,厂家硫化配方,180℃ 10min ASTM D2240 / D412；配方见该PDS,定伸100,40.5,kgf每cm2,SKGEOCENTRIC|SUPRENES590F
+SUPRENE S590F,sk5,https://hongrunplastics.com/public/uploads/images/20250724/Suprene%20590F%20PDS-181024.pdf,Cured properties,SUPRENE 590F 配方2,厂家硫化配方,180℃ 10min ASTM D2240 / D412；配方见该PDS,硬度,77,ShoreA,SKGEOCENTRIC|SUPRENES590F
+SUPRENE S590F,sk5,https://hongrunplastics.com/public/uploads/images/20250724/Suprene%20590F%20PDS-181024.pdf,Cured properties,SUPRENE 590F 配方2,厂家硫化配方,180℃ 10min ASTM D2240 / D412；配方见该PDS,拉伸强度,123,kgf每cm2,SKGEOCENTRIC|SUPRENES590F
+SUPRENE S590F,sk5,https://hongrunplastics.com/public/uploads/images/20250724/Suprene%20590F%20PDS-181024.pdf,Cured properties,SUPRENE 590F 配方2,厂家硫化配方,180℃ 10min ASTM D2240 / D412；配方见该PDS,伸长率,249,百分比,SKGEOCENTRIC|SUPRENES590F
+SUPRENE S590F,sk5,https://hongrunplastics.com/public/uploads/images/20250724/Suprene%20590F%20PDS-181024.pdf,Cured properties,SUPRENE 590F 配方2,厂家硫化配方,180℃ 10min ASTM D2240 / D412；配方见该PDS,定伸100,49.4,kgf每cm2,SKGEOCENTRIC|SUPRENES590F
+SUPRENE S7486F,sk6,https://static1.squarespace.com/static/5d7a48211958fe7cd94eed91/t/5e4573e461ff1109c069dfde/1581609957272/Suprene%2B7486F%2BPDS-180706.pdf,Cured properties,SUPRENE 7486F 配方1,厂家硫化配方,160℃ 20min ASTM D2240 / D412；配方见该PDS,硬度,64,ShoreA,SKGEOCENTRIC|SUPRENES7486F
+SUPRENE S7486F,sk6,https://static1.squarespace.com/static/5d7a48211958fe7cd94eed91/t/5e4573e461ff1109c069dfde/1581609957272/Suprene%2B7486F%2BPDS-180706.pdf,Cured properties,SUPRENE 7486F 配方1,厂家硫化配方,160℃ 20min ASTM D2240 / D412；配方见该PDS,拉伸强度,123,kgf每cm2,SKGEOCENTRIC|SUPRENES7486F
+SUPRENE S7486F,sk6,https://static1.squarespace.com/static/5d7a48211958fe7cd94eed91/t/5e4573e461ff1109c069dfde/1581609957272/Suprene%2B7486F%2BPDS-180706.pdf,Cured properties,SUPRENE 7486F 配方1,厂家硫化配方,160℃ 20min ASTM D2240 / D412；配方见该PDS,伸长率,373,百分比,SKGEOCENTRIC|SUPRENES7486F
+SUPRENE S7486F,sk6,https://static1.squarespace.com/static/5d7a48211958fe7cd94eed91/t/5e4573e461ff1109c069dfde/1581609957272/Suprene%2B7486F%2BPDS-180706.pdf,Cured properties,SUPRENE 7486F 配方1,厂家硫化配方,160℃ 20min ASTM D2240 / D412；配方见该PDS,定伸100,30.9,kgf每cm2,SKGEOCENTRIC|SUPRENES7486F
+Keltan 2450,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表3-1,Keltan 2450,原料引述,ML(1+4)125℃，CLCB为支化，N窄M中,门尼,28,MU,ARLANXEO|KELTAN2450
+Keltan 2450,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表3-1,Keltan 2450,原料引述,ML(1+4)125℃，CLCB为支化，N窄M中,ENB,4.1,百分比,ARLANXEO|KELTAN2450
+Keltan 2450,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表3-1,Keltan 2450,原料引述,ML(1+4)125℃，CLCB为支化，N窄M中,乙烯,48,百分比,ARLANXEO|KELTAN2450
+Keltan 2450,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表3-1,Keltan 2450,原料引述,ML(1+4)125℃，CLCB为支化，N窄M中,结构,CLCB,描述,ARLANXEO|KELTAN2450
+Keltan 4450,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表3-1,Keltan 4450,原料引述,ML(1+4)125℃，CLCB为支化，N窄M中,门尼,46,MU,ARLANXEO|KELTAN4450
+Keltan 4450,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表3-1,Keltan 4450,原料引述,ML(1+4)125℃，CLCB为支化，N窄M中,ENB,4.3,百分比,ARLANXEO|KELTAN4450
+Keltan 4450,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表3-1,Keltan 4450,原料引述,ML(1+4)125℃，CLCB为支化，N窄M中,乙烯,52,百分比,ARLANXEO|KELTAN4450
+Keltan 4450,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表3-1,Keltan 4450,原料引述,ML(1+4)125℃，CLCB为支化，N窄M中,结构,N,描述,ARLANXEO|KELTAN4450
+Keltan 2650,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表3-1,Keltan 2650,原料引述,ML(1+4)125℃，CLCB为支化，N窄M中,门尼,25,MU,ARLANXEO|KELTAN2650
+Keltan 2650,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表3-1,Keltan 2650,原料引述,ML(1+4)125℃，CLCB为支化，N窄M中,ENB,6,百分比,ARLANXEO|KELTAN2650
+Keltan 2650,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表3-1,Keltan 2650,原料引述,ML(1+4)125℃，CLCB为支化，N窄M中,乙烯,53,百分比,ARLANXEO|KELTAN2650
+Keltan 2650,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表3-1,Keltan 2650,原料引述,ML(1+4)125℃，CLCB为支化，N窄M中,结构,CLCB,描述,ARLANXEO|KELTAN2650
+Keltan 8550C,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表3-1,Keltan 8550C,原料引述,ML(1+4)125℃，CLCB为支化，N窄M中,门尼,80,MU,ARLANXEO|KELTAN8550C
+Keltan 8550C,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表3-1,Keltan 8550C,原料引述,ML(1+4)125℃，CLCB为支化，N窄M中,ENB,5.5,百分比,ARLANXEO|KELTAN8550C
+Keltan 8550C,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表3-1,Keltan 8550C,原料引述,ML(1+4)125℃，CLCB为支化，N窄M中,乙烯,48,百分比,ARLANXEO|KELTAN8550C
+Keltan 8550C,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表3-1,Keltan 8550C,原料引述,ML(1+4)125℃，CLCB为支化，N窄M中,结构,CLCB,描述,ARLANXEO|KELTAN8550C
+Keltan 3960Q,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表3-1,Keltan 3960Q,原料引述,ML(1+4)125℃，CLCB为支化，N窄M中,门尼,32,MU,ARLANXEO|KELTAN3960Q
+Keltan 3960Q,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表3-1,Keltan 3960Q,原料引述,ML(1+4)125℃，CLCB为支化，N窄M中,ENB,11.4,百分比,ARLANXEO|KELTAN3960Q
+Keltan 3960Q,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表3-1,Keltan 3960Q,原料引述,ML(1+4)125℃，CLCB为支化，N窄M中,乙烯,56,百分比,ARLANXEO|KELTAN3960Q
+Keltan 3960Q,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表3-1,Keltan 3960Q,原料引述,ML(1+4)125℃，CLCB为支化，N窄M中,结构,N,描述,ARLANXEO|KELTAN3960Q
+Keltan 8570C,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表3-1,Keltan 8570C,原料引述,ML(1+4)125℃，CLCB为支化，N窄M中,门尼,80,MU,ARLANXEO|KELTAN8570C
+Keltan 8570C,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表3-1,Keltan 8570C,原料引述,ML(1+4)125℃，CLCB为支化，N窄M中,ENB,5,百分比,ARLANXEO|KELTAN8570C
+Keltan 8570C,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表3-1,Keltan 8570C,原料引述,ML(1+4)125℃，CLCB为支化，N窄M中,乙烯,66,百分比,ARLANXEO|KELTAN8570C
+Keltan 8570C,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表3-1,Keltan 8570C,原料引述,ML(1+4)125℃，CLCB为支化，N窄M中,结构,CLCB,描述,ARLANXEO|KELTAN8570C
+Keltan 2450,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表4-1、4-2,Keltan 2450,生胶GPC,环己烷50℃，PS标定，非绝对分子量,Mn,91100,g每mol,ARLANXEO|KELTAN2450
+Keltan 2450,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表4-1、4-2,Keltan 2450,生胶GPC,环己烷50℃，PS标定，非绝对分子量,Mw,205000,g每mol,ARLANXEO|KELTAN2450
+Keltan 4450,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表4-1、4-2,Keltan 4450,生胶GPC,环己烷50℃，PS标定，非绝对分子量,Mn,141000,g每mol,ARLANXEO|KELTAN4450
+Keltan 4450,DKG,https://dkg-rubber.de/wp-content/uploads/Schlussbericht_18487N.pdf,表4-1、4-2,Keltan 4450,生胶GPC,环己烷50℃，PS标定，非绝对分子量,Mw,253000,g每mol,ARLANXEO|KELTAN4450
